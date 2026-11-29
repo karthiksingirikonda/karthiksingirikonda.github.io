@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v126 · Sun 29/11 7:05 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v127 · Sun 29/11 9:30 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -126,7 +126,7 @@ function restoreNav(){/* v124: app opened fresh (closed from recent apps / tabs)
  if(fresh){try{localStorage.removeItem('ydNav')}catch(e){}return goHome()}
  const n=getNav()||{v:'home'};const kid=n.id&&BOOT.children.find(c=>c.id===n.id);
  if(kid&&kid.introDone===false&&n.v==='talk')n.v='child';
- if(kid){CHILD=kid;if(n.v==='child')return openChild(n.id);if(n.v==='hw')return openHomework();if(n.v==='stars')return openStars();if(n.v==='videos')return openVideos();if(n.v==='bhub')return openBuddyHub(n.mode,n.g);if(n.v==='bchats'){BTG=n.g||'talk';return openBuddyChats(n.mode,n.tab)}if(n.v==='talk'&&n.bt){BTG=n.g||'talk';const c=btList().find(x=>x.id===n.bt);const cls=String(n.mode||'').indexOf('class|')===0;if(c||cls){BT={id:n.bt,mode:n.mode||'chat',recap:c&&!cls?btRecap(c):'',cls:cls?1:0};BTOPEN=true}}if(n.v==='talk')return openTalk(n.mode||'chat',true);if(n.v==='class')return openClass(n.which||'morning');if(n.v==='trace')return openTrace(n.set||'en',n.i||0);if(n.v==='typing')return openTyping();if(n.v==='chess')return openChess();if(n.v==='word')return openWordGame();if(n.v==='games')return openGames();if(n.v==='base')return openBase(n.tab);if(n.v==='dtb')return openBubbles();if(n.v==='dtc')return openColourMatch();if(n.v==='dtr')return openRacer();if(['lvl','lvedit','lvplay'].indexOf(n.v)>=0)return kid.id==='ditya'?lvShared('ditya'):openLevels();if(n.v==='learn')return openLearn();if(n.v==='learnSec')return openLearnSec(n.sec);if(n.v==='learnItem')return openLearnItem(n.sec,n.i);if(n.v==='quiz')return openQuiz(n.kind==='actionsKid'?'actions':n.kind||'groups');if(n.v==='colour')return openColour(n.i||0);if(n.v==='routine')return openChild(n.id);if(n.v==='sched')return openSchedule();if(n.v==='songs')return openSongs();if(n.v==='songBox')return openSongBox(n.box);if(n.v==='song')return openSong(n.box,n.sid)}
+ if(kid){CHILD=kid;if(n.v==='child')return openChild(n.id);if(n.v==='hw')return openHomework();if(n.v==='stars')return openStars();if(n.v==='videos')return openVideos();if(n.v==='bhub')return openBuddyHub(n.mode,n.g);if(n.v==='bchats'){BTG=n.g||'talk';return openBuddyChats(n.mode,n.tab)}if(n.v==='talk'&&n.bt){BTG=n.g||'talk';const c=btList().find(x=>x.id===n.bt);const cls=String(n.mode||'').indexOf('class|')===0;if(c||cls){BT={id:n.bt,mode:n.mode||'chat',recap:c&&!cls?btRecap(c):'',cls:cls?1:0};BTOPEN=true}}if(n.v==='talk')return openTalk(n.mode||'chat',true);if(n.v==='class')return openClass(n.which||'morning');if(n.v==='trace')return openTrace(n.set||'en',n.i||0);if(n.v==='typing')return openTyping();if(n.v==='chess')return openChess();if(n.v==='word')return openWordGame();if(n.v==='games')return openGames();if(n.v==='base')return openBase(n.tab);if(n.v==='dtb')return openBubbles();if(n.v==='dtc')return openColourMatch();if(n.v==='dtr')return openRacer();if(['lvl','lvedit','lvplay'].indexOf(n.v)>=0)return kid.id==='ditya'?lvShared('ditya'):openLevels();if(['st','stItem','stPlay'].indexOf(n.v)>=0)return openST();if(n.v==='learn')return openLearn();if(n.v==='learnSec')return openLearnSec(n.sec);if(n.v==='learnItem')return openLearnItem(n.sec,n.i);if(n.v==='quiz')return openQuiz(n.kind==='actionsKid'?'actions':n.kind||'groups');if(n.v==='colour')return openColour(n.i||0);if(n.v==='routine')return openChild(n.id);if(n.v==='sched')return openSchedule();if(n.v==='songs')return openSongs();if(n.v==='songBox')return openSongBox(n.box);if(n.v==='song')return openSong(n.box,n.sid)}
  if(n.v==='admin'&&ADMIN)return adminHome(n.tab||'today');
  goHome()}
 function showFab(){$('#askFab').classList.toggle('hidden',!FTOK);updateDot();fabDragInit()}
@@ -149,7 +149,7 @@ let MICOBS=null;function micStateOf(t){t=String(t||'');if(/Speaking/.test(t))ret
 function paintMic(){const h=$('#micHint');if(!h)return;const st=micStateOf(h.textContent);h.className='st-'+st;const m=$('#micBtn');if(m){m.classList.toggle('speak',st==='speak');m.classList.toggle('think',st==='think');if(st==='listen'){m.classList.add('listen');m.classList.remove('sleep')}else if(st==='off'){m.classList.remove('listen');m.classList.add('sleep')}else{m.classList.remove('listen','sleep')}}}
 function watchMic(){try{MICOBS&&MICOBS.disconnect()}catch(e){}const h=$('#micHint');if(!h)return;MICOBS=new MutationObserver(paintMic);MICOBS.observe(h,{childList:true,characterData:true,subtree:true});paintMic()}
 // Back: from any of a child's screens → that child's page; from the child's page (or Admin) → main screen.
-function goBack(){const n=getNav()||{};if(CHILD&&!ADMIN_VIEW()&&((n.v==='talk'&&n.bt)||n.v==='bchats')){++NAVSEQ;Voice.stop();try{Live.stop&&Live.stop()}catch(e){}BT=null;const g=n.g||'talk';return openBuddyHub(g.indexOf('class_')===0?'class|'+g.slice(6):(n.mode||'chat'),g)}if(CHILD&&!ADMIN_VIEW()&&n.v==='song'){++NAVSEQ;Voice.stop();return openSongBox(n.box)}if(CHILD&&!ADMIN_VIEW()&&n.v==='songBox'){++NAVSEQ;Voice.stop();return openSongs()}if(CHILD&&!ADMIN_VIEW()&&n.v==='learnItem'){++NAVSEQ;Voice.stop();return openLearnSec(n.sec)}if(CHILD&&!ADMIN_VIEW()&&n.v==='learnSec'){++NAVSEQ;Voice.stop();return openLearn()}if(CHILD&&['chess','word','typing','quiz','colour','ckid','sudoku','quest','lvl','lvedit','lvplay','base','dtb','dtc','dtr'].indexOf(n.v)>=0&&!ADMIN_VIEW()){++NAVSEQ;Voice.stop();return openGames()}if(CHILD&&n.v&&n.v!=='child'&&n.v!=='home'&&n.v!=='admin'&&!ADMIN_VIEW()){++NAVSEQ;Voice.stop();if(RT){clearInterval(RT.timer);RT.audio&&RT.audio.pause();RT=null}const b=$('#bigTimer');if(b&&!TM&&!SW)b.remove();openChild(CHILD.id)}else goHome()}
+function goBack(){const n=getNav()||{};if(CHILD&&!ADMIN_VIEW()&&((n.v==='talk'&&n.bt)||n.v==='bchats')){++NAVSEQ;Voice.stop();try{Live.stop&&Live.stop()}catch(e){}BT=null;const g=n.g||'talk';return openBuddyHub(g.indexOf('class_')===0?'class|'+g.slice(6):(n.mode||'chat'),g)}if(CHILD&&!ADMIN_VIEW()&&n.v==='song'){++NAVSEQ;Voice.stop();return openSongBox(n.box)}if(CHILD&&!ADMIN_VIEW()&&n.v==='songBox'){++NAVSEQ;Voice.stop();return openSongs()}if(CHILD&&!ADMIN_VIEW()&&n.v==='learnItem'){++NAVSEQ;Voice.stop();return openLearnSec(n.sec)}if(CHILD&&!ADMIN_VIEW()&&n.v==='learnSec'){++NAVSEQ;Voice.stop();return openLearn()}if(CHILD&&!ADMIN_VIEW()&&['st','stItem','stPlay'].indexOf(n.v)>=0){++NAVSEQ;Voice.stop();try{speechSynthesis.cancel()}catch(x){}STV=null;STP=null;return n.v==='st'?openLearn():openST()}if(CHILD&&['chess','word','typing','quiz','colour','ckid','sudoku','quest','lvl','lvedit','lvplay','base','dtb','dtc','dtr'].indexOf(n.v)>=0&&!ADMIN_VIEW()){++NAVSEQ;Voice.stop();return openGames()}if(CHILD&&n.v&&n.v!=='child'&&n.v!=='home'&&n.v!=='admin'&&!ADMIN_VIEW()){++NAVSEQ;Voice.stop();if(RT){clearInterval(RT.timer);RT.audio&&RT.audio.pause();RT=null}const b=$('#bigTimer');if(b&&!TM&&!SW)b.remove();openChild(CHILD.id)}else goHome()}
 // phone/browser back button follows the same rule
 try{history.pushState({yd:1},'')}catch(e){}
 window.addEventListener('popstate',()=>{const n=getNav()||{};if(n.v&&n.v!=='home'){goBack();try{history.pushState({yd:1},'')}catch(e){}}});
@@ -654,14 +654,121 @@ document.addEventListener('keydown',e=>{const n=getNav()||{};if(n.v!=='word'||!W
  if(e.key==='Enter')wgKey('ENTER');else if(e.key==='Backspace')wgKey('DEL');else if(/^[a-zA-Z]$/.test(e.key))wgKey(e.key.toUpperCase())});
 
 /* ---------- 📚 Learn: reading + listening only (no helper, no cost). Content is pre-built in learn/*.json ---------- */
-const LSECS=[{id:'body',ic:'🫀',en:'Human body',te:'మన శరీరం',bg:'#FFE4E6'},{id:'universe',ic:'🪐',en:'Universe',te:'విశ్వం',bg:'#E6ECFF'},{id:'history',ic:'🏰',en:'Indian history',te:'భారత చరిత్ర',bg:'#FFF3D6'},{id:'epics',ic:'🏹',en:'Ramayana & Mahabharata',te:'రామాయణం & మహాభారతం',bg:'#E9F7E2'},{id:'stories',ic:'📖',en:'Good stories',te:'నీతి కథలు',bg:'#F6ECFF'}];
+const LSECS=[{id:'storytime',ic:'🌙',en:'Story time',te:'కథల సమయం',bg:'#EDE7FF'},{id:'body',ic:'🫀',en:'Human body',te:'మన శరీరం',bg:'#FFE4E6'},{id:'universe',ic:'🪐',en:'Universe',te:'విశ్వం',bg:'#E6ECFF'},{id:'history',ic:'🏰',en:'Indian history',te:'భారత చరిత్ర',bg:'#FFF3D6'},{id:'epics',ic:'🏹',en:'Ramayana & Mahabharata',te:'రామాయణం & మహాభారతం',bg:'#E9F7E2'},{id:'stories',ic:'📖',en:'Good stories',te:'నీతి కథలు',bg:'#F6ECFF'}];
 const LDATA={};let LLANG=(()=>{try{return localStorage.getItem('ydLearnLang')||'en'}catch(e){return 'en'}})();
 async function lLoad(id){if(LDATA[id])return LDATA[id];try{const r=await fetch('learn/'+id+'.json?v='+encodeURIComponent(APPVER));if(!r.ok)return null;return LDATA[id]=await r.json()}catch(e){return null}}
 function lLangSeg(fn){return `<div class="row" style="gap:6px;margin:6px 0"><button class="${LLANG==='en'?'primary':''}" onclick="LLANG='en';try{localStorage.setItem('ydLearnLang','en')}catch(e){};${fn}">English</button><button class="${LLANG==='te'?'primary':''}" onclick="LLANG='te';try{localStorage.setItem('ydLearnLang','te')}catch(e){};${fn}">తెలుగు</button></div>`}
 const lN=o=>o[LLANG]||o.en;
+/* ---------- 🌙 Story time (W100): listen + answer first, then a story opens; every replay needs a revision ---------- */
+const ST_NEW_PER_DAY=1,ST_ITEMS=3;
+let STI=null,STP=null,STQ=null;
+const stDay=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+async function stJ(p){const r=await fetch('learn/st/'+p+'?v='+encodeURIComponent(APPVER));if(!r.ok)throw 0;return r.json()}
+async function stIndex(){if(STI)return STI;STI=await stJ('index.json');return STI}
+async function stPool(){if(STQ)return STQ;STQ=await stJ('pool.json');return STQ}
+const STC={};async function stCol(c){if(STC[c])return STC[c];return STC[c]=await stJ(c+'.json')}
+/* one shared record for the family (both kids listen together); kept on the phone/laptop and on the server */
+function stGet(){try{return JSON.parse(localStorage.getItem('ydST')||'null')||{l:{},nx:0,u:{},d:{},st:0,s:0,last:''}}catch(e){return {l:{},nx:0,u:{},d:{},st:0,s:0,last:''}}}
+function stPut(o){o.t=Date.now();try{localStorage.setItem('ydST',JSON.stringify(o))}catch(e){};try{Promise.resolve(api('gameSave','yuvaan','gearstory',JSON.stringify(o))).catch(()=>{})}catch(e){}}
+async function stSync(){try{const d=await Promise.race([api('gameLoad','yuvaan'),new Promise((_,j)=>setTimeout(()=>j('slow'),5000))]);const s=d&&d.gearstory?JSON.parse(d.gearstory):null;const l=stGet();if(s&&(+s.t||0)>(+l.t||0))try{localStorage.setItem('ydST',JSON.stringify(s))}catch(e){}}catch(e){}}
+const stT=(te,en)=>LLANG==='te'?te:en;
+function stDue(o){/* what must be done before the story opens: new story = 3 new items; replay n = n revision items (max 3) */
+ const g=o.gate;if(!g)return null;return g}
+function stRevPick(o,n){const L=Object.entries(o.l).sort((a,b)=>(b[1].w||0)-(a[1].w||0)||(a[1].h||0)-(b[1].h||0)||(a[1].a||0)-(b[1].a||0));return L.slice(0,n).map(x=>x[0])}
+async function openST(){try{if(!localStorage.getItem('ydStLang')){localStorage.setItem('ydStLang','1');LLANG='te';localStorage.setItem('ydLearnLang','te')}}catch(e){}++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'st',id:CHILD.id});
+ render(`<div class="muted" style="padding:20px">…</div>`,true);await stSync();let ix;try{ix=await stIndex()}catch(e){render(`<div class="card">${stT('ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించండి.','Please check the internet and try again.')}</div>`,true);return}if(SEQ!==NAVSEQ)return;
+ const o=stGet(),today=stDay(),newToday=(o.d[today]||0)>=ST_NEW_PER_DAY,nextKey=ix.order[o.nx];
+ const shelf=Object.keys(o.u).sort((a,b)=>(o.u[b].at||0)-(o.u[a].at||0));
+ const nm=k=>{const s=ix.s[k];return s?stT(s.tte,s.ten):k};
+ const gate=o.gate;
+ let top='';
+ if(gate&&gate.k){const done=gate.done.length,need=gate.items.length;
+  top=`<div class="card" style="background:#EDE7FF"><div style="font-weight:900;font-size:20px">${gate.rep?'🔁 ':'🌙 '}${esc(nm(gate.k))}</div><div class="muted">${gate.rep?stT('మళ్ళీ వినాలంటే ముందు '+need+' పాతవి మళ్ళీ విని జవాబు చెప్పండి.','To hear it again, first revise '+need+' you learnt before.'):stT(need+' విని, జవాబు చెప్తే కొత్త కథ తెరుచుకుంటుంది.','Listen to '+need+' and answer – then the new story opens.')}</div>
+  <div style="font-size:30px;letter-spacing:6px;margin:8px 0">${gate.items.map((x,i)=>i<done?'⭐':'⚪').join('')}</div>
+  <button class="primary" style="width:100%;font-size:19px" onclick="stItem()">▶ ${stT('వినండి','Listen')} ${done+1} / ${need}</button></div>`}
+ else if(nextKey&&!newToday){top=`<div class="card" style="background:#EDE7FF;text-align:center"><div style="font-size:44px">🎁</div><div style="font-weight:900;font-size:20px">${stT('ఈ రాత్రి కొత్త కథ!','Tonight\'s new story!')}</div><div class="muted">${stT(ST_ITEMS+' చిన్నవి విని, జవాబు చెప్తే తెరుచుకుంటుంది (5 నిమిషాలు).','Listen to '+ST_ITEMS+' short ones and answer – then it opens (about 5 minutes).')}</div><button class="primary" style="width:100%;font-size:19px;margin-top:8px" onclick="stStartNew()">▶ ${stT('మొదలు పెట్టండి','Start')}</button></div>`}
+ else if(newToday){top=`<div class="card" style="text-align:center"><div style="font-size:40px">🌟</div><b>${stT('ఈ రోజు కొత్త కథ వచ్చేసింది. రేపు ఇంకోటి!','Today\'s new story is open. Another one tomorrow!')}</b><div class="muted">${stT('పాత కథ మళ్ళీ వినాలంటే కింద నొక్కండి.','Tap a story below to hear it again.')}</div></div>`}
+ const head=`<div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:22px">🌙 ${stT('కథల సమయం','Story time')}</b><span style="font-weight:800">🔥 ${o.st||0} · ⭐ ${o.s||0}</span></div>`+lLangSeg('openST()');
+ const list=shelf.length?`<div style="font-weight:800;margin:14px 0 6px">📚 ${stT('మా కథలు','Our stories')} (${shelf.length})</div>`+shelf.map(k=>{const s=ix.s[k]||{},p=o.u[k].p||0;return `<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center" onclick="stReplay('${k}')"><span style="font-size:28px">${s.ic||'📖'}</span><span style="flex:1"><b>${esc(nm(k))}</b><span class="muted" style="display:block;font-size:13px">${p?stT(p+' సార్లు విన్నారు · మళ్ళీ వినాలంటే '+Math.min(p,3)+' రివిజన్','heard '+p+'× · '+Math.min(p,3)+' revision to replay'):stT('ఇంకా వినలేదు','not heard yet')}</span></span></button>`}).join(''):'';
+ render(head+top+list,true)}
+async function stStartNew(){const ix=await stIndex(),P=await stPool(),o=stGet(),k=ix.order[o.nx];if(!k)return toast(stT('కొత్త కథలు త్వరలో!','New stories coming soon!'));
+ const items=[];let i=o.np||0;while(items.length<ST_ITEMS&&i<P.length){if(!o.l[P[i].id])items.push(P[i].id);i++}
+ if(!items.length)items.push(...stRevPick(o,ST_ITEMS));o.np=i;o.gate={k,rep:0,items,done:[]};stPut(o);stItem()}
+async function stReplay(k){const o=stGet();if(!o.u[k])return;const p=o.u[k].p||0;if(!p)return stPlay(k);
+ const items=stRevPick(o,Math.min(p,3));if(!items.length)return stPlay(k);o.gate={k,rep:1,items,done:[]};stPut(o);stItem()}
+async function stItem(){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'stItem',id:CHILD.id});const o=stGet(),g=o.gate;if(!g)return openST();
+ const P=await stPool();if(SEQ!==NAVSEQ)return;const id=g.items[g.done.length];if(!id)return stUnlock();const it=P.find(x=>x.id===id);if(!it){g.done.push(id);stPut(o);return stItem()}
+ const kid=CHILD.id==='ditya';
+ render(`<div class="muted" style="font-weight:700">${g.done.length+1} / ${g.items.length} · ${esc(stT(it.src_te,it.src_en))}</div>
+ <div class="card" style="background:#FFF8E7"><div style="white-space:pre-wrap;font-size:15px;color:#6B4E16">${esc(it.sa||'')}</div></div>
+ <div class="card" style="font-size:${kid?22:19}px;line-height:1.6">${esc(stT(it.te,it.en))}</div>`+lLangSeg('stItem()')+
+ `<button class="primary" id="stL" style="width:100%;font-size:18px" onclick="stListen()">▶ ${stT('వినండి','Listen')}</button>
+ <button id="stQ" style="width:100%;font-size:18px;margin-top:8px;display:none" onclick="stAsk()">❓ ${stT('ప్రశ్న','Question')}</button>`,true);
+ STP={it,heard:0};stListen()}
+async function stListen(){if(!STP)return;const b=$('#stL');const my=STP.play=Date.now();if(b)b.textContent='🔊 …';const t=stT(STP.it.te,STP.it.en);
+ for(const pt of t.split(/(?<=[.!?।])\s+/).filter(Boolean)){if(!STP||STP.play!==my)return;await sayFree(pt,LLANG)}
+ if(STP&&STP.play===my){STP.heard=1;if(b)b.textContent='🔁 '+stT('మళ్ళీ వినండి','Listen again');const q=$('#stQ');if(q)q.style.display=''}}
+function stAsk(){if(!STP)return;Voice.stop();const q=STP.it.q;if(!q){return stGood()}
+ const opts=(LLANG==='te'?q.o_te:q.o_en)||q.o_en;
+ render(`<div class="card" style="background:#EAF4FF"><div style="font-size:20px;font-weight:800">${esc(q.q_en)}</div><div class="muted" style="font-size:17px">${esc(q.q_te)}</div></div>
+ <div class="card"><b>👦 Yuvaan</b><input id="stA" style="width:100%;font-size:18px;margin-top:6px" placeholder="${stT('జవాబు టైప్ చేయి','Type the answer')}" autocomplete="off"></div>
+ <div class="card"><b>👧 Ditya</b><div class="muted">${stT('దిత్యని అడిగి, తను చెప్పింది నొక్కు','Ask Ditya and tap what she says')}</div>${opts.map((x,i)=>`<button class="dto" data-i="${i}" style="width:100%;margin-top:6px;font-size:17px" onclick="document.querySelectorAll('.dto').forEach(b=>b.classList.remove('primary'));this.classList.add('primary');STP.di=${i}">${esc(x)}</button>`).join('')}</div>
+ <button class="primary" style="width:100%;font-size:19px" onclick="stCheck()">✅ ${stT('చూడు','Check')}</button>`,true);
+ sayFree(q.q_en,'en')}
+function stNorm(s){return String(s||'').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim()}
+function stCheck(){const q=STP.it.q,a=stNorm(($('#stA')||{}).value),keys=(q.k||[]).concat([q.a_en,q.a_te]).map(stNorm).filter(Boolean);
+ const yOk=!!a&&keys.some(k=>a.includes(k)||(k.length>3&&k.includes(a)&&a.length>2)),dOk=STP.di===q.ai;
+ if(STP.di==null)return toast(stT('దిత్య జవాబు కూడా నొక్కు','Tap Ditya\'s answer too'));
+ const o=stGet(),id=STP.it.id,r=o.l[id]||{h:0,w:0};r.h=(r.h||0)+1;r.a=Date.now();
+ if(yOk&&dOk){r.w=0;o.l[id]=r;o.s=(o.s||0)+2;stPut(o);return stGood()}
+ r.w=1;o.l[id]=r;stPut(o);
+ render(`<div class="card" style="text-align:center;background:#FFF1F1"><div style="font-size:40px">🤔</div><b>${stT('దాదాపు! సరైన జవాబు:','Almost! The right answer:')}</b><div style="font-size:21px;font-weight:800;margin:8px 0">${esc(stT(q.a_te,q.a_en))}</div><div class="muted">${(yOk?'👦 ✅':'👦 ❌')+' · '+(dOk?'👧 ✅':'👧 ❌')}</div></div>
+ <button class="primary" style="width:100%;font-size:18px" onclick="stItem()">🔁 ${stT('మళ్ళీ విని, మళ్ళీ చెప్పండి','Listen again and answer again')}</button>`,true);sayFree(stT('దాదాపు! మళ్ళీ విందాం.','Almost! Let us listen once more.'),LLANG)}
+function stGood(){const o=stGet(),g=o.gate;if(g&&STP&&!g.done.includes(STP.it.id))g.done.push(STP.it.id);if(STP&&!o.l[STP.it.id])o.l[STP.it.id]={h:1,w:0,a:Date.now()};stPut(o);
+ const praise=['Super!','Wonderful!','You both got it!','Great listening!','Brilliant!'][Math.floor(Math.random()*5)];
+ render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:56px">🌟</div><div style="font-size:24px;font-weight:900">${praise}</div><div class="muted">${stT('ఇద్దరూ సరిగ్గా చెప్పారు! ⭐ +2','You both answered right! ⭐ +2')}</div></div>
+ <button class="primary" style="width:100%;font-size:19px" onclick="${g&&g.done.length>=g.items.length?'stUnlock()':'stItem()'}">${g&&g.done.length>=g.items.length?'🎁 '+stT('కథ తెరవండి','Open the story'):'▶ '+stT('తరువాతది','Next one')}</button>`,true);sayFree(praise,'en')}
+function stUnlock(){const o=stGet(),g=o.gate;if(!g)return openST();const k=g.k;
+ if(!g.rep){o.u[k]={p:0,at:Date.now()};o.nx=(o.nx||0)+1;const d=stDay();o.d[d]=(o.d[d]||0)+1}
+ const d=stDay();if(o.last!==d){const y=new Date(Date.now()-864e5),yd=y.getFullYear()+'-'+(y.getMonth()+1)+'-'+y.getDate();o.st=o.last===yd?(o.st||0)+1:1;o.last=d}
+ o.gate=null;stPut(o);stPlay(k)}
+/* ---------- the picture-book player ---------- */
+const STBG={forest:'#2E7D32,#A5D6A7',palace:'#8E24AA,#F3E5F5',village:'#F9A825,#FFF8E1',river:'#0277BD,#B3E5FC',sky:'#42A5F5,#E3F2FD',night:'#0D1B4C,#3949AB',sea:'#01579B,#4FC3F7',mountain:'#5D4037,#BCAAA4',house:'#EF6C00,#FFE0B2',school:'#3949AB,#C5CAE9',market:'#D84315,#FFCCBC',temple:'#C62828,#FFE0B2',garden:'#43A047,#F1F8E9',desert:'#E65100,#FFE082',battlefield:'#6D4C41,#D7CCC8',cave:'#37474F,#90A4AE',space:'#000000,#4A148C'};
+let STV=null;
+async function stPlay(k){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'stPlay',id:CHILD.id,k});const ix=await stIndex(),s=ix.s[k];if(!s)return openST();const col=await stCol(s.c);if(SEQ!==NAVSEQ)return;const st=col[s.i];if(!st)return openST();
+ STV={k,st,i:-1,seq:SEQ,score:0};render(`<div id="stBook" style="border-radius:22px;overflow:hidden;min-height:62vh;position:relative;display:flex;flex-direction:column"></div>
+ <div class="row" style="gap:8px;margin-top:8px">${lLangSeg('stScene(STV.i)').replace('<div class="row" style="gap:6px;margin:6px 0">','<div class="row" style="gap:6px;margin:0;flex:1">')}<button onclick="stPause()" id="stPz">⏸</button></div>
+ <style>@keyframes stPop{0%{transform:scale(.2) translateY(40px);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}@keyframes stFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes stSlide{0%{transform:translateX(-60px);opacity:0}100%{transform:translateX(0);opacity:1}}.stE{display:inline-block;font-size:min(17vw,96px);margin:0 4px;animation:stPop .7s both,stFloat 2.6s ease-in-out .8s infinite}.stE:nth-child(2){animation-delay:.25s,1.1s}.stE:nth-child(3){animation-delay:.5s,1.4s}.stE:nth-child(4){animation-delay:.75s,1.7s}.stTx{animation:stSlide .6s both}</style>`,true);
+ stScene(0)}
+function stPause(){if(!STV)return;STV.paused=!STV.paused;const b=$('#stPz');if(b)b.textContent=STV.paused?'▶':'⏸';if(STV.paused){Voice.stop();try{speechSynthesis.cancel()}catch(e){}}else stScene(STV.i)}
+async function stScene(i){if(!STV)return;const V=STV,sc=V.st.sc;if(i>=sc.length)return stQuiz();V.i=i;const my=V.tok=Date.now();const x=sc[i],bg=(STBG[x.bg]||STBG.sky).split(','),el=$('#stBook');if(!el)return;
+ const txt=stT(x.te,x.en);
+ el.style.background=`linear-gradient(180deg,${bg[0]},${bg[1]})`;
+ el.innerHTML=`<div style="padding:10px 14px;color:#fff;font-weight:800;text-shadow:0 1px 3px #0008">${esc(stT(V.st.tte,V.st.ten))} · ${i+1}/${sc.length}</div>
+ <div style="flex:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px">${(x.e||[]).slice(0,4).map(e=>`<span class="stE">${e}</span>`).join('')}</div>
+ <div class="stTx" style="background:#fffffff0;margin:10px;border-radius:16px;padding:12px 14px;font-size:${CHILD.id==='ditya'?21:19}px;line-height:1.55">${esc(txt)}</div>
+ <div class="row" style="justify-content:space-between;padding:0 10px 10px">${i>0?`<button onclick="stScene(${i-1})">‹</button>`:'<span></span>'}<button onclick="stScene(${i+1})">›</button></div>`;
+ if(V.paused)return;
+ for(const pt of txt.split(/(?<=[.!?।])\s+/).filter(Boolean)){if(STV!==V||V.tok!==my||V.paused)return;await sayFree(pt,LLANG)}
+ if(STV!==V||V.tok!==my||V.paused)return;
+ if(x.x&&x.x.t==='think'){const q=stT(x.x.q_te,x.x.q_en);const box=document.createElement('div');box.className='card';box.style.cssText='margin:0 10px 10px;background:#FFF8E1';box.innerHTML=`<b>🤔 ${esc(q)}</b><button class="primary" style="width:100%;margin-top:8px" id="stRv">${stT('ఆలోచించారా? జవాబు చూడండి','Thought about it? See the answer')}</button>`;el.appendChild(box);await sayFree(q,LLANG);
+  $('#stRv').onclick=async()=>{const a=stT(x.x.a_te,x.x.a_en);box.innerHTML=`<b>💡 ${esc(a)}</b>`;await sayFree(a,LLANG);if(STV===V&&V.tok===my)setTimeout(()=>stScene(i+1),900)};return}
+ if(x.x&&x.x.t==='choice'){const q=stT(x.x.q_te,x.x.q_en);const box=document.createElement('div');box.className='card';box.style.cssText='margin:0 10px 10px;background:#E8F5E9';box.innerHTML=`<b>🔀 ${esc(q)}</b>`+(x.x.o||[]).map((o,j)=>`<button style="width:100%;margin-top:6px" data-j="${j}">${esc(stT(o.te,o.en))}</button>`).join('');el.appendChild(box);await sayFree(q,LLANG);
+  box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const o=x.x.o[+b.dataset.j];box.innerHTML=`<b>${esc(stT(o.r_te,o.r_en))}</b>`;await sayFree(stT(o.r_te,o.r_en),LLANG);if(STV===V&&V.tok===my)setTimeout(()=>stScene(i+1),900)});return}
+ setTimeout(()=>{if(STV===V&&V.tok===my&&!V.paused)stScene(i+1)},700)}
+function stQuiz(j){const V=STV;if(!V)return;j=j||0;const q=(V.st.qz||[])[j];if(!q)return stEnd();Voice.stop();
+ const el=$('#stBook');el.style.background='linear-gradient(180deg,#5E35B1,#EDE7FF)';
+ el.innerHTML=`<div style="padding:14px;color:#fff;font-weight:900;font-size:20px">⭐ ${stT('ప్రశ్న','Question')} ${j+1}/3</div><div class="card" style="margin:10px"><div style="font-size:20px;font-weight:800">${esc(stT(q.q_te,q.q_en))}</div>${(stT(q.o_te,q.o_en)||q.o_en).map((o,k)=>`<button style="width:100%;margin-top:8px;font-size:18px" onclick="stAns(${j},${k},this)">${esc(o)}</button>`).join('')}</div>`;sayFree(stT(q.q_te,q.q_en),LLANG)}
+function stAns(j,k,b){const V=STV,q=V.st.qz[j];if(k===q.a){V.score++;b.style.background='#C8E6C9';sayFree(stT('సరిగ్గా!','Right!'),LLANG)}else{b.style.background='#FFCDD2';const r=b.parentNode.querySelectorAll('button')[q.a];if(r)r.style.background='#C8E6C9';sayFree(stT('సరైనది ఇది.','This is the right one.'),LLANG)}
+ b.parentNode.querySelectorAll('button').forEach(x=>x.disabled=true);setTimeout(()=>stQuiz(j+1),1800)}
+function stEnd(){const V=STV;if(!V)return;const o=stGet();if(o.u[V.k]){o.u[V.k].p=(o.u[V.k].p||0)+1;o.u[V.k].at=Date.now()}o.s=(o.s||0)+V.score;stPut(o);
+ const nt=stT(V.st.nt_te,V.st.nt_en);const el=$('#stBook');el.style.background='linear-gradient(180deg,#F9A825,#FFF8E1)';
+ el.innerHTML=`<div style="text-align:center;padding:24px"><div style="font-size:64px">${'⭐'.repeat(V.score)||'🌙'}</div><div style="font-size:24px;font-weight:900">${stT('కథ అయిపోయింది!','The end!')}</div>${nt?`<div class="card" style="margin-top:12px;font-size:19px">💡 ${esc(nt)}</div>`:''}<button class="primary" style="width:100%;margin-top:12px;font-size:19px" onclick="openST()">🌙 ${stT('కథల సమయం','Story time')}</button></div>`;
+ sayFree((nt?nt+' ':'')+stT('శుభ రాత్రి!','Good night!'),LLANG);STV=null}
+
 function openLearn(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;Voice.stop();setNav({v:'learn',id:CHILD.id});
  render(`<b style="font-size:22px">📚 Learn</b>`+lLangSeg('openLearn()')+`<div class="kgrid">`+LSECS.map(x=>`<button class="kt" style="background:${x.bg}" onclick="openLearnSec('${x.id}')"><span>${x.ic}</span>${esc(lN(x))}</button>`).join('')+`</div>`,true)}
-async function openLearnSec(sec){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'learnSec',id:CHILD.id,sec});const S=LSECS.find(x=>x.id===sec)||LSECS[0];
+async function openLearnSec(sec){if(sec==='storytime')return openST();++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'learnSec',id:CHILD.id,sec});const S=LSECS.find(x=>x.id===sec)||LSECS[0];
  const d=await lLoad(sec);if(SEQ!==NAVSEQ)return;
  if(!d){render(`<div class="card" style="text-align:center;padding:26px"><div style="font-size:56px">${S.ic}</div><div style="font-size:22px;font-weight:800">${esc(lN(S))}</div><div class="muted" style="margin-top:6px">${LLANG==='te'?'త్వరలో వస్తోంది!':'Coming soon!'}</div></div>`,true);return}
  let body='',last=null,grid=[];const flush=()=>{if(grid.length)body+=`<div class="kgrid">${grid.join('')}</div>`;grid=[]};
