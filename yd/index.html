@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v130 · Sun 29/11 9:20 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v131 · Sun 29/11 11:55 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -2594,6 +2594,39 @@ function adminPrefetch(){if(!ADMIN||window.__APF)return;window.__APF=1;const d=h
 
 function voiceCard(){const paid=PAIDVOICE();return `<div class="card"><b>🔊 Voice on this device</b><div class="muted">${paid?'Paid natural voice (costs money; Live talk on)':'Free phone voice and mic (₹0) – Buddy reads with the phone\'s voice'}</div><button style="margin-top:6px" onclick="setPaidVoice(${paid?0:1})">${paid?'Switch to free voice':'Use paid natural voice'}</button></div>`}
 function setPaidVoice(on){try{localStorage.setItem('ydPaidVoice',on?'1':'0')}catch(e){}toast(on?'Paid voice on – reloading':'Free voice on – reloading');setTimeout(()=>location.reload(),900)}
+
+/* ---------- Loading characters (same set as Allari): wherever YD waits – thinking bubble, mic Listening/Thinking line,
+   box mic, 'Loading…' cards, '⏳ …ing…' buttons – a little animated character shows and jumps to a new random one
+   every ~1.5 s (like the monkey jump). Text and logic are untouched; if a picture can't load the plain text stays. ---------- */
+(function(){
+ const P='1f426 1f98b 1f989 1f426_200d_1f525 1f984 1f680 1f415 1f429 1f63a 1f639 1f63b 1f43c 1f43b 1f981 1f98a 1f427 1f422 1f407 1f425 1f423 1f424 1f648 1f649 1f64a 1f483 1f412 1f996 1f995 1f42c 1f985 1f54a_fe0f 1f99a 1f9a9 1f405 1f40e 1f419 1fabc 1f433 1f9ad 1f41f 1f421 1f41d 1f41e 1f438 1f998 1f994 1f99d 1f9a5 1f9a6 1f98d 1f9a7 1f409 2604_fe0f 1f916 1f47d 1f6f8 1f47b 1f308 1f31f 1f388 1fa81 1f389 1f31e 1f31b 2603_fe0f 2728'.split(' ');
+ const U=id=>'https://fonts.gstatic.com/s/e/notoemoji/latest/'+id+'/512.webp';
+ let last='';const pick=()=>{let i;do{i=P[Math.floor(Math.random()*P.length)]}while(i===last&&P.length>1);last=i;return i};
+ const st=document.createElement('style');
+ st.textContent='.ydch{width:30px;height:30px;vertical-align:middle;margin-right:6px;display:inline-block;animation:ydHop .9s ease-in-out infinite}'+
+  '.ydch.big{width:54px;height:54px}.ydch.jump{animation:ydJump .45s ease-out}'+
+  '@keyframes ydHop{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-4px) rotate(6deg)}}'+
+  '@keyframes ydJump{0%{transform:translateY(8px) scale(.6);opacity:.3}60%{transform:translateY(-10px) scale(1.1);opacity:1}100%{transform:translateY(0) scale(1)}}'+
+  '@media (prefers-reduced-motion: reduce){.ydch{animation:none!important}}';
+ document.head.appendChild(st);
+ function mk(big){const i=new Image();i.className='ydch'+(big?' big':'');i.alt='';i.src=U(pick());i.onerror=()=>{i.onerror=null;i.remove()};return i}
+ const has=el=>el.querySelector&&el.querySelector(':scope > img.ydch');
+ const WAIT=/Listening|Thinking|One moment|Hearing you|Getting ready|Writing…|Sending…|వింటున్నాను|ఒక్క క్షణం|పంపుతున్నాను/;
+ function scan(){
+  const th=document.getElementById('thinking');
+  if(th&&!has(th)&&/•\s*•\s*•/.test(th.textContent)){const d=th.querySelector('.bub,.txt')||th;if(!has(d))d.insertBefore(mk(true),d.firstChild)}
+  const h=document.getElementById('micHint');
+  if(h){const w=WAIT.test(h.textContent);const cur=h.querySelector(':scope > img.ydch');if(w&&!cur)h.insertBefore(mk(false),h.firstChild);else if(!w&&cur)cur.remove()}
+  document.querySelectorAll('.askmic.on').forEach(b=>{if(!has(b)&&WAIT.test(b.textContent))b.insertBefore(mk(false),b.firstChild)});
+  document.querySelectorAll('.card').forEach(c=>{if(c.children.length===0&&/^\s*Loading…\s*$/.test(c.textContent))c.insertBefore(mk(true),c.firstChild)});
+  document.querySelectorAll('button').forEach(b=>{if(!has(b)&&/^\s*⏳\s*\S.*…\s*$/.test(b.textContent))b.insertBefore(mk(false),b.firstChild)});
+ }
+ let q=0;const later=()=>{if(q)return;q=setTimeout(()=>{q=0;try{scan()}catch(e){}},120)};
+ try{new MutationObserver(later).observe(document.body,{childList:true,subtree:true,characterData:true})}catch(e){}
+ // the jump: every 1.5 s each character on screen changes to another one (next picture is loaded first, so no blank)
+ setInterval(()=>{document.querySelectorAll('img.ydch').forEach(i=>{const n=new Image(),id=pick();n.onload=()=>{i.src=n.src;i.classList.remove('jump');void i.offsetWidth;i.classList.add('jump')};n.src=U(id)})},1500);
+ later();
+})();
 </script>
 </body>
 </html>
