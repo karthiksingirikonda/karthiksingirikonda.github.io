@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v127 · Sun 29/11 9:30 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v128 · Sun 29/11 8:30 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -719,7 +719,7 @@ function stNorm(s){return String(s||'').toLowerCase().replace(/[^\p{L}\p{N}\s]/g
 function stCheck(){const q=STP.it.q,a=stNorm(($('#stA')||{}).value),keys=(q.k||[]).concat([q.a_en,q.a_te]).map(stNorm).filter(Boolean);
  const yOk=!!a&&keys.some(k=>a.includes(k)||(k.length>3&&k.includes(a)&&a.length>2)),dOk=STP.di===q.ai;
  if(STP.di==null)return toast(stT('దిత్య జవాబు కూడా నొక్కు','Tap Ditya\'s answer too'));
- const o=stGet(),id=STP.it.id,r=o.l[id]||{h:0,w:0};r.h=(r.h||0)+1;r.a=Date.now();
+ const o=stGet(),id=STP.it.id,r=o.l[id]||{h:0,w:0};r.h=(r.h||0)+1;r.a=Date.now();o.log=o.log||[];const dd=stDay();let lg=o.log[o.log.length-1];if(!lg||lg.d!==dd){lg={d:dd,items:[]};o.log.push(lg);if(o.log.length>30)o.log.shift()}lg.items.push({id,ok:yOk&&dOk,ya:(($('#stA')||{}).value||'').slice(0,80),dk:STP.di,t:Date.now()});
  if(yOk&&dOk){r.w=0;o.l[id]=r;o.s=(o.s||0)+2;stPut(o);return stGood()}
  r.w=1;o.l[id]=r;stPut(o);
  render(`<div class="card" style="text-align:center;background:#FFF1F1"><div style="font-size:40px">🤔</div><b>${stT('దాదాపు! సరైన జవాబు:','Almost! The right answer:')}</b><div style="font-size:21px;font-weight:800;margin:8px 0">${esc(stT(q.a_te,q.a_en))}</div><div class="muted">${(yOk?'👦 ✅':'👦 ❌')+' · '+(dOk?'👧 ✅':'👧 ❌')}</div></div>
