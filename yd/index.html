@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v135 · Mon 30/11 1:30 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v136 · Mon 30/11 2:30 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -974,20 +974,26 @@ async function stScene(i){if(!STV)return;const V=STV,sc=V.st.sc;if(i>=sc.length)
  <div style="flex:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px">${(x.e||[]).slice(0,4).map(e=>`<span class="stE">${e}</span>`).join('')}</div>
  <div class="stTx" style="background:#fffffff0;margin:10px;border-radius:16px;padding:12px 14px;font-size:${CHILD.id==='ditya'?21:19}px;line-height:1.55">${esc(txt)}</div>
  <div id="stX"></div><div class="row" style="justify-content:space-between;align-items:center;padding:0 10px 10px">${i>0?`<button onclick="stScene(${i-1})">‹</button>`:'<span></span>'}<span id="stNx"></span></div>`;
- ydIdleArm();if(V.paused){$('#stNx').innerHTML=ydNextBtn(`stScene(${i+1})`);return}
+ ydIdleArm();if(V.paused){$('#stNx').innerHTML=ydNextBtn(`stGo(${i})`);return}
  if(!await ydRead(txt,LLANG,alive))return;
- const showNext=()=>{const n=$('#stNx');if(n&&STV===V&&V.i===i)n.innerHTML=ydNextBtn(`stScene(${i+1})`);ydIdleArm()};
+ const showNext=()=>{const n=$('#stNx');if(n&&STV===V&&V.i===i)n.innerHTML=ydNextBtn(`stGo(${i})`);ydIdleArm()};
  if(x.x&&x.x.t==='think'){const q=stT(x.x.q_te,x.x.q_en);const box=$('#stX');box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#FFF8E1"><b>🤔 ${esc(q)}</b><button class="primary" style="width:100%;margin-top:8px" id="stRv">${stT('ఆలోచించారా? జవాబు చూడండి','Thought about it? See the answer')}</button></div>`;
   $('#stRv').onclick=async()=>{V.tok=Date.now();Voice.stop();const a=stT(x.x.a_te,x.x.a_en);box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#FFF8E1"><b>💡 ${esc(a)}</b></div>`;await ydRead(a,LLANG,()=>STV===V&&V.i===i);showNext()};ydIdleArm();await ydRead(q,LLANG,alive);return}
  if(x.x&&x.x.t==='choice'){const q=stT(x.x.q_te,x.x.q_en);const box=$('#stX');box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#E8F5E9"><b>🔀 ${esc(q)}</b>`+(x.x.o||[]).map((o,j)=>`<button style="width:100%;margin-top:6px" data-j="${j}">${esc(stT(o.te,o.en))}</button>`).join('')+'</div>';
   box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{V.tok=Date.now();Voice.stop();const o=x.x.o[+b.dataset.j];box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#E8F5E9"><b>${esc(stT(o.r_te,o.r_en))}</b></div>`;await ydRead(stT(o.r_te,o.r_en),LLANG,()=>STV===V&&V.i===i);showNext()});ydIdleArm();await ydRead(q,LLANG,alive);return}
  showNext()}
-function stPause(){if(!STV)return;STV.paused=!STV.paused;const b=$('#stPz');if(b)b.textContent=STV.paused?'▶':'⏸';if(STV.paused){STV.tok=0;Voice.stop();const n=$('#stNx');if(n)n.innerHTML=ydNextBtn(`stScene(${STV.i+1})`)}else stScene(STV.i)}
+function stPause(){if(!STV)return;STV.paused=!STV.paused;const b=$('#stPz');if(b)b.textContent=STV.paused?'▶':'⏸';if(STV.paused){STV.tok=0;Voice.stop();const n=$('#stNx');if(n)n.innerHTML=ydNextBtn(`stGo(${STV.i})`)}else stScene(STV.i)}
 function stQuiz(j){const V=STV;if(!V)return;j=j||0;const q=(V.st.qz||[])[j];if(!q)return V.st.try?stTry():stEnd();Voice.stop();V.tok=0;
  const el=$('#stBook');el.style.background='linear-gradient(180deg,#5E35B1,#EDE7FF)';el.innerHTML=`<div style="padding:14px;color:#fff;font-weight:900;font-size:20px">⭐ ${stT('ప్రశ్న','Question')} ${j+1}/${V.st.qz.length}</div><div id="stQh"></div>`;
  const opts=stT(q.o_te,q.o_en)||q.o_en;
  ydAsk({q:stT(q.q_te,q.q_en),o:opts,a:q.a,keys:[q.o_en[q.a]].concat(q.o_te?[q.o_te[q.a]]:[]),re:stT('కథలో ఈ భాగం గుర్తు తెచ్చుకో: ','Think back to the story: ')+(V.st.sc.map(s=>stT(s.te,s.en)).find(t=>ydKeys(q.o_en[q.a]).some(w=>stNorm(t).includes(w)))||stT(V.st.sc[0].te,V.st.sc[0].en))},$('#stQh'),first=>{if(first)V.score++;stQuiz(j+1)})}
 
+/* mid-story questions (V2, Mon 30/11/26): story.ck=[{after,q_en,q_te,o_en[],o_te[],a,re_en,re_te}] – asked once per play after that page, same tap engine */
+function stGo(i){const V=STV;if(!V)return;V.ckd=V.ckd||{};const ck=(V.st.ck||[]).find(c=>c.after===i);
+ if(!ck||V.ckd[i])return stScene(i+1);V.tok=0;Voice.stop();const el=$('#stBook');if(!el)return stScene(i+1);
+ const T=f=>(LLANG==='te'&&ck[f+'_te'])?ck[f+'_te']:ck[f+'_en'];
+ el.style.background='linear-gradient(180deg,#3949AB,#E8EAF6)';el.innerHTML=`<div style="padding:14px;color:#fff;font-weight:900;font-size:20px">🤔 ${stT('ఆగు, ఆలోచించు!','Pause and think!')}</div><div id="stQh"></div>`;
+ ydAsk({q:T('q'),o:T('o'),a:ck.a,keys:[ck.o_en[ck.a]].concat(ck.o_te?[ck.o_te[ck.a]]:[]),re:T('re')},$('#stQh'),first=>{V.ckd[i]=1;if(STV===V)stScene(i+1)})}
 /* ---------- Explore: tap to go on, checks with the shared question, wisdom key then "Go to my book" ---------- */
 async function exScene(i){const V=EXV;if(!V)return;const sc=V.L.sc;if(i>=sc.length)return exAfter(0);V.i=i;const tok=V.tok=Date.now();const x=sc[i];Voice.stop();
  const main=LLANG==='te'&&x.te?x.te:x.en,other=LLANG==='te'?x.en:x.te,parts=exSplit(main);
