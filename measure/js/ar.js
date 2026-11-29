@@ -126,11 +126,11 @@ async function startSession(job, mode, done, k = 1, calLen = 1000, quick = null)
   overlay.className = 'ar-ov';
   overlay.innerHTML = `<div class="ar-top"><div class="ar-modes" ${mode === 'calib' ? 'hidden' : ''}>${modeKeys.map(key => `<button data-m="${key}">${MODES[key].icon} ${MODES[key].name}</button>`).join('')}</div>${quick ? '<div class="ar-q">One size → goes into the box you tapped. Straight runs only.</div>' : ''}<div id="ar-msg">Starting camera…</div></div>
     <div class="ar-mid"><div class="ar-cross"></div><div class="ar-read" id="ar-read"></div><div class="ar-list" id="ar-list"></div></div>
-    <div class="ar-bot"><button class="btn ghost" id="ar-undo">↶ Undo</button><button class="btn ar-mark" id="ar-mark">● Mark</button><button class="btn ghost" id="ar-fin" hidden>✔ Finish</button><button class="btn ghost" id="ar-close">✕ Close</button></div>`;
+    <div class="ar-bot"><button class="btn ghost" id="ar-undo">↶ Undo</button><button class="btn ar-mark" id="ar-mark">● Mark A</button><button class="btn ghost" id="ar-fin" hidden>✔ Finish</button><button class="btn ghost" id="ar-close">✕ Close</button></div>`;
   document.body.appendChild(overlay);
   // taps on our buttons must not also count as a screen tap
   overlay.querySelectorAll('.ar-top,.ar-bot').forEach(x => x.addEventListener('beforexrselect', e => e.preventDefault()));
-  const msg = overlay.querySelector('#ar-msg'), read = overlay.querySelector('#ar-read'), list = overlay.querySelector('#ar-list');
+  const msg = overlay.querySelector('#ar-msg'), read = overlay.querySelector('#ar-read'), list = overlay.querySelector('#ar-list'), markBtn = overlay.querySelector('#ar-mark');
 
   let session;
   try {
@@ -171,7 +171,10 @@ async function startSession(job, mode, done, k = 1, calLen = 1000, quick = null)
   renderer.xr.setReferenceSpaceType('local');
   await renderer.xr.setSession(session);
   const viewer = await session.requestReferenceSpace('viewer');
-  const hitSource = await session.requestHitTestSource({ space: viewer });
+  // planes + feature points: catches walls, door frames and plain floors much sooner than planes alone
+  let hitSource;
+  try { hitSource = await session.requestHitTestSource({ space: viewer, entityTypes: ['plane', 'point'] }); }
+  catch (e) { hitSource = await session.requestHitTestSource({ space: viewer }); }
 
   const mm = m => Math.round(m * 1000 * k); // calibrated
   // ---- state ----
@@ -201,6 +204,7 @@ async function startSession(job, mode, done, k = 1, calLen = 1000, quick = null)
     msg.textContent = (!hitOk && needsHit() ? 'Move slowly over the floor until the ring appears. ' : '') + h[step];
     overlay.querySelectorAll('[data-m]').forEach(b => b.classList.toggle('on', b.dataset.m === cur));
     overlay.querySelector('#ar-fin').hidden = !(cur === 'room' && pts.length >= 3);
+    if (!markBtn.classList.contains('nospot') && !markBtn.classList.contains('marked')) markLabel();
   };
   const needsHit = () => cur === 'length' || cur === 'calib' || cur === 'room' || cur === 'pillar' || (cur === 'height' && !pts.length) || (cur === 'wall' && !wallBase);
   const showList = () => { list.innerHTML = results.slice(-4).map(r => `<div>${esc(r.label)}: <b>${fmt(r.mm, 'mm')}</b></div>`).join(''); };
@@ -217,11 +221,28 @@ async function startSession(job, mode, done, k = 1, calLen = 1000, quick = null)
   let lastMarkAt = 0;
   function mark() {
     if (busyMark || Date.now() - lastMarkAt < 400) return; // one tap = one mark (button + screen tap together)
-    const fresh = Date.now() - lastLiveAt < 600 ? lastGood : null; // ring may flicker – use the last good spot
-    if (!fresh) { msg.textContent = needsHit() ? 'No floor found yet – move slowly over the floor until the ring shows.' : 'Aim a little differently and try again.'; return; }
+    const age = Date.now() - lastLiveAt;
+    const fresh = age < 2000 ? lastGood : null; // ring may flicker – use the last good spot (up to 2 s old)
+    if (!fresh) {
+      msg.textContent = needsHit() ? 'No spot found yet – move the phone slowly side to side until the white ring shows, then tap Mark.' : 'Aim a little differently and tap Mark again.';
+      markBtn.classList.add('nospot'); markBtn.textContent = '✋ No spot – move phone';
+      try { navigator.vibrate && navigator.vibrate([60, 60, 60]); } catch (e) { }
+      setTimeout(() => { markBtn.classList.remove('nospot'); markLabel(); }, 1500);
+      return;
+    }
     busyMark = true; lastMarkAt = Date.now();
     const near = recent.filter(r => G.dist(r, fresh) < 0.03);
-    commit(near.length ? near : [fresh], needsHit() ? lastHit : null).finally(() => { busyMark = false; });
+    const done = pts.length; // which mark this was (0 = A, 1 = B …)
+    commit(near.length ? near : [fresh], needsHit() ? lastHit : null).finally(() => {
+      busyMark = false;
+      markBtn.classList.add('marked'); markBtn.textContent = `✔ ${String.fromCharCode(65 + done)} marked`;
+      setTimeout(() => { markBtn.classList.remove('marked'); markLabel(); }, 700);
+    });
+  }
+  // the button says which point comes next: Mark A, Mark B …
+  function markLabel() {
+    const n = cur === 'wall' && wallBase ? pts.length + 2 : pts.length;
+    markBtn.textContent = `● Mark ${String.fromCharCode(65 + Math.min(n, 25))}`;
   }
   function median(arr) { const a = [...arr].sort((x, y) => x - y); return a[Math.floor(a.length / 2)]; }
   async function commit(samples, hit) {
@@ -296,16 +317,20 @@ async function startSession(job, mode, done, k = 1, calLen = 1000, quick = null)
     msg.textContent = 'Room saved to Plan. Now take the height: tap ↕ Height.';
   }
 
-  const markBtn = overlay.querySelector('#ar-mark');
-  markBtn.onclick = e => { e.stopPropagation(); mark(); };
-  overlay.querySelector('#ar-fin').onclick = e => { e.stopPropagation(); finishRoom(); };
-  overlay.querySelector('#ar-undo').onclick = e => {
-    e.stopPropagation();
+  // every button works on the finger lifting (pointerup) and on click – whichever the phone delivers first, once
+  const onTap = (el, fn) => {
+    let last = 0;
+    const go = e => { e.preventDefault(); e.stopPropagation(); if (Date.now() - last < 500) return; last = Date.now(); fn(); };
+    el.addEventListener('pointerup', go); el.addEventListener('click', go);
+  };
+  onTap(markBtn, mark);
+  onTap(overlay.querySelector('#ar-fin'), () => finishRoom());
+  onTap(overlay.querySelector('#ar-undo'), () => {
     if (pts.length) pts.pop(); else if (wallBase) { pts = [wallBase[0]]; wallBase = null; }
     read.innerHTML = ''; redraw(); hint();
-  };
-  overlay.querySelector('#ar-close').onclick = e => { e.stopPropagation(); session.end(); };
-  overlay.querySelectorAll('[data-m]').forEach(b => b.onclick = e => { e.stopPropagation(); cur = b.dataset.m; pts = []; if (cur !== 'wall') wallBase = null; read.innerHTML = ''; redraw(); hint(); });
+  });
+  onTap(overlay.querySelector('#ar-close'), () => session.end());
+  overlay.querySelectorAll('[data-m]').forEach(b => onTap(b, () => { cur = b.dataset.m; pts = []; if (cur !== 'wall') wallBase = null; read.innerHTML = ''; redraw(); hint(); }));
   session.addEventListener('select', () => mark()); // tap anywhere on the screen = Mark
 
   const tmp = new THREE.Matrix4(), pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3(), fwd = new THREE.Vector3();

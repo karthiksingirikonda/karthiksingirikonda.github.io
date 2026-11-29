@@ -140,3 +140,5 @@ input.laser-src{border-color:#1a9e4a;background:#ecf8f0}
 input.next-box{outline:3px solid #1a9e4a;outline-offset:1px}
 .size-bar [data-b=laser]{background:#5b3fb5}.size-bar [data-b=laser].on{background:#1a9e4a}
 .size-bar button{white-space:nowrap;padding:9px 10px;font-size:14px}
+.ar-mark.nospot{background:#d92d20;color:#fff}.ar-mark.marked{background:#1a9e4a;color:#fff}
+.ar-bot .btn{touch-action:manipulation;-webkit-user-select:none;user-select:none}
