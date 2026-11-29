@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v136 · Mon 30/11 2:30 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v137 · Mon 30/11 1:56 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -971,7 +971,7 @@ async function stScene(i){if(!STV)return;const V=STV,sc=V.st.sc;if(i>=sc.length)
  const txt=stT(x.te,x.en),alive=()=>STV===V&&V.tok===my&&!V.paused;Voice.stop();
  el.style.background=`linear-gradient(180deg,${bg[0]},${bg[1]})`;
  el.innerHTML=`<div style="padding:10px 14px;color:#fff;font-weight:800;text-shadow:0 1px 3px #0008">${esc(stT(V.st.tte,V.st.ten))} · ${i+1}/${sc.length}</div>
- <div style="flex:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px">${(x.e||[]).slice(0,4).map(e=>`<span class="stE">${e}</span>`).join('')}</div>
+ <div style="flex:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px">${stEm(x.e).slice(0,4).map(e=>`<span class="stE">${e}</span>`).join('')}</div>
  <div class="stTx" style="background:#fffffff0;margin:10px;border-radius:16px;padding:12px 14px;font-size:${CHILD.id==='ditya'?21:19}px;line-height:1.55">${esc(txt)}</div>
  <div id="stX"></div><div class="row" style="justify-content:space-between;align-items:center;padding:0 10px 10px">${i>0?`<button onclick="stScene(${i-1})">‹</button>`:'<span></span>'}<span id="stNx"></span></div>`;
  ydIdleArm();if(V.paused){$('#stNx').innerHTML=ydNextBtn(`stGo(${i})`);return}
@@ -988,6 +988,7 @@ function stQuiz(j){const V=STV;if(!V)return;j=j||0;const q=(V.st.qz||[])[j];if(!
  const opts=stT(q.o_te,q.o_en)||q.o_en;
  ydAsk({q:stT(q.q_te,q.q_en),o:opts,a:q.a,keys:[q.o_en[q.a]].concat(q.o_te?[q.o_te[q.a]]:[]),re:stT('కథలో ఈ భాగం గుర్తు తెచ్చుకో: ','Think back to the story: ')+(V.st.sc.map(s=>stT(s.te,s.en)).find(t=>ydKeys(q.o_en[q.a]).some(w=>stNorm(t).includes(w)))||stT(V.st.sc[0].te,V.st.sc[0].en))},$('#stQh'),first=>{if(first)V.score++;stQuiz(j+1)})}
 
+const stEm=e=>Array.isArray(e)?e:typeof e==='string'?(window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(e)].map(z=>z.segment).filter(z=>z.trim()):Array.from(e)):[];
 /* mid-story questions (V2, Mon 30/11/26): story.ck=[{after,q_en,q_te,o_en[],o_te[],a,re_en,re_te}] – asked once per play after that page, same tap engine */
 function stGo(i){const V=STV;if(!V)return;V.ckd=V.ckd||{};const ck=(V.st.ck||[]).find(c=>c.after===i);
  if(!ck||V.ckd[i])return stScene(i+1);V.tok=0;Voice.stop();const el=$('#stBook');if(!el)return stScene(i+1);
