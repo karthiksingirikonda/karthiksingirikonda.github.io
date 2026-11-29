@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v132 · Mon 30/11 12:30 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v133 · Mon 30/11 12:50 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -735,7 +735,7 @@ function exCss(){if($('#exCss'))return;const s=document.createElement('style');s
 @keyframes exWk{from{left:-70px}to{left:110%}}@keyframes exBub{to{transform:translateY(-300px);opacity:0}}@keyframes exScan{from{top:0}to{top:100%}}
 @keyframes exFly{from{transform:translate(0,0) scale(.4);opacity:1}to{transform:translate(var(--x),var(--y)) scale(1.2);opacity:0}}
 .exIn-pop{animation:exPop .5s cubic-bezier(.3,1.6,.5,1) both}.exIn-left{animation:exL .9s ease-out both}.exIn-right{animation:exR .9s ease-out both}.exIn-drop{animation:exD .8s cubic-bezier(.3,1.4,.5,1) both}
-.exFx-bounce{animation:exBn .9s ease-in-out infinite alternate}.exFx-pulse{animation:exPl .9s ease-in-out infinite}.exFx-spin{animation:exSp 4s linear infinite}.exFx-swing{animation:exSw 1.2s ease-in-out infinite alternate;transform-origin:50% 0}.exFx-float{animation:exFl 2.4s ease-in-out infinite}.exFx-shake{animation:exSh .5s ease-in-out infinite}
+.exFx-bounce{animation:exBn .9s ease-in-out infinite alternate}.exFx-pulse{animation:exPl .9s ease-in-out infinite}.exFx-spin{animation:exSp 4s linear infinite}.exFx-swing{animation:exSw 1.2s ease-in-out infinite alternate;transform-origin:50% 0}.exFx-float{animation:exFl 2.4s ease-in-out infinite}.exFx-shake{animation:exSh .5s ease-in-out infinite}.exFx-walk{animation:exSh 1.2s ease-in-out infinite}
 .exOpt{display:block;width:100%;text-align:left;margin-top:8px;font-size:17px;background:#fff;color:#222;border:3px solid #e4e6ef;border-radius:14px;padding:10px 12px;font-weight:700}
 .exOpt.ok{border-color:#2E7D32;background:#E8F5E9}.exOpt.no{border-color:#C62828;background:#FFEBEE}
 `;document.head.appendChild(s)}
