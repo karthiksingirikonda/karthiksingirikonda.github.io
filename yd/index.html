@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v133 · Mon 30/11 12:50 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v134 · Mon 30/11 1:40 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -316,7 +316,7 @@ const VoiceOld=(()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecog
  // Laptop Chrome drops speech that starts right after a stop, has an empty voice list at first, and cuts long text – so: wait, load voices, speak sentence by sentence, retry once, never fail silently.
  let spkTok=0,talking=false,KEEP=[];const nap=ms=>new Promise(r=>setTimeout(r,ms));
  function voicesReady(){return new Promise(r=>{try{if(speechSynthesis.getVoices().length)return r();const t=setTimeout(r,1500);speechSynthesis.addEventListener('voiceschanged',()=>{clearTimeout(t);r()},{once:true})}catch(e){r()}})}
- function say1(t,L,v,tok){return new Promise(res=>{const u=new SpeechSynthesisUtterance(t);u.lang=L;if(v)u.voice=v;u.rate=.95;KEEP.push(u);let done=false,started=false;const t0=Date.now();
+ function say1(t,L,v,tok){return new Promise(res=>{const u=new SpeechSynthesisUtterance(t);u.lang=L;if(v)u.voice=v;u.rate=window.YD_RATE||.95;KEEP.push(u);let done=false,started=false;const t0=Date.now();
   const fin=x=>{if(done)return;done=true;clearTimeout(g);KEEP=KEEP.filter(z=>z!==u);res(tok!==spkTok?'stop':x)};
   const g=setTimeout(()=>{if(!started){try{speechSynthesis.cancel()}catch(e){}fin('retry')}},3500);
   u.onstart=()=>{started=true};u.onend=()=>fin(Date.now()-t0<150?'retry':'ok');u.onerror=e=>fin((e.error==='interrupted'||e.error==='canceled')?'retry':(e.error||'error'));
@@ -819,7 +819,7 @@ const stT=(te,en)=>LLANG==='te'?te:en;
 function stDue(o){/* what must be done before the story opens: new story = 3 new items; replay n = n revision items (max 3) */
  const g=o.gate;if(!g)return null;return g}
 function stRevPick(o,n){const L=Object.entries(o.l).sort((a,b)=>(b[1].w||0)-(a[1].w||0)||(a[1].h||0)-(b[1].h||0)||(a[1].a||0)-(b[1].a||0));return L.slice(0,n).map(x=>x[0])}
-async function openST(){try{if(!localStorage.getItem('ydStLang')){localStorage.setItem('ydStLang','1');LLANG='te';localStorage.setItem('ydLearnLang','te')}}catch(e){}++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'st',id:CHILD.id});
+async function openST(){try{if(!localStorage.getItem('ydStLang')){localStorage.setItem('ydStLang','1')}}catch(e){}++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'st',id:CHILD.id});
  render(`<div class="muted" style="padding:20px">…</div>`,true);await stSync();let ix;try{ix=await stIndex()}catch(e){render(`<div class="card">${stT('ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించండి.','Please check the internet and try again.')}</div>`,true);return}if(SEQ!==NAVSEQ)return;
  const o=stGet(),today=stDay(),newToday=(o.d[today]||0)>=ST_NEW_PER_DAY,nextKey=ix.order[o.nx];
  const shelf=Object.keys(o.u).sort((a,b)=>(o.u[b].at||0)-(o.u[a].at||0));
@@ -830,7 +830,7 @@ async function openST(){try{if(!localStorage.getItem('ydStLang')){localStorage.s
   top=`<div class="card" style="background:#EDE7FF"><div style="font-weight:900;font-size:20px">${gate.rep?'🔁 ':'🌙 '}${esc(nm(gate.k))}</div><div class="muted">${gate.rep?stT('మళ్ళీ వినాలంటే ముందు '+need+' పాతవి మళ్ళీ విని జవాబు చెప్పండి.','To hear it again, first revise '+need+' you learnt before.'):stT(need+' విని, జవాబు చెప్తే కొత్త కథ తెరుచుకుంటుంది.','Listen to '+need+' and answer – then the new story opens.')}</div>
   <div style="font-size:30px;letter-spacing:6px;margin:8px 0">${gate.items.map((x,i)=>i<done?'⭐':'⚪').join('')}</div>
   <button class="primary" style="width:100%;font-size:19px" onclick="stItem()">▶ ${stT('వినండి','Listen')} ${done+1} / ${need}</button></div>`}
- else if(nextKey&&!newToday){top=`<div class="card" style="background:#EDE7FF;text-align:center"><div style="font-size:44px">🎁</div><div style="font-weight:900;font-size:20px">${stT('ఈ రాత్రి కొత్త కథ!','Tonight\'s new story!')}</div><div class="muted">${stT(ST_ITEMS+' చిన్నవి విని, జవాబు చెప్తే తెరుచుకుంటుంది (5 నిమిషాలు).','Listen to '+ST_ITEMS+' short ones and answer – then it opens (about 5 minutes).')}</div><button class="primary" style="width:100%;font-size:19px;margin-top:8px" onclick="stStartNew()">▶ ${stT('మొదలు పెట్టండి','Start')}</button></div>`}
+ else if(nextKey&&!newToday){const nexts=ix.order.filter(k=>!o.u[k]).slice(0,3);top=`<div class="card" style="background:#EDE7FF"><div style="font-weight:900;font-size:20px;text-align:center">🎁 ${stT('ఈ రాత్రి ఏ కథ వింటావు?','Which story tonight? Pick one!')}</div><div class="muted" style="text-align:center">${stT('ముందు '+ST_ITEMS+' జ్ఞాన తాళాలు, తర్వాత నీ కథ.','First '+ST_ITEMS+' wisdom keys, then your story.')}</div>`+nexts.map(k=>{const s=ix.s[k]||{};return `<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center;margin-top:8px" onclick="stStartNew('${k}')"><span style="font-size:30px">${s.ic||'📖'}</span><b style="flex:1;font-size:17px">${esc(nm(k))}</b><span>▶</span></button>`}).join('')+`</div>`}
  else if(newToday){top=`<div class="card" style="text-align:center"><div style="font-size:40px">🌟</div><b>${stT('ఈ రోజు కొత్త కథ వచ్చేసింది. రేపు ఇంకోటి!','Today\'s new story is open. Another one tomorrow!')}</b><div class="muted">${stT('పాత కథ మళ్ళీ వినాలంటే కింద నొక్కండి.','Tap a story below to hear it again.')}</div></div>`}
  const head=`<div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:22px">🌙 ${stT('కథల సమయం','Story time')}</b><span style="font-weight:800">🔥 ${o.st||0} · ⭐ ${o.s||0}</span></div>`+lLangSeg('openST()');
  const list=shelf.length?`<div style="font-weight:800;margin:14px 0 6px">📚 ${stT('మా కథలు','Our stories')} (${shelf.length})</div>`+shelf.map(k=>{const s=ix.s[k]||{},p=o.u[k].p||0;return `<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center" onclick="stReplay('${k}')"><span style="font-size:28px">${s.ic||'📖'}</span><span style="flex:1"><b>${esc(nm(k))}</b><span class="muted" style="display:block;font-size:13px">${p?stT(p+' సార్లు విన్నారు · మళ్ళీ వినాలంటే '+Math.min(p,3)+' రివిజన్','heard '+p+'× · '+Math.min(p,3)+' revision to replay'):stT('ఇంకా వినలేదు','not heard yet')}</span></span></button>`}).join(''):'';
@@ -909,6 +909,120 @@ function stEnd(){const V=STV;if(!V)return;if(V.words){const el=$('#stBook');if(e
  const nt=stT(V.st.nt_te,V.st.nt_en);const el=$('#stBook');el.style.background='linear-gradient(180deg,#F9A825,#FFF8E1)';
  el.innerHTML=`<div style="text-align:center;padding:24px"><div style="font-size:64px">${'⭐'.repeat(V.score)||'🌙'}</div><div style="font-size:24px;font-weight:900">${stT('కథ అయిపోయింది!','The end!')}</div>${nt?`<div class="card" style="margin-top:12px;font-size:19px">💡 ${esc(nt)}</div>`:''}<button class="primary" style="width:100%;margin-top:12px;font-size:19px" onclick="openST()">🌙 ${stT('కథల సమయం','Story time')}</button></div>`;
  sayFree((nt?nt+' ':'')+stT('శుభ రాత్రి!','Good night!'),LLANG);STV=null}
+
+/* ---------- W12 interactive learning (Mon 30/11/26): slow voice, tap to go on, question after key points, "None of the above" + typing, explain again, "Are you there?" ---------- */
+const YD_NONE={en:'None of the above',te:'ఇవేవీ కాదు'};
+const ydTe=t=>/[ఀ-౿]/.test(t||'');
+async function ydRead(text,lang,alive){window.YD_RATE=.8;try{for(const p of exSplit(text||'')){if(alive&&!alive())return false;await Promise.race([sayFree(p,lang).catch(()=>{}),new Promise(r=>setTimeout(r,p.split(/\s+/).length*650+5000))]);if(alive&&!alive())return false;await new Promise(r=>setTimeout(r,450))}}finally{window.YD_RATE=0}return true}
+let YDI=null;const YD_LEARN_V=['st','stItem','stPlay','htw','htwL','words','ex','exCat','exKey','exPlay','exQ'];
+function ydIdleArm(){try{exCss()}catch(e){}clearTimeout(YDI);YDI=setTimeout(ydIdleFire,45000)}
+function ydIdleFire(){const n=getNav()||{};if(YD_LEARN_V.indexOf(n.v)<0||document.hidden||$('#ydIdle'))return;try{if(speechSynthesis.speaking)return ydIdleArm()}catch(e){}
+ if(STV)STV.tok=0;if(EXV)EXV.tok=0;Voice.stop();
+ const d=document.createElement('div');d.id='ydIdle';d.style.cssText='position:fixed;inset:0;background:#0009;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px';
+ d.innerHTML=`<div class="card" style="text-align:center;max-width:320px;width:100%"><div style="font-size:64px">👋</div><div style="font-size:24px;font-weight:900">${stT('నువ్వు ఉన్నావా?','Are you there?')}</div><div class="muted" style="margin-top:4px">${stT('నువ్వు వచ్చేదాకా ఆగుతాను.','I will wait for you.')}</div><button class="primary" style="width:100%;margin-top:14px;font-size:20px" onclick="ydIdleBack()">🙋 ${stT('ఉన్నాను!','I\'m here!')}</button></div>`;
+ document.body.appendChild(d);sayFree(stT('నువ్వు ఉన్నావా?','Are you there?'),LLANG)}
+function ydIdleBack(){const d=$('#ydIdle');if(d)d.remove();ydIdleArm()}
+document.addEventListener('pointerdown',()=>{if(!$('#ydIdle'))ydIdleArm()},true);
+function ydKeys(t){const stop=new Set(['the','and','in','of','to','is','it','on','at','by','for','with','your','you','its','are','was','from','that','this','they','them']);return stNorm(t).split(' ').filter(w=>(w.length>=3&&!stop.has(w))||/^\d+$/.test(w))}
+function ydTypedOk(typed,ans,keys){const a=stNorm(typed);if(!a)return false;const k=(keys||[]).map(stNorm).filter(Boolean);
+ if(k.some(x=>a.includes(x)||(x.length>3&&x.includes(a)&&a.length>2)))return true;const t=ydKeys(ans);if(!t.length)return a===stNorm(ans);
+ const hit=t.filter(w=>a.includes(w)||(w.length>4&&a.includes(w.slice(0,-1))));return hit.length>=Math.ceil(t.length/2)}
+/* one question: Q={q,o:[options],a:index,keys:[typed answers],re:simpler words}; host = element to draw in (null = whole screen); done(firstTry) */
+function ydAsk(Q,host,done){const kid=CHILD&&CHILD.id==='ditya';const st={n:0};const R=()=>host||document;
+ const draw=()=>{st.hide=!kid&&Q.o.length>=3&&Math.random()<.35;let shown=Q.o.map((x,i)=>({x,i}));if(st.hide)shown=shown.filter(z=>z.i!==Q.a);shown.sort(()=>Math.random()-.5);if(!kid)shown.push({x:stT(YD_NONE.te,YD_NONE.en),i:-1});st.shown=shown;
+  const h=`<div class="card" style="margin:10px;color:#222"><div style="font-size:${kid?21:19}px;font-weight:800;line-height:1.4">❓ ${esc(Q.q)}</div>${shown.map((z,k)=>`<button class="ydO" style="display:block;width:100%;text-align:left;margin-top:8px;font-size:${kid?20:17}px;padding:12px;border-radius:14px;border:3px solid #e4e6ef;background:#fff;color:#222;font-weight:700" data-k="${k}">${esc(z.x)}</button>`).join('')}<div id="ydTy" style="display:none;margin-top:10px"><input id="ydTi" style="width:100%;box-sizing:border-box;font-size:18px;padding:10px;border-radius:12px;border:2px solid #3949AB" placeholder="${stT('సరైన జవాబు టైప్ చేయి','Type the right answer')}" autocomplete="off"><button class="primary" id="ydTb" style="width:100%;margin-top:8px;font-size:18px">✅ ${stT('చూడు','Check')}</button></div></div>`;
+  if(host)host.innerHTML=h;else render(h,true);
+  R().querySelectorAll('.ydO').forEach(b=>b.onclick=()=>pick(+b.dataset.k,b));ydIdleArm();Voice.stop();ydRead(Q.q+' '+shown.map(z=>z.x).join('. '),LLANG)};
+ const pick=(k,b)=>{if(st.busy)return;const z=st.shown[k];Voice.stop();
+  if(z.i===Q.a){st.busy=1;b.style.borderColor='#2E7D32';b.style.background='#E8F5E9';b.textContent+=' ✅';ok();return}
+  if(z.i===-1&&st.hide){R().querySelectorAll('.ydO').forEach(x=>x.style.opacity=x===b?1:.5);b.style.borderColor='#3949AB';const t=R().querySelector('#ydTy');t.style.display='';const i=R().querySelector('#ydTi');try{i.focus()}catch(e){}
+   R().querySelector('#ydTb').onclick=()=>{if(ydTypedOk(i.value,Q.o[Q.a],Q.keys)){st.busy=1;i.style.borderColor='#2E7D32';ok()}else wrong()};sayFree(stT('సరైన జవాబు టైప్ చేయి.','Type the right answer.'),LLANG);return}
+  b.style.borderColor='#C62828';b.style.background='#FFEBEE';st.busy=1;setTimeout(wrong,500)};
+ const ok=()=>{sayFree(stT('సరిగ్గా!','Right!'),LLANG);setTimeout(()=>done(st.n===0),1300)};
+ const wrong=()=>{st.busy=0;st.n++;const last=st.n>=3;const re=Q.re||stT('మళ్ళీ ఆలోచించు. ప్రశ్నను జాగ్రత్తగా విను.','Think again – listen to the question carefully.');
+  const h=`<div class="card" style="margin:10px;background:#FFF8E1;color:#222"><div style="font-size:20px;font-weight:800">💡 ${stT('ఇంకా సులభంగా','Let me say it simply')}</div><div style="font-size:18px;line-height:1.5;margin-top:6px">${esc(re)}</div>${last?`<div style="margin-top:8px;font-weight:800;font-size:18px">✅ ${esc(Q.o[Q.a])}</div>`:''}<button class="primary" id="ydRe" style="width:100%;margin-top:12px;font-size:18px">${last?stT('తర్వాత','Next')+' ›':'🔁 '+stT('మళ్ళీ ప్రయత్నించు','Try again')}</button></div>`;
+  if(host)host.innerHTML=h;else render(h,true);R().querySelector('#ydRe').onclick=()=>{Voice.stop();last?done(false):draw()};ydIdleArm();Voice.stop();ydRead(re+(last?' '+stT('సరైన జవాబు ','The right answer is ')+Q.o[Q.a]:''),LLANG)};
+ draw()}
+const ydNextBtn=(fn,label)=>`<button class="primary ydNext" style="font-size:20px;padding:12px 26px;border-radius:16px;animation:exPl 1.2s ease-in-out infinite" onclick="${fn}">${label||stT('తర్వాత','Next')} ›</button>`;
+
+/* ---------- Story time + How things work: child picks the story first, then the wisdom key, then "Go to my story" ---------- */
+async function stStartNew(k){const ix=await stIndex(),P=await stPool(),o=stGet();if(!k)k=ix.order.find(x=>!o.u[x]);if(!k)return toast(stT('కొత్త కథలు త్వరలో!','New stories coming soon!'));
+ const items=[];let i=o.np||0;while(items.length<ST_ITEMS&&i<P.length){if(!o.l[P[i].id])items.push(P[i].id);i++}
+ if(!items.length)items.push(...stRevPick(o,ST_ITEMS));o.np=i;o.gate={k,rep:0,items,done:[]};stPut(o);stItem()}
+async function stListen(){if(!STP)return;const b=$('#stL');const my=STP.play=Date.now();if(b)b.textContent='🔊 …';const alive=()=>STP&&STP.play===my;
+ const sa=STP.it.sa||'';if(ydTe(sa)){if(!await ydRead(sa.replace(/\n/g,'. '),'te',alive))return}
+ if(!await ydRead(stT(STP.it.te,STP.it.en),LLANG,alive))return;
+ if(alive()){STP.heard=1;if(b)b.textContent='🔁 '+stT('మళ్ళీ వినండి','Listen again');const q=$('#stQ');if(q){q.style.display='';q.className='primary';q.style.animation='exPl 1.2s ease-in-out infinite'}ydIdleArm()}}
+function stAsk(){if(!STP)return;Voice.stop();const it=STP.it,q=it.q;if(!q)return stGood();const opts=(LLANG==='te'?q.o_te:q.o_en)||q.o_en;
+ setNav({v:'stItem',id:CHILD.id});
+ ydAsk({q:stT(q.q_te,q.q_en)||q.q_en,o:opts,a:q.ai,keys:(q.k||[]).concat([q.a_en,q.a_te]),re:stT(it.te,it.en)},null,first=>{
+  const o=stGet(),id=it.id,r=o.l[id]||{h:0,w:0};r.h=(r.h||0)+1;r.a=Date.now();o.log=o.log||[];const dd=stDay();let lg=o.log[o.log.length-1];if(!lg||lg.d!==dd){lg={d:dd,items:[]};o.log.push(lg);if(o.log.length>30)o.log.shift()}
+  lg.items.push({id,ok:first,who:CHILD.id,t:Date.now()});if(first){r.w=0;o.s=(o.s||0)+2}else r.w=1;o.l[id]=r;stPut(o);stGood()})}
+function stGood(){const o=stGet(),g=o.gate;if(g&&STP&&!g.done.includes(STP.it.id))g.done.push(STP.it.id);if(STP&&!o.l[STP.it.id])o.l[STP.it.id]={h:1,w:0,a:Date.now()};stPut(o);
+ const last=g&&g.done.length>=g.items.length;ydIdleArm();
+ if(last){stIndex().then(ix=>{const s=ix.s[g.k]||{};render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:60px">🌟</div><div style="font-size:26px;font-weight:900">${stT('భలే! ఇప్పుడు నీ కథ','Well done! Now your story')}</div><div style="font-size:20px;margin-top:8px">${s.ic||'📖'} ${esc(stT(s.tte,s.ten))}</div><div style="margin-top:16px">${ydNextBtn('stUnlock()','📖 '+stT('నా కథకు వెళ్ళు','Go to my story'))}</div></div>`,true);sayFree(stT('భలే! ఇప్పుడు నీ కథ.','Well done! Now your story.'),LLANG)});return}
+ const praise=stT('భలే!','Super!');
+ render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:56px">⭐</div><div style="font-size:24px;font-weight:900">${praise}</div><div class="muted">${g?(g.done.length+' / '+g.items.length):''}</div><div style="margin-top:14px">${ydNextBtn('stItem()','▶ '+stT('తరువాతది','Next one'))}</div></div>`,true);sayFree(praise,LLANG)}
+function stUnlock(){const o=stGet(),g=o.gate;if(!g)return openST();const k=g.k;
+ if(!g.rep){o.u[k]={p:0,at:Date.now()};const d=stDay();o.d[d]=(o.d[d]||0)+1}
+ const d=stDay();if(o.last!==d){const y=new Date(Date.now()-864e5),yd=y.getFullYear()+'-'+(y.getMonth()+1)+'-'+y.getDate();o.st=o.last===yd?(o.st||0)+1:1;o.last=d}
+ o.gate=null;stPut(o);stIndex().then(ix=>{const o2=stGet();while(ix.order[o2.nx]&&o2.u[ix.order[o2.nx]])o2.nx++;stPut(o2)}).catch(()=>{});stPlay(k)}
+async function stScene(i){if(!STV)return;const V=STV,sc=V.st.sc;if(i>=sc.length)return stQuiz();if(i<0)return;V.i=i;const my=V.tok=Date.now();const x=sc[i],bg=(STBG[x.bg]||STBG.sky).split(','),el=$('#stBook');if(!el)return;
+ const txt=stT(x.te,x.en),alive=()=>STV===V&&V.tok===my&&!V.paused;Voice.stop();
+ el.style.background=`linear-gradient(180deg,${bg[0]},${bg[1]})`;
+ el.innerHTML=`<div style="padding:10px 14px;color:#fff;font-weight:800;text-shadow:0 1px 3px #0008">${esc(stT(V.st.tte,V.st.ten))} · ${i+1}/${sc.length}</div>
+ <div style="flex:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px">${(x.e||[]).slice(0,4).map(e=>`<span class="stE">${e}</span>`).join('')}</div>
+ <div class="stTx" style="background:#fffffff0;margin:10px;border-radius:16px;padding:12px 14px;font-size:${CHILD.id==='ditya'?21:19}px;line-height:1.55">${esc(txt)}</div>
+ <div id="stX"></div><div class="row" style="justify-content:space-between;align-items:center;padding:0 10px 10px">${i>0?`<button onclick="stScene(${i-1})">‹</button>`:'<span></span>'}<span id="stNx"></span></div>`;
+ ydIdleArm();if(V.paused){$('#stNx').innerHTML=ydNextBtn(`stScene(${i+1})`);return}
+ if(!await ydRead(txt,LLANG,alive))return;
+ const showNext=()=>{const n=$('#stNx');if(n&&STV===V&&V.i===i)n.innerHTML=ydNextBtn(`stScene(${i+1})`);ydIdleArm()};
+ if(x.x&&x.x.t==='think'){const q=stT(x.x.q_te,x.x.q_en);const box=$('#stX');box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#FFF8E1"><b>🤔 ${esc(q)}</b><button class="primary" style="width:100%;margin-top:8px" id="stRv">${stT('ఆలోచించారా? జవాబు చూడండి','Thought about it? See the answer')}</button></div>`;await ydRead(q,LLANG,alive);
+  $('#stRv').onclick=async()=>{const a=stT(x.x.a_te,x.x.a_en);box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#FFF8E1"><b>💡 ${esc(a)}</b></div>`;await ydRead(a,LLANG,()=>STV===V&&V.i===i);showNext()};ydIdleArm();return}
+ if(x.x&&x.x.t==='choice'){const q=stT(x.x.q_te,x.x.q_en);const box=$('#stX');box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#E8F5E9"><b>🔀 ${esc(q)}</b>`+(x.x.o||[]).map((o,j)=>`<button style="width:100%;margin-top:6px" data-j="${j}">${esc(stT(o.te,o.en))}</button>`).join('')+'</div>';await ydRead(q,LLANG,alive);
+  box.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const o=x.x.o[+b.dataset.j];box.innerHTML=`<div class="card" style="margin:0 10px 10px;background:#E8F5E9"><b>${esc(stT(o.r_te,o.r_en))}</b></div>`;await ydRead(stT(o.r_te,o.r_en),LLANG,()=>STV===V&&V.i===i);showNext()});ydIdleArm();return}
+ showNext()}
+function stPause(){if(!STV)return;STV.paused=!STV.paused;const b=$('#stPz');if(b)b.textContent=STV.paused?'▶':'⏸';if(STV.paused){STV.tok=0;Voice.stop();const n=$('#stNx');if(n)n.innerHTML=ydNextBtn(`stScene(${STV.i+1})`)}else stScene(STV.i)}
+function stQuiz(j){const V=STV;if(!V)return;j=j||0;const q=(V.st.qz||[])[j];if(!q)return V.st.try?stTry():stEnd();Voice.stop();V.tok=0;
+ const el=$('#stBook');el.style.background='linear-gradient(180deg,#5E35B1,#EDE7FF)';el.innerHTML=`<div style="padding:14px;color:#fff;font-weight:900;font-size:20px">⭐ ${stT('ప్రశ్న','Question')} ${j+1}/${V.st.qz.length}</div><div id="stQh"></div>`;
+ const opts=stT(q.o_te,q.o_en)||q.o_en;
+ ydAsk({q:stT(q.q_te,q.q_en),o:opts,a:q.a,keys:[q.o_en[q.a]].concat(q.o_te?[q.o_te[q.a]]:[]),re:stT('కథలో ఈ భాగం గుర్తు తెచ్చుకో: ','Think back to the story: ')+(V.st.sc.map(s=>stT(s.te,s.en)).find(t=>ydKeys(q.o_en[q.a]).some(w=>stNorm(t).includes(w)))||stT(V.st.sc[0].te,V.st.sc[0].en))},$('#stQh'),first=>{if(first)V.score++;stQuiz(j+1)})}
+
+/* ---------- Explore: tap to go on, checks with the shared question, wisdom key then "Go to my book" ---------- */
+async function exScene(i){const V=EXV;if(!V)return;const sc=V.L.sc;if(i>=sc.length)return exAfter(0);V.i=i;const tok=V.tok=Date.now();const x=sc[i];Voice.stop();
+ const main=LLANG==='te'&&x.te?x.te:x.en,other=LLANG==='te'?x.en:x.te,parts=exSplit(main);
+ exFrame('',`<div id="exStage"></div><div class="exTx">${parts.map(p=>`<span class="s">${esc(p)}</span>`).join(' ')}${other?`<div class="o2">${esc(other)}</div>`:''}</div>`,x.bg);
+ const bt=$('#exBook .bt');if(bt)bt.textContent=`${i+1} / ${sc.length}`;const nav=$('#exBook .exNav button:last-child');if(nav)nav.style.visibility='hidden';
+ exAnim(x,parts.join(' ').split(/\s+/).length*600+1500);ydIdleArm();
+ const sp=[...document.querySelectorAll('.exTx .s')];window.YD_RATE=.8;
+ try{for(let k=0;k<parts.length;k++){if(!EXV||EXV.tok!==tok)return;sp.forEach(z=>z.classList.remove('on'));if(sp[k])sp[k].classList.add('on');await Promise.race([sayFree(parts[k],LLANG).catch(()=>{}),new Promise(r=>setTimeout(r,parts[k].split(/\s+/).length*650+5000))]);await new Promise(r=>setTimeout(r,450))}}finally{window.YD_RATE=0}
+ if(!EXV||EXV.tok!==tok)return;sp.forEach(z=>z.classList.remove('on'));if(nav)nav.style.visibility='';
+ const tx=$('#exBook .exTx');if(tx){const d=document.createElement('div');d.style.cssText='text-align:center;margin-top:10px';d.innerHTML=ydNextBtn('exGo(1)');tx.appendChild(d)}ydIdleArm()}
+function exGo(d){if(!EXV)return;Voice.stop();EXV.tok=0;const n=EXV.L.sc.length,i=EXV.i;
+ if(d>0&&i<n){const ck=(EXV.L.ck||[]).find(c=>c.after===i);if(ck&&!EXV.ck[i])return exCheck(ck,i)}
+ const j=i+d;if(j<0)return;if(i>=n||j>=n)return exAfter(EXV.st||0);exScene(j)}
+function exCheck(ck,i){const V=EXV;const T=f=>LLANG==='te'&&ck[f+'_te']?ck[f+'_te']:ck[f];
+ exFrame(`🤔 ${stT('ఆగు, ఆలోచించు!','Pause and think!')}`,'<div id="exQh"></div>','school');
+ ydAsk({q:T('q'),o:T('o'),a:ck.a,keys:[ck.o[ck.a]].concat(ck.o_te?[ck.o_te[ck.a]]:[]),re:T('re')},$('#exQh'),first=>{V.ck[i]=1;if(!first){const o=exGet();o.ck[V.id+':'+i]=(o.ck[V.id+':'+i]||0)+1;exPut(o)}exScene(i+1)})}
+function exQuiz(j){const V=EXV,Q=V.L.qz||[];if(j>=Q.length)return exEnd();const q=Q[j],T=f=>LLANG==='te'&&q[f+'_te']?q[f+'_te']:q[f];
+ exFrame(`⭐ ${stT('ప్రశ్న','Question')} ${j+1} / ${Q.length}`,'<div id="exQh"></div>','school');
+ const re=V.L.sc.map(s=>LLANG==='te'&&s.te?s.te:s.en).find(t=>ydKeys(q.o[q.a]).some(w=>stNorm(t).includes(w)));
+ ydAsk({q:T('q'),o:T('o'),a:q.a,keys:[q.o[q.a]].concat(q.o_te?[q.o_te[q.a]]:[]),re:re?stT('పుస్తకంలో ఇది గుర్తు తెచ్చుకో: ','Remember this from the book: ')+re:''},$('#exQh'),first=>{if(first){V.score++;const s=$('#exStars');if(s)s.textContent='⭐ '+V.score}else{const o=exGet();o.ck[V.id+':q'+j]=(o.ck[V.id+':q'+j]||0)+1;exPut(o)}exQuiz(j+1)})}
+async function exKeyItem(id){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'exKey',id:CHILD.id,b:id});let P,ix;try{P=await stPool();ix=await exIndex()}catch(e){return exStart(id)}if(SEQ!==NAVSEQ)return;
+ const st=stGet();st.l=st.l||{};const wrong=P.filter(x=>st.l[x.id]&&st.l[x.id].w>0);const pick=wrong.length&&Math.random()<.5?wrong:P;const it=pick[Math.floor(Math.random()*pick.length)];
+ const b=ix.items[id];EXP={key:it,book:id};const ln=LLANG==='te'?it.te:it.en;
+ render(`<b style="font-size:22px">🔑 ${stT('జ్ఞాన తాళం','Wisdom key')}</b><div class="card" style="background:#EDE7F6">${stT('నువ్వు ఎంచుకున్న పుస్తకం:','The book you picked:')} <b>${b.ic} ${esc(exT(b,'t'))}</b><div class="muted">${stT('ముందు ఇది విని, ప్రశ్నకు జవాబు చెప్పు.','First listen to this and answer the question.')}</div></div>
+ <div class="card"><div style="font-weight:800;color:#3949AB">📜 ${esc(LLANG==='te'?it.src_te:it.src_en)}</div><div style="white-space:pre-line;font-size:16px;line-height:1.6;margin:6px 0">${esc(it.sa)}</div><div style="font-size:17px;line-height:1.55;border-top:1px dashed #ccc;padding-top:8px">${esc(ln)}</div></div>
+ <div style="text-align:center" id="exKb"><button onclick="exKeyItem('${id}')">🔁 ${stT('మళ్ళీ విను','Listen again')}</button></div>`,true);ydIdleArm();
+ const alive=()=>SEQ===NAVSEQ;if(ydTe(it.sa)&&!await ydRead(it.sa.replace(/\n/g,'. '),'te',alive))return;if(!await ydRead(ln,LLANG,alive))return;
+ const kb=$('#exKb');if(kb)kb.innerHTML=`<button onclick="exKeyItem('${id}')">🔁 ${stT('మళ్ళీ విను','Listen again')}</button> `+ydNextBtn('exKeyQ()','❓ '+stT('ప్రశ్న','Question'));ydIdleArm()}
+function exKeyQ(){const P=EXP;if(!P)return;const it=P.key,q=it.q;
+ ydAsk({q:LLANG==='te'?q.q_te:q.q_en,o:LLANG==='te'?q.o_te:q.o_en,a:q.ai,keys:(q.k||[]).concat([q.a_en,q.a_te]),re:LLANG==='te'?it.te:it.en},null,first=>{
+  const st=stGet();st.l=st.l||{};const r=st.l[it.id]||(st.l[it.id]={h:0,w:0});r.h=(r.h||0)+1;if(first){if(r.w>0)r.w--}else r.w=(r.w||0)+1;stPut(st);
+  exIndex().then(ix=>{const b=ix.items[P.book];render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:60px">🌟</div><div style="font-size:26px;font-weight:900">${stT('భలే! ఇప్పుడు నీ పుస్తకం','Well done! Now your book')}</div><div style="font-size:20px;margin-top:8px">${b.ic} ${esc(exT(b,'t'))}</div><div style="margin-top:16px">${ydNextBtn(`exStart('${P.book}')`,'📖 '+stT('నా పుస్తకానికి వెళ్ళు','Go to my book'))}</div></div>`,true);ydIdleArm();sayFree(stT('భలే! ఇప్పుడు నీ పుస్తకం.','Well done! Now your book.'),LLANG)})})}
+/* one-time fresh start of Explore (W12-7): clears the test progress on this phone and the family record */
+(function(){try{['yuvaan','ditya'].forEach(k=>{if(!localStorage.getItem('ydEXr1_'+k)){localStorage.removeItem('ydEX_'+k);localStorage.setItem('ydEXr1_'+k,'1');localStorage.setItem('ydEXz_'+k,'1')}})}catch(e){}})();
+const exSync0=exSync;exSync=async function(){try{if(localStorage.getItem('ydEXz_'+CHILD.id)){localStorage.removeItem('ydEXz_'+CHILD.id);const o={u:{},d:{},k:0,say:[],req:[],ck:{}};exPut(o);return}}catch(e){}return exSync0()};
 
 /* ---------- 🔭 How things work + 🗣️ Words & fun (W103) ---------- */
 const HTW_SOON=[];
