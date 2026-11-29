@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v125 · Sun 29/11 3:30 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v126 · Sun 29/11 7:05 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -216,8 +216,11 @@ function btGroupOf(mode){mode=String(mode||'chat');if(mode.indexOf('class|')===0
 function btKey(){return 'ydBT_'+(CHILD&&CHILD.id||'x')+(BTG==='talk'?'':'_'+BTG)}
 /* Story screen: always tell stories here, whatever the timetable says (Wed 25/11/26) */
 const MODEGUARD={story:'(STORY SCREEN: the child chose Story. Tell a story whenever asked, right now, whatever the timetable or the time of day says. Never send the child to tasks or homework from here.)'};
-function modeGuard(){return MODEGUARD[String(MODE||'').split('|')[0]]||''}
-function liveFirst(){const g=modeGuard(),b=btFirst();if(!g)return b;return g+' '+(b||'Start in one short, warm sentence and ask which story the child wants to hear.')}
+// v126: Karthik – both children get answers in English everywhere, even when they speak or type in Telugu (only Hindi talk practice stays in Hindi)
+const EN_RULE='(LANGUAGE: always answer only in simple English for a child, even when the child speaks or types in Telugu or Hindi. Never answer in Telugu.)';
+function enRule(){const m=String(MODE||'').split('|')[0];return (m==='speakHi'||m==='hindi')?'':EN_RULE}
+function modeGuard(){const g=MODEGUARD[String(MODE||'').split('|')[0]]||'';return [g,enRule()].filter(Boolean).join(' ')}
+function liveFirst(){const g=MODEGUARD[String(MODE||'').split('|')[0]]||'',b=btFirst(),e=enRule();if(!g)return b?[e,b].filter(Boolean).join(' '):(e?e+' Start with one short, warm hello in English.':'');return [g,e].filter(Boolean).join(' ')+' '+(b||'Start in one short, warm sentence and ask which story the child wants to hear.')}
 function btList(){try{return JSON.parse(localStorage.getItem(btKey())||'[]')}catch(e){return []}}
 function btSave(l){try{localStorage.setItem(btKey(),JSON.stringify(l.slice(0,60)))}catch(e){}}
 function btSeen(who,text){if(!BT||BTREST||!text||text==='• • •'||MODE!==BT.mode)return;const l=btList();let c=l.find(x=>x.id===BT.id);if(!c){c={id:BT.id,t:BT.title||'',ts:Date.now(),pin:false,tr:[]};l.unshift(c)}c.tr.push([who==='me'?'Y':'H',String(text).slice(0,600)]);if(c.tr.length>120)c.tr=c.tr.slice(-120);if(!c.t&&who==='me')c.t=String(text).replace(/\s+/g,' ').trim().slice(0,40);c.ts=Date.now();l.splice(l.indexOf(c),1);l.unshift(c);btSave(l)}
@@ -270,7 +273,7 @@ async function hwAgain(){const t='Sorry, I did not catch that. Please say your a
 function sendTyped(){if(TYPEREC){const r=TYPEREC;TYPEREC=null;r.off=true;r.sent=1;r.autoSend=0;tmPaint(false);try{r.abort()}catch(e){}const h=$('#micHint');if(h)h.textContent='Mic off – tap the mic to talk'}if(BOXEARS){BOXEARS=false;try{Ears.stop()}catch(e){}tmPaint(false)}const b=$('#typeBox');if(b.value.trim()){send(b.value.trim());b.value=''}}
 async function send(text){if(!text.startsWith('('))addBubble('me',text);Voice.pause();
  addBubble('helper','• • •');const dots=$('#chat')&&$('#chat').lastElementChild;if(dots)dots.id='thinking';
- try{let q=btWrap(text);const mg=modeGuard();if(mg&&!String(text).startsWith('('))q=mg+' '+q;const r=GEM?await api('talkSpeak',CHILD.id,MODE,q):await api('talk',CHILD.id,MODE,q);const th=$('#thinking');th&&th.remove();if(!(r.say||r.text)){if(HWMODE())await hwAgain();Voice.resume();return}addBubble('helper',r.say||r.text,(r.say&&r.text&&r.text!==r.say)?r.text:'');showOnScreen(r.show);
+ try{let q=btWrap(text);const mg=String(text).startsWith('(')?enRule():modeGuard();if(mg)q=mg+' '+q;const r=GEM?await api('talkSpeak',CHILD.id,MODE,q):await api('talk',CHILD.id,MODE,q);const th=$('#thinking');th&&th.remove();if(!(r.say||r.text)){if(HWMODE())await hwAgain();Voice.resume();return}addBubble('helper',r.say||r.text,(r.say&&r.text&&r.text!==r.say)?r.text:'');showOnScreen(r.show);
   if(r.helperName){CHILD.helperName=r.helperName;CHILD.introDone=true;$('#micHint').textContent='Say "Hey '+r.helperName+'" any time'}
   await speakReply(r.say||r.text,r.lang||'te',r);
  }catch(e){const th=$('#thinking');th&&th.remove()}
@@ -2239,7 +2242,7 @@ function pollThread(){const w=askWho();if(!w)return updateDot();const open=!$('#
 setInterval(()=>{if(document.visibilityState==='visible'&&(ADMIN||CHILD))pollThread()},60000);
 async function askSend(mode){mode=mode||'ask';askStopMic();const t=$('#askBox').value.trim();if(!t)return;$('#askBox').value='';
  const box=$('#thread');if(box){box.insertAdjacentHTML('beforeend',`<div class="pmsg">${mode==='change'?'🛠️ ':''}${esc(t)}</div><div class="cmsg" id="thinkC">• • •</div>`);box.scrollTop=box.scrollHeight}
- try{const sc=$('#askScreen')?$('#askScreen').textContent:'';if(KIDASK){const k=KIDASK;const list=await api('kidChat',k,t,sc,mode);memPut(ckey('kidThread',[k]),list);drawThread(list,k);return}const list=await api('adminChat',ADMIN.token,t,sc,mode);memPut(ckey('adminThread',[ADMIN.token]),list);drawThread(list,'admin')}catch(e){const c=$('#thinkC');c&&c.remove()}}
+ try{const sc=$('#askScreen')?$('#askScreen').textContent:'';if(KIDASK){const k=KIDASK;const list=await api('kidChat',k,t,sc+' | Reply only in simple English, even if the message is in Telugu.',mode);memPut(ckey('kidThread',[k]),list);drawThread(list,k);return}const list=await api('adminChat',ADMIN.token,t,sc,mode);memPut(ckey('adminThread',[ADMIN.token]),list);drawThread(list,'admin')}catch(e){const c=$('#thinkC');c&&c.remove()}}
 async function confirmP(id,yes){const box=$('#thread');if(box){box.insertAdjacentHTML('beforeend',`<div class="cmsg" id="thinkC">• • •</div>`);box.scrollTop=box.scrollHeight}
  try{if(KIDASK){const k=KIDASK;const list=await api('kidConfirm',k,id,yes);memPut(ckey('kidThread',[k]),list);drawThread(list,k);return}const list=await api('adminConfirm',ADMIN.token,id,yes);memPut(ckey('adminThread',[ADMIN.token]),list);drawThread(list,'admin')}catch(e){const c=$('#thinkC');c&&c.remove()}}
 function waitOk(id){try{return !!localStorage.getItem('ydWait_'+id)}catch(e){return false}}
