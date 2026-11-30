@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v179 · Mon 30/11 3:50 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v180 · Mon 30/11 10:51 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -654,7 +654,7 @@ document.addEventListener('keydown',e=>{const n=getNav()||{};if(n.v!=='word'||!W
  if(e.key==='Enter')wgKey('ENTER');else if(e.key==='Backspace')wgKey('DEL');else if(/^[a-zA-Z]$/.test(e.key))wgKey(e.key.toUpperCase())});
 
 /* ---------- 📚 Learn: reading + listening only (no helper, no cost). Content is pre-built in learn/*.json ---------- */
-const LSECS=[{id:'explore',ic:'🧭',en:'Explore',te:'అన్వేషణ',bg:'#E8EAF6'},{id:'storytime',ic:'🌙',en:'Story time',te:'కథల సమయం',bg:'#EDE7FF'},{id:'htw',ic:'🔭',en:'How things work',te:'ఎలా పనిచేస్తుంది?',bg:'#E0F7FA'},{id:'body',ic:'🫀',en:'Human body',te:'మన శరీరం',bg:'#FFE4E6'},{id:'universe',ic:'🪐',en:'Universe',te:'విశ్వం',bg:'#E6ECFF'},{id:'history',ic:'🏰',en:'Indian history',te:'భారత చరిత్ర',bg:'#FFF3D6'},{id:'epics',ic:'🏹',en:'Ramayana & Mahabharata',te:'రామాయణం & మహాభారతం',bg:'#E9F7E2'},{id:'stories',ic:'📖',en:'Good stories',te:'నీతి కథలు',bg:'#F6ECFF'}];
+const LSECS=[{id:'explore',ic:'🧭',en:'Explore',te:'అన్వేషణ',bg:'#E8EAF6'},{id:'storytime',ic:'🌙',en:'Story time',te:'కథల సమయం',bg:'#EDE7FF'},{id:'htw',ic:'🔭',en:'How things work',te:'ఎలా పనిచేస్తుంది?',bg:'#E0F7FA'},{id:'body',ic:'🫀',en:'Human body',te:'మన శరీరం',bg:'#FFE4E6',hide:1},{id:'universe',ic:'🪐',en:'Universe',te:'విశ్వం',bg:'#E6ECFF',hide:1},{id:'history',ic:'🏰',en:'Indian history',te:'భారత చరిత్ర',bg:'#FFF3D6'},{id:'epics',ic:'🏹',en:'Ramayana & Mahabharata',te:'రామాయణం & మహాభారతం',bg:'#E9F7E2'},{id:'stories',ic:'📖',en:'Good stories',te:'నీతి కథలు',bg:'#F6ECFF'}];
 const LDATA={};let LLANG=(()=>{try{return localStorage.getItem('ydLearnLang')||'en'}catch(e){return 'en'}})();
 async function lLoad(id){if(LDATA[id])return LDATA[id];try{const r=await fetch('learn/'+id+'.json?v='+encodeURIComponent(APPVER));if(!r.ok)return null;return LDATA[id]=await r.json()}catch(e){return null}}
 function lLangSeg(fn){return `<div class="row" style="gap:6px;margin:6px 0"><button class="${LLANG==='en'?'primary':''}" onclick="LLANG='en';try{localStorage.setItem('ydLearnLang','en')}catch(e){};${fn}">English</button><button class="${LLANG==='te'?'primary':''}" onclick="LLANG='te';try{localStorage.setItem('ydLearnLang','te')}catch(e){};${fn}">తెలుగు</button></div>`}
@@ -808,7 +808,7 @@ const ST_NEW_PER_DAY=1,ST_ITEMS=3;
 let STI=null,STP=null,STQ=null;
 const stDay=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 async function stJ(p){const r=await fetch('learn/st/'+p+'?v='+encodeURIComponent(APPVER));if(!r.ok)throw 0;return r.json()}
-async function stIndex(){if(STI)return STI;STI=await stJ('index.json');return STI}
+async function stIndex(){if(STI)return STI;const I=await stJ('index.json');if(I.hide&&I.hide.length){const H=new Set(I.hide);I.hide.forEach(k=>{if(I.s[k])I.s[k].hide=1});I.order=I.order.filter(k=>!H.has(k));try{const o=stGet();Object.entries(I.dup||{}).forEach(([h,k])=>{if(o.u[h]&&!o.u[k])o.u[k]=Object.assign({},o.u[h])});let n=I.order.findIndex(k=>!o.u[k]);if(n<0)n=I.order.length;o.nx=n;stPut(o)}catch(e){}}STI=I;return STI}
 async function stPool(){if(STQ)return STQ;STQ=await stJ('pool.json');return STQ}
 const STC={};async function stCol(c){if(STC[c])return STC[c];return STC[c]=await stJ(c+'.json')}
 /* one shared record for the family (both kids listen together); kept on the phone/laptop and on the server */
@@ -822,7 +822,7 @@ function stRevPick(o,n){const L=Object.entries(o.l).sort((a,b)=>(b[1].w||0)-(a[1
 async function openST(){try{if(!localStorage.getItem('ydStLang')){localStorage.setItem('ydStLang','1')}}catch(e){}++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'st',id:CHILD.id});
  render(`<div class="muted" style="padding:20px">…</div>`,true);await stSync();let ix;try{ix=await stIndex()}catch(e){render(`<div class="card">${stT('ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించండి.','Please check the internet and try again.')}</div>`,true);return}if(SEQ!==NAVSEQ)return;
  const o=stGet(),today=stDay(),newToday=(o.d[today]||0)>=ST_NEW_PER_DAY,nextKey=ix.order[o.nx];
- const shelf=Object.keys(o.u).sort((a,b)=>(o.u[b].at||0)-(o.u[a].at||0));
+ const shelf=Object.keys(o.u).filter(k=>!(ix.s[k]&&ix.s[k].hide)).sort((a,b)=>(o.u[b].at||0)-(o.u[a].at||0));
  const nm=k=>{const s=ix.s[k];return s?stT(s.tte,s.ten):k};
  const gate=o.gate;
  let top='';
@@ -1035,15 +1035,15 @@ const exSync0=exSync;exSync=async function(){try{if(localStorage.getItem('ydEXz_
 const HTW_SOON=[];
 let STW=null;async function stWords(){return STW||(STW=await stJ('words.json'))}
 async function openHTW(){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'htw',id:CHILD.id});let ix;try{ix=await stIndex()}catch(e){return render(`<div class="card">${stT('ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించండి.','Please check the internet and try again.')}</div>`,true)}if(SEQ!==NAVSEQ)return;
- const o=stGet(),lv=ix.cols.filter(c=>/^hw\d/.test(c.id));
+ const o=stGet(),lv=ix.cols.filter(c=>/^hw\d/.test(c.id)&&Object.keys(ix.s).some(k=>ix.s[k].c===c.id&&!ix.s[k].hide));
  const row=(n,ic,t,m,tag,on)=>`<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center" ${on?`onclick="${on}"`:''}><span style="font-size:30px">${ic}</span><span style="flex:1"><b>${n}. ${esc(t)}</b><span class="muted" style="display:block;font-size:13px">${esc(m)}</span></span><span class="muted" style="font-weight:800;font-size:12px">${tag}</span></button>`;
- let body=lv.map((c,i)=>{const ks=Object.keys(ix.s).filter(k=>ix.s[k].c===c.id),open=ks.filter(k=>o.u[k]).length;return row(i+1,c.ic,stT(c.te,c.en),(c.m||''),open+' / '+ks.length+' 🔓',`openHTWLevel('${c.id}')`)}).join('')+
+ let body=lv.map((c,i)=>{const ks=Object.keys(ix.s).filter(k=>ix.s[k].c===c.id&&!ix.s[k].hide),open=ks.filter(k=>o.u[k]).length;return row(i+1,c.ic,stT(c.te,c.en),(c.m||''),open+' / '+ks.length+' 🔓',`openHTWLevel('${c.id}')`)}).join('')+
   HTW_SOON.map((c,i)=>row(lv.length+i+1,c.ic,stT(c.te,c.en),c.m,stT('త్వరలో','coming soon'),'')).join('');
- render(`<b style="font-size:22px">🔭 ${stT('ఎలా పనిచేస్తుంది?','How things work')}</b>`+lLangSeg('openHTW()')+`<div class="muted" style="margin:4px 0 8px">${stT('మన శరీరం → ఇల్లు → రోడ్డు → ఊరు → రాష్ట్రం → దేశం → ప్రపంచం → అంతరిక్షం','Me → home → road → city → state → India → world → space')}</div>`+body+
+ render(`<b style="font-size:22px">🔭 ${stT('ఎలా పనిచేస్తుంది?','How things work')}</b>`+lLangSeg('openHTW()')+`<div class="muted" style="margin:4px 0 8px">${stT('ఇల్లు → రోడ్డు → ఊరు → రాష్ట్రం → దేశం → ప్రపంచం','Home → road → city → state → India → world')}</div>`+body+
  `<div style="font-weight:800;margin:14px 0 6px">🗣️ ${stT('మాటలు – సరదా','Words & fun')}</div>`+
  [['tp','📜','సామెతలు','Telugu proverbs'],['ep','💬','ఇంగ్లీష్ సామెతలు','English proverbs'],['tw','👅','నాలుక తిరగని మాటలు','Tongue twisters']].map(x=>`<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center" onclick="openWords('${x[0]}')"><span style="font-size:30px">${x[1]}</span><b>${stT(x[2],x[3])}</b></button>`).join(''),true)}
 async function openHTWLevel(c){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'htwL',id:CHILD.id,c});const ix=await stIndex();if(SEQ!==NAVSEQ)return;const o=stGet(),C=ix.cols.find(x=>x.id===c);if(!C)return openHTW();
- const ks=Object.keys(ix.s).filter(k=>ix.s[k].c===c).sort((a,b)=>ix.s[a].i-ix.s[b].i);
+ const ks=Object.keys(ix.s).filter(k=>ix.s[k].c===c&&!ix.s[k].hide).sort((a,b)=>ix.s[a].i-ix.s[b].i);
  render(`<b style="font-size:22px">${C.ic} ${esc(stT(C.te,C.en))}</b>`+lLangSeg(`openHTWLevel('${c}')`)+ks.map(k=>{const s=ix.s[k],u=o.u[k];return `<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center;${u?'':'opacity:.75'}" onclick="${u?`stReplay('${k}')`:`toast(stT('🌙 కథల సమయంలో తెరుచుకుంటుంది','Opens in 🌙 Story time'))`}"><span style="font-size:26px">${u?'🔓':'🔒'}</span><span><b>${esc(stT(s.tte,s.ten))}</b>${s.tr?`<span class="muted" style="display:block;font-size:13px">🧪 ${esc(s.tr)}</span>`:''}</span></button>`}).join('')+`<div class="muted" style="margin-top:8px">${stT('ఇవి 🌙 కథల సమయంలో, కథల మధ్య ఒక్కొక్కటిగా తెరుచుకుంటాయి.','These open one by one in 🌙 Story time, between the stories.')}</div>`,true)}
 async function openWords(t,i){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'words',id:CHILD.id,t,i});const W=await stWords();if(SEQ!==NAVSEQ)return;const L=W[t]||[];
  const title={tp:stT('సామెతలు','Telugu proverbs'),ep:stT('ఇంగ్లీష్ సామెతలు','English proverbs'),tw:stT('నాలుక తిరగని మాటలు','Tongue twisters')}[t];
@@ -1065,12 +1065,12 @@ function stTry(){const V=STV,y=V&&V.st.try;const el=$('#stBook');if(!y||!el)retu
  sayFree(stT(y.te,y.en),LLANG)}
 
 function openLearn(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;Voice.stop();setNav({v:'learn',id:CHILD.id});
- render(`<b style="font-size:22px">📚 Learn</b>`+lLangSeg('openLearn()')+`<div class="kgrid">`+LSECS.map(x=>`<button class="kt" style="background:${x.bg}" onclick="openLearnSec('${x.id}')"><span>${x.ic}</span>${esc(lN(x))}</button>`).join('')+`</div>`,true)}
+ render(`<b style="font-size:22px">📚 Learn</b>`+lLangSeg('openLearn()')+`<div class="kgrid">`+LSECS.filter(x=>!x.hide).map(x=>`<button class="kt" style="background:${x.bg}" onclick="openLearnSec('${x.id}')"><span>${x.ic}</span>${esc(lN(x))}</button>`).join('')+`</div>`,true)}
 async function openLearnSec(sec){if(sec==='explore')return openExplore();if(sec==='storytime')return openST();if(sec==='htw')return openHTW();++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav({v:'learnSec',id:CHILD.id,sec});const S=LSECS.find(x=>x.id===sec)||LSECS[0];
  const d=await lLoad(sec);if(SEQ!==NAVSEQ)return;
  if(!d){render(`<div class="card" style="text-align:center;padding:26px"><div style="font-size:56px">${S.ic}</div><div style="font-size:22px;font-weight:800">${esc(lN(S))}</div><div class="muted" style="margin-top:6px">${LLANG==='te'?'త్వరలో వస్తోంది!':'Coming soon!'}</div></div>`,true);return}
  let body='',last=null,grid=[];const flush=()=>{if(grid.length)body+=`<div class="kgrid">${grid.join('')}</div>`;grid=[]};
- d.items.forEach((it,i)=>{const g=it.grp?lN(it.grp):null;if(g!==last){flush();if(g)body+=`<div style="font-weight:800;margin:14px 0 4px">${esc(g)}</div>`;last=g}
+ d.items.forEach((it,i)=>{if(it.hide)return;const g=it.grp?lN(it.grp):null;if(g!==last){flush();if(g)body+=`<div style="font-weight:800;margin:14px 0 4px">${esc(g)}</div>`;last=g}
   grid.push((it.yr||(it.y&&it.y.en&&it.y.en.story))?`<button class="card" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center;background:${S.bg}" onclick="openLearnItem('${sec}',${i})"><span style="font-size:26px">${it.ic}</span><span>${it.yr?`<span class="muted" style="display:block;font-size:13px;font-weight:700">📅 ${esc(it.yr)}</span>`:''}<span style="font-weight:700">${esc(lN(it))}</span></span></button>`:`<button class="kt" style="background:${S.bg}" onclick="openLearnItem('${sec}',${i})"><span>${it.ic}</span>${esc(lN(it))}</button>`)});flush();
  body=body.replace(/<div class="kgrid">((?:<button class="card"[\s\S]*?<\/button>)+)<\/div>/g,'<div>$1</div>');
  render(`<b style="font-size:22px">${S.ic} ${esc(lN(S))}</b>`+lLangSeg(`openLearnSec('${sec}')`)+(sec==='history'?`<div class="muted">${LLANG==='te'?'పాత కాలం నుంచి ఈ రోజు వరకు, వరుసగా.':'From the oldest times to today, in order.'}</div>`:'')+body,true)}
