@@ -1,6 +1,6 @@
 // YD Technologies – keeps the app shell ready; data always comes live from the back office.
-const C = 'yd-v209';
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'icon-192.png', 'icon-512.png', 'yd-logo.png', 'home.js']))); self.skipWaiting(); });
+const C = 'yd-v210';
+self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'icon-192.png', 'icon-512.png', 'yd-logo.png', 'home.js', 'edu.js', 'edu/chars.js']))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k))))); self.clients.claim(); });
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
