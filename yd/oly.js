@@ -1,9 +1,9 @@
-/* ---------- 🏆 Olympiad (SOF family) – Release 1: IMO Class 4 Level 1 (Tue 1/12/26).
+/* ---------- 🏆 Olympiad (SOF family) – Release 2: IMO + NSO Class 4 Level 1 (Tue 1/12/26).
    🎓 Learn every syllabus topic (board steps, two characters, easy trick, memory trick) → topic test → ✅.
    ✏️ Practice: fresh questions every time, explanation after each answer, counter per topic, mistake memory.
    📝 Exam: full mock paper like the real one (35 questions, 40 marks, 60 minutes), timer, answer sheet, flag for review.
    📊 Result + Register per child. 🎁 Effort points → extra Explore book or game time (parents see it in Admin).
-   Data: oly/imo4.json (topics + lessons). Questions are built below from templates; answers are worked out by the code.
+   Data: oly/imo4.json, oly/nso4.json (topics + lessons; NSO also has written science banks and sorting tables). Questions are built from templates; answers are worked out by the code.
    Stored like Explore: on the phone + the family data (gameSave 'gearoly_<child>', 'gearolyseen_<child>', 'gearolyset'). ---------- */
 /* ---- question templates: every question is built from a template with fresh numbers / pictures; the answer is worked out here ---- */
 const OR={i:(a,b)=>a+Math.floor(Math.random()*(b-a+1)),p:a=>a[Math.floor(Math.random()*a.length)],sh:a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a},pk:(a,n)=>OR.sh(a).slice(0,n)};
@@ -399,11 +399,11 @@ T('ac_time','ach-steps','ach',d=>{const s=OR.i(6*12,11*12)*5,du=OR.i(2*12,5*12)*
  x:[`Add the hours: ${oT12(s)} + ${H} h = ${oT12(s+H*60)}. Then add ${M} min = ${oT12(e)}. (60 minutes make 1 hour; after 12 noon it is PM.)`,`గంటలు కలుపు: ${oT12(s)} + ${H} గం. = ${oT12(s+H*60)}. తర్వాత ${M} ని. కలుపు = ${oT12(e)}.`]}});
 
 /* ================= runtime ================= */
-const OLY_PACKS={'imo|c4|1':'imo4'};
+const OLY_PACKS={'imo|c4|1':'imo4','nso|c4|1':'nso4'};
 const OLY_OLS=[['imo','IMO – Maths','IMO – గణితం'],['nso','NSO – Science','NSO – సైన్స్'],['ieo','IEO – English','IEO – ఇంగ్లీష్'],['nco','NCO – Cyber','NCO – సైబర్'],['igko','IGKO – General Knowledge','IGKO – జనరల్ నాలెడ్జ్'],['isso','ISSO – Social Studies','ISSO – సోషల్']];
 const OLY_CLS=[['lkg','LKG'],['ukg','UKG']].concat([1,2,3,4,5,6,7,8,9,10].map(i=>['c'+i,'Class '+i]));
 const OLY_COST=30;
-let OLYD={},OLV=null,OLQ=null,OLYTM=null,OLYEN=0,OLYSEEN={},OLYSYT={};
+let OLP=null,OLYD={},OLV=null,OLQ=null,OLYTM=null,OLYEN=0,OLYSEEN={},OLYSYT={};
 const oT=(en,te)=>(!OLYEN&&typeof LLANG!=='undefined'&&LLANG==='te'&&te)?te:en;
 const oL=p=>p==null?'':Array.isArray(p)?oT(p[0],p[1]):String(p);
 const oDay=()=>{const d=new Date();return ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1)+'/'+String(d.getFullYear()).slice(2)};
@@ -429,6 +429,7 @@ function olyCss(){if(typeof eduCss==='function')eduCss();if(document.getElementB
 .oSheet button.an{background:#2F6FED;color:#fff}.oSheet button.fl{box-shadow:inset 0 0 0 3px #F59E0B}.oSheet button.cu{outline:3px solid #1F2A44;outline-offset:1px}
 .oNav3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}.oNav3 button{min-height:52px;padding:0 6px}
 .oBig{font-size:46px;font-weight:900;text-align:center;color:#1F2A44}.oSec{display:flex;align-items:center;gap:8px;margin:6px 0;font-weight:800}.oSec .bar{flex:1;height:12px;background:#E2E8F0;border-radius:6px;overflow:hidden}.oSec .bar i{display:block;height:12px;background:#22C55E}
+.oPkRow{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap}.oPk{flex:1 1 0;min-width:0;min-height:48px;border-radius:14px;border:3px solid #CBD5E1;background:#fff;font-size:16px;font-weight:900;color:#1F2A44;padding:4px 8px}.oPk.on{border-color:#F59E0B;background:#FEF3C7}
 .oCnt{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0}.oCnt span{background:#EEF2FF;color:#3730A3;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:800}
 </style>`)}
 /* ---- settings (parents) + per-child record ---- */
@@ -436,7 +437,14 @@ function olyClOf(c){const s=String((c&&(c.cls||c.class||c.grade))||'').toLowerCa
 function olySetAll(){try{return JSON.parse(localStorage.getItem('ydOlySet')||'null')||{}}catch(e){return {}}}
 function olySetOf(k){const a=olySetAll();if(a[k])return a[k];const c=(typeof BOOT!=='undefined'&&BOOT&&BOOT.children||[]).find(x=>x.id===k);return {cl:olyClOf(c),ol:['imo'],lv:1,pr:0}}
 function olySetPut(k,v){const a=olySetAll();a[k]=v;a.t=Date.now();try{localStorage.setItem('ydOlySet',JSON.stringify(a))}catch(e){}try{Promise.resolve(api('gameSave','yuvaan','gearolyset',JSON.stringify(a))).catch(()=>{})}catch(e){}}
-function olyPackOf(S){if(!S)return null;for(const o of S.ol||[]){const p=OLY_PACKS[o+'|'+S.cl+'|'+S.lv];if(p)return p}return null}
+function olyPackOf(S){return olyPacksOf(S)[0]||null}
+/* every picked olympiad that has a pack for this class + level (in the fixed IMO, NSO … order) */
+function olyPacksOf(S){if(!S)return [];return OLY_OLS.map(x=>x[0]).filter(o=>(S.ol||[]).indexOf(o)>=0).map(o=>OLY_PACKS[o+'|'+S.cl+'|'+S.lv]).filter(Boolean)}
+function olyPkOl(pk){const k=Object.keys(OLY_PACKS).find(k=>OLY_PACKS[k]===pk);return OLY_OLS.find(x=>k&&x[0]===k.split('|')[0])||[pk,pk,pk]}
+function olyCurPk(){const L=olyPacksOf(olySetOf(CHILD.id));if(!L.length)return null;let p=OLP;if(L.indexOf(p)<0){try{p=localStorage.getItem('ydOlyPk_'+CHILD.id)}catch(e){}}if(L.indexOf(p)<0)p=L[0];OLP=p;return p}
+function olyUsePk(p){OLP=p;try{localStorage.setItem('ydOlyPk_'+CHILD.id,p)}catch(e){}openOly()}
+/* templates of this pack only (an LR topic can be shared by two olympiads) */
+function olyTids(D,fn){const S=new Set(D.topics.map(t=>t.id));return Object.values(OT).filter(t=>S.has(t.tp)&&(!fn||fn(t))).map(t=>t.id)}
 function olyNew(){return {tp:{},tt:{},pr:{},mt:{},pts:0,pl:[],xb:0,xu:[],gr:[],reg:[],strk:0}}
 function olySt(k){k=k||CHILD.id;try{return Object.assign(olyNew(),JSON.parse(localStorage.getItem('ydOly_'+k)||'null')||{})}catch(e){return olyNew()}}
 function olyPush(key,val){clearTimeout(OLYSYT[key]);OLYSYT[key]=setTimeout(()=>{try{Promise.resolve(api('gameSave','yuvaan',key,val)).catch(()=>{})}catch(e){}},1500)}
@@ -447,7 +455,21 @@ async function olySync(kids){kids=kids||[CHILD.id];try{const d=await Promise.rac
  try{const s=d.gearolyset?JSON.parse(d.gearolyset):null;if(s&&(+s.t||0)>(+olySetAll().t||0))localStorage.setItem('ydOlySet',JSON.stringify(s))}catch(e){}
  for(const k of kids){try{const s=d['gearoly_'+k]?JSON.parse(d['gearoly_'+k]):null,l=olySt(k);if(s&&(+s.t||0)>(+l.t||0)){s.cur=l.cur;s.last=l.last;localStorage.setItem('ydOly_'+k,JSON.stringify(s))}}catch(e){}
   try{const s=d['gearolyseen_'+k]?JSON.parse(d['gearolyseen_'+k]):null;if(s&&s.a){const S=olySeen(k);let n=0;s.a.forEach(h=>{if(!S.has(h)){S.add(h);n++}});if(n)localStorage.setItem('ydOlySeen_'+k,JSON.stringify([...S]))}}catch(e){}}}catch(e){}}
-async function olyData(p){if(OLYD[p])return OLYD[p];const r=await fetch('oly/'+p+'.json?v='+encodeURIComponent(typeof APPVER!=='undefined'?APPVER:'1'));if(!r.ok)throw 0;return OLYD[p]=await r.json()}
+async function olyData(p){if(OLYD[p])return OLYD[p];const r=await fetch('oly/'+p+'.json?v='+encodeURIComponent(typeof APPVER!=='undefined'?APPVER:'1'));if(!r.ok)throw 0;const D=await r.json();D.id=D.id||p;olyBank(D);return OLYD[p]=D}
+/* ---- written question banks + sorting tables in a pack file become templates (answers written first; options shuffled) ---- */
+function olyBank(D){if(D._bk)return D;D._bk=1;const pf=D.id+':';
+ D.topics.forEach(t=>{const sec=t.sec||'sc';
+  (t.qb||[]).forEach((b,i)=>T(pf+t.id+':q'+i,t.id,sec,()=>({q:[b[0],b[1]],a:[b[2][0],b[3][0]],w:[1,2,3].map(k=>[[b[2][k],b[3][k]],'']),x:[b[4],b[5]]})));
+  (t.st||[]).forEach((tb,j)=>T(pf+t.id+':s'+j,t.id,sec,d=>olySortQ(tb,d)))});return D}
+function olySortQ(tb,d){const G=tb.g,gi=OR.i(0,G.length-1),A=G[gi],oth=G.filter((g,k)=>k!==gi),om=[];oth.forEach(g=>g.m.forEach(m=>om.push({m,g})));
+ const nt=(g,k)=>g.n?' '+g.n[k]:'',fx=s=>s.charAt(0).toUpperCase()+s.slice(1),forms=['is'];if(A.m.length>=3&&om.length&&!tb.nn)forms.push('not');if(tb.qc&&G.length+(tb.x?1:0)>=4)forms.push('cat');
+ const f=d>=2&&forms.length>1?OR.p(forms.slice(1)):OR.p(forms);
+ if(f==='is'){if(om.length<3)return null;const r=OR.p(A.m),ws=OR.pk(om,3);
+  return{q:[`Which of these is ${A.l[0]}?`,`వీటిలో ${A.l[1]} ఏది?`],a:r,w:ws.map(w=>[w.m,'']),x:[`${r[0]}: ${A.l[0]}. `+ws.map(w=>`${w.m[0]}: ${w.g.l[0]}`).join('; ')+'.'+nt(A,0),`${r[1]}: ${A.l[1]}. `+ws.map(w=>`${w.m[1]}: ${w.g.l[1]}`).join('; ')+'.'+nt(A,1)]}}
+ if(f==='not'){const o=OR.p(om),ws=OR.pk(A.m,3);
+  return{q:[`Which of these is NOT ${A.l[0]}?`,`వీటిలో ${A.l[1]} కానిది ఏది?`],a:o.m,w:ws.map(w=>[w,'']),x:[`${o.m[0]}: ${o.g.l[0]}. ${ws.map(w=>w[0]).join(', ')}: each is ${A.l[0]}.`,`${o.m[1]}: ${o.g.l[1]}. ${ws.map(w=>w[1]).join(', ')}: ఇవన్నీ ${A.l[1]}.`]}}
+ const r=OR.p(A.m),q0=tb.qc[0].indexOf('{x}')===0?tb.qc[0].replace('{x}',r[0]):tb.qc[0].replace('{x}',r[0].charAt(0).toLowerCase()+r[0].slice(1)),cs=OR.pk(oth,3).map(g=>[g.s,'']);if(cs.length<3&&tb.x)cs.push([tb.x,'']);
+ return{q:[fx(q0),tb.qc[1].replace('{x}',r[1])],a:A.s,w:cs,x:[`${r[0]}: ${A.l[0]}.`+nt(A,0),`${r[1]}: ${A.l[1]}.`+nt(A,1)]}}
 function olyStop(){++NAVSEQ;try{Voice.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}clearInterval(OLYTM);OLYTM=null;if(OLV)OLV.tok++;OLV=null;OLYEN=0;window.YD_RATE=0}
 function olyTopicT(tp){return Object.values(OT).filter(t=>t.tp===tp).map(t=>t.id)}
 function olyTopic_(D,tp){return D.topics.find(t=>t.id===tp)}
@@ -534,20 +556,21 @@ async function olySay(text,lang,who,slow){const V=OLV||(OLV={tok:0});const tok=+
 const oLang=()=>(!OLYEN&&typeof LLANG!=='undefined'&&LLANG==='te')?'te':'en';
 
 /* ================= Home ================= */
-async function openOly(){if(CHILD&&typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();olyStop();const SEQ=NAVSEQ;olyCss();setNav({v:'oly',id:CHILD.id});
+async function openOly(){if(CHILD&&typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();olyStop();const SEQ=NAVSEQ;olyCss();setNav({pk:OLP,v:'oly',id:CHILD.id});
  render(`<div class="muted" style="padding:20px">…</div>`,true);await olySync();if(SEQ!==NAVSEQ)return;
- const S=olySetOf(CHILD.id),pk=olyPackOf(S);
+ const S=olySetOf(CHILD.id),pk=olyCurPk(),PKS=olyPacksOf(S);
  if(!pk){const kg=S.cl==='lkg'||S.cl==='ukg';return render(`<b style="font-size:22px">🏆 ${oT('Olympiad','ఒలింపియాడ్')}</b>${lLangSeg('openOly()')}
   <div class="card" style="text-align:center;padding:24px;background:linear-gradient(160deg,#FEF9C3,#FCE7F3)"><div style="font-size:64px">${kg?'🌱':'🏆'}</div><div style="font-size:22px;font-weight:900">${kg?oT('Olympiad starter – coming soon!','ఒలింపియాడ్ స్టార్టర్ – త్వరలో!'):oT('Coming soon!','త్వరలో వస్తోంది!')}</div>
   <div style="font-size:17px;margin-top:8px;line-height:1.5">${kg?oT('Little puzzles, shapes and number games are being made for you. Till then, play in 🎓 Education and 📚 Learn!','నీ కోసం చిన్న పజిల్స్, ఆకారాలు, అంకెల ఆటలు తయారవుతున్నాయి. అప్పటి వరకు 🎓 చదువు, 📚 Learn లో ఆడుకో!'):oT('Your Olympiad for this class is on its way. Ask Amma or Nanna to check the Olympiad setting.','ఈ తరగతి ఒలింపియాడ్ త్వరలో వస్తుంది. అమ్మ లేదా నాన్నను సెట్టింగ్ చూడమని అడుగు.')}</div></div>`,true)}
  let D;try{D=await olyData(pk)}catch(e){return render(`<div class="card" style="text-align:center;padding:26px">🏆<br>${oT('Could not open – check the internet and try again.','తెరవలేకపోయాం – మళ్ళీ ప్రయత్నించు.')}</div>`,true)}if(SEQ!==NAVSEQ)return;
- const o=olySt(),nT=D.topics.length,nD=D.topics.filter(t=>o.tp[t.id]).length,prOpen=S.pr||nD>0,best=o.reg.length?Math.max(...o.reg.map(r=>r.m)):null,cm=OR.p(OCALM);
+ const o=olySt(),nT=D.topics.length,nD=D.topics.filter(t=>o.tp[t.id]).length,prOpen=S.pr||nD>0,RG=olyReg(o,D),best=RG.length?Math.max(...RG.map(r=>r.m)):null,cm=OR.p(OCALM);
  const cur=o.cur&&o.cur.end>Date.now()?o.cur:null;if(o.cur&&!cur)return olySubmit(true);
+ const sw=PKS.length>1?`<div class="oPkRow">${PKS.map(p=>{const x=olyPkOl(p);return `<button class="oPk${p===pk?' on':''}" onclick="olyUsePk('${p}')">${esc(oT(x[1],x[2]))}</button>`}).join('')}</div>`:'';
  const prN=Object.values(o.pr||{}).reduce((a,r)=>a+(r.n||0),0);
- render(`<div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:22px">🏆 ${oT('Olympiad','ఒలింపియాడ్')}</b><span class="tag" style="background:#FEF3C7;color:#92400E;font-size:14px">⭐ ${o.pts||0}</span></div>${lLangSeg('openOly()')}
+ render(`<div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:22px">🏆 ${oT('Olympiad','ఒలింపియాడ్')}</b><span class="tag" style="background:#FEF3C7;color:#92400E;font-size:14px">⭐ ${o.pts||0}</span></div>${lLangSeg('openOly()')}${sw}
  <div class="oChips"><span>${esc(D.name)} · ${esc(oL(D.full))}</span><span>${oT('Class','తరగతి')} ${D.cls} · ${oT('Level','లెవెల్')} ${D.lv}</span></div>
  <div class="card" style="background:#F0FDF4;font-size:16px">🌿 ${esc(oL(cm))}</div>
- ${cur?`<button class="oRow" style="background:#DBEAFE" onclick="olyExam()"><span class="ic">📝</span><span>${oT('Continue your exam','పరీక్ష కొనసాగించు')}<small>⏱ ${oMM(cur.end-Date.now())} ${oT('left','మిగిలింది')}</small></span><span class="tk">›</span></button>`:''}
+ ${cur?`<button class="oRow" style="background:#DBEAFE" onclick="olyExam()"><span class="ic">📝</span><span>${oT('Continue your exam','పరీక్ష కొనసాగించు')}${cur.pk&&cur.pk!==pk?' – '+esc(olyPkOl(cur.pk)[0].toUpperCase()):''}<small>⏱ ${oMM(cur.end-Date.now())} ${oT('left','మిగిలింది')}</small></span><span class="tk">›</span></button>`:''}
  <div class="oTiles">
   <button class="oTile" style="background:#E4F7EC" onclick="olyLearn()"><span>🎓</span>${oT('Learn','నేర్చుకో')}<small>✅ ${nD} / ${nT} ${oT('topics','అంశాలు')}</small></button>
   <button class="oTile${prOpen?'':' lock'}" style="background:#E0F2FE" onclick="olyPractice()"><span>✏️</span>${oT('Practice','సాధన')}<small>${prOpen?`${prN} ${oT('done','చేశావు')} · ♾️`:'🔒 '+oT('Opens after a topic is learnt','ఒక అంశం నేర్చుకున్నాక తెరుచుకుంటుంది')}</small></button>
@@ -556,15 +579,16 @@ async function openOly(){if(CHILD&&typeof RESTING!=='undefined'&&RESTING[CHILD.i
  </div>
  <button class="oRow" style="margin-top:12px;background:#FFF7ED" onclick="olyRewards()"><span class="ic">🎁</span><span>${oT('My rewards','నా బహుమతులు')}<small>⭐ ${o.pts||0} ${oT('points','పాయింట్లు')} · ${OLY_COST} ⭐ = ${oT('1 extra book or 10 min game time','1 అదనపు పుస్తకం లేదా 10 ని. ఆట')}</small></span><span class="tk">›</span></button>
  <div class="muted" style="font-size:13px;margin:10px 4px 90px">${oT('Real paper','అసలు పేపర్')}: ${D.pattern.sections.map(s=>`${esc(s.n[0])} ${s.q}×${s.m}`).join(' · ')} = ${D.pattern.total} ${oT('marks','మార్కులు')}, ${D.pattern.min} min</div>`,true)}
-async function olyD(){const pk=olyPackOf(olySetOf(CHILD.id));if(!pk)return null;try{return await olyData(pk)}catch(e){return null}}
+function olyReg(o,D){return (o.reg||[]).filter(r=>!D||!r.ol||r.ol===D.name)}
+async function olyD(){const pk=olyCurPk();if(!pk)return null;try{return await olyData(pk)}catch(e){return null}}
 
 /* ================= Learn ================= */
-async function olyLearn(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;setNav({v:'olyL',id:CHILD.id});const o=olySt();
+async function olyLearn(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;setNav({pk:OLP,v:'olyL',id:CHILD.id});const o=olySt();
  render(`<b style="font-size:22px">🎓 ${oT('Learn','నేర్చుకో')}</b>${lLangSeg('olyLearn()')}<div class="muted">${oT('Learn a topic, then pass its small test (5 of 6) to close it ✅.','ఒక అంశం నేర్చుకుని, చిన్న పరీక్ష (6 లో 5) పాస్ అయితే ✅.')}</div>`+
  D.groups.map(g=>{const ts=D.topics.filter(t=>t.grp===g.id);return `<div style="font-weight:900;margin:14px 4px 4px;color:#1E3A8A">${g.ic} ${esc(oL(g.n))} <span class="muted" style="font-size:13px">${ts.filter(t=>o.tp[t.id]).length} / ${ts.length} ✅</span></div>`+
   ts.map((t,i)=>`<button class="oRow" onclick="olyTopic('${t.id}')"><span class="ic">${t.ic}</span><span>${esc(oL(t.n))}<small>${o.tp[t.id]?oT('Closed – practise any time','పూర్తి – ఎప్పుడైనా సాధన చేయి'):o.tt[t.id]?oT('Test tried – try again','పరీక్ష ప్రయత్నించావు – మళ్ళీ'):oT('Not started','ఇంకా మొదలుపెట్టలేదు')}</small></span><span class="tk">${o.tp[t.id]?'✅':'›'}</span></button>`).join('')}).join('')+'<div style="height:90px"></div>',true)}
 async function olyTopic(tp,sec){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;const T2=olyTopic_(D,tp);if(!T2)return olyLearn();
- setNav({v:'olyT',id:CHILD.id,tp});OLV={tp,T:T2,D,sec:sec||'steps',i:0,tok:0};olyTDraw();olyTSay()}
+ setNav({pk:OLP,v:'olyT',id:CHILD.id,tp});OLV={tp,T:T2,D,sec:sec||'steps',i:0,tok:0};olyTDraw();olyTSay()}
 const OSEC={steps:['📖','Lesson','పాఠం'],trick:['⚡','Easy trick','సులభ ట్రిక్'],mem:['🧠','Memory trick','గుర్తుంచుకునే ట్రిక్']};
 function olyTLines(){return OLV.T.L[OLV.sec]||[]}
 function olyTRows(){const L=olyTLines();let rows=[];for(let k=0;k<=OLV.i&&k<L.length;k++){if(L[k].b)rows=L[k].b.slice();if(L[k].a)rows=rows.concat(L[k].a)}return rows}
@@ -588,7 +612,7 @@ function olyOptsHTML(q,st,pick,exam){return q.o.map((p,i)=>{let c='';if(exam){if
 function olyQHTML(q,exam){return `<div class="oQ"><div>${esc(exam?q.q[0]:oL(q.q))}</div>${q.fig?`<div class="oFigW">${q.fig}</div>`:''}</div>`}
 function olyQNext(){const Q=OLQ;if(Q.fix&&Q.fix.length){Q.q=Q.fix.shift();Q.fixN=(Q.fixN||0)+1}else{Q.fixN=0;if(Q.mode==='tt'){Q.i++;if(Q.i>=Q.qs.length)return olyTTEnd();Q.q=Q.qs[Q.i]}else{Q.q=olyPQMake();if(!Q.q)return olyPQDone()}}
  Q.st=null;Q.pick=null;Q.last=null;olySeenAdd([Q.q.h]);olyQDraw()}
-async function olyTT(tp){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D||SEQ!==NAVSEQ)return;const T2=olyTopic_(D,tp);setNav({v:'olyQ',id:CHILD.id,tp});
+async function olyTT(tp){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D||SEQ!==NAVSEQ)return;const T2=olyTopic_(D,tp);setNav({pk:OLP,v:'olyQ',id:CHILD.id,tp});
  const tids=olyTopicT(tp),qs=[],av=new Set();for(let i=0;i<6;i++){const q=olyFresh(tids,i<3?1:2,av);if(q){qs.push(q);av.add(q.h)}}
  if(qs.length<6)return render(`<div class="card">${oT('You have seen every question here – great work!','ఇక్కడ అన్ని ప్రశ్నలూ చూసేశావు – భలే!')}</div>`,true);
  OLV={tok:0};OLQ={mode:'tt',tp,T:T2,D,qs,i:0,ok:0,q:qs[0],fix:[]};olySeenAdd([qs[0].h]);olyQDraw()}
@@ -607,41 +631,42 @@ function olyPick(i){const Q=OLQ;if(!Q||Q.st)return;const q=Q.q,ok=i===q.a,o=olyS
  if(!ok){const again=olyMistake(o,q,i);if(again&&!Q.fixN){const tx=olyMtText(Q.D,again);Q.last=tx;Q.fix=[];const av=new Set([q.h]);for(let k=0;k<3;k++){const f=olyFresh([q.g],1,av)||olyFresh(olyTopicT(q.tp),1,av);if(f){Q.fix.push(f);av.add(f.h)}}}}
  olyPut(o);olyQDraw();
  if(Q.last&&!ok)olySay(oL(Q.last.n)+'. '+oL(Q.last.k)+' '+oL(q.x),oLang(),null,true)}
-function olyTTEnd(){const Q=OLQ,o=olySt(),n=Q.qs.length,pass=Q.ok>=n-1;o.tt[Q.tp]=Math.max(o.tt[Q.tp]||0,Q.ok);let first=false;if(pass&&!o.tp[Q.tp]){o.tp[Q.tp]=Date.now();first=true;olyPts(o,10,'Topic closed!','అంశం పూర్తి!')}olyPut(o);setNav({v:'olyQ',id:CHILD.id,tp:Q.tp});
+function olyTTEnd(){const Q=OLQ,o=olySt(),n=Q.qs.length,pass=Q.ok>=n-1;o.tt[Q.tp]=Math.max(o.tt[Q.tp]||0,Q.ok);let first=false;if(pass&&!o.tp[Q.tp]){o.tp[Q.tp]=Date.now();first=true;olyPts(o,10,'Topic closed!','అంశం పూర్తి!')}olyPut(o);setNav({pk:OLP,v:'olyQ',id:CHILD.id,tp:Q.tp});
  render(`<div class="card" style="text-align:center;padding:22px;background:${pass?'#DCFCE7':'#FFF7ED'}"><div style="font-size:60px">${pass?'🏅':'🌱'}</div><div class="oBig">${Q.ok} / ${n}</div>
  <div style="font-size:20px;font-weight:800;margin-top:6px">${pass?(first?oT('Topic closed ✅ – wonderful!','అంశం పూర్తి ✅ – అద్భుతం!'):oT('Passed again – super!','మళ్ళీ పాస్ – సూపర్!')):oT('Good effort! Look at the trick once more and try a fresh test.','మంచి ప్రయత్నం! ట్రిక్ ఇంకోసారి చూసి కొత్త పరీక్ష రాయి.')}</div>${pass?'':`<div class="muted">${oT('You need 5 of 6. Every try teaches something new.','6 లో 5 కావాలి. ప్రతి ప్రయత్నం కొత్తది నేర్పుతుంది.')}</div>`}</div>
  <div class="grid2" style="margin-top:10px">${pass?`<button class="primary" onclick="olyPQ('${Q.tp}')">✏️ ${oT('Practice','సాధన')}</button><button class="ghost" onclick="olyLearn()">🎓 ${oT('Next topic','తర్వాతి అంశం')}</button>`:`<button class="ghost" onclick="olyTopic('${Q.tp}','trick')">⚡ ${oT('See the trick','ట్రిక్ చూడు')}</button><button class="primary" onclick="olyTT('${Q.tp}')">🔁 ${oT('New test','కొత్త పరీక్ష')}</button>`}</div>`,true);
  try{sayFree(pass?oT('Topic closed. Wonderful!','అంశం పూర్తి. అద్భుతం!'):oT('Good effort! Let us try again.','మంచి ప్రయత్నం! మళ్ళీ ప్రయత్నిద్దాం.'),oLang())}catch(e){}}
 
 /* ================= Practice ================= */
-async function olyPractice(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;setNav({v:'olyP',id:CHILD.id});
+async function olyPractice(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;setNav({pk:OLP,v:'olyP',id:CHILD.id});
  const o=olySt(),S=olySetOf(CHILD.id),all=D.topics.every(t=>o.tp[t.id]),mixOk=S.pr||all,anyOk=S.pr||D.topics.some(t=>o.tp[t.id]);
  render(`<b style="font-size:22px">✏️ ${oT('Practice','సాధన')}</b>${lLangSeg('olyPractice()')}<div class="muted">${oT('New questions every time – never the same one twice. An explanation comes after every answer.','ప్రతిసారీ కొత్త ప్రశ్నలు – ఒకే ప్రశ్న రెండుసార్లు రాదు. ప్రతి జవాబు తర్వాత వివరణ.')}</div>
  ${anyOk?'':`<div class="card" style="background:#FFF7ED">🔒 ${oT('Practice opens for a topic after you learn it and pass its test in 🎓 Learn.','🎓 నేర్చుకో లో అంశం నేర్చుకుని పరీక్ష పాస్ అయ్యాక దాని సాధన తెరుచుకుంటుంది.')}</div>`}
  <button class="oRow${mixOk?'':' lock'}" style="background:#FEF9C3" onclick="${mixOk?"olyPQ('mix')":`toast(oT('Mixed practice opens when all topics are closed ✅','అన్ని అంశాలు పూర్తయ్యాక కలగలుపు సాధన'))`}"><span class="ic">🎲</span><span>${oT('Mixed – all topics','కలగలుపు – అన్ని అంశాలు')}<small>${mixOk?'♾️':'🔒 '+oT('after all topics','అన్ని అంశాల తర్వాత')}</small></span><span class="tk">${mixOk?'›':'🔒'}</span></button>`+
  D.groups.map(g=>`<div style="font-weight:900;margin:12px 4px 2px;color:#1E3A8A">${g.ic} ${esc(oL(g.n))}</div>`+D.topics.filter(t=>t.grp===g.id).map(t=>{const ok=S.pr||o.tp[t.id],r=o.pr[t.id]||{n:0,r:0};
   return `<button class="oRow${ok?'':' lock'}" onclick="${ok?`olyPQ('${t.id}')`:`olyTopic('${t.id}')`}"><span class="ic">${t.ic}</span><span>${esc(oL(t.n))}<small>${ok?`✏️ ${r.n} · ✅ ${r.r}`:'🔒 '+oT('Learn first','ముందు నేర్చుకో')}</small></span><span class="tk">${ok?'›':'🔒'}</span></button>`}).join('')).join('')+'<div style="height:90px"></div>',true)}
-function olyPQMake(){const Q=OLQ,o=olySt();let tids,d;if(Q.tp==='mix'){const D=Q.D;tids=Object.values(OT).filter(t=>t.tp!=='x').map(t=>t.id)}else tids=olyTopicT(Q.tp);
+function olyPQMake(){const Q=OLQ,o=olySt();let tids,d;if(Q.tp==='mix'){tids=olyTids(Q.D)}else tids=olyTopicT(Q.tp);
  const r=Q.tp==='mix'?{n:Q.n,r:Q.r}:(o.pr[Q.tp]||{n:0,r:0}),acc=r.n?r.r/r.n:0;d=r.n<4?1:acc>.8?OR.p([2,3,3]):acc>.6?OR.p([1,2,3]):OR.p([1,1,2]);return olyFresh(tids,d)}
-async function olyPQ(tp){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D||SEQ!==NAVSEQ)return;setNav({v:'olyPQ',id:CHILD.id,tp});OLV={tok:0};
+async function olyPQ(tp){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D||SEQ!==NAVSEQ)return;setNav({pk:OLP,v:'olyPQ',id:CHILD.id,tp});OLV={tok:0};
  OLQ={mode:'pr',tp,T:tp==='mix'?null:olyTopic_(D,tp),D,n:0,r:0,fix:[]};const q=olyPQMake();if(!q)return olyPQDone();OLQ.q=q;olySeenAdd([q.h]);olyQDraw()}
 function olyPQDone(){render(`<div class="card" style="text-align:center;padding:24px"><div style="font-size:56px">🏆</div><b style="font-size:20px">${oT('You have done every question here!','ఇక్కడ అన్ని ప్రశ్నలూ చేసేశావు!')}</b><div class="muted">${oT('Try another topic or Mixed practice.','ఇంకో అంశం లేదా కలగలుపు సాధన ప్రయత్నించు.')}</div></div><button class="primary" style="width:100%" onclick="olyPractice()">✏️ ${oT('Practice','సాధన')}</button>`,true)}
 
 /* ================= Exam ================= */
-async function olyExamStart(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;const o=olySt();if(o.cur&&o.cur.end>Date.now())return olyExam();setNav({v:'olyXS',id:CHILD.id});OLYEN=1;
+async function olyExamStart(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D)return openOly();if(SEQ!==NAVSEQ)return;const o=olySt();if(o.cur&&o.cur.end>Date.now())return olyExam();setNav({pk:OLP,v:'olyXS',id:CHILD.id});OLYEN=1;
  render(`<b style="font-size:22px">📝 ${esc(D.name)} Mock Exam</b><div class="oChips"><span>Class ${D.cls} · Level ${D.lv}</span><span>${D.pattern.sections.reduce((a,s)=>a+s.q,0)} questions · ${D.pattern.total} marks · ${D.pattern.min} minutes</span></div>
  <div class="card" style="background:#FEF9C3;font-size:18px;line-height:1.5"><div style="font-size:40px;text-align:center">✏️📄</div><b>Keep rough paper and a pencil ready.</b><br>Work out the sums on paper, then tick the answer here – just like the real exam.</div>
  <div class="card" style="font-size:16px;line-height:1.6">${D.pattern.sections.map((s,i)=>`<div>Section ${i+1}: <b>${esc(s.n[0])}</b> – ${s.q} questions × ${s.m} mark${s.m>1?'s':''}</div>`).join('')}<div class="muted" style="margin-top:6px">The timer runs on top. Tap 🚩 to mark a question for review. No hints during the exam – the answers and explanations come at the end. The questions are in English, like the real exam.</div></div>
  <div class="card" style="background:#F0FDF4">🌿 Breathe. Read each question twice. If one is hard, flag it and come back. You can do this!</div>
  <button class="green" style="width:100%;min-height:64px;font-size:20px" onclick="olyExamGo()">▶ I am ready – start</button><div style="height:90px"></div>`,true);OLYEN=0}
 function olyExamMake(D){const qs=[],used=new Set();
- for(const S of D.pattern.sections){const tids=Object.values(OT).filter(t=>t.sec.indexOf(S.id)>=0).map(t=>t.id),by={};tids.forEach(id=>(by[OT[id].tp]=by[OT[id].tp]||[]).push(id));const tps=OR.sh(Object.keys(by));
+ for(const S of D.pattern.sections){const tids=olyTids(D,t=>t.sec.indexOf(S.id)>=0),by={};tids.forEach(id=>(by[OT[id].tp]=by[OT[id].tp]||[]).push(id));const tps=OR.sh(Object.keys(by));
   const ds=S.id==='ach'?[3,3,3,3,3]:[1,1,1,1,2,2,2,2,3,3];
   for(let i=0;i<S.q;i++){let q=olyFresh(by[tps[i%tps.length]],ds[i%ds.length],used)||olyFresh(tids,ds[i%ds.length],used);if(!q)return null;q.sec=S.id;q.mk=S.m;used.add(q.h);qs.push(q)}}
  return qs}
 async function olyExamGo(){const D=await olyD();if(!D)return;const qs=olyExamMake(D);if(!qs)return toast('Every question has been used – more are coming!');const o=olySt(),now=Date.now();
- o.cur={qs,ans:qs.map(()=>-1),fl:[],st:now,end:now+D.pattern.min*60000,i:0};olySeenAdd(qs.map(q=>q.h));olyPut(o);olyExam()}
-async function olyExam(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D||SEQ!==NAVSEQ)return;const o=olySt();if(!o.cur)return openOly();if(o.cur.end<=Date.now())return olySubmit(true);setNav({v:'olyX',id:CHILD.id});OLYEN=1;OLV={tok:0,D};olyXDraw();
+ o.cur={pk:D.id,qs,ans:qs.map(()=>-1),fl:[],st:now,end:now+D.pattern.min*60000,i:0};olySeenAdd(qs.map(q=>q.h));olyPut(o);olyExam()}
+async function olyPkD(pk){if(!pk)return olyD();try{return await olyData(pk)}catch(e){return null}}
+async function olyExam(){olyStop();const SEQ=NAVSEQ;olyCss();const c0=olySt().cur;const D=await olyPkD(c0&&(c0.pk||'imo4'));if(!D||SEQ!==NAVSEQ)return;const o=olySt();if(!o.cur)return openOly();if(o.cur.end<=Date.now())return olySubmit(true);setNav({pk:OLP,v:'olyX',id:CHILD.id});OLYEN=1;OLV={tok:0,D};olyXDraw();
  OLYTM=setInterval(()=>{const n=getNav()||{};if(n.v!=='olyX'){clearInterval(OLYTM);return}const c=olySt().cur;if(!c){clearInterval(OLYTM);return}const left=c.end-Date.now(),el=$('#oTm');if(el){el.textContent=oMM(left);el.classList.toggle('low',left<5*60000)}if(left<=0){clearInterval(OLYTM);olySubmit(true)}},1000)}
 function olyXDraw(confirm){const o=olySt(),c=o.cur;if(!c)return;const D=OLV&&OLV.D;OLYEN=1;const q=c.qs[c.i],S=D.pattern.sections,si=S.findIndex(s=>s.id===q.sec),left=c.end-Date.now(),na=c.ans.filter(a=>a>=0).length;
  const sheet=c.qs.map((x,i)=>`<button class="${c.ans[i]>=0?'an':''}${c.fl.indexOf(i)>=0?' fl':''}${i===c.i?' cu':''}" onclick="olyXGo(${i})">${i+1}</button>`).join('');
@@ -654,14 +679,14 @@ function olyXDraw(confirm){const o=olySt(),c=o.cur;if(!c)return;const D=OLV&&OLV
 function olyXPick(i){const o=olySt(),c=o.cur;if(!c)return;c.ans[c.i]=c.ans[c.i]===i?-1:i;olyPut(o);olyXDraw()}
 function olyXGo(i){const o=olySt(),c=o.cur;if(!c||i<0||i>=c.qs.length)return;c.i=i;olyPut(o);olyXDraw();window.scrollTo(0,0)}
 function olyXFlag(){const o=olySt(),c=o.cur;if(!c)return;const k=c.fl.indexOf(c.i);if(k>=0)c.fl.splice(k,1);else c.fl.push(c.i);olyPut(o);olyXDraw()}
-async function olySubmit(timeout){clearInterval(OLYTM);OLYTM=null;const D=await olyD();const o=olySt(),c=o.cur;if(!c||!D)return openOly();
+async function olySubmit(timeout){clearInterval(OLYTM);OLYTM=null;const c0=olySt().cur;const D=await olyPkD(c0&&(c0.pk||'imo4'));const o=olySt(),c=o.cur;if(!c||!D)return openOly();
  const S=D.pattern.sections,sec={},wr=[];let m=0;S.forEach(s=>sec[s.id]=0);
  c.qs.forEach((q,i)=>{const a=c.ans[i];if(a===q.a){m+=q.mk;sec[q.sec]+=q.mk}else{wr.push({q,a,i});if(a>=0)olyMistake(o,q,a)}});
- const t=Math.min(Date.now(),c.end)-c.st,prevBest=o.reg.length?Math.max(...o.reg.map(r=>r.m)):null;
- o.reg.push({d:oDay(),ol:D.name,cls:D.cls,lv:D.lv,m,of:D.pattern.total,sec,t,to:timeout?1:0});o.last={wr,m,sec,t,to:timeout?1:0,d:oDay(),n:o.reg.length};delete o.cur;
+ const t=Math.min(Date.now(),c.end)-c.st,R0=olyReg(o,D),prevBest=R0.length?Math.max(...R0.map(r=>r.m)):null;
+ o.reg.push({d:oDay(),ol:D.name,cls:D.cls,lv:D.lv,m,of:D.pattern.total,sec,t,to:timeout?1:0});o.last={pk:D.id,wr,m,sec,t,to:timeout?1:0,d:oDay(),n:o.reg.length};delete o.cur;
  OLYEN=1;olyPts(o,15,'Exam finished!','పరీక్ష పూర్తి!');if(prevBest!=null&&m>prevBest)olyPts(o,10,'New best score!','కొత్త ఉత్తమ స్కోర్!');OLYEN=0;olyPut(o);olyResult()}
-async function olyResult(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(!D||SEQ!==NAVSEQ)return;const o=olySt(),L=o.last;if(!L)return olyRegister();setNav({v:'olyR',id:CHILD.id});OLYEN=1;/* result of an English exam: English, like the real one */
- const S=D.pattern.sections,pc=L.m/D.pattern.total,best=Math.max(...o.reg.map(r=>r.m)),prev=o.reg.length>1?o.reg[o.reg.length-2].m:null;
+async function olyResult(){olyStop();const SEQ=NAVSEQ;olyCss();const L0=olySt().last;const D=await olyPkD(L0&&(L0.pk||'imo4'));if(!D||SEQ!==NAVSEQ)return;const o=olySt(),L=o.last;if(!L)return olyRegister();setNav({pk:OLP,v:'olyR',id:CHILD.id});OLYEN=1;/* result of an English exam: English, like the real one */
+ const S=D.pattern.sections,pc=L.m/D.pattern.total,RG=olyReg(o,D),best=Math.max(...RG.map(r=>r.m)),prev=RG.length>1?RG[RG.length-2].m:null;
  const msg=pc>=.8?oT('Wonderful! You are ready to shine.','అద్భుతం! నువ్వు మెరిసిపోతావు.'):pc>=.5?oT('Good work! A little practice on the topics below and you will fly.','బాగా చేశావు! కింది అంశాలు కొంచెం సాధన చేస్తే ఇంకా బాగుంటుంది.'):oT('You finished a full paper – that itself is a big step! Each mistake below is a new thing to learn.','పూర్తి పేపర్ రాశావు – అదే పెద్ద అడుగు! కింది ప్రతి తప్పు నేర్చుకునే కొత్త విషయం.');
  const ws=L.wr.map((w,k)=>{const q=w.q;return `<div class="card" style="margin-top:8px"><div class="muted" style="font-size:13px;font-weight:800">Q${(w.i!=null?w.i:k)+1} · ${esc(S.find(s=>s.id===q.sec).n[0])} · ${w.a<0?oT('skipped','వదిలేశావు'):oT('your answer','నీ జవాబు')+': '+'ABCD'[w.a]}</div>${olyQHTML(q,1)}
   <div style="margin-top:6px">${q.o.map((p,i)=>`<div class="oOpt${i===q.a?' ok':i===w.a?' no':''}" style="min-height:44px"><span class="L">${'ABCD'[i]}</span><span class="v">${p.svg||esc(p.en)}</span></div>`).join('')}</div><div class="oX"><b>✔ ${oT('Right answer','సరైన జవాబు')}: ${'ABCD'[q.a]}</b><div style="margin-top:4px">${esc(oL(q.x))}</div></div></div>`}).join('');
@@ -671,14 +696,14 @@ async function olyResult(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await oly
  <b style="font-size:18px;display:block;margin-top:10px">${L.wr.length?oT('Learn from these','వీటి నుంచి నేర్చుకో')+` (${L.wr.length})`:oT('Every answer right! 🎉','అన్నీ సరైనవి! 🎉')}</b>${ws}
  <div class="grid2" style="margin-top:12px"><button class="ghost" onclick="olyRegister()">📊 ${oT('Register','రిజిస్టర్')}</button><button class="primary" onclick="openOly()">🏆 ${oT('Olympiad home','ఒలింపియాడ్')}</button></div><div style="height:90px"></div>`,true);
  try{sayFree(`You scored ${L.m} out of ${D.pattern.total}. `+msg,'en')}catch(e){}OLYEN=0}
-async function olyRegister(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(SEQ!==NAVSEQ)return;setNav({v:'olyG',id:CHILD.id});const o=olySt(),R=o.reg,tot=D?D.pattern.total:40;
+async function olyRegister(){olyStop();const SEQ=NAVSEQ;olyCss();const D=await olyD();if(SEQ!==NAVSEQ)return;setNav({pk:OLP,v:'olyG',id:CHILD.id});const o=olySt(),R=olyReg(o,D),tot=D?D.pattern.total:40;
  let line='';if(R.length){const W=300,H=120,pts=R.map((r,i)=>[R.length>1?10+i*(W-20)/(R.length-1):W/2,H-10-(r.m/(r.of||tot))*(H-20)]);
   line=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;background:#F8FAFC;border-radius:12px"><line x1="10" y1="${H-10}" x2="${W-10}" y2="${H-10}" stroke="#CBD5E1"/><line x1="10" y1="10" x2="${W-10}" y2="10" stroke="#E2E8F0" stroke-dasharray="4"/><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#2F6FED" stroke-width="3"/>${pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#2F6FED"/><text x="${p[0]}" y="${p[1]-8}" text-anchor="middle" font-size="11" font-family="Arial" font-weight="700">${R[i].m}</text>`).join('')}</svg>`}
- render(`<b style="font-size:22px">📊 ${oT('My register','నా రిజిస్టర్')}</b>${lLangSeg('olyRegister()')}${R.length?`<div class="card"><b>📈 ${oT('My progress','నా ప్రగతి')}</b> <span class="muted">(${oT('marks out of','మార్కులు /')} ${tot})</span>${line}<div class="muted" style="margin-top:4px">🏅 ${oT('Best','ఉత్తమం')} ${Math.max(...R.map(r=>r.m))} · ${oT('Exams','పరీక్షలు')} ${R.length}</div></div>`:`<div class="card">${oT('No exam yet. When you are ready, try 📝 Exam.','ఇంకా పరీక్ష లేదు. సిద్ధమైనప్పుడు 📝 పరీక్ష ప్రయత్నించు.')}</div>`}
- ${R.slice().reverse().map((r,k)=>`<div class="card" style="margin-top:6px"><div class="row" style="justify-content:space-between"><b>${esc(r.d)}</b><b style="font-size:18px">${r.m} / ${r.of}</b></div><div class="muted" style="font-size:13px">${esc(r.ol)} · Class ${r.cls} · Level ${r.lv} · ⏱ ${oMM(r.t)}</div><div style="font-size:13px;margin-top:2px">${Object.entries(r.sec).map(([s,v])=>`${{lr:'LR',mr:'MR',em:'EM',ach:'Ach'}[s]||s} ${v}`).join(' · ')}</div>${k===0&&o.last?`<button class="ghost" style="margin-top:6px;min-height:40px" onclick="olyResult()">🔍 ${oT('See answers','జవాబులు చూడు')}</button>`:''}</div>`).join('')}<div style="height:90px"></div>`,true)}
+ render(`<b style="font-size:22px">📊 ${oT('My register','నా రిజిస్టర్')}${D?' · '+esc(D.name):''}</b>${lLangSeg('olyRegister()')}${R.length?`<div class="card"><b>📈 ${oT('My progress','నా ప్రగతి')}</b> <span class="muted">(${oT('marks out of','మార్కులు /')} ${tot})</span>${line}<div class="muted" style="margin-top:4px">🏅 ${oT('Best','ఉత్తమం')} ${Math.max(...R.map(r=>r.m))} · ${oT('Exams','పరీక్షలు')} ${R.length}</div></div>`:`<div class="card">${oT('No exam yet. When you are ready, try 📝 Exam.','ఇంకా పరీక్ష లేదు. సిద్ధమైనప్పుడు 📝 పరీక్ష ప్రయత్నించు.')}</div>`}
+ ${R.slice().reverse().map((r,k)=>`<div class="card" style="margin-top:6px"><div class="row" style="justify-content:space-between"><b>${esc(r.d)}</b><b style="font-size:18px">${r.m} / ${r.of}</b></div><div class="muted" style="font-size:13px">${esc(r.ol)} · Class ${r.cls} · Level ${r.lv} · ⏱ ${oMM(r.t)}</div><div style="font-size:13px;margin-top:2px">${Object.entries(r.sec).map(([s,v])=>`${{lr:'LR',mr:'MR',em:'EM',sc:'Sci',ach:'Ach'}[s]||s} ${v}`).join(' · ')}</div>${k===0&&o.last&&(o.last.pk||'imo4')===(D&&D.id)?`<button class="ghost" style="margin-top:6px;min-height:40px" onclick="olyResult()">🔍 ${oT('See answers','జవాబులు చూడు')}</button>`:''}</div>`).join('')}<div style="height:90px"></div>`,true)}
 
 /* ================= Rewards ================= */
-function olyRewards(){olyStop();olyCss();setNav({v:'olyW',id:CHILD.id});const o=olySt(),can=(o.pts||0)>=OLY_COST,gw=(o.gr||[]).filter(g=>!g.g).length;
+function olyRewards(){olyStop();olyCss();setNav({pk:OLP,v:'olyW',id:CHILD.id});const o=olySt(),can=(o.pts||0)>=OLY_COST,gw=(o.gr||[]).filter(g=>!g.g).length;
  render(`<b style="font-size:22px">🎁 ${oT('My rewards','నా బహుమతులు')}</b>${lLangSeg('olyRewards()')}<div class="card" style="text-align:center;background:#FFF7ED"><div class="oBig">⭐ ${o.pts||0}</div><div class="muted">${oT('Points come from effort: closing a topic, 5 right in a row, finishing an exam, beating your best.','ప్రయత్నానికి పాయింట్లు: అంశం పూర్తి, వరుసగా 5 సరైనవి, పరీక్ష పూర్తి, నీ ఉత్తమ స్కోర్ దాటడం.')}</div></div>
  <div class="oTiles"><button class="oTile${can?'':' lock'}" style="background:#EDE7F6" onclick="olyBuy('book')"><span>📖</span>${oT('Extra book','అదనపు పుస్తకం')}<small>${OLY_COST} ⭐ · 🧭 ${oT('Explore','అన్వేషణ')}</small></button><button class="oTile${can?'':' lock'}" style="background:#FFE8D6" onclick="olyBuy('game')"><span>🎮</span>${oT('Game time','ఆట సమయం')}<small>${OLY_COST} ⭐ · 10 min</small></button></div>
  ${o.xb?`<div class="card" style="background:#EDE7F6;margin-top:10px">📖 ${o.xb} ${oT('extra book ready! Open 🧭 Explore and pick any new book – even after the 2 new books of today.','అదనపు పుస్తకం సిద్ధం! 🧭 అన్వేషణ తెరిచి ఏ కొత్త పుస్తకమైనా ఎంచుకో – ఈ రోజు 2 పుస్తకాల తర్వాత కూడా.')}</div>`:''}
@@ -693,17 +718,19 @@ function olyXtra(id){try{if(!CHILD)return false;const o=olySt();const ex=typeof 
 
 /* ================= Admin (parents) ================= */
 async function olyAdmin(){await olySync(['yuvaan','ditya']);const kids=(BOOT&&BOOT.children||[]).map(c=>c.id).filter(k=>k==='yuvaan'||k==='ditya');
- return kids.map(k=>{const c=BOOT.children.find(x=>x.id===k)||{name:k},S=olySetOf(k),o=olySt(k),pk=olyPackOf(S),D=pk&&OLYD[pk],best=o.reg.length?Math.max(...o.reg.map(r=>r.m)):null,gr=(o.gr||[]);
+ for(const k of kids)for(const p of olyPacksOf(olySetOf(k))){try{await olyData(p)}catch(e){}}
+ return kids.map(k=>{const c=BOOT.children.find(x=>x.id===k)||{name:k},S=olySetOf(k),o=olySt(k),PKS=olyPacksOf(S),pk=PKS[0]||null,D=pk&&OLYD[pk],best=o.reg.length?Math.max(...o.reg.map(r=>r.m)):null,gr=(o.gr||[]);
   return `<div class="card"><b style="font-size:18px">🏆 ${esc(c.name)} – Olympiad</b>
   <label>Class<select id="oaCl_${k}">${OLY_CLS.map(x=>`<option value="${x[0]}" ${S.cl===x[0]?'selected':''}>${x[1]}</option>`).join('')}</select></label>
   <div style="margin:8px 0 4px;font-weight:800">Olympiads (SOF)</div>${OLY_OLS.map(x=>`<label style="display:flex;align-items:center;gap:8px;font-weight:600"><input type="checkbox" id="oaOl_${k}_${x[0]}" style="width:22px;min-height:22px" ${(S.ol||[]).indexOf(x[0])>=0?'checked':''}> ${x[1]} ${OLY_PACKS[x[0]+'|'+S.cl+'|'+S.lv]?'✅':'<span class="muted">(coming soon)</span>'}</label>`).join('')}
   <label>Level<select id="oaLv_${k}"><option value="1" ${S.lv==1?'selected':''}>Level 1</option><option value="2" ${S.lv==2?'selected':''}>Level 2 (coming soon)</option></select></label>
   <label style="display:flex;align-items:center;gap:8px;font-weight:600;margin-top:6px"><input type="checkbox" id="oaPr_${k}" style="width:22px;min-height:22px" ${S.pr?'checked':''}> Allow Practice before topics are learnt</label>
   <button class="green" style="margin-top:8px;width:100%" onclick="olyAdminSave('${k}')">Save</button>
-  <div class="muted" style="margin-top:8px;font-size:14px">${pk?'Ready: IMO Class 4 Level 1.':'Shows the child a gentle “coming soon” card.'}</div>
+  <div class="muted" style="margin-top:8px;font-size:14px">${PKS.length?'Ready: '+PKS.map(p=>{const x=OLYD[p];return x?`${esc(x.name)} Class ${x.cls} Level ${x.lv}`:esc(p)}).join(' · ')+'.'+(PKS.length>1?' The child switches between them on the Olympiad page.':''):'Shows the child a gentle “coming soon” card.'}</div>
   <div style="margin-top:10px;border-top:1px solid #EEF1F7;padding-top:8px"><b>Progress & rewards</b>
-  <div>⭐ Points: <b>${o.pts||0}</b> · Topics closed: <b>${Object.keys(o.tp||{}).length}</b>${D?' / '+D.topics.length:''} · Practice: <b>${Object.values(o.pr||{}).reduce((a,r)=>a+(r.n||0),0)}</b></div>
+  <div>⭐ Points: <b>${o.pts||0}</b> · Topics closed: <b>${Object.keys(o.tp||{}).length}</b>${PKS.length===1&&D?' / '+D.topics.length:''} · Practice: <b>${Object.values(o.pr||{}).reduce((a,r)=>a+(r.n||0),0)}</b></div>
   <div>📝 Exams: <b>${o.reg.length}</b>${best!=null?` · best <b>${best} / ${o.reg[0].of}</b> · last <b>${o.reg[o.reg.length-1].m}</b> (${esc(o.reg[o.reg.length-1].d)})`:''}</div>
+  ${PKS.length>1?PKS.filter(p=>OLYD[p]).map(p=>{const x=OLYD[p],rg=olyReg(o,x);return `<div>🏆 ${esc(x.name)}: ✅ ${x.topics.filter(t=>o.tp[t.id]).length} / ${x.topics.length} topics · 📝 ${rg.length} exams${rg.length?` · best ${Math.max(...rg.map(r=>r.m))} / ${rg[0].of}`:''}</div>`}).join(''):''}
   <div>📖 Extra books: ${o.xb||0} ready, ${(o.xu||[]).length} used</div>
   ${gr.length?gr.map((g,i)=>`<div class="row" style="justify-content:space-between;align-items:center;margin-top:4px"><span>🎮 ${g.min} min game time · ${esc(g.d)}</span>${g.g?'<b style="color:#16A34A">Given ✓</b>':`<button class="ghost" style="min-height:40px" onclick="olyAdminGive('${k}',${i})">Mark given</button>`}</div>`).join('')+'<div class="muted" style="font-size:13px">Add the minutes in 🎮 Game time / Live control, then tap Mark given.</div>':'<div class="muted">No game-time rewards asked yet.</div>'}
   ${(o.pl||[]).length?`<details style="margin-top:6px"><summary>Points history</summary>${o.pl.slice(-15).reverse().map(p=>`<div class="muted">${esc(p.d)} · ${esc(p.w[0])} · ${p.p>0?'+':''}${p.p}</div>`).join('')}</details>`:''}</div></div>`}).join('')}
@@ -716,4 +743,4 @@ function olyBack(n){if(!n||!CHILD||!n.v||String(n.v).indexOf('oly')!==0)return f
  if(n.v==='olyT'||n.v==='olyQ'){olyLearn();return true}
  if(n.v==='olyPQ'){olyPractice();return true}
  openOly();return true}
-function olyRestore(n){if(n.v==='olyL')return olyLearn();if(n.v==='olyT')return olyTopic(n.tp);if(n.v==='olyQ')return olyTopic(n.tp);if(n.v==='olyP'||n.v==='olyPQ')return olyPractice();if(n.v==='olyX')return olyExam();if(n.v==='olyR')return olyResult();if(n.v==='olyG')return olyRegister();if(n.v==='olyW')return olyRewards();return openOly()}
+function olyRestore(n){if(n.pk)OLP=n.pk;if(n.v==='olyL')return olyLearn();if(n.v==='olyT')return olyTopic(n.tp);if(n.v==='olyQ')return olyTopic(n.tp);if(n.v==='olyP'||n.v==='olyPQ')return olyPractice();if(n.v==='olyX')return olyExam();if(n.v==='olyR')return olyResult();if(n.v==='olyG')return olyRegister();if(n.v==='olyW')return olyRewards();return openOly()}
