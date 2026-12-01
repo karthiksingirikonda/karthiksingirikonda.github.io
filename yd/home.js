@@ -13,7 +13,9 @@ function openHomeGames(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;
  const T=(bg,ic,label,g,sub)=>`<button class="kt" style="background:${bg}" onclick="hgStart('${g}')"><span>${ic}</span>${label}<small style="font-size:12px;font-weight:700;opacity:.7">${best(g)?'⭐ '+hgT('Best','బెస్ట్')+' '+best(g):sub}</small></button>`;
  render(`<b style="font-size:22px">🏠 ${hgT('Home Games','ఇంటి ఆటలు')}</b>`+lLangSeg('openHomeGames()')+
  `<div class="muted" style="margin:4px 0 6px">${hgT('Jump on the pictures on the floor or wall to pop them!','నేల మీద లేదా గోడ మీద బొమ్మల మీద దూకి వాటిని పగలగొట్టు!')}</div>
- <div class="kgrid">`+T('#E0F2FE','🫧',hgT('Bubble Pop','బుడగలు'),'bubbles',hgT('Pop them all','అన్నీ పగలగొట్టు'))+T('#E9F7E2','🦖',hgT('Dino Catch','డైనో పట్టు'),'dino',hgT('Catch the dinos','డైనోలను పట్టు'))+T('#FFF3E0','🎯',hgT('Jump on the answer','జవాబు మీద దూకు'),'answer',k?hgT('Colours & numbers','రంగులు, అంకెలు'):hgT('Maths & more','లెక్కలు'))+`</div>
+ <div class="kgrid">`+T('#E0F2FE','🫧',hgT('Bubble Pop','బుడగలు'),'bubbles',hgT('Pop them all','అన్నీ పగలగొట్టు'))+T('#E9F7E2','🦖',hgT('Dino Catch','డైనో పట్టు'),'dino',hgT('Catch the dinos','డైనోలను పట్టు'))+T('#FFF3E0','🎯',hgT('Jump on the answer','జవాబు మీద దూకు'),'answer',k?hgT('Colours & numbers','రంగులు, అంకెలు'):hgT('Maths & more','లెక్కలు'))
+ +T('#F3EEFF','🐸',hgT('Floor Hopscotch','తొక్కుడు బిళ్ళ'),'hop',k?hgT('Letters in order','అక్షరాలు వరుసగా'):hgT('Tables in order','ఎక్కాలు వరుసగా'))+T('#FDEBF3','🎹',hgT('Floor Piano','నేల పియానో'),'piano',hgT('Copy the tune','పాట అనుకరించు'))+T('#E0F7FA','🐟',hgT('Pond Fish Catch','చేపలు పట్టు'),'fish',hgT('Catch when they stop','ఆగినప్పుడు పట్టు'))
+ +T('#E9F7E2','⚽',hgT('Wall Goal Kick','గోల్ కిక్'),'goal',hgT('Kick a soft ball','మెత్తని బంతి తన్ను'))+T('#FFF6D6','🔨',hgT('Maths Whack-a-Mole','ఎలుకను కొట్టు'),'mole',k?hgT('Find the number','అంకె వెతుకు'):hgT('Stomp the answer','జవాబు తొక్కు'))+`</div>
  <div class="card" style="margin-top:12px"><b>${hgT('How to play','ఎలా ఆడాలి')}</b>
  <div class="row" style="gap:6px;margin:8px 0;flex-wrap:wrap">${[['cam','📷 '+hgT('Camera','కెమెరా')],['tap','👆 '+hgT('Tap only','టచ్ మాత్రమే')]].map(([m,l])=>`<button class="${mode===m?'primary':''}" onclick="hgSetMode('${m}')">${l}</button>`).join('')}</div>
  ${mode==='cam'?`<div class="muted" style="font-size:14px;line-height:1.5">${cal?'✅ '+hgT('Floor / wall set up. Pictures line up with the camera.','నేల / గోడ సెట్ అయింది.'):'🖥️ '+hgT('Screen mode: stand in front of the camera and wave or jump at the pictures (like a mirror).','స్క్రీన్ మోడ్: కెమెరా ముందు నిలబడి బొమ్మల వైపు చేయి ఊపు లేదా దూకు (అద్దంలా).')}</div>
@@ -70,80 +72,143 @@ function hgStop(){if(!HG)return;try{cancelAnimationFrame(HG.raf)}catch(e){}clear
 function hgKey(e){if(e.key==='Escape'){hgStop();openHomeGames()}}
 let HGAC=null;function hgBeep(f,d,type){try{HGAC=HGAC||new (window.AudioContext||window.webkitAudioContext)();const o=HGAC.createOscillator(),g=HGAC.createGain();o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(.25,HGAC.currentTime);g.gain.exponentialRampToValueAtTime(.001,HGAC.currentTime+(d||.15));o.connect(g).connect(HGAC.destination);o.start();o.stop(HGAC.currentTime+(d||.15))}catch(e){}}
 
-/* ===== the games ===== */
+/* ===== the games =====
+   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202).
+   Every target stands still while it can be hit (camera never mistakes the projected picture for a child). */
 const HG_COL=['#E53935','#1E88E5','#43A047','#FDD835','#FB8C00','#8E24AA','#EC407A','#00ACC1'];
 const HG_CN={'#E53935':['red','ఎరుపు'],'#1E88E5':['blue','నీలం'],'#43A047':['green','ఆకుపచ్చ'],'#FDD835':['yellow','పసుపు'],'#FB8C00':['orange','నారింజ'],'#8E24AA':['purple','ఊదా'],'#EC407A':['pink','గులాబీ'],'#00ACC1':['sky blue','ఆకాశ నీలం']};
+const HG_BG={dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E'};
+const HG_SAY={bubbles:['Pop the bubbles!','బుడగలను పగలగొట్టు!'],dino:['Catch the dinos!','డైనోలను పట్టు!'],fish:['Catch the fish when they stop!','చేపలు ఆగినప్పుడు పట్టు!'],goal:['Kick the ball at the targets!','బంతిని గుర్తుల మీదకు తన్ను!']};
+const hgPick=(a,n)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
+const HG_NOTES=[262,294,330,349,392,440,494,523],HG_NN=['Sa','Ri','Ga','Ma','Pa','Dha','Ni','Sa'];
 async function hgStart(game){hgStop();const kid=CHILD.id==='ditya';++NAVSEQ;Voice.stop();setNav({v:'hgPlay',id:CHILD.id,g:game});
  const st=hgStage('#000'),cv=document.createElement('canvas');cv.style.cssText='position:absolute;inset:0;width:100%;height:100%';st.appendChild(cv);
  const bar=document.createElement('div');bar.style.cssText='position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#fff;font:800 22px system-ui;pointer-events:none;z-index:2';
  bar.innerHTML=`<span id="hgScore">⭐ 0</span><span id="hgQ" style="flex:1;text-align:center;font-size:26px"></span><span id="hgTime"></span>`;st.appendChild(bar);
  const x=document.createElement('button');x.textContent='✕';x.style.cssText='position:absolute;right:12px;bottom:12px;z-index:3;width:56px;height:56px;border-radius:50%;border:0;background:#fff3;color:#fff;font-size:26px';x.onclick=()=>{hgStop();openHomeGames()};st.appendChild(x);
- HG={game,kid,st,cv,ctx:cv.getContext('2d'),items:[],fx:[],score:0,miss:0,t0:0,dur:kid?60000:90000,mode:hgMode(),H:(hgCal()||{}).H||null,sens:hgSens(),q:null,last:0};
+ HG={game,kid,st,cv,ctx:cv.getContext('2d'),items:[],fx:[],score:0,miss:0,t0:0,dur:game==='piano'?120000:kid?60000:90000,mode:hgMode(),H:(hgCal()||{}).H||null,sens:hgSens(),q:null,last:0};
  window.addEventListener('keydown',hgKey);
  const fit=()=>{if(!HG)return;cv.width=st.clientWidth*devicePixelRatio;cv.height=st.clientHeight*devicePixelRatio};fit();HG.fit=fit;window.addEventListener('resize',fit);
- if(HG.mode==='cam'){try{HG.cam=await hgCamOpen();if(!HG)return hgCamClose(HG&&HG.cam);HG.sm=document.createElement('canvas');HG.sm.width=160;HG.sm.height=120;HG.smx=HG.sm.getContext('2d',{willReadFrequently:true})}
+ if(HG.mode==='cam'){try{HG.cam=await hgCamOpen();if(!HG)return;HG.sm=document.createElement('canvas');HG.sm.width=160;HG.sm.height=120;HG.smx=HG.sm.getContext('2d',{willReadFrequently:true})}
   catch(e){if(!HG)return;HG.mode='tap';toast(hgT('Camera not allowed – tap the pictures','కెమెరా లేదు – బొమ్మలను తాకు'))}}
  if(!HG)return;
  cv.addEventListener('pointerdown',e=>{if(!HG)return;const r=cv.getBoundingClientRect();hgTouchAt((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)});
  hgCountdown(3)}
 function hgCountdown(n){if(!HG)return;const q=document.getElementById('hgQ');q.textContent=n?String(n):hgT('Go!','మొదలు!');hgBeep(n?520:880,.2);
  if(n){HG.tm=setTimeout(()=>hgCountdown(n-1),900);return}
- HG.t0=performance.now();if(HG.game==='answer')hgNewQ();else{q.textContent='';sayFree(HG.game==='dino'?hgT('Catch the dinos!','డైనోలను పట్టు!'):hgT('Pop the bubbles!','బుడగలను పగలగొట్టు!'),LLANG)}
+ HG.t0=performance.now();const g=HG.game;q.textContent='';
+ if(g==='answer')hgNewQ();else if(g==='hop')hgNewHop();else if(g==='piano')hgPianoSetup();else if(g==='mole')hgMoleQ();
+ else sayFree(hgT(HG_SAY[g][0],HG_SAY[g][1]),LLANG);
  HG.raf=requestAnimationFrame(hgLoop)}
-function hgR(){return HG.kid?0.11:0.085}  // target radius (share of the shorter side)
-function hgFree(){for(let t=0;t<40;t++){const x=.12+Math.random()*.76,y=.18+Math.random()*.7;if(HG.items.every(i=>Math.hypot(i.x-x,(i.y-y)*.6)>hgR()*2.4))return[x,y]}return null}
-function hgSpawn(now){const g=HG.game,kid=HG.kid,max=kid?3:5;if(g==='answer')return;
- const el=(now-HG.t0)/HG.dur,gap=kid?1300:Math.max(450,1000-el*500);if(HG.items.length>=max||now-HG.last<gap)return;const p=hgFree();if(!p)return;HG.last=now;
+function hgR(){return (HG.kid?0.11:0.085)*(HG.game==='goal'?1.2:1)}
+function hgRad(it){return it.r||hgR()}
+function hgFree(top){for(let t=0;t<40;t++){const x=.12+Math.random()*.76,y=top?.16+Math.random()*.42:.18+Math.random()*.7;if(HG.items.every(i=>Math.hypot(i.x-x,(i.y-y)*.6)>hgR()*2.4))return[x,y]}return null}
+/* region of a target in screen share (half width, half height) */
+function hgBox(it){const W=HG.cv.width,H=HG.cv.height;if(it.w)return[it.w/2,it.h/2];const rp=hgRad(it)*Math.min(W,H);return[rp/W,rp/H]}
+function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano'].indexOf(g)>=0)return;
+ if(g==='mole')return hgMoleSpawn(now);
+ const max=g==='fish'?(kid?3:4):g==='goal'?3:kid?3:5,el=(now-HG.t0)/HG.dur,gap=g==='goal'?2200:kid?1300:Math.max(450,1000-el*500);
+ if(HG.items.length>=max||now-HG.last<gap)return;const p=hgFree(g==='goal');if(!p)return;HG.last=now;
  let it={x:p[0],y:p[1],born:now,life:kid?6000:Math.max(1800,3500-el*1500)};
  if(g==='bubbles'){it.c=HG_COL[Math.floor(Math.random()*6)];if(!kid&&Math.random()<.2){it.bad=1;it.e='💣'}}
- else{it.e=['🦖','🦕','🦖','🦕','🥚'][Math.floor(Math.random()*5)];it.c='#2E7D32';if(it.e==='🥚')it.pts=3;if(!kid&&Math.random()<.18){it.bad=1;it.e='🔥';it.c='#B71C1C'}}
+ else if(g==='dino'){it.e=['🦖','🦕','🦖','🦕','🥚'][Math.floor(Math.random()*5)];it.c='#2E7D32';if(it.e==='🥚')it.pts=3;if(!kid&&Math.random()<.18){it.bad=1;it.e='🔥';it.c='#B71C1C'}}
+ else if(g==='fish'){it.e=['🐟','🐠','🐡','🐟','🦀'][Math.floor(Math.random()*5)];it.c='#0277BD';it.pts=it.e==='🦀'?2:1;
+  const fx=Math.random()<.5?-.1:1.1;it.sx=fx;it.sy=it.y+(Math.random()-.5)*.2;it.swim=1400;it.born=now+1400;it.life=(kid?5000:3500)+1400}
+ else if(g==='goal'){const small=Math.random()<.35;it.e='🎯';it.c=small?'#C62828':'#F9A825';it.r=hgR()*(small?.7:1);it.pts=small?3:1;it.life=kid?6000:4000}
  HG.items.push(it)}
 function hgNewQ(){if(!HG)return;const kid=HG.kid;let q,opts,right;
- const pick=(a,n)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
- if(kid){const t=Math.random();if(t<.5){const cs=pick(HG_COL.slice(0,6),3);right=cs[0];opts=cs.map(c=>({c,l:''}));q=hgT('Jump on ','దూకు: ')+hgT(HG_CN[right][0],HG_CN[right][1])}
-  else{const ns=pick([1,2,3,4,5,6,7,8,9,10],3);right=String(ns[0]);opts=ns.map(n=>({c:HG_COL[n%8],l:String(n)}));q=hgT('Jump on number ','ఈ అంకె మీద దూకు: ')+right}}
- else{const t=Math.random();let a,b,ans;
-  if(t<.4){a=2+Math.floor(Math.random()*9);b=2+Math.floor(Math.random()*9);ans=a*b;q=a+' × '+b+' = ?'}
-  else if(t<.7){a=10+Math.floor(Math.random()*80);b=5+Math.floor(Math.random()*40);ans=a+b;q=a+' + '+b+' = ?'}
-  else{a=30+Math.floor(Math.random()*70);b=5+Math.floor(Math.random()*25);ans=a-b;q=a+' − '+b+' = ?'}
-  const s=new Set([ans]);while(s.size<4){const w=ans+(Math.floor(Math.random()*11)-5)||ans+10;if(w>0)s.add(w)}right=String(ans);opts=pick([...s],4).map((n,i)=>({c:HG_COL[i+1],l:String(n)}))}
+ if(kid){const t=Math.random();if(t<.5){const cs=hgPick(HG_COL.slice(0,6),3);right=cs[0];opts=cs.map(c=>({c,l:''}));q=hgT('Jump on ','దూకు: ')+hgT(HG_CN[right][0],HG_CN[right][1])}
+  else{const ns=hgPick([1,2,3,4,5,6,7,8,9,10],3);right=String(ns[0]);opts=ns.map(n=>({c:HG_COL[n%8],l:String(n)}));q=hgT('Jump on number ','ఈ అంకె మీద దూకు: ')+right}}
+ else{const m=hgMathQ();q=m.q;right=m.right;opts=m.opts.map((n,i)=>({c:HG_COL[i+1],l:String(n)}))}
  HG.items=[];HG.q={q,right};document.getElementById('hgQ').textContent=q;
  const n=opts.length,now=performance.now();opts.forEach((o,i)=>{const x=(i+.5)/n,y=.58+(i%2?.12:-.06);HG.items.push({x,y,c:o.c,l:o.l,born:now,life:1e9,ans:o.l||o.c})});
- sayFree(q.replace('×',hgT(' times ',' ఇంటూ ')).replace('−',hgT(' minus ',' మైనస్ ')).replace('= ?',''),LLANG)}
-function hgHit(it,now){const g=HG.game;HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:!it.bad});
+ hgSayQ(q)}
+function hgSayQ(q){sayFree(q.replace('×',hgT(' times ',' ఇంటూ ')).replace('−',hgT(' minus ',' మైనస్ ')).replace('= ?',''),LLANG)}
+function hgMathQ(n){n=n||4;const t=Math.random();let a,b,ans,q;
+ if(t<.4){a=2+Math.floor(Math.random()*9);b=2+Math.floor(Math.random()*9);ans=a*b;q=a+' × '+b+' = ?'}
+ else if(t<.7){a=10+Math.floor(Math.random()*80);b=5+Math.floor(Math.random()*40);ans=a+b;q=a+' + '+b+' = ?'}
+ else{a=30+Math.floor(Math.random()*70);b=5+Math.floor(Math.random()*25);ans=a-b;q=a+' − '+b+' = ?'}
+ const s=new Set([ans]);while(s.size<n){const w=ans+(Math.floor(Math.random()*11)-5)||ans+10;if(w>0)s.add(w)}return{q,right:String(ans),opts:hgPick([...s],n)}}
+/* 🐸 hopscotch: hop on the squares in order */
+function hgNewHop(){if(!HG)return;const kid=HG.kid,now=performance.now();let seq,q;
+ if(kid){const s=Math.floor(Math.random()*20);seq=Math.random()<.5?'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.slice(s,s+5).split(''):[1,2,3,4,5].map(String);q=hgT('Hop in order: ','వరుసగా దూకు: ')+seq.join(' → ')}
+ else{const st=[2,3,4,5,10][Math.floor(Math.random()*5)],a=st*(1+Math.floor(Math.random()*4));seq=[0,1,2,3,4,5].map(i=>String(a+i*st));q=hgT('Hop the ','దూకు: ')+st+hgT(' times table up: ',' ఎక్కం పైకి: ')+seq[0]+' → …'}
+ const cells=hgPick([[0,0],[1,0],[2,0],[0,1],[1,1],[2,1]],seq.length),cw=1/3.2,ch=.34;
+ HG.items=seq.map((l,i)=>{const[c,r]=cells[i];return{x:.5+(c-1)*(cw+.02),y:.38+r*(ch+.05),w:cw,h:ch,sq:1,c:HG_COL[i%8],l,born:now,life:1e9,ord:i}});
+ HG.q={seq,next:0};document.getElementById('hgQ').textContent=q;hgSayQ(q.replace(/→/g,', '))}
+/* 🎹 floor piano: 8 keys, copy the tune */
+function hgPianoSetup(){const now=performance.now();HG.items=HG_NOTES.map((f,i)=>({x:(i+.5)/8,y:.62,w:1/8-.012,h:.6,key:1,c:i%2?'#F5F5F5':'#FFFFFF',l:HG_NN[i],n:i,born:now,life:1e9}));
+ HG.q={tune:[],pos:0,len:HG.kid?2:3,listen:true};hgPianoTune()}
+function hgPianoTune(){if(!HG)return;const q=HG.q;q.tune=Array.from({length:q.len},()=>Math.floor(Math.random()*(HG.kid?5:8)));q.pos=0;q.listen=true;
+ document.getElementById('hgQ').textContent=hgT('Listen…','విను…');let i=0;
+ const play=()=>{if(!HG)return;if(i>=q.tune.length){q.listen=false;document.getElementById('hgQ').textContent=hgT('Your turn! Step the same keys','నీ వంతు! అవే మెట్లు తొక్కు');return}
+  const k=HG.items[q.tune[i]];hgBeep(HG_NOTES[k.n],.45,'triangle');k.glow=performance.now();i++;HG.tm=setTimeout(play,700)};HG.tm=setTimeout(play,800)}
+/* 🔨 whack-a-mole: 6 holes */
+const HG_HOLES=[[.2,.42],[.5,.42],[.8,.42],[.2,.75],[.5,.75],[.8,.75]];
+function hgMoleQ(){if(!HG)return;let q,right,pool;
+ if(HG.kid){const n=1+Math.floor(Math.random()*9);right=String(n);pool=[1,2,3,4,5,6,7,8,9].map(String);q=hgT('Stomp the mole with ','ఈ అంకె ఉన్న ఎలుకను తొక్కు: ')+n}
+ else{const m=hgMathQ(5);q=m.q;right=m.right;pool=m.opts.map(String)}
+ HG.q={q,right,pool};HG.items=[];document.getElementById('hgQ').textContent=q;hgSayQ(q)}
+function hgMoleSpawn(now){const q=HG.q;if(!q)return;const max=HG.kid?3:4;if(HG.items.length>=max||now-HG.last<(HG.kid?900:650))return;
+ const free=HG_HOLES.map((h,i)=>i).filter(i=>!HG.items.some(it=>it.hole===i));if(!free.length)return;const hole=free[Math.floor(Math.random()*free.length)];
+ const hasRight=HG.items.some(it=>it.l===q.right),l=!hasRight&&Math.random()<.5?q.right:q.pool[Math.floor(Math.random()*q.pool.length)];
+ HG.last=now;HG.items.push({x:HG_HOLES[hole][0],y:HG_HOLES[hole][1]-.06,hole,e:'🐹',l,c:'#6D4C41',born:now,life:HG.kid?4000:2600,ans:l})}
+function hgHit(it,now){const g=HG.game;
+ if(g==='piano'){if(HG.q.listen||(it.hitAt&&now-it.hitAt<450))return;it.hitAt=now;it.glow=now;hgBeep(HG_NOTES[it.n],.45,'triangle');const q=HG.q;
+  if(it.n===q.tune[q.pos]){q.pos++;if(q.pos>=q.tune.length){HG.score+=q.len;q.len=Math.min(8,q.len+1);sayFree(hgT('Well played!','బాగా వాయించావు!'),LLANG);q.listen=true;HG.tm=setTimeout(hgPianoTune,1300)}}
+  else{hgBeep(150,.3,'square');q.len=Math.max(HG.kid?2:3,q.len-1);q.listen=true;sayFree(hgT('Listen again','మళ్ళీ విను'),LLANG);HG.tm=setTimeout(hgPianoTune,1300)}return}
+ HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:!it.bad});
  if(g==='answer'){if(String(it.ans)===String(HG.q.right)){HG.score+=2;hgBeep(880,.15);hgBeep(1320,.2);sayFree(hgT('Yes!','అవును!'),LLANG);HG.items=[];HG.tm=setTimeout(hgNewQ,900)}
   else{HG.miss++;hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.items.push(it);HG.fx.pop()}return}
+ if(g==='hop'){const q=HG.q;if(it.ord===q.next){q.next++;HG.score+=1;hgBeep(500+q.next*90,.15);if(q.next>=q.seq.length){HG.score+=2;sayFree(hgT('All done! Next one','అయిపోయింది! తర్వాతది'),LLANG);HG.tm=setTimeout(hgNewHop,1100)}}
+  else{hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.items.push(it);HG.fx.pop()}return}
+ if(g==='mole'){if(String(it.ans)===String(HG.q.right)){HG.score+=2;hgBeep(880,.15);hgBeep(1320,.2);HG.items=[];HG.tm=setTimeout(hgMoleQ,700)}else{HG.score=Math.max(0,HG.score-1);hgBeep(180,.3,'square')}return}
  if(it.bad){HG.score=Math.max(0,HG.score-2);hgBeep(150,.35,'sawtooth')}else{HG.score+=it.pts||1;hgBeep(600+Math.random()*500,.12)}}
-function hgTouchAt(x,y){if(!HG||!HG.t0)return;const now=performance.now(),W=HG.cv.width,H=HG.cv.height,r=hgR()*Math.min(W,H);
- for(const it of HG.items.slice()){if(Math.hypot((x-it.x)*W,(y-it.y)*H)<r*1.15){hgHit(it,now);return}}}
+function hgTouchAt(x,y){if(!HG||!HG.t0)return;const now=performance.now();
+ for(const it of HG.items.slice().reverse()){if(now<it.born)continue;const[bx,by]=hgBox(it);
+  if(it.w?(Math.abs(x-it.x)<bx&&Math.abs(y-it.y)<by):(Math.hypot((x-it.x)/bx,(y-it.y)/by)<1.15)){hgHit(it,now);return}}}
 function hgMotion(now){const c=HG.cam;if(!c||!c.v.videoWidth)return;const W=160,H=120,x=HG.smx;
  x.drawImage(c.v,0,0,W,H);const d=x.getImageData(0,0,W,H).data,L=new Uint8Array(W*H);for(let i=0,j=0;i<L.length;i++,j+=4)L[i]=(d[j]*3+d[j+1]*6+d[j+2])/10;
  const P=HG.prev;HG.prev=L;if(!P)return;const th=[0,38,28,20][HG.sens]||28,need=[0,.32,.22,.14][HG.sens]||.22;
- // whole-picture change (lights switched, camera bumped) → skip this frame
- let tot=0;for(let i=0;i<L.length;i+=7)if(Math.abs(L[i]-P[i])>th)tot++;if(tot/(L.length/7)>.45)return;
- const CW=HG.cv.width,CH=HG.cv.height,rp=hgR()*Math.min(CW,CH),rX=rp/CW,rY=rp/CH;
- for(const it of HG.items.slice()){if(now-it.born<700)continue;
-  let cx,cy,rx,ry;
-  if(HG.H){const p=hgMap(HG.H,it.x,it.y),p2=hgMap(HG.H,it.x+rX,it.y),p3=hgMap(HG.H,it.x,it.y+rY);cx=p[0];cy=p[1];rx=Math.abs(p2[0]-cx);ry=Math.abs(p3[1]-cy)}
-  else{cx=1-it.x;cy=it.y;rx=rX;ry=rY}
-  const x0=Math.max(0,Math.floor((cx-rx)*W)),x1=Math.min(W-1,Math.ceil((cx+rx)*W)),y0=Math.max(0,Math.floor((cy-ry)*H)),y1=Math.min(H-1,Math.ceil((cy+ry)*H));
+ let tot=0;for(let i=0;i<L.length;i+=7)if(Math.abs(L[i]-P[i])>th)tot++;if(tot/(L.length/7)>.45)return;   // whole picture changed (lights / camera bumped)
+ for(const it of HG.items.slice()){if(now-it.born<700)continue;if(it.key&&it.glow&&now-it.glow<500)continue;   // a key that just lit up is not a step
+  const[rX,rY]=hgBox(it);let pts;
+  if(HG.H){const c0=hgMap(HG.H,it.x,it.y),cx1=hgMap(HG.H,it.x+rX,it.y),cy1=hgMap(HG.H,it.x,it.y+rY);pts=[c0[0],c0[1],Math.abs(cx1[0]-c0[0]),Math.abs(cy1[1]-c0[1])]}
+  else pts=[1-it.x,it.y,rX,rY];
+  if(it.key){pts[1]+=pts[3]*.4;pts[3]*=.5}  // piano: only the lower part of the key (where feet land)
+  const[cx,cy,rx,ry]=pts,x0=Math.max(0,Math.floor((cx-rx)*W)),x1=Math.min(W-1,Math.ceil((cx+rx)*W)),y0=Math.max(0,Math.floor((cy-ry)*H)),y1=Math.min(H-1,Math.ceil((cy+ry)*H));
   let n=0,m=0;for(let yy=y0;yy<=y1;yy+=2)for(let xx=x0;xx<=x1;xx+=2){const i=yy*W+xx;n++;if(Math.abs(L[i]-P[i])>th)m++}
-  if(n>4&&m/n>need){hgHit(it,now);if(HG.game==='answer')return}}}
-function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)return hgEnd();
- hgSpawn(now);if(HG.game!=='answer')HG.items=HG.items.filter(it=>{if(now-it.born>it.life){if(!it.bad)HG.miss++;return false}return true});
+  if(n>4&&m/n>need){hgHit(it,now);if(['answer','hop','mole'].indexOf(HG.game)>=0)return}}}
+function hgRR(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)return hgEnd();const g=HG.game;
+ hgSpawn(now);if(['answer','hop','piano'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
  if(HG.mode==='cam'&&now-(HG.lm||0)>66){HG.lm=now;try{hgMotion(now)}catch(e){}}
- const c=HG.ctx,W=HG.cv.width,H=HG.cv.height,M=Math.min(W,H),r=hgR()*M;c.fillStyle='#000';c.fillRect(0,0,W,H);
- if(HG.game==='dino'){c.fillStyle='#0B2A12';c.fillRect(0,0,W,H)}
- for(const it of HG.items){let px=it.x*W,py=it.y*H;const age=now-it.born,grow=Math.max(.05,Math.min(1,age/250));if(it.shake&&now-it.shake<400)px+=Math.sin(now/25)*12;
-  const fade=it.life<1e8&&it.life-age<800?Math.max(.25,(it.life-age)/800):1;c.globalAlpha=fade;
-  const g=c.createRadialGradient(px-r*.3*grow,py-r*.3*grow,r*.05*grow,px,py,r*grow);g.addColorStop(0,'#fff');g.addColorStop(.35,it.c);g.addColorStop(1,it.c+'88');c.fillStyle=g;c.beginPath();c.arc(px,py,r*grow,0,7);c.fill();
+ const c=HG.ctx,W=HG.cv.width,H=HG.cv.height,M=Math.min(W,H),r0=hgR()*M;c.fillStyle=HG_BG[g]||'#000';c.fillRect(0,0,W,H);
+ if(g==='goal'){c.strokeStyle='#ffffff55';c.lineWidth=M*.006;c.strokeRect(W*.06,H*.1,W*.88,H*.56);for(let i=1;i<12;i++){c.beginPath();c.moveTo(W*(.06+i*.88/12),H*.1);c.lineTo(W*(.06+i*.88/12),H*.66);c.stroke()}}
+ if(g==='mole'){c.fillStyle='#1A0F07';for(const h of HG_HOLES){c.beginPath();c.ellipse(h[0]*W,h[1]*H+r0*.55,r0*1.25,r0*.45,0,0,7);c.fill()}}
+ if(g==='fish'){c.strokeStyle='#ffffff18';c.lineWidth=M*.004;for(let i=0;i<6;i++){c.beginPath();for(let x=0;x<=W;x+=W/40)c.lineTo(x,H*(.2+i*.14)+Math.sin(x/W*12+now/900+i)*M*.01);c.stroke()}}
+ c.textAlign='center';c.textBaseline='middle';
+ for(const it of HG.items){let px=it.x*W,py=it.y*H;const age=now-it.born;if(it.shake&&now-it.shake<400)px+=Math.sin(now/25)*12;
+  if(it.swim&&age<0){const k=1+age/it.swim;px=(it.sx+(it.x-it.sx)*k)*W;py=(it.sy+(it.y-it.sy)*k)*H}
+  if(it.w){const w=it.w*W,h=it.h*H,gl=it.glow&&now-it.glow<450;c.globalAlpha=1;
+   if(it.key){c.fillStyle=gl?'#FFD54F':it.c;hgRR(c,px-w/2,py-h/2,w,h,M*.02);c.fill();c.lineWidth=M*.006;c.strokeStyle='#333';c.stroke();c.fillStyle='#333';c.font=`900 ${Math.round(M*.05)}px system-ui`;c.fillText(it.l,px,py+h*.32);
+    c.fillStyle=HG_COL[it.n%8];c.beginPath();c.arc(px,py+h*.12,M*.025,0,7);c.fill()}
+   else{c.fillStyle=it.c+'CC';hgRR(c,px-w/2,py-h/2,w,h,M*.03);c.fill();c.lineWidth=M*.01;c.strokeStyle='#fff';c.stroke();c.fillStyle='#fff';c.font=`900 ${Math.round(Math.min(w,h)*.5)}px system-ui`;c.fillText(it.l,px,py)}
+   continue}
+  const r=hgRad(it)*M,grow=Math.max(.05,Math.min(1,(age+(it.swim||0)*0)/250)),gr=it.swim&&age<0?1:grow;
+  const fade=it.life<1e8&&it.life-(it.swim||0)-age<800?Math.max(.25,(it.life-(it.swim||0)-age)/800):1;c.globalAlpha=fade;
+  if(g==='fish'||g==='mole'){c.font=`900 ${Math.round(r*1.6)}px system-ui,"Noto Color Emoji"`;
+   if(g==='fish'&&age>=0){c.strokeStyle='#ffffff99';c.lineWidth=M*.006;c.beginPath();c.arc(px,py,r*(1.1+.08*Math.sin(now/200)),0,7);c.stroke()}
+   c.save();if(g==='fish'&&it.sx>1){c.translate(px,py);c.scale(-1,1);c.fillText(it.e,0,0)}else c.fillText(it.e,px,py);c.restore();
+   if(it.l){c.fillStyle='#FFF';c.strokeStyle='#000';c.lineWidth=M*.008;c.font=`900 ${Math.round(r*.8)}px system-ui`;c.strokeText(it.l,px,py+r*1.05);c.fillText(it.l,px,py+r*1.05)}c.globalAlpha=1;continue}
+  const gd=c.createRadialGradient(px-r*.3*gr,py-r*.3*gr,r*.05*gr,px,py,r*gr);gd.addColorStop(0,'#fff');gd.addColorStop(.35,it.c);gd.addColorStop(1,it.c+'88');c.fillStyle=gd;c.beginPath();c.arc(px,py,r*gr,0,7);c.fill();
   c.lineWidth=M*.008;c.strokeStyle='#ffffffaa';c.stroke();
-  if(it.e||it.l){c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.font=`900 ${Math.round(r*(it.e?1.1:.9))}px system-ui,"Noto Color Emoji"`;c.fillText(it.e||it.l,px,py+r*.04)}c.globalAlpha=1}
- HG.fx=HG.fx.filter(f=>now-f.t<500);for(const f of HG.fx){const k=(now-f.t)/500;c.globalAlpha=1-k;c.strokeStyle=f.good?'#fff':'#f44';c.lineWidth=M*.012;for(let a=0;a<8;a++){const an=a*Math.PI/4,r1=r*(.6+k),r2=r*(1+k*1.4);c.beginPath();c.moveTo(f.x*W+Math.cos(an)*r1,f.y*H+Math.sin(an)*r1);c.lineTo(f.x*W+Math.cos(an)*r2,f.y*H+Math.sin(an)*r2);c.stroke()}c.globalAlpha=1}
+  if(it.e||it.l){c.fillStyle='#fff';c.font=`900 ${Math.round(r*(it.e?1.1:.9))}px system-ui,"Noto Color Emoji"`;c.fillText(it.e||it.l,px,py+r*.04)}c.globalAlpha=1}
+ HG.fx=HG.fx.filter(f=>now-f.t<500);for(const f of HG.fx){const k=(now-f.t)/500;c.globalAlpha=1-k;c.strokeStyle=f.good?'#fff':'#f44';c.lineWidth=M*.012;for(let a=0;a<8;a++){const an=a*Math.PI/4,r1=r0*(.6+k),r2=r0*(1+k*1.4);c.beginPath();c.moveTo(f.x*W+Math.cos(an)*r1,f.y*H+Math.sin(an)*r1);c.lineTo(f.x*W+Math.cos(an)*r2,f.y*H+Math.sin(an)*r2);c.stroke()}c.globalAlpha=1}
  const s=document.getElementById('hgScore'),t=document.getElementById('hgTime');if(s)s.textContent='⭐ '+HG.score;if(t)t.textContent='⏱ '+Math.ceil(left/1000);
  HG.raf=requestAnimationFrame(hgLoop)}
 function hgEnd(){const g=HG.game,sc=HG.score,kid=HG.kid,who=CHILD.id;let best=0;try{best=+localStorage.getItem('ydHGbest_'+who+'_'+g)||0;if(sc>best)localStorage.setItem('ydHGbest_'+who+'_'+g,String(sc))}catch(e){}
- const stars=sc>=(kid?15:30)?3:sc>=(kid?8:15)?2:sc>0?1:0;cancelAnimationFrame(HG.raf);hgCamClose(HG.cam);HG.cam=null;HG.items=[];
+ const stars=sc>=(kid?15:30)?3:sc>=(kid?8:15)?2:sc>0?1:0;cancelAnimationFrame(HG.raf);clearTimeout(HG.tm);hgCamClose(HG.cam);HG.cam=null;HG.items=[];
  HG.st.innerHTML=`<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:system-ui;text-align:center;gap:14px"><div style="font-size:72px">${'⭐'.repeat(stars)||'🙂'}</div><div style="font-size:38px;font-weight:900">${hgT('Score','స్కోర్')} ${sc}</div>${sc>best?`<div style="font-size:24px;color:#FFD54F;font-weight:800">🏆 ${hgT('New best!','కొత్త రికార్డ్!')}</div>`:`<div style="font-size:20px;opacity:.8">${hgT('Best','బెస్ట్')} ${best}</div>`}
  <div style="display:flex;gap:12px;margin-top:10px"><button onclick="hgStart('${g}')" style="font-size:22px;padding:14px 26px;border-radius:16px;border:0;background:#43A047;color:#fff;font-weight:800">↻ ${hgT('Play again','మళ్ళీ ఆడు')}</button><button onclick="hgStop();openHomeGames()" style="font-size:22px;padding:14px 26px;border-radius:16px;border:0;background:#fff;color:#1F2A44;font-weight:800">${hgT('Done','అయిపోయింది')}</button></div></div>`;
  sayFree(sc>best?hgT('New best score! '+sc,'కొత్త రికార్డ్! '+sc):hgT('Well played! You got '+sc,'బాగా ఆడావు! '+sc+' పాయింట్లు'),LLANG)}
@@ -220,7 +285,59 @@ const HM_ITEMS=[
  pics:[HM_E(['💡','📏'],'long leg = +, short leg = −'),HM_E(['🔋','〰️','💡'],'battery → wire → LED'),HM_E(['✨','📎','✨'],'press the foil ends → light'),HM_E(['🧻','🔦'],'everything inside a tube')],
  safe:['Only AA cells – never button cells (very dangerous if swallowed).','Never connect the two battery wires straight to each other – the wires get hot.','Never play with wall sockets or plugs. Electricity from the wall can kill.'],
  safe_te:['AA బ్యాటరీలు మాత్రమే – బటన్ బ్యాటరీలు ఎప్పుడూ కాదు (మింగితే చాలా ప్రమాదం).','రెండు బ్యాటరీ వైర్లను నేరుగా ఒకదానికొకటి కలపవద్దు – వైర్లు వేడెక్కుతాయి.','గోడ సాకెట్లు, ప్లగ్‌లతో ఎప్పుడూ ఆడవద్దు. గోడ కరెంట్ ప్రాణం తీస్తుంది.'],
- sci:['How it works: electricity flows only round a complete loop – a circuit. The foil switch opens and closes the loop. Every light switch at home does the same thing!','ఎలా పని చేస్తుంది: కరెంట్ పూర్తి లూప్ – సర్క్యూట్ – చుట్టూ మాత్రమే ప్రవహిస్తుంది. ఫాయిల్ స్విచ్ ఆ లూప్‌ని తెరుస్తుంది, మూస్తుంది. ఇంట్లోని ప్రతి లైట్ స్విచ్ ఇదే చేస్తుంది!']}];
+ sci:['How it works: electricity flows only round a complete loop – a circuit. The foil switch opens and closes the loop. Every light switch at home does the same thing!','ఎలా పని చేస్తుంది: కరెంట్ పూర్తి లూప్ – సర్క్యూట్ – చుట్టూ మాత్రమే ప్రవహిస్తుంది. ఫాయిల్ స్విచ్ ఆ లూప్‌ని తెరుస్తుంది, మూస్తుంది. ఇంట్లోని ప్రతి లైట్ స్విచ్ ఇదే చేస్తుంది!']},
+{id:'basket',ic:'🏀',bg:'#FFEDD5',n:['Cardboard Basketball Arcade','అట్టపెట్టె బాస్కెట్‌బాల్'],time:['1 hour','1 గంట'],cost:'₹30',level:['Both','ఇద్దరూ'],
+ about:['A table-top basketball game: a box with a ramp, a hoop made from a cup, and paper balls. Score points like at an arcade!','టేబుల్ మీద ఆడే బాస్కెట్‌బాల్: ర్యాంప్ ఉన్న పెట్టె, కప్పుతో హూప్, కాగితపు బంతులు. ఆర్కేడ్‌లో లాగా పాయింట్లు సంపాదించు!'],
+ mat:[['A big cardboard box (open on top)','పెద్ద అట్టపెట్టె (పైన తెరిచి)','at home'],['1 paper cup (the hoop)','1 పేపర్ కప్పు (హూప్)','at home'],['Extra card for the ramp and backboard','ర్యాంప్, బోర్డ్ కోసం అదనపు అట్ట','at home'],['Old paper (balls), tape, glue, sketch pens','పాత కాగితం (బంతులు), టేప్, గ్లూ, స్కెచ్ పెన్నులు','at home'],['Scissors; cutter (grown-up only)','కత్తెర; కట్టర్ (పెద్దవాళ్ళు మాత్రమే)','at home']],
+ steps:[['Backboard','బ్యాక్‌బోర్డ్','Stand a piece of card up at the far end of the box and tape it well. Draw a square on it like a real backboard.','పెట్టె చివర ఒక అట్ట ముక్కను నిలబెట్టి బాగా టేప్ చేయి. నిజమైన బోర్డ్ లాగా దాని మీద చతురస్రం గీయి.'],
+  ['Hoop','హూప్','A grown-up cuts the bottom out of the paper cup. Tape the cup to the backboard, open end up, so a paper ball can drop through.','పెద్దవాళ్ళు పేపర్ కప్పు అడుగు కోస్తారు. కాగితపు బంతి దూరి పడేలా కప్పును బోర్డ్‌కి నోరు పైకి ఉండేలా టేప్ చేయి.'],
+  ['Ramp','ర్యాంప్','Fold a long strip of card into a slope at the front so missed balls roll back to you.','ముందు భాగంలో పొడవాటి అట్ట పట్టీని వాలుగా మడిచి పెట్టు – తప్పిన బంతులు నీ దగ్గరకు తిరిగి దొర్లుతాయి.'],
+  ['Balls and score','బంతులు, స్కోర్','Scrunch paper into 5 small tight balls and wrap them with tape. Make a score card: 2 points for a basket, 3 points from far away. Play in turns!','కాగితాన్ని 5 చిన్న గట్టి బంతులుగా నలిపి టేప్ చుట్టు. స్కోర్ కార్డ్ చేయి: బాస్కెట్‌కి 2, దూరం నుంచి 3 పాయింట్లు. వంతులవారీగా ఆడు!']],
+ pics:[HM_E(['📦','🟧'],'backboard at the far end'),HM_E(['🥤','✂️','🏀'],'cup with no bottom = hoop'),HM_E(['📐','📦'],'slope so balls roll back'),HM_E(['🏀','📝','🏆'],'paper balls + score card')],
+ safe:['A grown-up does the cutting.','Throw only paper balls – never at faces.'],safe_te:['కోయడం పెద్దవాళ్ళు చేయాలి.','కాగితపు బంతులు మాత్రమే విసరాలి – ముఖాల వైపు ఎప్పుడూ కాదు.'],
+ sci:['How it works: a ball thrown upwards curves down in an arch – that curve is called a parabola. A higher arch drops into the hoop more easily!','ఎలా పని చేస్తుంది: పైకి విసిరిన బంతి వంపుగా కిందకు వస్తుంది – ఆ వంపును పారాబోలా అంటారు. ఎత్తైన వంపు హూప్‌లో సులభంగా పడుతుంది!']},
+{id:'arm',ic:'🦾',bg:'#EDE7F6',n:['Syringe Robot Arm','సిరంజి రోబో చేయి'],time:['2 hours','2 గంటలు'],cost:'₹80',level:['Yuvaan · grown-up helps','యువాన్ · పెద్దవాళ్ళ సహాయంతో'],
+ about:['A cardboard robot arm that moves up and down when you push water through syringes – real hydraulics, like a JCB!','సిరంజిల ద్వారా నీళ్ళు నెడితే పైకి కిందకు కదిలే అట్ట రోబో చేయి – JCB లాగా నిజమైన హైడ్రాలిక్స్!'],
+ mat:[['4 plastic syringes (no needles!), 10 ml','4 ప్లాస్టిక్ సిరంజిలు (సూది లేనివి!), 10 ml','medical shop ₹40'],['1 metre of thin plastic tube that fits the syringes','సిరంజిలకు సరిపోయే 1 మీటర్ సన్న ప్లాస్టిక్ ట్యూబ్','aquarium shop ₹30'],['Thick card or ice-cream sticks, 3 paper fasteners or toothpicks','మందం అట్ట లేదా ఐస్‌క్రీమ్ పుల్లలు, 3 పేపర్ ఫాస్టెనర్లు లేదా టూత్‌పిక్‌లు','at home'],['Water with a drop of food colour, tape, glue','కొంచెం ఫుడ్ కలర్ కలిపిన నీళ్ళు, టేప్, గ్లూ','at home'],['A box for the base','బేస్ కోసం ఒక పెట్టె','at home']],
+ steps:[['Cut the arm','చేయి కత్తిరించు','Cut 2 long strips of thick card (upper arm and lower arm) and a small claw. Join them with paper fasteners so they bend like an elbow.','మందం అట్టతో 2 పొడవాటి పట్టీలు (పై చేయి, కింది చేయి), ఒక చిన్న పంజా కత్తిరించు. మోచేయిలా వంగేలా పేపర్ ఫాస్టెనర్లతో కలుపు.'],
+  ['Stand it up','నిలబెట్టు','Fix the bottom of the upper arm to the box with a fastener so it can lift up and down.','పై చేయి అడుగును పెట్టెకు ఫాస్టెనర్‌తో బిగించు – అది పైకి కిందకు కదలగలగాలి.'],
+  ['Fill the pairs','జంటలు నింపు','Join 2 syringes with a piece of tube. Fill one with coloured water, push it in so the other one fills. No air bubbles! Make 2 such pairs.','2 సిరంజిలను ట్యూబ్ ముక్కతో కలుపు. ఒకదాంట్లో రంగు నీళ్ళు నింపి నెడితే రెండోది నిండుతుంది. గాలి బుడగలు ఉండకూడదు! ఇలాంటి 2 జంటలు చేయి.'],
+  ['Fix the syringes','సిరంజిలు బిగించు','Tape one syringe of pair 1 under the upper arm (to lift it), and one syringe of pair 2 at the elbow (to bend it). Keep the other ends free – they are your controls.','1వ జంటలో ఒక సిరంజిని పై చేయి కింద (ఎత్తడానికి), 2వ జంటలో ఒకదాన్ని మోచేయి దగ్గర (వంచడానికి) టేప్ చేయి. మిగతా చివర్లు నీ కంట్రోల్స్.'],
+  ['Pick something up!','ఏదైనా ఎత్తు!','Push and pull your control syringes to lift, bend and pick up a paper cup or a small ball.','కంట్రోల్ సిరంజిలను నెట్టి లాగి పేపర్ కప్పు లేదా చిన్న బంతిని ఎత్తు.']],
+ pics:[HM_E(['📏','🔩','🦀'],'2 card strips + claw, joined'),HM_E(['📦','🦾'],'arm fixed on the box'),HM_E(['💉','〰️','💉'],'2 syringes + tube + water'),HM_E(['💉','🦾','💉'],'one syringe under the arm, one at the elbow'),HM_E(['🎮','🦾','🥤'],'push = lift, pull = lower')],
+ safe:['Syringes WITHOUT needles only. If a needle comes in the pack, a grown-up throws it away safely.','Do this on a tray – water spills.'],safe_te:['సూది లేని సిరంజిలు మాత్రమే. ప్యాక్‌లో సూది వస్తే పెద్దవాళ్ళు జాగ్రత్తగా పారేయాలి.','ట్రేలో చేయి – నీళ్ళు ఒలుకుతాయి.'],
+ sci:['How it works: water cannot be squeezed smaller. When you push one syringe, the water pushes the other one out with the same force. Diggers, lifts and car brakes all use this – it is called hydraulics.','ఎలా పని చేస్తుంది: నీటిని నొక్కి చిన్నగా చేయలేం. ఒక సిరంజి నెడితే నీళ్ళు రెండో దాన్ని అదే బలంతో బయటకు నెడతాయి. JCBలు, లిఫ్ట్‌లు, కార్ బ్రేకులు ఇదే వాడతాయి – దీన్ని హైడ్రాలిక్స్ అంటారు.']},
+{id:'maze',ic:'🌀',bg:'#E0F2FE',n:['Marble Maze Box','గోలీల చిక్కుదారి'],time:['1 hour','1 గంట'],cost:'₹20',level:['Both','ఇద్దరూ'],
+ about:['Build a maze in a box lid with straws and card walls, then tilt it to roll a marble from start to home.','పెట్టె మూతలో స్ట్రాలు, అట్ట గోడలతో చిక్కుదారి చేసి, వంచుతూ గోలీని మొదటి నుంచి ఇంటికి చేర్చు.'],
+ mat:[['A shoe-box lid or tray','షూ బాక్స్ మూత లేదా ట్రే','at home'],['Straws or thin card strips (walls)','స్ట్రాలు లేదా సన్న అట్ట పట్టీలు (గోడలు)','at home'],['1 marble (or a small bead ball)','1 గోలీ (లేదా చిన్న పూస బంతి)','₹5'],['Glue, scissors, sketch pens','గ్లూ, కత్తెర, స్కెచ్ పెన్నులు','at home']],
+ steps:[['Draw the path','దారి గీయి','With a pencil draw a winding path in the lid from START to HOME. Add a few dead ends to make it tricky.','పెన్సిల్‌తో మూతలో START నుంచి HOME వరకు వంకర దారి గీయి. కష్టంగా ఉండేలా కొన్ని మూసిన దారులు కూడా పెట్టు.'],
+  ['Glue the walls','గోడలు అతికించు','Cut straws to size and glue them along both sides of the path. Let the glue dry for 15 minutes.','స్ట్రాలను సైజుకు కోసి దారి రెండు వైపులా అతికించు. గ్లూ 15 నిమిషాలు ఆరనివ్వు.'],
+  ['Add traps','ఉచ్చులు పెట్టు','Draw a few red circles – if the marble stops there, start again! Decorate START and HOME.','కొన్ని ఎర్ర వృత్తాలు గీయి – గోలీ అక్కడ ఆగితే మళ్ళీ మొదలుపెట్టు! START, HOME అలంకరించు.'],
+  ['Tilt and play','వంచి ఆడు','Put the marble at START and tilt the lid slowly. Time each other – who gets home fastest?','గోలీని STARTలో పెట్టి మూతను మెల్లగా వంచు. ఒకరికొకరు టైమ్ చూడండి – ఎవరు త్వరగా ఇంటికి చేరుస్తారు?']],
+ pics:[HM_E(['✏️','〰️','🏠'],'winding path START → HOME'),HM_E(['🥤','🧴'],'straw walls glued down'),HM_E(['🔴','⚠️'],'red traps'),HM_E(['🔵','🌀','🏁'],'tilt slowly to roll the marble')],
+ safe:['Marbles are a choking risk – Ditya plays with a grown-up watching, and the marble goes back in its box after play.'],safe_te:['గోలీలు గొంతులో ఇరుక్కోవచ్చు – దిత్య పెద్దవాళ్ళు చూస్తుండగా ఆడాలి, ఆట అయ్యాక గోలీ డబ్బాలో పెట్టాలి.'],
+ sci:['How it works: gravity always pulls the marble down. Tilting the lid makes one side lower, so the marble rolls that way. Small tilts = slow, big tilts = fast!','ఎలా పని చేస్తుంది: గురుత్వాకర్షణ గోలీని ఎప్పుడూ కిందకు లాగుతుంది. మూత వంచితే ఒక వైపు కిందకు వెళ్తుంది, గోలీ అటు దొర్లుతుంది. కొంచెం వంపు = నెమ్మది, ఎక్కువ వంపు = వేగం!']},
+{id:'hover',ic:'🛸',bg:'#F1F8E9',n:['CD Hovercraft','CD హోవర్‌క్రాఫ్ట్'],time:['30 minutes','30 నిమిషాలు'],cost:'₹10',level:['Both','ఇద్దరూ'],
+ about:['An old CD, a push-pull bottle cap and a balloon make a hovercraft that floats on a cushion of air and glides across the floor.','పాత CD, పుష్-పుల్ బాటిల్ మూత, బెలూన్‌తో గాలి మెత్త మీద తేలుతూ నేల మీద జారే హోవర్‌క్రాఫ్ట్.'],
+ mat:[['1 old CD or DVD','1 పాత CD లేదా DVD','at home'],['Push-pull cap from a water bottle','వాటర్ బాటిల్ పుష్-పుల్ మూత','at home'],['1 balloon','1 బెలూన్','₹5'],['Glue or strong tape (or a hot glue gun – grown-up only)','గ్లూ లేదా గట్టి టేప్ (లేదా హాట్ గ్లూ గన్ – పెద్దవాళ్ళు మాత్రమే)','at home']],
+ steps:[['Seal the cap','మూత అతికించు','Glue the push-pull cap over the hole in the middle of the CD. No air should leak round the sides. Let it dry.','పుష్-పుల్ మూతను CD మధ్య రంధ్రం మీద అతికించు. పక్కల నుంచి గాలి కారకూడదు. ఆరనివ్వు.'],
+  ['Close the cap','మూత మూసు','Push the cap closed (down) before you fit the balloon.','బెలూన్ పెట్టే ముందు మూతను మూసి (కిందకు) ఉంచు.'],
+  ['Balloon on','బెలూన్ తొడుగు','Blow up the balloon, twist its neck so no air escapes, and stretch it over the cap.','బెలూన్ ఊది, గాలి పోకుండా మెడ మెలిపెట్టి, మూత మీద తొడుగు.'],
+  ['Hover!','తేలు!','Put the CD on a smooth floor or table, pull the cap open and give it a tiny push. It glides with almost no rubbing!','CDని నున్నని నేల లేదా టేబుల్ మీద పెట్టి, మూత తెరిచి కొంచెం నెట్టు. దాదాపు రాపిడి లేకుండా జారుతుంది!']],
+ pics:[HM_E(['💿','🧴'],'cap glued over the CD hole'),HM_E(['🧴','⬇️'],'cap pushed closed'),HM_E(['🎈','🧴','💿'],'balloon stretched over the cap'),HM_E(['🛸','💨','➡️'],'air cushion → glides')],
+ safe:['A grown-up uses the hot glue gun.','Burst balloon pieces go in the bin at once – they are a choking risk for small children.'],safe_te:['హాట్ గ్లూ గన్ పెద్దవాళ్ళే వాడాలి.','పగిలిన బెలూన్ ముక్కలు వెంటనే చెత్తబుట్టలో వేయాలి – చిన్న పిల్లలకు గొంతులో ఇరుక్కోవచ్చు.'],
+ sci:['How it works: air from the balloon spreads under the CD and lifts it a tiny bit, so it is not rubbing on the floor. Less rubbing (friction) = it slides much further. Real hovercraft carry people over water this way!','ఎలా పని చేస్తుంది: బెలూన్ గాలి CD కింద వ్యాపించి దాన్ని కొంచెం పైకి లేపుతుంది, అందుకే నేలకు రాసుకోదు. తక్కువ రాపిడి = చాలా దూరం జారుతుంది. నిజమైన హోవర్‌క్రాఫ్ట్‌లు ఇలాగే మనుషులను నీటి మీద మోస్తాయి!']},
+{id:'shadow',ic:'🎭',bg:'#FCE4EC',n:['Shadow Puppet Theatre','నీడ బొమ్మలాట'],time:['1 hour','1 గంట'],cost:'₹0',level:['Both','ఇద్దరూ'],
+ about:['A box theatre with a paper screen. Shine your torch from behind and move card puppets to tell a story – like our own tholu bommalata!','కాగితపు తెర ఉన్న పెట్టె థియేటర్. వెనక నుంచి టార్చ్ వేసి అట్ట బొమ్మలతో కథ చెప్పు – మన తోలుబొమ్మలాట లాగా!'],
+ mat:[['A cardboard box','ఒక అట్టపెట్టె','at home'],['White paper or baking paper (the screen)','తెల్ల కాగితం లేదా బటర్ పేపర్ (తెర)','at home'],['Black card for puppets, ice-cream sticks or straws','బొమ్మలకు నల్ల అట్ట, ఐస్‌క్రీమ్ పుల్లలు లేదా స్ట్రాలు','at home'],['A torch (the one you built, or the phone torch)','టార్చ్ (నువ్వు తయారు చేసింది, లేదా ఫోన్ టార్చ్)','at home'],['Tape, scissors; cutter (grown-up only)','టేప్, కత్తెర; కట్టర్ (పెద్దవాళ్ళు మాత్రమే)','at home']],
+ steps:[['Cut the stage','స్టేజ్ కత్తిరించు','A grown-up cuts a big window in the bottom of the box, leaving a frame. Stand the box on its side.','పెద్దవాళ్ళు పెట్టె అడుగున ఫ్రేమ్ మిగిలేలా పెద్ద కిటికీ కోస్తారు. పెట్టెను పక్కకు నిలబెట్టు.'],
+  ['Add the screen','తెర పెట్టు','Tape white paper tightly over the window from the inside. Decorate the frame like a theatre.','తెల్ల కాగితాన్ని కిటికీ మీద లోపలి నుంచి బిగుతుగా టేప్ చేయి. ఫ్రేమ్‌ని థియేటర్ లాగా అలంకరించు.'],
+  ['Make puppets','బొమ్మలు చేయి','Draw characters on black card – an animal, a king, a tree – cut them out and tape each one on a stick.','నల్ల అట్ట మీద పాత్రలు గీయి – జంతువు, రాజు, చెట్టు – కత్తిరించి ఒక్కొక్కటి పుల్లకు టేప్ చేయి.'],
+  ['Show time!','ప్రదర్శన!','Turn off the room lights. Shine the torch at the screen from behind and hold the puppets between the torch and the screen. Tell a story to the family!','గది లైట్లు ఆపు. వెనక నుంచి తెర మీదకు టార్చ్ వేసి, టార్చ్‌కి తెరకి మధ్య బొమ్మలు పట్టుకో. కుటుంబానికి కథ చెప్పు!']],
+ pics:[HM_E(['📦','✂️','🖼️'],'big window, keep a frame'),HM_E(['📄','🖼️'],'white paper screen'),HM_E(['🦁','👑','🌳'],'black card puppets on sticks'),HM_E(['🔦','🦁','⬜'],'torch → puppet → screen')],
+ safe:['A grown-up does the cutter work.','Use a torch, never a candle or any flame near paper.'],safe_te:['కట్టర్ పని పెద్దవాళ్ళు చేయాలి.','టార్చ్ మాత్రమే వాడాలి – కాగితం దగ్గర కొవ్వొత్తి, మంట ఎప్పుడూ వద్దు.'],
+ sci:['How it works: light travels in straight lines. The puppet blocks the light, so a dark shape – a shadow – falls on the screen. Move the puppet nearer the torch and the shadow grows bigger!','ఎలా పని చేస్తుంది: వెలుతురు సరళ రేఖలో ప్రయాణిస్తుంది. బొమ్మ వెలుతురును ఆపుతుంది, అందుకే తెర మీద నల్లని ఆకారం – నీడ – పడుతుంది. బొమ్మను టార్చ్‌కి దగ్గరగా జరిపితే నీడ పెద్దదవుతుంది!']}];
+
 
 function hmDone(id){try{return localStorage.getItem('ydHM_'+CHILD.id+'_'+id)==='1'}catch(e){return false}}
 function openHomeMade(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;Voice.stop();hgStop();setNav({v:'hm',id:CHILD.id});const L=LLANG==='te'?1:0;
