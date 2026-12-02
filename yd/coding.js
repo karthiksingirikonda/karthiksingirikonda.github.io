@@ -218,7 +218,7 @@ function cdCss(){if(document.getElementById('cdCss'))return;const s=document.cre
 .cdbtn{border:0;border-radius:14px;padding:10px 14px;font:inherit;font-weight:800;font-size:16px;background:#2A5FD6;color:#fff;cursor:pointer}
 .cdbtn.g{background:#1E9E55}.cdbtn.o{background:#F08A24}.cdbtn.w{background:#fff;color:#1F2A44;border:2px solid #CBD5E1}.cdbtn.p{background:#8E55C8}
 .cdlv{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}
-.cdlv button{border:0;border-radius:16px;padding:12px 8px;background:#fff;box-shadow:0 2px 6px #0001;font:inherit;font-weight:800;text-align:left;min-height:74px}
+.cdlv button{border:3px solid #F2A900;border-radius:16px;padding:12px 8px;background:#fff;box-shadow:0 2px 6px #0001;font:inherit;font-weight:800;text-align:left;min-height:74px}
 .cdlv button.dn{background:#E9F7E2}.cdlv button.lk{opacity:.45}
 .cdtop{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .cdgoal{background:#FFF8E1;border-radius:14px;padding:8px 12px;margin:6px 0;font-weight:700;font-size:15px}
@@ -267,7 +267,7 @@ function openCoding(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[
  <div class="cdmind" style="margin-top:8px"><b>💭 ${y?"What's in your mind?":'What do you want to make?'}</b><div class="muted" style="font-size:14px">${y?'Type your idea – a game, a drawing, a story. '+cdHelper()+' will sit next to you and help you build it, one step at a time.':'Tell '+cdHelper()+'! We will make it together.'}</div>
  <div class="cdfield ta"><textarea id="cdIdea" placeholder="${y?'I want to make… (a rocket flying to the moon, a robot maze, a flower garden…)':'I want… (a house, a sun, a flower…)'}"></textarea>${cdTools('cdIdea')}</div><div id="cdIdea_att"></div>
  <button class="cdbtn p" onclick="cdIdeaGo()">✨ ${y?'Build it with ':'Make it with '}${esc(cdHelper())}</button></div>
- <div class="kgrid">${tiles}</div>`,true)}
+ <div class="kgrid gm">${tiles}</div>`,true)}
 function cdIdeaGo(){let t=(($('#cdIdea')||{}).value||'').trim();const at=cdAttTake('cdIdea');if(!t&&at)t='Something with my picture: '+at.n;if(!t)return toast(cdY()?'Type your idea first ✍️':'Type what you want 🖍️');const st=cdSt();const k=cdY()?'art':'kart';
  const p={id:'p'+Date.now(),n:t.slice(0,40),idea:t,k,ts:Date.now(),pic:at?at.id:''};st.proj.unshift(p);st.proj=st.proj.slice(0,30);cdPut(st);CD.firstAtt=at;cdOpen({p:p.id,first:1})}
 function cdCourse(c){++NAVSEQ;cdStop();cdCss();setNav({v:'codeC',id:CHILD.id,c});const C=CD_COURSES[c],st=cdSt();

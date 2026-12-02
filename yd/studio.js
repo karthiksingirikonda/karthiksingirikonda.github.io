@@ -184,7 +184,7 @@ function cd3Draw(W,fr){if(!CD3)return;const p=fr||{x:W.x,y:W.y,d:W.d};if(!fr){CD
 function open3DCode(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();++NAVSEQ;cdStop();sgStop();cdCss();setNav({v:'code3H',id:CHILD.id});const st=cdSt();
  const N=cdNum('m3d');let d=0;for(let i=0;i<N;i++)if(st.done['m3d'+i])d++;const mine=sgList('l3d');
  render(`<b style="font-size:22px">🤖 Build your 3D coding level</b><div class="muted" style="margin-top:4px">Code the robot in a 3D world. Play the 3D course, or build your own 3D level and solve it with code blocks.</div>${l3IdeaBox('code')}
- <div class="kgrid"><button class="kt" style="background:#E0F2FE" onclick="cdCourse('m3d')"><span>🤖</span>3D Maze course<small style="font-weight:700;font-size:12px;opacity:.75">${d} / ${N} done</small></button>
+ <div class="kgrid gm"><button class="kt" style="background:#E0F2FE" onclick="cdCourse('m3d')"><span>🤖</span>3D Maze course<small style="font-weight:700;font-size:12px;opacity:.75">${d} / ${N} done</small></button>
  <button class="kt" style="background:#FFF3E0" onclick="l3New('code')"><span>🛠️</span>Build a 3D coding level<small style="font-weight:700;font-size:12px;opacity:.75">draw it, then code it</small></button></div>
  <div style="font-weight:800;margin-top:12px">My 3D levels (${mine.length})</div><div class="cdlv">${mine.map(l=>`<button onclick="l3Edit('${l.id}')">🧊 ${esc(l.n)}<div style="font-size:12px;opacity:.6;margin-top:4px">${l.won?'🎮 won':''} ${l.coded?'🤖 coded ⭐'+l.coded:''}</div></button>`).join('')||'<div class="muted">None yet.</div>'}</div>`,true)}
 
