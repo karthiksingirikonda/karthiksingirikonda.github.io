@@ -89,6 +89,7 @@ const CD_COURSES={
   {t:'A box',g:'Go and turn right, 4 times.',s:[170,230,0],sol:[['m',60],['t',90],['m',60],['t',90],['m',60],['t',90],['m',60]],b:['kd_go','kd_right'],max:8},
   {t:'Box with 🔁',g:'🔁 Do 4 times: Go, turn right.',s:[170,230,0],sol:[['r',4,[['m',60],['t',90]]]],b:['kd_go','kd_right','kd_rep','ar_color'],max:3}]}
 };
+CD_COURSES.m3d=Object.assign({},CD_COURSES.maze,{t:'3D Maze',ic:'🤖',d3:1});
 const CD_FREE={art:{t:'Free build',g:'Draw anything you like! Colours, stamps, your own pictures, circles, say words – make your idea come alive.',s:[200,200,0],free:1,b:ARB.concat(['ar_pic','fn','mine'])},
  kart:{t:'Free draw',g:'Draw anything! Go, turn, colours, stickers and your pictures.',s:[200,200,0],free:1,b:KDB.concat(['ar_color','ar_stamp','ar_pic','mine'])}};
 
@@ -112,10 +113,10 @@ function cdWalk(R,turns,maxSeg){/* corridor path that never touches itself */
   return {m:g.map(r=>r.join('')),ts:tl.join(' ')}}
  return {m:['#######','#>...G#','#######'],ts:'F F F F'}}
 function cdRing(s){const n=s+2,g=[...Array(n)].map(()=>Array(n).fill('#'));for(let i=1;i<=s;i++){g[1][i]='.';g[i][s]='.';g[s][i]='.'}g[1][1]='>';g[s][1]='G';return g.map(r=>r.join(''))}
-function cdGen(c,i){const C=CD_COURSES[c],base=C.lv.length;const k=i-base;const R=cdRnd(1+((c.charCodeAt(0)*7919+i*104729)%2147483000));const ri=(a,b)=>a+Math.floor(R()*(b-a+1));const pick=a=>a[Math.floor(R()*a.length)];
+function cdGen(c,i){const C=CD_COURSES[c],base=C.lv.length;const k=i-base;const R=cdRnd(1+((c.charCodeAt(0)*7919+(c==='m3d'?777:0)+i*104729)%2147483000));const ri=(a,b)=>a+Math.floor(R()*(b-a+1));const pick=a=>a[Math.floor(R()*a.length)];
  const T=15,b=Math.floor((i)/T);/* batch number: bigger and harder each batch */
  let L;
- if(c==='maze'){const t=i%T,g=b;
+ if(c==='maze'||c==='m3d'){const t=i%T,g=b;
   const odd=n=>n%2?n:n+1;
   const P=[()=>{const w=cdWalk(R,2+Math.min(4,g),2+Math.min(2,g));return {t:'Path puzzle',g:'Follow the road to the 💎. Count the steps before each turn.',m:w.m,ts:w.ts,b:['mz_fwd','mz_turn']}},
    ()=>{const w=cdWalk(R,3+Math.min(5,g),2);return {t:'Twisty road',g:'Lots of turns – look carefully which way.',m:w.m,ts:w.ts,b:['mz_fwd','mz_turn']}},
@@ -256,7 +257,7 @@ function cdCss(){if(document.getElementById('cdCss'))return;const s=document.cre
 `;document.head.appendChild(s)}
 
 /* ---------- screens ---------- */
-function cdStop(){CD.run++;CD.busy=false;try{if(CD.ws){CD.ws.dispose();CD.ws=null}}catch(e){CD.ws=null}const h=document.getElementById('cdHelp');h&&h.remove();cdMkClose()}
+function cdStop(){CD.run++;CD.busy=false;try{if(typeof CD3!=='undefined'&&CD3){CD3.dispose();CD3=null}}catch(e){}try{if(CD.ws){CD.ws.dispose();CD.ws=null}}catch(e){CD.ws=null}const h=document.getElementById('cdHelp');h&&h.remove();cdMkClose()}
 function openCoding(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();++NAVSEQ;try{Voice.stop()}catch(e){}cdStop();cdCss();setNav({v:'codeH',id:CHILD.id});
  const st=cdSt(),y=cdY();const T=(bg,ic,label,sub,fn)=>`<button class="kt" style="background:${bg}" onclick="${fn}"><span>${ic}</span>${label}<small style="font-weight:700;font-size:12px;opacity:.75">${sub}</small></button>`;
  const prog=c=>{const L=cdNum(c);let d=0;for(let i=0;i<L;i++)if(st.done[c+i])d++;return d+' / '+L+' done'};
@@ -283,17 +284,19 @@ function cdProjects(){++NAVSEQ;cdStop();cdCss();setNav({v:'codeJ',id:CHILD.id});
 function cdFree(k){const st=cdSt();const p={id:'p'+Date.now(),n:(k==='kart'?'My drawing ':'My project ')+(st.proj.filter(x=>x.k===k).length+1),idea:'',k,ts:Date.now()};st.proj.unshift(p);st.proj=st.proj.slice(0,30);cdPut(st);cdOpen({p:p.id})}
 
 /* level object for a screen */
-function cdLevel(o){if(o.p){const st=cdSt(),p=st.proj.find(x=>x.id===o.p);if(!p)return null;const F=CD_FREE[p.k];return Object.assign({},F,{key:'proj_'+p.id,w:p.k,t:p.n,proj:p})}
- const C=CD_COURSES[o.c];if(!C||o.i==null||o.i>=cdNum(o.c))return null;const L=Object.assign({},cdLv(o.c,o.i),{key:o.c+o.i,c:o.c,i:o.i,w:C.w});
+function cdLevel(o){if(o.l3){const l=(typeof sgList==='function'?sgList('l3d'):[]).find(x=>x.id===o.l3);if(!l)return null;return {key:'l3c_'+l.id,t:l.n,g:'Code the robot 🤖 to the 💎 in your own 3D level!',m:l3ToMaze(l),b:MZ.concat(['fn','mine']),max:999,w:'maze',d3:1,th:l.th,l3:l.id}}
+ if(o.p){const st=cdSt(),p=st.proj.find(x=>x.id===o.p);if(!p)return null;const F=CD_FREE[p.k];return Object.assign({},F,{key:'proj_'+p.id,w:p.k,t:p.n,proj:p})}
+ const C=CD_COURSES[o.c];if(!C||o.i==null||o.i>=cdNum(o.c))return null;const L=Object.assign({},cdLv(o.c,o.i),{key:o.c+o.i,c:o.c,i:o.i,w:C.w,d3:C.d3});
  if(L.m==='rand'){const st=cdSt();if(!st.seed){st.seed=1+Math.floor(Math.random()*1e9);cdPut(st)}L.m=cdMaze(st.seed,7,5)}return L}
 async function cdOpen(o){++NAVSEQ;const SEQ=NAVSEQ;cdStop();cdCss();const L=cdLevel(o);if(!L)return openCoding();CD.lv=L;CD.lastRes='';CD.chat=cdLsGet('chat_'+L.key)||[];
- setNav({v:'codeP',id:CHILD.id,c:o.c,i:o.i,p:o.p});const y=cdY();
- render(`<div class="cdtop"><b style="font-size:19px">${L.proj?'🛠️':CD_COURSES[L.c].ic} ${esc(L.t)}</b>${L.c?`<span class="muted">Level ${L.i+1}</span>`:''}<span style="flex:1"></span><button class="cdbtn w" onclick="cdHelpOpen()">💡 ${esc(cdHelper())}</button></div>
+ setNav({v:'codeP',id:CHILD.id,c:o.c,i:o.i,p:o.p,l3:o.l3});const y=cdY();
+ render(`<div class="cdtop"><b style="font-size:19px">${L.proj?'🛠️':L.l3?'🧊':CD_COURSES[L.c].ic} ${esc(L.t)}</b>${L.c?`<span class="muted">Level ${L.i+1}</span>`:''}<span style="flex:1"></span><button class="cdbtn w" onclick="cdHelpOpen()">💡 ${esc(cdHelper())}</button></div>
  ${L.proj&&L.proj.idea?`<div class="cdgoal">${L.proj.pic&&cdPic(L.proj.pic)?`<img src="${cdPic(L.proj.pic).src}" style="height:54px;border-radius:8px;vertical-align:middle;margin-right:6px">`:''}💭 My idea: ${esc(L.proj.idea)}</div>`:`<div class="cdgoal">🎯 ${esc(L.g)} <button class="cdbtn w" style="padding:2px 8px;font-size:14px" onclick="sayFree(${esc(JSON.stringify(L.g))},'en')">🔊</button></div>`}
  <div class="cdbar">💭<div class="cdfield"><input id="cdMind" placeholder="${y?"What's in your mind? Ask "+esc(cdHelper())+'…':'Ask '+esc(cdHelper())+'…'}" onkeydown="if(event.key==='Enter')cdMindGo()">${cdTools('cdMind')}</div><button class="cdbtn p" style="padding:8px 10px" onclick="cdMindGo()">Ask</button></div><div id="cdMind_att"></div><div id="cdSlotM"></div>
- <div class="cdwrap"><div class="cdstage"><canvas id="cdCv" width="400" height="400"></canvas>
+ <div class="cdwrap"><div class="cdstage">${L.d3?'<div id="cd3" style="width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;box-shadow:0 2px 8px #0002;background:#BFE6FF"></div>':'<canvas id="cdCv" width="400" height="400"></canvas>'}
   <div class="cdrow"><button class="cdbtn g" id="cdRunB" onclick="cdRunGo()">▶ Run</button><button class="cdbtn w" onclick="cdReset()">⟲ Reset</button>${L.max?`<span class="cdcount" id="cdCount"></span>`:''}</div>
   <div id="cdMsg"></div></div><div class="cdws" id="cdWs"><div class="card muted" style="margin:20px;text-align:center">Loading blocks…</div></div><div id="cdSlotD" style="display:contents"></div></div>`,true);
+ if(L.d3){try{await sg3Load();if(SEQ===NAVSEQ){CD3=sg3Make($('#cd3'),L.m,L.th||'grass')}}catch(e){toast('Could not load 3D')}}
  cdDraw(cdWorld(L));
  try{await cdLoad()}catch(e){if(SEQ===NAVSEQ)$('#cdWs').innerHTML='<div class="card muted" style="margin:20px">Could not load blocks – check internet and open again.</div>';return}
  if(SEQ!==NAVSEQ)return;cdInject(L);if(o.first&&L.proj){const at=CD.firstAtt;CD.firstAtt=null;cdAsk(`(My idea) I want to make: ${L.proj.idea}. Help me start.`,1,at)}
@@ -318,8 +321,8 @@ function cdInject(L){const div=$('#cdWs');div.innerHTML='';const y=cdY();
   zoom:{controls:true,wheel:false,startScale:y?0.8:1.1,maxScale:2,minScale:0.4},move:{scrollbars:true,drag:true,wheel:true},theme:Blockly.Themes.Classic});
  CD.ws=ws;ws.registerButtonCallback('cdMk',()=>cdMkOpen(L));
  ws.registerToolboxCategoryCallback('CDMINE',()=>[{kind:'button',text:'➕ Make my own block',callbackKey:'cdMk'}].concat(cdMineFor(L).map(m=>({kind:'block',type:'my_'+m.id}))).concat(cdMineFor(L).length?[]:[{kind:'label',text:'No blocks yet – tap ➕'}]));
- const saved=cdLsGet('ws_'+L.key);let ok=false;if(saved){try{Blockly.serialization.workspaces.load(saved,ws);ok=ws.getBlocksByType('cd_start',false).length>0}catch(e){ws.clear()}}
- if(!ok){ws.clear();const b=ws.newBlock('cd_start');b.initSvg();b.render();b.moveBy(30,30)}
+ const saved=cdLsGet('ws_'+L.key);let ok=false;if(saved){try{Blockly.serialization.workspaces.load(saved,ws);ok=L.w==='game2d'?ws.getTopBlocks(false).length>0:ws.getBlocksByType('cd_start',false).length>0}catch(e){ws.clear()}}
+ if(!ok){ws.clear();if(L.w==='game2d'&&typeof sgTpl==='function')Blockly.serialization.workspaces.load(sgTpl('empty'),ws);else{const b=ws.newBlock('cd_start');b.initSvg();b.render();b.moveBy(30,30)}}
  ws.getBlocksByType('cd_start',false).forEach(b=>b.setDeletable(false));
  ws.addChangeListener(e=>{if(e.isUiEvent)return;cdCount();clearTimeout(CD.svT);CD.svT=setTimeout(()=>{try{if(CD.ws===ws)cdLsPut('ws_'+L.key,Blockly.serialization.workspaces.save(ws))}catch(x){}},400)});
  cdCount();window.addEventListener('resize',cdResize);setTimeout(cdResize,50)}
@@ -364,7 +367,7 @@ function cdExec(json,W){const tops=(json&&json.blocks&&json.blocks.blocks)||[];c
   else if(t==='procedures_callnoreturn'){const nm=(b.extraState||{}).name||F(b).NAME;if(depth>20){err='deep';return}if(procs[nm])run(procs[nm],hl,depth+1)}
   else if(t.indexOf('my_')===0){if(depth>20){err='deep';return}const m=st.mine.find(x=>'my_'+x.id===t);if(m&&m.body)run(m.body,id,depth+1)}}};
  if(start)run(start.next&&start.next.block,null,0);return {frames,err}}
-function cdDraw(W,fr,hl){const cv=$('#cdCv');if(!cv)return;const g=cv.getContext('2d');g.clearRect(0,0,400,400);const y=cdY();
+function cdDraw(W,fr,hl){if(W.L&&W.L.d3){if(typeof cd3Draw==='function')cd3Draw(W,fr);return}const cv=$('#cdCv');if(!cv)return;const g=cv.getContext('2d');g.clearRect(0,0,400,400);const y=cdY();
  if(W.w==='maze'){const m=W.m,H=m.length,Wd=m[0].length,c=Math.floor(Math.min(400/Wd,400/H)),ox=(400-c*Wd)/2,oy=(400-c*H)/2;
   g.fillStyle=y?'#2E7D32':'#81C784';g.fillRect(0,0,400,400);g.textAlign='center';g.textBaseline='middle';
   m.forEach((r,yy)=>r.forEach((ch,xx)=>{const X=ox+xx*c,Y=oy+yy*c;if(ch==='#'){g.font=Math.floor(c*.8)+'px serif';g.fillText(y?'🌲':'🌷',X+c/2,Y+c/2)}else{g.fillStyle=y?'#F3E9D2':'#FFF3C4';g.fillRect(X+1,Y+1,c-2,c-2);if(ch==='G'){g.font=Math.floor(c*.7)+'px serif';g.fillText(y?'💎':'🥕',X+c/2,Y+c/2)}}}));
@@ -396,9 +399,9 @@ function cdResult(L,W,R){const el=$('#cdMsg');const y=cdY(),nm=cdName();let ok=f
  else{ok=cdArtMatch(W);if(!ok)why=y?'Almost! Your drawing is not the same as the grey picture yet. Check the numbers.':'Not yet! Look at the grey picture and try again.'}
  if(L.free){el.innerHTML='';return}
  if(ok){const n=cdBlocksUsed(),stars=n<=L.max?3:2;const st=cdSt();st.done[L.key]=Math.max(st.done[L.key]||0,stars);if(L.m&&L.c==='maze'&&L.i===CD_COURSES.maze.lv.length-1)st.seed=1+Math.floor(Math.random()*1e9);cdPut(st);
-  const next=L.c&&L.i+1<cdNum(L.c);
+  const next=L.c&&L.i+1<cdNum(L.c);if(L.l3&&typeof sgList==='function'){const ls=sgList('l3d'),me=ls.find(x=>x.id===L.l3);if(me){me.coded=Math.max(me.coded||0,stars);sgPutList('l3d',ls)}}
   el.innerHTML=`<div class="cdmsg ok">🎉 ${y?'You did it, '+esc(nm)+'!':'Yay! Well done, '+esc(nm)+'!'} ${'⭐'.repeat(stars)}${stars<3?`<div style="font-size:14px;font-weight:700">You used ${n} blocks. Can you do it with ${L.max} for ⭐⭐⭐?</div>`:''}
-  <div class="cdrow">${next?`<button class="cdbtn g" onclick="cdOpen({c:'${L.c}',i:${L.i+1}})">Next level ▶</button>`:L.c==='maze'&&L.m?`<button class="cdbtn g" onclick="cdOpen({c:'maze',i:${L.i}})">🎲 New maze</button>`:`<button class="cdbtn g" onclick="cdCourse('${L.c}')">All levels</button>`}<button class="cdbtn w" onclick="cdReset()">Stay here</button></div></div>`;
+  <div class="cdrow">${L.l3?`<button class="cdbtn g" onclick="l3Edit('${L.l3}')">✏️ Change my level</button>`:next?`<button class="cdbtn g" onclick="cdOpen({c:'${L.c}',i:${L.i+1}})">Next level ▶</button>`:L.c==='maze'&&L.m?`<button class="cdbtn g" onclick="cdOpen({c:'maze',i:${L.i}})">🎲 New maze</button>`:`<button class="cdbtn g" onclick="cdCourse('${L.c}')">All levels</button>`}<button class="cdbtn w" onclick="cdReset()">Stay here</button></div></div>`;
   sayFree(y?'You did it, '+nm+'!':'Yay! Well done, '+nm+'!','en');CD.lastRes='It worked!'}
  else{el.innerHTML=`<div class="cdmsg bad">${why}<div class="cdrow"><button class="cdbtn p" onclick="cdAsk('My program did not work. ${esc(why.replace(/[\'\"]/g,''))} Can you give me a hint?')">💡 Ask ${esc(cdHelper())} for a hint</button><button class="cdbtn w" onclick="cdReset()">⟲ Try again</button></div></div>`;
   if(!y)sayFree(why,'en');CD.lastRes=why}}
@@ -416,13 +419,13 @@ function cdProgText(){if(!CD.ws)return '(nothing yet)';const json=Blockly.serial
  const nm=b=>{const f=b.fields||{};switch(b.type){case 'cd_start':return 'when run';case 'mz_fwd':return 'move forward';case 'mz_turn':return 'turn '+(f.D==='L'?'left':'right');case 'cd_repeat':return 'repeat '+f.N+' times';case 'mz_until':return 'repeat until goal';case 'mz_while':return 'while path '+f.P;case 'mz_if':return 'if path '+({F:'ahead',L:'left',R:'right'}[f.P]);case 'mz_ifelse':return 'if path '+({F:'ahead',L:'left',R:'right'}[f.P])+' / else';
   case 'kd_go':return 'Go';case 'kd_left':return 'Turn left';case 'kd_right':return 'Turn right';case 'kd_rep':return 'Do '+f.N+' times';case 'ar_move':return 'move '+(f.D==='B'?'backward':'forward')+' '+f.N;case 'ar_turn':return 'turn '+(f.D==='L'?'left':'right')+' '+f.N+' degrees';case 'ar_jump':return 'jump '+(f.D==='B'?'backward':'forward')+' '+f.N;
   case 'ar_color':return 'colour '+f.C;case 'ar_circle':return 'circle size '+f.N;case 'ar_stamp':return 'stamp '+f.E;case 'ar_pic':{const q=cdPic(f.P);return 'show my picture "'+(q?q.n:'?')+'"'}case 'ar_say':return 'say "'+f.T+'"';case 'ar_pen':return 'pen '+(f.D==='U'?'up':'down');case 'ar_width':return 'pen size '+f.N;case 'ar_wait':return 'wait '+f.N;case 'ar_speed':return 'speed';
-  case 'procedures_defnoreturn':return 'function "'+f.NAME+'":';case 'procedures_callnoreturn':return 'use function "'+((b.extraState||{}).name||'')+'"';default:{const m=st.mine.find(x=>'my_'+x.id===b.type);return m?'my block "'+m.n+'"':b.type}}};
+  case 'procedures_defnoreturn':return 'function "'+f.NAME+'":';case 'procedures_callnoreturn':return 'use function "'+((b.extraState||{}).name||'')+'"';default:{const m=st.mine.find(x=>'my_'+x.id===b.type);return m?'my block "'+m.n+'"':b.type.replace(/^g_/,'')+' '+Object.values(f).join(' ')}}};
  const walk=(b,d)=>{for(let x=b;x;x=x.next&&x.next.block){lines.push('  '.repeat(d)+nm(x));Object.entries(x.inputs||{}).forEach(([k,i])=>{if(i.block){if(k==='ELSE')lines.push('  '.repeat(d)+'else:');walk(i.block,d+1)}})}};
  ((json.blocks||{}).blocks||[]).forEach(b=>walk(b,0));return lines.join('\n').slice(0,1500)||'(nothing yet)'}
 async function cdAsk(text,auto,at){cdHelpOpen();const L=CD.lv;if(!L)return;const y=cdY();text=text||'Look at my picture!';CD.chat.push({r:'me',t:text.replace(/^\(My idea\)\s*/,'💭 '),img:at?at.id:''});if(at)text+=` (I added my picture "${at.n}". It is saved in my pictures; the 🖼️ show my picture block can put it on the drawing.)`;CD.wait=1;cdHelpDraw();const SEQ=NAVSEQ;
- const blocks=[...new Set(L.b.filter(b=>b!=='mine'&&b!=='fn'))].map(b=>({mz_fwd:'move forward',mz_turn:'turn left/right',cd_repeat:'repeat N times',mz_until:'repeat until goal',mz_while:'while path',mz_if:'if path',mz_ifelse:'if path / else',kd_go:'Go',kd_left:'Turn left',kd_right:'Turn right',kd_rep:'Do N times',ar_move:'move forward/backward by pixels',ar_turn:'turn right/left by degrees',ar_jump:'jump (no line)',ar_color:'colour',ar_width:'pen size',ar_pen:'pen up/down',ar_circle:'circle',ar_stamp:'stamp a sticker emoji',ar_pic:'show my own picture (photos the child added with ➕)',ar_say:'say words',ar_wait:'wait',ar_speed:'speed'}[b]||b)).join(', ')+(L.b.indexOf('fn')>=0?', functions':'')+', my own blocks (➕)';
+ const blocks=L.bdesc||[...new Set(L.b.filter(b=>b!=='mine'&&b!=='fn'))].map(b=>({mz_fwd:'move forward',mz_turn:'turn left/right',cd_repeat:'repeat N times',mz_until:'repeat until goal',mz_while:'while path',mz_if:'if path',mz_ifelse:'if path / else',kd_go:'Go',kd_left:'Turn left',kd_right:'Turn right',kd_rep:'Do N times',ar_move:'move forward/backward by pixels',ar_turn:'turn right/left by degrees',ar_jump:'jump (no line)',ar_color:'colour',ar_width:'pen size',ar_pen:'pen up/down',ar_circle:'circle',ar_stamp:'stamp a sticker emoji',ar_pic:'show my own picture (photos the child added with ➕)',ar_say:'say words',ar_wait:'wait',ar_speed:'speed'}[b]||b)).join(', ')+(L.b.indexOf('fn')>=0?', functions':'')+', my own blocks (➕)';
  const hist=CD.chat.slice(-9,-1).map(x=>(x.r==='me'?cdName():cdHelper())+': '+x.t).join('\n');
- const scr=L.free?'Free build: drawing canvas 400x400, the artist starts in the middle facing up.':(L.w==='maze'?`Maze puzzle "${L.t}": reach the goal. Map rows (# tree, . path, G goal, ^>v< start): ${L.m.join(' | ')}`:`Drawing puzzle "${L.t}": copy the grey picture.`)+` Task: ${L.g} Best answer uses ${L.max} blocks.`;
+ const scr=L.scr||(L.free?'Free build: drawing canvas 400x400, the artist starts in the middle facing up.':(L.w==='maze'?`Maze puzzle "${L.t}": reach the goal. Map rows (# tree, . path, G goal, ^>v< start): ${L.m.join(' | ')}`:`Drawing puzzle "${L.t}": copy the grey picture.`)+` Task: ${L.g} Best answer uses ${L.max} blocks.`);
  const q=`(Coding helper) You are ${cdHelper()}, a kind coding helper sitting BESIDE ${cdName()} (${y?'age 10, Class 4':'age 5, LKG – use very short, very simple English words'}) while ${y?'he':'she'} builds a program with drag-and-drop blocks (like code.org) in the app's 💻 Coding section.
 Screen: ${scr}
 ${L.proj&&L.proj.idea?'Child\'s idea for this project: '+L.proj.idea+'\n':''}Blocks on this screen: ${blocks}. The ➕ button at the top of every block group makes the child's own block.
@@ -450,7 +453,7 @@ async function cdMkOpen(L,edit){await cdLoad();cdMkClose();const y=cdY();const m
  <div style="font-weight:800">4. What does it do?</div><div class="muted" style="font-size:14px">⬅️ Tap a group on the left (${y?'Move, Loops…':'Move, Again…'}) and drag blocks into <b>🧩 my block does</b> – or tell ${esc(cdHelper())} at the top and the blocks come in by themselves. You can change any block after.</div>
  <div id="cdMkWs" style="height:46vh;min-height:280px;border-radius:14px;overflow:hidden;box-shadow:0 1px 6px #0002;margin-top:6px"></div>
  <div class="cdrow" style="margin-top:10px"><button class="cdbtn g" onclick="cdMkSave()">✅ Save my block</button><button class="cdbtn w" onclick="cdMkClose()">Cancel</button>${edit?`<button class="cdbtn w" style="color:#B91C1C" onclick="cdMkDel('${m.id}')">🗑️ Delete</button>`:''}</div></div></div>`);
- const base=Object.assign({},L,{b:L.b.filter(x=>x!=='fn'&&x!=='mine')});const tb=cdToolbox(base);tb.contents=tb.contents.filter(c=>!c.custom).map(c=>Object.assign({},c,{contents:c.contents.filter(i=>i.kind!=='button')}));
+ const base=Object.assign({},L,{b:L.b.filter(x=>x!=='fn'&&x!=='mine')});const tb=(L.w==='game2d'&&typeof sgToolbox==='function')?sgToolbox():cdToolbox(base);tb.contents=tb.contents.filter(c=>!c.custom).map(c=>Object.assign({},c,{contents:c.contents.filter(i=>i.kind!=='button')}));
  const others=cdMineFor(L).filter(x=>x.id!==m.id);if(others.length)tb.contents.push({kind:'category',name:'⭐ My blocks',colour:CD_COL.mine,contents:others.map(x=>({kind:'block',type:'my_'+x.id}))});
  const ws=Blockly.inject($('#cdMkWs'),{toolbox:tb,media:'coding/media/',renderer:'zelos',trashcan:true,zoom:{controls:true,startScale:y?0.8:1.1},move:{scrollbars:true,drag:true,wheel:true}});CD.mk.ws=ws;
  const d=ws.newBlock('cd_mydef');d.initSvg();d.render();d.moveBy(20,20);d.setDeletable(false);
@@ -463,20 +466,21 @@ function cdMkSave(){const K=CD.mk;if(!K)return;const m=K.m;m.n=(($('#cdMkN')||{}
  if(CD.ws){try{const sv=Blockly.serialization.workspaces.save(CD.ws);CD.ws.clear();Blockly.serialization.workspaces.load(sv,CD.ws);CD.ws.getBlocksByType('cd_start',false).forEach(b=>b.setDeletable(false));CD.ws.getToolbox()&&CD.ws.getToolbox().refreshSelection()}catch(e){}}
  toast('⭐ Saved! Find "'+m.n+'" in ⭐ My blocks');if((getNav()||{}).v==='codeM')cdMineList()}
 function cdMkDel(id){const st=cdSt();st.mine=st.mine.filter(x=>x.id!==id);cdPut(st);cdMkClose();toast('Block deleted');if((getNav()||{}).v==='codeM')cdMineList()}
-async function cdMineList(){++NAVSEQ;cdStop();cdCss();setNav({v:'codeM',id:CHILD.id});const y=cdY();const st=cdSt();const mine=st.mine.filter(m=>y?(m.w==='art'||m.w==='maze'):(m.w==='kart'||m.w==='kmaze'));
+async function cdMineList(){++NAVSEQ;cdStop();cdCss();setNav({v:'codeM',id:CHILD.id});const y=cdY();const st=cdSt();const mine=st.mine.filter(m=>y?(m.w==='art'||m.w==='maze'||m.w==='game2d'):(m.w==='kart'||m.w==='kmaze'));
  render(`<b style="font-size:22px">⭐ My blocks</b><div class="muted" style="margin-top:4px">Blocks you made yourself. Tap one to change it.</div>
  <div class="cdrow"><button class="cdbtn g" onclick="cdMkNew('${y?'art':'kart'}')">➕ New ${y?'drawing':''} block</button>${y?`<button class="cdbtn" onclick="cdMkNew('maze')">➕ New maze block</button>`:''}</div>
- <div class="cdlv">${mine.map(m=>`<button style="background:${m.c};color:#fff" onclick="cdMkEdit('${m.id}')">${m.e} ${esc(m.n)}<div style="font-size:12px;opacity:.85;margin-top:4px">${m.w==='maze'?'🧭 maze':'🎨 drawing'} · ${cdTypes(m.body).length} blocks inside</div></button>`).join('')||'<div class="muted">No blocks yet.</div>'}</div>`,true)}
+ <div class="cdlv">${mine.map(m=>`<button style="background:${m.c};color:#fff" onclick="cdMkEdit('${m.id}')">${m.e} ${esc(m.n)}<div style="font-size:12px;opacity:.85;margin-top:4px">${m.w==='maze'?'🧭 maze':m.w==='game2d'?'🎮 2D game':'🎨 drawing'} · ${cdTypes(m.body).length} blocks inside</div></button>`).join('')||'<div class="muted">No blocks yet.</div>'}</div>`,true)}
 function cdMkNew(w){cdMkOpen(w==='maze'?{w:'maze',b:MZ.slice()}:Object.assign({},CD_FREE[w],{w}))}
-function cdMkEdit(id){const m=cdSt().mine.find(x=>x.id===id);if(!m)return;const L=m.w==='maze'?{w:'maze',b:MZ.slice()}:Object.assign({},CD_FREE[m.w],{w:m.w});cdMkOpen(L,m)}
+function cdMkEdit(id){const m=cdSt().mine.find(x=>x.id===id);if(!m)return;const L=m.w==='game2d'?{w:'game2d',b:SG_TYPES.slice()}:m.w==='maze'?{w:'maze',b:MZ.slice()}:Object.assign({},CD_FREE[m.w],{w:m.w});cdMkOpen(L,m)}
 
 /* ---------- back + reopen after reload ---------- */
-function codeBack(n){if(!n||!CHILD||!n.v||String(n.v).indexOf('code')!==0)return false;if(typeof ADMIN_VIEW==='function'&&ADMIN_VIEW())return false;
+function codeBack(n){if(!n||!CHILD||!n.v||String(n.v).indexOf('code')!==0)return false;if(typeof ADMIN_VIEW==='function'&&ADMIN_VIEW())return false;if(typeof studioBack==='function'&&studioBack(n))return true;
  if($('#cdMk')){cdMkClose();return true}
  if(n.v==='codeH'){cdStop();openGames();return true}
- if(n.v==='codeP'){if(n.c){cdCourse(n.c);return true}const st=cdSt(),p=st.proj.find(x=>x.id===n.p);if(p&&p.k==='art'){cdProjects();return true}openCoding();return true}
+ if(n.v==='codeC'&&n.c==='m3d'){cdStop();open3DCode();return true}
+ if(n.v==='codeP'){if(n.l3){cdStop();l3Edit(n.l3);return true}if(n.c){cdCourse(n.c);return true}const st=cdSt(),p=st.proj.find(x=>x.id===n.p);if(p&&p.k==='art'){cdProjects();return true}openCoding();return true}
  openCoding();return true}
-function codeRestore(n){if(n.v==='codeC')return cdCourse(n.c);if(n.v==='codeP')return cdOpen({c:n.c,i:n.i,p:n.p});if(n.v==='codeJ')return cdProjects();if(n.v==='codeM')return cdMineList();return openCoding()}
+function codeRestore(n){if(/^code[23]/.test(n.v)&&typeof studioRestore==='function')return studioRestore(n);if(n.v==='codeC')return cdCourse(n.c);if(n.v==='codeP')return cdOpen({c:n.c,i:n.i,p:n.p,l3:n.l3});if(n.v==='codeJ')return cdProjects();if(n.v==='codeM')return cdMineList();return openCoding()}
 
 /* ---------- 🎤 speak + ➕ pictures (beside every typing box: idea box, 💭 bar, helper chat) ---------- */
 function cdTools(id){return `<button class="cdtl" id="${id}_mic" title="Speak" onclick="cdMic('${id}')">🎤</button><button class="cdtl" title="More" onclick="cdPlus('${id}',this)">➕</button>`}
@@ -510,6 +514,7 @@ function cdAttTake(id){const pid=CDATT[id];if(!pid)return null;const ni=$('#'+id
 
 /* ---------- ✨ block maker: say or type what the block should do → the helper writes it, the app turns it into real blocks ---------- */
 function cdMkCmds(L){const has=t=>L.b.indexOf(t)>=0,kid=!cdY(),out=[];
+ if(L.w==='game2d')return ['move hero left|right|up|down N','hero jumps','score +N   (or score -N)','lives +N   (or lives -N)','make coin|enemy|goal|wall EMOJI at top|right|any|middle moving down|left|up|right|none|hero speed N','remove the thing touched','hero says WORDS','sound ding|boom|pop|win','you win','game over','repeat N times {','}   (closes a repeat)'];
  if(L.w==='maze'){if(has('kd_go'))out.push('go');if(has('kd_left')||has('kd_right'))out.push('turn left','turn right');if(has('kd_rep'))out.push('do N times {  (N = 2 to 6)');
   if(has('mz_fwd'))out.push('move forward');if(has('mz_turn'))out.push('turn left','turn right');if(has('cd_repeat'))out.push('repeat N times {');if(has('mz_until'))out.push('repeat until goal {');if(has('mz_while'))out.push('while path ahead|left|right {');if(has('mz_if')||has('mz_ifelse'))out.push('if path ahead|left|right {','} else {')}
  else{if(has('kd_go'))out.push('go   (one step of 60)');if(has('kd_left'))out.push('turn left   (90)');if(has('kd_right'))out.push('turn right   (90)');if(has('kd_rep'))out.push('do N times {  (N = 2 to 6)');
@@ -538,7 +543,12 @@ function cdParse(text,L){const has=t=>L.b.indexOf(t)>=0,maze=L.w==='maze';const 
   if((m=/^circle\s+(\d+)/.exec(lo))&&has('ar_circle')){add(B('ar_circle',{N:Math.max(2,Math.min(190,+m[1]))}));return}
   if((m=/^stamp\s+(\S+)/.exec(ln))&&has('ar_stamp')){add(B('ar_stamp',{E:CD_STAMPS.indexOf(m[1])>=0?m[1]:'⭐'}));return}
   if((m=/^say\s+(.+)/i.exec(ln))&&has('ar_say')){add(B('ar_say',{T:m[1].replace(/^["']|["']$/g,'').slice(0,40)}));return}
-  if((m=/^wait\s+(\d+)/.exec(lo))&&has('ar_wait')){add(B('ar_wait',{N:Math.min(5,+m[1])}));return}});
+  if((m=/^wait\s+(\d+)/.exec(lo))&&has('ar_wait')){add(B('ar_wait',{N:Math.min(5,+m[1])}));return}
+  if(L.w==='game2d'){if((m=/^move hero (left|right|up|down)\s*(\d+)?/.exec(lo))){add(B('g_move',{D:{left:'L',right:'R',up:'U',down:'D'}[m[1]],N:+(m[2]||30)}));return}
+   if(/^hero jumps?/.test(lo)){add(B('g_jump'));return}if((m=/^score\s*([+-]?\s*\d+)/.exec(lo))){add(B('g_score',{N:+m[1].replace(/\s/g,'')}));return}if((m=/^lives\s*([+-]?\s*\d+)/.exec(lo))){add(B('g_lives',{N:+m[1].replace(/\s/g,'')}));return}
+   if((m=/^make (coin|enemy|goal|wall)\s+(\S+)?\s*(?:at (top|right|any|middle))?\s*(?:moving (down|left|up|right|none|hero))?\s*(?:speed (\d+))?/.exec(ln.toLowerCase()))){const em=(/^make \w+\s+(\S+)/.exec(ln)||[])[1];add(B('g_make',{K:m[1],E:em&&/\p{Extended_Pictographic}/u.test(em)?em:SG_EMO[m[1]][0],P:{top:'top',right:'right',any:'any',middle:'mid'}[m[3]]||'top',D:{down:'D',left:'L',up:'U',right:'R',none:'N',hero:'H'}[m[4]]||'D',S:+(m[5]||3)}));return}
+   if(/^remove the thing/.test(lo)){add(B('g_remove'));return}if((m=/^hero says\s+(.+)/i.exec(ln))){add(B('g_say',{T:m[1].replace(/^["']|["']$/g,'').slice(0,40)}));return}
+   if((m=/^sound\s+(ding|boom|pop|win)/.exec(lo))){add(B('g_sound',{S:m[1]}));return}if(/^you win/.test(lo)){add(B('g_win'));return}if(/^game over/.test(lo)){add(B('g_lose'));return}}});
  while(st.length>1){const f=st.pop();if(f.b){f.b.inputs=f.b.inputs||{};if(f.list.length)f.b.inputs[f.key]={_l:f.list}}else st[st.length-1].list.push(...f.list)}
  const link=list=>{for(let i=0;i<list.length-1;i++)list[i].next={block:list[i+1]};return list[0]||null};
  /* inner lists were linked when they were stored as first-of-list only, so link every list as we go */
@@ -546,7 +556,7 @@ function cdParse(text,L){const has=t=>L.b.indexOf(t)>=0,maze=L.w==='maze';const 
  return deep(root.list)}
 async function cdMkAI(){const K=CD.mk;if(!K)return;const i=$('#cdMkD');let t=(i&&i.value||'').trim();const at=cdAttTake('cdMkD');if(at&&!t)t='something like my picture "'+at.n+'"';if(!t)return toast(cdY()?'Type or say what your block should do 💭':'Say what it should do 🎤');
  const y=cdY(),L=K.L,ans=$('#cdMkAns');if(ans)ans.textContent='💡 '+cdHelper()+' is making it…';
- const q=`(Block maker) ${cdName()} (${y?'age 10':'age 5'}) is making their OWN coding block in a ${L.w==='maze'?'maze game (a robot moves on a grid of squares)':'drawing game (an artist draws lines; page is 400 x 400, starts facing up)'}.
+ const q=`(Block maker) ${cdName()} (${y?'age 10':'age 5'}) is making their OWN coding block in a ${L.w==='maze'?'maze game (a robot moves on a grid of squares)':L.w==='game2d'?'2D game maker (a hero, falling/flying things, score and lives)':'drawing game (an artist draws lines; page is 400 x 400, starts facing up)'}.
 They want the block to: "${t}"
 Write the block using ONLY these commands, one per line, nothing else:
 ${cdMkCmds(L).join('\n')}

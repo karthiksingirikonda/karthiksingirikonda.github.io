@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v232 · Wed 2/12 6:49 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v233 · Wed 2/12 7:03 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -1126,7 +1126,7 @@ async function openLearnItem(sec,i){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();LPLAY
 function openGames(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;Voice.stop();setNav({v:'games',id:CHILD.id});const y=CHILD.id!=='ditya';gmSync();if(QG)qStop();if(typeof dtStop==='function')dtStop();if(typeof hgStop==='function')hgStop();
  const T=(bg,ic,label,fn)=>`<button class="kt" style="background:${bg}" onclick="${fn}"><span>${ic}</span>${label}</button>`;
  render(`<b style="font-size:22px">🎮 Games</b><div class="kgrid">`+T('#E0F7FA','🏠','Home Games','openHomeGames()')+T('#FFF8E1','🧰','Home made','openHomeMade()')+(y?
-  T('#FFE4E6','🗺️','Quest','openQuest()')+T('#E0F2FE','🛠️','Build a level','openLevels()')+T('#FEF3C7','🏰','My base','openBase()')+T('#F1EDE6','♟️','Chess','openChess()')+T('#E9F7E2','🔤','Word game','openWordGame()')+T('#E6F4FF','🦉','Animal groups','openQuiz(\'groups\')')+T('#FFF0E0','🎬','Guess the action','openQuiz(\'actions\')')+T('#FDEBF3','🧩','Name the part','openQuiz(\'parts\')')+T('#E8F4FF','🔍','Look-alikes','openQuiz(\'alike\')')+T('#FFF3E0','🔎',"What's it called?",'openQuiz(\'names\')')+T('#F3EEFF','🔢','Sudoku','openSudoku()')+T('#EEF3FF','⌨️','Typing','openTyping()')+T('#EDE7FF','💻','Coding','openCoding()')
+  T('#FFE4E6','🗺️','Quest','openQuest()')+T('#E0F2FE','🛠️','Build your 2D level','openLevels()')+T('#FFF0E0','🎮','Build your 2D coding level','openGame2D()')+T('#E6FFFA','🧊','Build your 3D level','open3DBuild()')+T('#EDE7FF','🤖','Make your 3D coding level','open3DCode()')+T('#FEF3C7','🏰','My base','openBase()')+T('#F1EDE6','♟️','Chess','openChess()')+T('#E9F7E2','🔤','Word game','openWordGame()')+T('#E6F4FF','🦉','Animal groups','openQuiz(\'groups\')')+T('#FFF0E0','🎬','Guess the action','openQuiz(\'actions\')')+T('#FDEBF3','🧩','Name the part','openQuiz(\'parts\')')+T('#E8F4FF','🔍','Look-alikes','openQuiz(\'alike\')')+T('#FFF3E0','🔎',"What's it called?",'openQuiz(\'names\')')+T('#F3EEFF','🔢','Sudoku','openSudoku()')+T('#EEF3FF','⌨️','Typing','openTyping()')+T('#EDE7FF','💻','Coding','openCoding()')
   :T('#FFE4E6','🍓','Fruit Garden','openQuest()')+T('#FFF6D6','🎁',"Yuvaan's levels",'lvShared(\'ditya\')')+T('#E0F2FE','🫧','Bubble letters','openBubbles()')+T('#FDEBF3','🎨','Colour match','openColourMatch()')+T('#E9F7E2','🚗','Little Racer','openRacer()')+T('#E9F7E2','🔤','Word game','openWordGame()')+T('#FFF0E0','🎬','Guess the action','openQuiz(\'actions\')')+T('#E6F4FF','🐣','Animal babies','openQuiz(\'babies\')')+T('#FDEBF3','👃','My body','openQuiz(\'partsKid\')')+T('#FFF3E0','🔎','What is it?','openQuiz(\'namesKid\')')+T('#F1EDE6','♟️','Chess school','openChessKid()')+T('#F3EEFF','🔢','Sudoku','openSudoku()')+T('#FFF6D6','🎨','Colouring','openColour(0)')+T('#EDE7FF','💻','Coding','openCoding()'))+`</div>`,true)}
 const QZ_SETS={
  groups:{title:'Animal groups',ask:'What do we call a group of these?',n:4,day:15,segs:true,items:[
@@ -1615,7 +1615,7 @@ function lvScore(id){return Object.keys(LV_WHO).map(w=>{const p=(LVD.plays[w]||{
 /* ----- Yuvaan: my levels ----- */
 async function openLevels(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;Voice.stop();setNav({v:'lvl',id:CHILD.id});render('<div class="card">Loading…</div>',true);await lvLoad();
  const L=LVD.mine.levels;
- render(`<b style="font-size:22px">🛠️ Build a level</b><div class="muted">Make your own level, play it once to test it, then share it with Ditya, Amma and Nanna.</div>
+ render(`<b style="font-size:22px">🛠️ Build your 2D level</b><div class="muted">Make your own level, play it once to test it, then share it with Ditya, Amma and Nanna.</div>
  <button class="primary" style="width:100%;min-height:64px;font-size:20px;margin-top:8px" onclick="lvNew()" ${L.length>=20?'disabled':''}>➕ Make a new level</button>
  ${L.length?L.slice().reverse().map(l=>{const t=LV_TYPES.find(x=>x[0]===l.game)||['',''];const sh=Object.keys(LV_WHO).filter(w=>l.share&&l.share[w]).map(w=>LV_WHO[w]);
  return `<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:18px">${l.foe} ${esc(l.name)}</b><span class="tag">${(LV_DIFF.find(x=>x[0]===l.diff)||LV_DIFF[0])[1]}</span></div>
@@ -2953,6 +2953,7 @@ function setPaidVoice(on){try{localStorage.setItem('ydPaidVoice',on?'1':'0')}cat
 <script src="edu/chars.js?v=v215"></script>
 <script src="edu.js?v=v215"></script>
 <script src="oly.js?v=v225"></script>
-<script src="coding.js?v=v232"></script>
+<script src="coding.js?v=v233"></script>
+<script src="studio.js?v=v233"></script>
 </body>
 </html>
