@@ -92,6 +92,80 @@ const CD_COURSES={
 const CD_FREE={art:{t:'Free build',g:'Draw anything you like! Colours, stamps, your own pictures, circles, say words – make your idea come alive.',s:[200,200,0],free:1,b:ARB.concat(['ar_pic','fn','mine'])},
  kart:{t:'Free draw',g:'Draw anything! Go, turn, colours, stickers and your pictures.',s:[200,200,0],free:1,b:KDB.concat(['ar_color','ar_stamp','ar_pic','mine'])}};
 
+
+/* ---------- 🚀 Boost up: every course has 15 levels; when all are done, Boost up adds 15 more (as many times as he wants).
+   New levels are made here from patterns (no internet, ₹0), each one is checked to be solvable; they get bigger batch by batch. ---------- */
+function cdNum(c){const st=cdSt();return 15*(1+((st.boost||{})[c]||0))}
+function cdLv(c,i){const C=CD_COURSES[c];return i<C.lv.length?C.lv[i]:cdGen(c,i)}
+function cdTok(ts){return ts.replace(/[\[\]]/g,' ').trim().split(/\s+/).filter(Boolean).length}
+function cdOpsTs(ops){return ops.map(o=>o[0]==='r'?'r'+o[1]+'['+cdOpsTs(o[2])+']':o[0]==='m'?'m'+o[1]:o[0]==='b'?'b'+o[1]:o[0]==='j'?'j'+o[1]:o[0]==='jb'?'k'+o[1]:o[0]==='c'?'c'+o[1]:o[1]<0?'l'+(-o[1]):'t'+o[1]).join(' ')}
+function cdFit(ops,a0){/* place the picture in the middle of the page */const W={x:0,y:0,a:a0||0,pen:true,col:'#000',wd:4,items:[]};const run=o=>o.forEach(q=>{if(q[0]==='r'){for(let i=0;i<q[1];i++)run(q[2])}else cdArtOp(W,q[0],q[1])});run(ops);
+ let x1=0,y1=0,x2=0,y2=0;W.items.forEach(l=>{x1=Math.min(x1,l.x1,l.x2);x2=Math.max(x2,l.x1,l.x2);y1=Math.min(y1,l.y1,l.y2);y2=Math.max(y2,l.y1,l.y2)});
+ return {s:[Math.round(200-(x1+x2)/2),Math.round(200-(y1+y2)/2),a0||0],fits:(x2-x1)<=360&&(y2-y1)<=360}}
+function cdWalk(R,turns,maxSeg){/* corridor path that never touches itself */
+ for(let tries=0;tries<400;tries++){let x=0,y=0,d=1;const cells=[[0,0]],seen={'0,0':1};const ts=['F'];let ok=true;const tl=[];
+  for(let k=0;k<=turns&&ok;k++){if(k>0){const L=R()<.5;d=L?(d+3)%4:(d+1)%4;tl.push(L?'L':'R')}const n=1+Math.floor(R()*maxSeg);
+   for(let j=0;j<n;j++){const nx=x+DX[d],ny=y+DY[d];if(seen[nx+','+ny]){ok=false;break}
+    const bad=[[1,0],[-1,0],[0,1],[0,-1]].some(([a,b])=>{const q=(nx+a)+','+(ny+b);return seen[q]&&q!==x+','+y});if(bad){ok=false;break}x=nx;y=ny;seen[x+','+y]=1;cells.push([x,y]);tl.push('F')}}
+  if(!ok)continue;const xs=cells.map(c=>c[0]),ys=cells.map(c=>c[1]);const mx=Math.min(...xs)-1,my=Math.min(...ys)-1,w=Math.max(...xs)-mx+2,h=Math.max(...ys)-my+2;if(w>13||h>11)continue;
+  const g=[...Array(h)].map(()=>Array(w).fill('#'));cells.forEach(([a,b])=>g[b-my][a-mx]='.');g[-my][-mx]='>';const e=cells[cells.length-1];g[e[1]-my][e[0]-mx]='G';
+  return {m:g.map(r=>r.join('')),ts:tl.join(' ')}}
+ return {m:['#######','#>...G#','#######'],ts:'F F F F'}}
+function cdRing(s){const n=s+2,g=[...Array(n)].map(()=>Array(n).fill('#'));for(let i=1;i<=s;i++){g[1][i]='.';g[i][s]='.';g[s][i]='.'}g[1][1]='>';g[s][1]='G';return g.map(r=>r.join(''))}
+function cdGen(c,i){const C=CD_COURSES[c],base=C.lv.length;const k=i-base;const R=cdRnd(1+((c.charCodeAt(0)*7919+i*104729)%2147483000));const ri=(a,b)=>a+Math.floor(R()*(b-a+1));const pick=a=>a[Math.floor(R()*a.length)];
+ const T=15,b=Math.floor((i)/T);/* batch number: bigger and harder each batch */
+ let L;
+ if(c==='maze'){const t=i%T,g=b;
+  const odd=n=>n%2?n:n+1;
+  const P=[()=>{const w=cdWalk(R,2+Math.min(4,g),2+Math.min(2,g));return {t:'Path puzzle',g:'Follow the road to the 💎. Count the steps before each turn.',m:w.m,ts:w.ts,b:['mz_fwd','mz_turn']}},
+   ()=>{const w=cdWalk(R,3+Math.min(5,g),2);return {t:'Twisty road',g:'Lots of turns – look carefully which way.',m:w.m,ts:w.ts,b:['mz_fwd','mz_turn']}},
+   ()=>{const n=ri(6,10+g);return {t:'Long road '+n,g:'Use 🔁 repeat. How many steps?',m:['#'.repeat(n+3),'#>'+'.'.repeat(n-1)+'G#','#'.repeat(n+3)],ts:'r'+n+'[F]',b:['mz_fwd','cd_repeat']}},
+   ()=>{const k=ri(3,4+Math.min(3,g));return {t:'Stairs × '+k,g:'Find the part that repeats and use 🔁 repeat.',m:cdStairs(k),ts:'F r'+k+'[L F R F]',b:['mz_fwd','mz_turn','cd_repeat']}},
+   ()=>{const sd=ri(4,6+Math.min(2,g));return {t:'Park walk',g:'Three sides of the park – a repeat inside a repeat.',m:cdRing(sd),ts:'r3[r'+(sd-1)+'[F] R]',b:['mz_fwd','mz_turn','cd_repeat']}},
+   ()=>{const n=ri(10,12+g);return {t:'Until the end',g:'🔁 repeat until 🏁 – no counting!',m:['#'.repeat(n+3),'#>'+'.'.repeat(n-1)+'G#','#'.repeat(n+3)],ts:'u[F]',b:['mz_fwd','mz_until','cd_repeat']}},
+   ()=>({t:'Spiral (left)',g:'Repeat until + if path to the left.',m:cdSpiral(odd(ri(7,9+Math.min(4,g*2))),false),ts:'u[F iL[L]]',b:['mz_fwd','mz_turn','mz_until','mz_if']}),
+   ()=>({t:'Spiral (right)',g:'Repeat until + if path to the right.',m:cdSpiral(odd(ri(7,9+Math.min(4,g*2))),true),ts:'u[F iR[R]]',b:['mz_fwd','mz_turn','mz_until','mz_if']}),
+   ()=>({t:'If … else spiral',g:'If the path is ahead, move. Else turn.',m:cdSpiral(odd(ri(9,11+Math.min(2,g*2))),R()<.5),ts:null,b:['mz_fwd','mz_turn','mz_until','mz_ifelse']}),
+   ()=>({t:'Snake road',g:'Ahead? Left? Else right.',m:cdSnake(ri(7,11),ri(3,4+Math.min(1,g))),ts:'u[eF[F][eL[L][R]]]',b:['mz_fwd','mz_turn','mz_until','mz_ifelse']}),
+   ()=>({t:'While path ahead',g:'🔁 while path ahead, then turn – again and again.',m:cdSpiral(odd(ri(7,11)),true),ts:'u[wF[F] R]',b:['mz_fwd','mz_turn','mz_until','mz_while']}),
+   ()=>{const k=ri(5,6+Math.min(3,g));return {t:'Function stairs',g:'Make a 🧩 function for one step, use it '+k+' times.',m:cdStairs(k),ts:'D[L F R F] F'+' C'.repeat(k),b:['mz_fwd','mz_turn','fn']}},
+   ()=>{const k=ri(5,8);return {t:'Function + repeat',g:'A 🧩 function for one step inside a 🔁 repeat.',m:cdStairs(k),ts:'D[L F R F] F r'+k+'[C]',b:['mz_fwd','mz_turn','cd_repeat','fn']}},
+   ()=>({t:'Real maze',g:'Hug the right wall to find the 💎.',m:cdMaze(R()*1e9|0,4+Math.min(4,g),3+Math.min(3,g)),ts:'u[eR[R F][eF[F][L]]]',b:['mz_fwd','mz_turn','mz_until','mz_if','mz_ifelse']}),
+   ()=>({t:'Big maze',g:'A bigger maze. Same wall-hugging idea – or your own!',m:cdMaze(R()*1e9|0,6+Math.min(3,g),4+Math.min(2,g)),ts:'u[eR[R F][eF[F][L]]]',b:MZ.concat(['fn','mine'])})];
+  L=P[t]();if(!L.ts){const cw=L.m.join('').indexOf('^')>=0&&L.m.some(r=>r.indexOf('^')===1);L.ts=cw?'u[eF[F][R]]':'u[eF[F][L]]'}L.max=cdTok(L.ts)}
+ else if(c==='bun'){const t=k%7;
+  const P=[()=>{const w=cdWalk(R,1+Math.min(2,b),2);return {t:'Hop hop',g:'Help bunny get the carrot!',m:w.m,ts:w.ts.replace(/F/g,'G'),b:['kd_go','kd_left','kd_right']}},
+   ()=>{const n=ri(3,6);return {t:'Do it again',g:'🔁 Do '+n+' times – Go!',m:['#'.repeat(n+3),'#>'+'.'.repeat(n-1)+'G#','#'.repeat(n+3)],ts:'r'+n+'[G]',b:['kd_go','kd_rep']}},
+   ()=>{const w=cdWalk(R,2+Math.min(2,b),2);return {t:'Twisty path',g:'Look where the path turns.',m:w.m,ts:w.ts.replace(/F/g,'G'),b:['kd_go','kd_left','kd_right']}},
+   ()=>{const k2=ri(2,4);return {t:'Stairs',g:'Go, left, go, right … again!',m:cdStairs(k2),ts:'G r'+k2+'[L G R G]',b:['kd_go','kd_left','kd_right','kd_rep']}},
+   ()=>{const sd=ri(3,5);return {t:'Round the garden',g:'Go, go, turn right … 3 times.',m:cdRing(sd),ts:'r3[r'+(sd-1)+'[G] R]',b:['kd_go','kd_right','kd_rep']}},
+   ()=>{const w=cdWalk(R,3,1);return {t:'Zig zag',g:'Small steps and many turns.',m:w.m,ts:w.ts.replace(/F/g,'G'),b:['kd_go','kd_left','kd_right']}},
+   ()=>{const a=ri(2,4),c2=ri(2,4);return {t:'Go and turn',g:'Go '+a+' times, turn, go '+c2+' times.',m:(()=>{const g=[...Array(c2+3)].map(()=>Array(a+3).fill('#'));for(let x=1;x<=a+1;x++)g[1][x]='.';for(let y=1;y<=c2+1;y++)g[y][a+1]='.';g[1][1]='>';g[c2+1][a+1]='G';return g.map(r=>r.join(''))})(),ts:'r'+a+'[G] R r'+c2+'[G]',b:['kd_go','kd_right','kd_rep']}}];
+  L=P[t]();L.max=cdTok(L.ts)}
+ else{/* drawing courses */const kid=c==='kdraw';let ops,tt,gg,bb,fn=false;
+  if(kid){const t=k%8;const G=['m',60],Rt=['t',90],Lt=['t',-90];
+   const P=[()=>[[['r',4,[G,Rt]]],'Box','Go, turn right – 4 times.'],()=>[[['r',2,[G,G,Rt,G,Rt]]],'Long box','Go, go, turn, go, turn – 2 times.'],()=>[[['r',ri(2,3),[G,Lt,G,Rt]]],'Stairs','Go, left, go, right … again.'],()=>[[G,G,Rt,G],'Letter L','Go, go, turn right, go.'],
+    ()=>[[G,Rt,G,Rt,G],'Letter U','Go, turn, go, turn, go.'],()=>[[['r',4,[G,G,Rt]]],'Big box','Go, go, turn right – 4 times.'],()=>[[['r',2,[['r',4,[G,Rt]]]]] ,'Box twice','Draw a box, then the same again!'],()=>[[['r',3,[G,Rt,G,Lt]]],'Steps down','Go, right, go, left … 3 times.']];
+   [ops,tt,gg]=P[t]();bb=['kd_go','kd_left','kd_right','kd_rep','ar_color']}
+  else{const t=k%13,g=b;const N=pick([3,4,5,6,8,9,10,12]),Ls=Math.round((pick([60,70,80,90])*(N<=4?1.4:N<=6?1:0.6)));const poly=(n,l,s)=>['r',n,[['m',l],['t',s*Math.round(360/n)]]];
+   const P=[()=>[[poly(N,Ls,1)],N+'-sided shape','Sides of '+Ls+'. Turn 360 ÷ '+N+' = '+(360/N)+' degrees.',[]],
+    ()=>[[['r',5,[['m',ri(14,18)*10],['t',144]]]],'5-point star','Move, turn right 144 – 5 times.',[]],
+    ()=>{const n=pick([6,8,10,12]),l=ri(5,8)*10;return [[['r',n,[['m',l],['b',l],['t',360/n]]]],'Star burst','Make a 🧩 function: '+n+' arms of '+l+'.',[],1]},
+    ()=>{const n=pick([3,4,5,6]),p=pick([6,8,10,12]),l=Math.round(200/n/1.2/5)*5;return [[['r',p,[poly(n,l,1),['t',360/p]]]],'Flower','Draw a shape, turn '+(360/p)+' – '+p+' times.',['ar_color']]},
+    ()=>{const n=pick([3,4,6]),k2=3,l=n===6?30:50;return [[['r',k2,[poly(n,l,1),['t',90],['j',l*(n===6?2.4:1.6)|0],['t',-90]]]],'Row of shapes','Shape, jump to the right, again.',['ar_jump'],1]},
+    ()=>{const k2=ri(4,6),a=ri(3,5)*10;return [[['r',k2,[['m',a],['t',90],['m',a],['t',-90]]]],'Stairs '+k2,'Up '+a+', right '+a+' – '+k2+' times.',[]]},
+    ()=>{const st2=pick([8,10,12]);return [[['r',36,[['m',st2],['t',10]]]],'Big circle','Move '+st2+', turn 10 – 36 times.',[]]},
+    ()=>{const k2=ri(3,5),l=ri(4,6)*10;return [[['r',k2,[['m',l],['t',120],['m',l],['t',-120]]]],'Zig-zag','Move, turn right 120, move, turn left 120 …',[]]},
+    ()=>{const n=pick([3,4,5,6]);return [[['r',2,[poly(n,Ls>120?100:Ls,1),['t',Math.round(180/n)]]]],'Double shape','Draw it, turn a little, draw it again.',[]]},
+    ()=>{const r=ri(3,5)*10,n=pick([8,12]);return [[['c',r],['r',n,[['j',r+10],['m',30],['b',30],['jb',r+10],['t',360/n]]]],'Sun','Circle, then rays: jump out, draw, come back, turn.',['ar_circle','ar_jump','ar_color']]},
+    ()=>{const r=ri(5,8)*10,n=pick([6,8]);return [[['c',r],['r',n,[['m',r],['b',r],['t',360/n]]]],'Wheel','A circle and '+n+' spokes.',['ar_circle']]},
+    ()=>{const n=pick([3,4,6]),p=pick([4,6,8]),l=pick([40,50,60]);return [[['r',p,[poly(n,l,-1),['t',360/p]]]],'Shape flower (function)','Make a 🧩 function for the shape, use it in a repeat.',['ar_color'],1]},
+    ()=>{const w=ri(8,12)*10;return [[['r',4,[['m',w],['t',90]]],['m',w],['t',30],['m',w],['t',120],['m',w]],'House','Square walls, then the roof.',[]]}];
+   const q=P[t]();[ops,tt,gg]=q;bb=['ar_move','ar_turn','cd_repeat'].concat(q[3]);fn=!!q[4];if(fn)bb.push('fn')}
+  const f=cdFit(ops,0);L={t:tt,g:gg,s:f.s,sol:ops,b:bb};let ts=cdOpsTs(ops);if(fn){/* function = the shape inside the repeat, or the whole picture */const o0=ops[ops.length-1];if(ops.length===1&&o0[0]==='r'&&o0[2][0][0]==='r'){const inner=cdOpsTs(o0[2].slice(0,1));const rest=cdOpsTs(o0[2].slice(1));ts='D['+inner+'] r'+o0[1]+'['+'C'+(rest?' '+rest:'')+']'}else ts='D['+ts+'] C'}
+  if(kid)ts=ts.replace(/m60/g,'G').replace(/t90/g,'R').replace(/l90/g,'L');L.ts=ts;L.max=cdTok(ts)}
+ L.t=L.t+(b>0?' ⚡'+b:'');L.gen=1;return L}
+
 /* ---------- load blocks library + define blocks ---------- */
 let CDLOAD=null;
 function cdLoad(){if(window.Blockly&&Blockly.libraryBlocks&&Blockly.Blocks.cd_start)return Promise.resolve();if(CDLOAD)return CDLOAD;
@@ -179,7 +253,7 @@ function cdCss(){if(document.getElementById('cdCss'))return;const s=document.cre
 function cdStop(){CD.run++;CD.busy=false;try{if(CD.ws){CD.ws.dispose();CD.ws=null}}catch(e){CD.ws=null}const h=document.getElementById('cdHelp');h&&h.remove();cdMkClose()}
 function openCoding(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();++NAVSEQ;try{Voice.stop()}catch(e){}cdStop();cdCss();setNav({v:'codeH',id:CHILD.id});
  const st=cdSt(),y=cdY();const T=(bg,ic,label,sub,fn)=>`<button class="kt" style="background:${bg}" onclick="${fn}"><span>${ic}</span>${label}<small style="font-weight:700;font-size:12px;opacity:.75">${sub}</small></button>`;
- const prog=c=>{const L=CD_COURSES[c].lv.length;const d=CD_COURSES[c].lv.filter((_,i)=>st.done[c+i]).length;return d+' / '+L+' done'};
+ const prog=c=>{const L=cdNum(c);let d=0;for(let i=0;i<L;i++)if(st.done[c+i])d++;return d+' / '+L+' done'};
  const tiles=y?T('#E0F2FE','🧭','Maze',prog('maze'),"cdCourse('maze')")+T('#E9F7E2','🎨','Artist',prog('art'),"cdCourse('art')")+T('#FFF3E0','🛠️','Free build',(st.proj.filter(p=>p.k!=='kart').length||0)+' projects',"cdProjects()")+T('#FDEBF3','⭐','My blocks',st.mine.filter(m=>m.w==='art'||m.w==='maze').length+' made',"cdMineList()")
   :T('#E0F2FE','🐰','Bunny path',prog('bun'),"cdCourse('bun')")+T('#FFF6D6','🖍️','Draw',prog('kdraw'),"cdCourse('kdraw')")+T('#E9F7E2','🎨','Free draw','draw anything',"cdFree('kart')")+T('#FDEBF3','⭐','My blocks',st.mine.filter(m=>m.w==='kart'||m.w==='kmaze').length+' made',"cdMineList()");
  render(`<b style="font-size:22px">💻 Coding</b>
@@ -192,7 +266,12 @@ function cdIdeaGo(){let t=(($('#cdIdea')||{}).value||'').trim();const at=cdAttTa
  const p={id:'p'+Date.now(),n:t.slice(0,40),idea:t,k,ts:Date.now(),pic:at?at.id:''};st.proj.unshift(p);st.proj=st.proj.slice(0,30);cdPut(st);CD.firstAtt=at;cdOpen({p:p.id,first:1})}
 function cdCourse(c){++NAVSEQ;cdStop();cdCss();setNav({v:'codeC',id:CHILD.id,c});const C=CD_COURSES[c],st=cdSt();
  const btn=(L,i)=>{const dn=st.done[c+i],lk=i>0&&!st.done[c+(i-1)]&&!dn;return `<button class="${dn?'dn':''} ${lk?'lk':''}" onclick="${lk?"toast('Finish the level before this one first 🔒')":`cdOpen({c:'${c}',i:${i}})`}"><div style="font-size:13px;opacity:.7">Level ${i+1}</div>${esc(L.t)}<div style="font-size:14px;margin-top:4px">${dn?'⭐'.repeat(dn):lk?'🔒':'▶ play'}</div></button>`};
- render(`<b style="font-size:22px">${C.ic} ${C.t}</b><div class="cdlv">${C.lv.map(btn).join('')}</div>`,true)}
+ const N=cdNum(c);const all=[];for(let i=0;i<N;i++)all.push(btn(cdLv(c,i),i));let done=0;for(let i=0;i<N;i++)if(st.done[c+i])done++;
+ render(`<b style="font-size:22px">${C.ic} ${C.t}</b> <span class="muted">${done} / ${N} done</span><div class="cdlv">${all.join('')}</div>
+ <div style="margin:16px 0 30px;text-align:center">${done>=N?`<button class="cdbtn" id="cdBoostB" style="background:#1E6BFF;font-size:19px;padding:14px 22px;box-shadow:0 0 0 4px #BFD4FF" onclick="cdBoost('${c}')">🚀 Boost up – 15 more levels</button>`:`<div class="muted" style="font-weight:700">🚀 Finish all ${N} levels to unlock <b style="color:#1E6BFF">Boost up</b> – 15 more levels each time!</div>`}</div>`,true);
+ setTimeout(()=>{const f=[...document.querySelectorAll('.cdlv button')].find(x=>!x.classList.contains('dn')&&!x.classList.contains('lk'));const t=f||document.getElementById('cdBoostB');t&&t.scrollIntoView({block:'center'})},50)}
+function cdBoost(c){const st=cdSt();st.boost=st.boost||{};const N=cdNum(c);for(let i=0;i<N;i++)if(!st.done[c+i])return toast('Finish all levels first');st.boost[c]=(st.boost[c]||0)+1;cdPut(st);toast('🚀 15 new levels added!');sayFree(cdY()?'Boost up! 15 new levels!':'Yay! 15 new levels!','en');cdCourse(c);
+ setTimeout(()=>{const b=[...document.querySelectorAll('.cdlv button')][N];b&&b.scrollIntoView({block:'center'})},120)}
 function cdProjects(){++NAVSEQ;cdStop();cdCss();setNav({v:'codeJ',id:CHILD.id});const st=cdSt();const ps=st.proj.filter(p=>p.k==='art');
  render(`<b style="font-size:22px">🛠️ Free build</b><div class="cdrow"><button class="cdbtn g" onclick="cdFree('art')">➕ New empty project</button></div>
  <div class="cdlv">${ps.map(p=>`<button onclick="cdOpen({p:'${p.id}'})">💭 ${esc(p.n)}<div style="font-size:12px;opacity:.6;margin-top:4px">${new Date(p.ts).toLocaleDateString('en-IN')}</div></button>`).join('')||'<div class="muted">No projects yet. Type an idea in 💭 What\'s in your mind? on the Coding page.</div>'}</div>`,true)}
@@ -200,7 +279,7 @@ function cdFree(k){const st=cdSt();const p={id:'p'+Date.now(),n:(k==='kart'?'My 
 
 /* level object for a screen */
 function cdLevel(o){if(o.p){const st=cdSt(),p=st.proj.find(x=>x.id===o.p);if(!p)return null;const F=CD_FREE[p.k];return Object.assign({},F,{key:'proj_'+p.id,w:p.k,t:p.n,proj:p})}
- const C=CD_COURSES[o.c];if(!C||!C.lv[o.i])return null;const L=Object.assign({},C.lv[o.i],{key:o.c+o.i,c:o.c,i:o.i,w:C.w});
+ const C=CD_COURSES[o.c];if(!C||o.i==null||o.i>=cdNum(o.c))return null;const L=Object.assign({},cdLv(o.c,o.i),{key:o.c+o.i,c:o.c,i:o.i,w:C.w});
  if(L.m==='rand'){const st=cdSt();if(!st.seed){st.seed=1+Math.floor(Math.random()*1e9);cdPut(st)}L.m=cdMaze(st.seed,7,5)}return L}
 async function cdOpen(o){++NAVSEQ;const SEQ=NAVSEQ;cdStop();cdCss();const L=cdLevel(o);if(!L)return openCoding();CD.lv=L;CD.lastRes='';CD.chat=cdLsGet('chat_'+L.key)||[];
  setNav({v:'codeP',id:CHILD.id,c:o.c,i:o.i,p:o.p});const y=cdY();
@@ -312,7 +391,7 @@ function cdResult(L,W,R){const el=$('#cdMsg');const y=cdY(),nm=cdName();let ok=f
  else{ok=cdArtMatch(W);if(!ok)why=y?'Almost! Your drawing is not the same as the grey picture yet. Check the numbers.':'Not yet! Look at the grey picture and try again.'}
  if(L.free){el.innerHTML='';return}
  if(ok){const n=cdBlocksUsed(),stars=n<=L.max?3:2;const st=cdSt();st.done[L.key]=Math.max(st.done[L.key]||0,stars);if(L.m&&L.c==='maze'&&L.i===CD_COURSES.maze.lv.length-1)st.seed=1+Math.floor(Math.random()*1e9);cdPut(st);
-  const next=L.c&&CD_COURSES[L.c].lv[L.i+1];
+  const next=L.c&&L.i+1<cdNum(L.c);
   el.innerHTML=`<div class="cdmsg ok">🎉 ${y?'You did it, '+esc(nm)+'!':'Yay! Well done, '+esc(nm)+'!'} ${'⭐'.repeat(stars)}${stars<3?`<div style="font-size:14px;font-weight:700">You used ${n} blocks. Can you do it with ${L.max} for ⭐⭐⭐?</div>`:''}
   <div class="cdrow">${next?`<button class="cdbtn g" onclick="cdOpen({c:'${L.c}',i:${L.i+1}})">Next level ▶</button>`:L.c==='maze'&&L.m?`<button class="cdbtn g" onclick="cdOpen({c:'maze',i:${L.i}})">🎲 New maze</button>`:`<button class="cdbtn g" onclick="cdCourse('${L.c}')">All levels</button>`}<button class="cdbtn w" onclick="cdReset()">Stay here</button></div></div>`;
   sayFree(y?'You did it, '+nm+'!':'Yay! Well done, '+nm+'!','en');CD.lastRes='It worked!'}
