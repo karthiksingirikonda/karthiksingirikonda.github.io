@@ -240,7 +240,13 @@ function cdCss(){if(document.getElementById('cdCss'))return;const s=document.cre
 .cdovb{background:#fff;border-radius:20px;padding:14px;width:min(760px,100%);max-height:94vh;overflow:auto}
 .cdpick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cdpick button{border:2px solid #E5E7EB;background:#fff;border-radius:10px;font-size:20px;padding:4px 8px;min-width:40px}
 .cdpick button.on{border-color:#2A5FD6;background:#EEF2FF}
-.cdtl{border:0;border-radius:50%;width:40px;height:40px;flex:none;font-size:20px;background:#fff;box-shadow:0 1px 4px #0003;cursor:pointer}.cdtl.on{background:#C62828;color:#fff}
+.cdfield{flex:1;min-width:0;display:flex;align-items:center;gap:0;border:2px solid #C4B5FD;border-radius:12px;background:#fff;padding-right:4px;box-sizing:border-box}
+.cdfield.ta{align-items:flex-end;margin:8px 0;padding-bottom:4px}
+.cdfield input,.cdfield textarea{flex:1;min-width:0;border:0!important;outline:none;background:transparent;margin:0!important;padding:9px 10px!important;box-shadow:none!important;font:inherit;font-size:16px}
+.cdfield textarea{min-height:64px;resize:vertical}
+.cdtl{flex:none;border:0;background:none;box-shadow:none;width:36px;height:36px;padding:0;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;border-radius:10px;cursor:pointer}
+.cdtl:active{background:#F3E8FF}.cdtl.on{background:#C62828;color:#fff}
+.cdatt .cdfield{border-width:1px}
 .cdmenu{position:fixed;z-index:80;background:#fff;border-radius:16px;box-shadow:0 8px 30px #0004;padding:6px;display:flex;flex-direction:column;min-width:210px}
 .cdmenu button{border:0;background:none;text-align:left;padding:10px 12px;font:inherit;font-weight:800;font-size:16px;border-radius:10px}.cdmenu button:hover{background:#F3E8FF}
 .cdatt{display:flex;align-items:center;gap:8px;background:#fff;border:2px dashed #C4B5FD;border-radius:12px;padding:6px;margin:4px 0}.cdatt img{height:56px;border-radius:8px}.cdatt input{flex:1;min-width:0;border:1px solid #ddd;border-radius:8px;padding:6px;font:inherit}
@@ -258,8 +264,7 @@ function openCoding(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[
   :T('#E0F2FE','🐰','Bunny path',prog('bun'),"cdCourse('bun')")+T('#FFF6D6','🖍️','Draw',prog('kdraw'),"cdCourse('kdraw')")+T('#E9F7E2','🎨','Free draw','draw anything',"cdFree('kart')")+T('#FDEBF3','⭐','My blocks',st.mine.filter(m=>m.w==='kart'||m.w==='kmaze').length+' made',"cdMineList()");
  render(`<b style="font-size:22px">💻 Coding</b>
  <div class="cdmind" style="margin-top:8px"><b>💭 ${y?"What's in your mind?":'What do you want to make?'}</b><div class="muted" style="font-size:14px">${y?'Type your idea – a game, a drawing, a story. '+cdHelper()+' will sit next to you and help you build it, one step at a time.':'Tell '+cdHelper()+'! We will make it together.'}</div>
- <textarea id="cdIdea" placeholder="${y?'I want to make… (a rocket flying to the moon, a robot maze, a flower garden…)':'I want… (a house, a sun, a flower…)'}"></textarea>
- <div class="cdrow" style="margin:-2px 0 8px">${cdTools('cdIdea')}</div><div id="cdIdea_att"></div>
+ <div class="cdfield ta"><textarea id="cdIdea" placeholder="${y?'I want to make… (a rocket flying to the moon, a robot maze, a flower garden…)':'I want… (a house, a sun, a flower…)'}"></textarea>${cdTools('cdIdea')}</div><div id="cdIdea_att"></div>
  <button class="cdbtn p" onclick="cdIdeaGo()">✨ ${y?'Build it with ':'Make it with '}${esc(cdHelper())}</button></div>
  <div class="kgrid">${tiles}</div>`,true)}
 function cdIdeaGo(){let t=(($('#cdIdea')||{}).value||'').trim();const at=cdAttTake('cdIdea');if(!t&&at)t='Something with my picture: '+at.n;if(!t)return toast(cdY()?'Type your idea first ✍️':'Type what you want 🖍️');const st=cdSt();const k=cdY()?'art':'kart';
@@ -285,7 +290,7 @@ async function cdOpen(o){++NAVSEQ;const SEQ=NAVSEQ;cdStop();cdCss();const L=cdLe
  setNav({v:'codeP',id:CHILD.id,c:o.c,i:o.i,p:o.p});const y=cdY();
  render(`<div class="cdtop"><b style="font-size:19px">${L.proj?'🛠️':CD_COURSES[L.c].ic} ${esc(L.t)}</b>${L.c?`<span class="muted">Level ${L.i+1}</span>`:''}<span style="flex:1"></span><button class="cdbtn w" onclick="cdHelpOpen()">💡 ${esc(cdHelper())}</button></div>
  ${L.proj&&L.proj.idea?`<div class="cdgoal">${L.proj.pic&&cdPic(L.proj.pic)?`<img src="${cdPic(L.proj.pic).src}" style="height:54px;border-radius:8px;vertical-align:middle;margin-right:6px">`:''}💭 My idea: ${esc(L.proj.idea)}</div>`:`<div class="cdgoal">🎯 ${esc(L.g)} <button class="cdbtn w" style="padding:2px 8px;font-size:14px" onclick="sayFree(${esc(JSON.stringify(L.g))},'en')">🔊</button></div>`}
- <div class="cdbar">💭<input id="cdMind" placeholder="${y?"What's in your mind? Ask "+esc(cdHelper())+'…':'Ask '+esc(cdHelper())+'…'}" onkeydown="if(event.key==='Enter')cdMindGo()">${cdTools('cdMind')}<button class="cdbtn p" style="padding:8px 10px" onclick="cdMindGo()">Ask</button></div><div id="cdMind_att"></div><div id="cdSlotM"></div>
+ <div class="cdbar">💭<div class="cdfield"><input id="cdMind" placeholder="${y?"What's in your mind? Ask "+esc(cdHelper())+'…':'Ask '+esc(cdHelper())+'…'}" onkeydown="if(event.key==='Enter')cdMindGo()">${cdTools('cdMind')}</div><button class="cdbtn p" style="padding:8px 10px" onclick="cdMindGo()">Ask</button></div><div id="cdMind_att"></div><div id="cdSlotM"></div>
  <div class="cdwrap"><div class="cdstage"><canvas id="cdCv" width="400" height="400"></canvas>
   <div class="cdrow"><button class="cdbtn g" id="cdRunB" onclick="cdRunGo()">▶ Run</button><button class="cdbtn w" onclick="cdReset()">⟲ Reset</button>${L.max?`<span class="cdcount" id="cdCount"></span>`:''}</div>
   <div id="cdMsg"></div></div><div class="cdws" id="cdWs"><div class="card muted" style="margin:20px;text-align:center">Loading blocks…</div></div><div id="cdSlotD" style="display:contents"></div></div>`,true);
@@ -399,7 +404,7 @@ function cdResult(L,W,R){const el=$('#cdMsg');const y=cdY(),nm=cdName();let ok=f
   if(!y)sayFree(why,'en');CD.lastRes=why}}
 
 /* ---------- helper beside the blocks ---------- */
-function cdHelpOpen(){let h=$('#cdHelp');const slot=$(matchMedia('(max-width:820px)').matches?'#cdSlotM':'#cdSlotD');if(!slot)return;if(h&&h.parentNode!==slot){h.remove();h=null}if(!h){slot.insertAdjacentHTML('beforeend',`<div class="cdh" id="cdHelp"><div class="cdhh">💡 ${esc(cdHelper())} <span style="font-weight:600;font-size:13px;opacity:.85">– your coding helper</span><span style="flex:1"></span><button class="cdbtn" style="background:#ffffff33;padding:4px 10px" onclick="cdHelpClose()">✕</button></div><div class="cdhm" id="cdHm"></div><div id="cdHin_att"></div><div class="cdhi"><input id="cdHin" placeholder="Ask anything…" onkeydown="if(event.key==='Enter')cdHelpSend()">${cdTools('cdHin')}<button class="cdbtn p" onclick="cdHelpSend()">Send</button></div></div>`);h=$('#cdHelp')}
+function cdHelpOpen(){let h=$('#cdHelp');const slot=$(matchMedia('(max-width:820px)').matches?'#cdSlotM':'#cdSlotD');if(!slot)return;if(h&&h.parentNode!==slot){h.remove();h=null}if(!h){slot.insertAdjacentHTML('beforeend',`<div class="cdh" id="cdHelp"><div class="cdhh">💡 ${esc(cdHelper())} <span style="font-weight:600;font-size:13px;opacity:.85">– your coding helper</span><span style="flex:1"></span><button class="cdbtn" style="background:#ffffff33;padding:4px 10px" onclick="cdHelpClose()">✕</button></div><div class="cdhm" id="cdHm"></div><div id="cdHin_att"></div><div class="cdhi"><div class="cdfield"><input id="cdHin" placeholder="Ask anything…" onkeydown="if(event.key==='Enter')cdHelpSend()">${cdTools('cdHin')}</div><button class="cdbtn p" onclick="cdHelpSend()">Send</button></div></div>`);h=$('#cdHelp')}
  h.classList.remove('hid');cdHelpDraw();setTimeout(cdResize,30)}
 function cdHelpClose(){const h=$('#cdHelp');h&&h.classList.add('hid');setTimeout(cdResize,30)}
 function cdHelpDraw(){const m=$('#cdHm');if(!m)return;const y=cdY();
@@ -438,8 +443,8 @@ async function cdMkOpen(L,edit){await cdLoad();cdMkClose();const y=cdY();const m
  CD.mk={m,L};$('#app').insertAdjacentHTML('beforeend',`<div class="cdov" id="cdMk"><div class="cdovb">
  <b style="font-size:19px">➕ ${edit?'Change my block':'Make my own block'}</b>
  <div class="cdmind" style="padding:10px;margin-top:8px"><b>💭 ${y?'What block do you want to make? Ask '+esc(cdHelper()):'What should your block do? Tell '+esc(cdHelper())}</b>
- <div class="cdbar" style="margin:6px 0 0;background:#fff"><input id="cdMkD" placeholder="${y?(L.w==='maze'?'e.g. move 3 steps and turn right':'e.g. draw a square, a star, a zig-zag'):'e.g. go 2 times and turn'}" onkeydown="if(event.key==='Enter')cdMkAI()">${cdTools('cdMkD')}<button class="cdbtn p" style="padding:8px 10px" onclick="cdMkAI()">✨ Ask</button></div><div id="cdMkD_att"></div><div id="cdMkAns" style="margin-top:6px;font-weight:700"></div></div>
- <div style="margin-top:8px;font-weight:800">1. Name</div><div class="cdbar" style="margin:4px 0;background:none;padding:0"><input id="cdMkN" maxlength="24" value="${esc(m.n)}" placeholder="${y?'e.g. zig-zag, square, jump twice':'e.g. hop'}">${cdTools('cdMkN')}</div><div id="cdMkN_att" style="display:none"></div>
+ <div class="cdbar" style="margin:6px 0 0;background:#fff"><div class="cdfield"><input id="cdMkD" placeholder="${y?(L.w==='maze'?'e.g. move 3 steps and turn right':'e.g. draw a square, a star, a zig-zag'):'e.g. go 2 times and turn'}" onkeydown="if(event.key==='Enter')cdMkAI()">${cdTools('cdMkD')}</div><button class="cdbtn p" style="padding:8px 10px" onclick="cdMkAI()">✨ Ask</button></div><div id="cdMkD_att"></div><div id="cdMkAns" style="margin-top:6px;font-weight:700"></div></div>
+ <div style="margin-top:8px;font-weight:800">1. Name</div><div class="cdbar" style="margin:4px 0;background:none;padding:0"><div class="cdfield"><input id="cdMkN" maxlength="24" value="${esc(m.n)}" placeholder="${y?'e.g. zig-zag, square, jump twice':'e.g. hop'}">${cdTools('cdMkN')}</div></div><div id="cdMkN_att" style="display:none"></div>
  <div style="margin-top:8px;font-weight:800">2. Picture</div><div class="cdpick" id="cdMkE">${CD_EMO.map(e=>`<button class="${e===m.e?'on':''}" onclick="cdMkPick('e','${e}',this)">${e}</button>`).join('')}</div>
  <div style="font-weight:800">3. Colour</div><div class="cdpick" id="cdMkC">${CD_MKCOL.map(c=>`<button class="${c===m.c?'on':''}" style="background:${c}" onclick="cdMkPick('c','${c}',this)">&nbsp;</button>`).join('')}</div>
  <div style="font-weight:800">4. What does it do?</div><div class="muted" style="font-size:14px">⬅️ Tap a group on the left (${y?'Move, Loops…':'Move, Again…'}) and drag blocks into <b>🧩 my block does</b> – or tell ${esc(cdHelper())} at the top and the blocks come in by themselves. You can change any block after.</div>
@@ -498,7 +503,7 @@ function cdMyPics(id){cdMenuClose();const ps=cdPics();$('#app').insertAdjacentHT
 function cdPicDel(id,pid){cdLsPut('pics',cdPics().filter(x=>x.id!==pid));delete CDIMG[pid];const o=$('#cdPicsOv');o&&o.remove();if(cdPics().length)cdMyPics(id)}
 const CDATT={};
 function cdAtt(id,pid){CDATT[id]=pid;const box=$('#'+id+'_att');const p=cdPic(pid);if(!box||!p)return;
- box.innerHTML=`<div class="cdatt"><img src="${p.src}"><input id="${id}_attn" value="${esc(p.n)}" placeholder="What is it?" onchange="cdPicName('${pid}',this.value)"><button class="cdtl" id="${id}_attn_mic" onclick="cdMic('${id}_attn')">🎤</button><button class="cdtl" onclick="cdAttClear('${id}')">✕</button></div>`;toast(cdY()?'Picture added! Give it a name 🖼️':'Picture added! 🖼️')}
+ box.innerHTML=`<div class="cdatt"><img src="${p.src}"><div class="cdfield"><input id="${id}_attn" value="${esc(p.n)}" placeholder="What is it?" onchange="cdPicName('${pid}',this.value)"><button class="cdtl" id="${id}_attn_mic" onclick="cdMic('${id}_attn')">🎤</button></div><button class="cdtl" onclick="cdAttClear('${id}')">✕</button></div>`;toast(cdY()?'Picture added! Give it a name 🖼️':'Picture added! 🖼️')}
 function cdPicName(pid,n){n=String(n||'').trim().slice(0,30);if(!n)return;const ps=cdPics();const p=ps.find(x=>x.id===pid);if(p){p.n=n;cdLsPut('pics',ps)}}
 function cdAttClear(id){delete CDATT[id];const b=$('#'+id+'_att');if(b)b.innerHTML=''}
 function cdAttTake(id){const pid=CDATT[id];if(!pid)return null;const ni=$('#'+id+'_attn');if(ni)cdPicName(pid,ni.value);cdAttClear(id);return cdPic(pid)||null}
