@@ -437,10 +437,12 @@ const CD_MKCOL=['#C2367C','#E8533D','#F08A24','#1E9E55','#13A89E','#2E6FD8','#8E
 async function cdMkOpen(L,edit){await cdLoad();cdMkClose();const y=cdY();const m=edit?Object.assign({},edit):{id:'b'+Date.now().toString(36),n:'',e:CD_EMO[0],c:CD_MKCOL[0],w:cdKw(L.w)};
  CD.mk={m,L};$('#app').insertAdjacentHTML('beforeend',`<div class="cdov" id="cdMk"><div class="cdovb">
  <b style="font-size:19px">➕ ${edit?'Change my block':'Make my own block'}</b>
- <div style="margin-top:8px;font-weight:800">1. Name</div><input id="cdMkN" maxlength="24" value="${esc(m.n)}" placeholder="${y?'e.g. zig-zag, square, jump twice':'e.g. hop'}" style="width:100%;box-sizing:border-box;border:2px solid #C4B5FD;border-radius:10px;padding:8px;font:inherit;font-size:16px">
+ <div class="cdmind" style="padding:10px;margin-top:8px"><b>💭 ${y?'What block do you want to make? Ask '+esc(cdHelper()):'What should your block do? Tell '+esc(cdHelper())}</b>
+ <div class="cdbar" style="margin:6px 0 0;background:#fff"><input id="cdMkD" placeholder="${y?(L.w==='maze'?'e.g. move 3 steps and turn right':'e.g. draw a square, a star, a zig-zag'):'e.g. go 2 times and turn'}" onkeydown="if(event.key==='Enter')cdMkAI()">${cdTools('cdMkD')}<button class="cdbtn p" style="padding:8px 10px" onclick="cdMkAI()">✨ Ask</button></div><div id="cdMkD_att"></div><div id="cdMkAns" style="margin-top:6px;font-weight:700"></div></div>
+ <div style="margin-top:8px;font-weight:800">1. Name</div><div class="cdbar" style="margin:4px 0;background:none;padding:0"><input id="cdMkN" maxlength="24" value="${esc(m.n)}" placeholder="${y?'e.g. zig-zag, square, jump twice':'e.g. hop'}">${cdTools('cdMkN')}</div><div id="cdMkN_att" style="display:none"></div>
  <div style="margin-top:8px;font-weight:800">2. Picture</div><div class="cdpick" id="cdMkE">${CD_EMO.map(e=>`<button class="${e===m.e?'on':''}" onclick="cdMkPick('e','${e}',this)">${e}</button>`).join('')}</div>
  <div style="font-weight:800">3. Colour</div><div class="cdpick" id="cdMkC">${CD_MKCOL.map(c=>`<button class="${c===m.c?'on':''}" style="background:${c}" onclick="cdMkPick('c','${c}',this)">&nbsp;</button>`).join('')}</div>
- <div style="font-weight:800">4. What does it do? Put blocks inside 🧩 my block does:</div>
+ <div style="font-weight:800">4. What does it do?</div><div class="muted" style="font-size:14px">⬅️ Tap a group on the left (${y?'Move, Loops…':'Move, Again…'}) and drag blocks into <b>🧩 my block does</b> – or tell ${esc(cdHelper())} at the top and the blocks come in by themselves. You can change any block after.</div>
  <div id="cdMkWs" style="height:46vh;min-height:280px;border-radius:14px;overflow:hidden;box-shadow:0 1px 6px #0002;margin-top:6px"></div>
  <div class="cdrow" style="margin-top:10px"><button class="cdbtn g" onclick="cdMkSave()">✅ Save my block</button><button class="cdbtn w" onclick="cdMkClose()">Cancel</button>${edit?`<button class="cdbtn w" style="color:#B91C1C" onclick="cdMkDel('${m.id}')">🗑️ Delete</button>`:''}</div></div></div>`);
  const base=Object.assign({},L,{b:L.b.filter(x=>x!=='fn'&&x!=='mine')});const tb=cdToolbox(base);tb.contents=tb.contents.filter(c=>!c.custom).map(c=>Object.assign({},c,{contents:c.contents.filter(i=>i.kind!=='button')}));
@@ -496,7 +498,57 @@ function cdMyPics(id){cdMenuClose();const ps=cdPics();$('#app').insertAdjacentHT
 function cdPicDel(id,pid){cdLsPut('pics',cdPics().filter(x=>x.id!==pid));delete CDIMG[pid];const o=$('#cdPicsOv');o&&o.remove();if(cdPics().length)cdMyPics(id)}
 const CDATT={};
 function cdAtt(id,pid){CDATT[id]=pid;const box=$('#'+id+'_att');const p=cdPic(pid);if(!box||!p)return;
- box.innerHTML=`<div class="cdatt"><img src="${p.src}"><input id="${id}_attn" value="${esc(p.n)}" placeholder="What is it?" onchange="cdPicName('${pid}',this.value)"><button class="cdtl" onclick="cdAttClear('${id}')">✕</button></div>`;toast(cdY()?'Picture added! Give it a name 🖼️':'Picture added! 🖼️')}
+ box.innerHTML=`<div class="cdatt"><img src="${p.src}"><input id="${id}_attn" value="${esc(p.n)}" placeholder="What is it?" onchange="cdPicName('${pid}',this.value)"><button class="cdtl" id="${id}_attn_mic" onclick="cdMic('${id}_attn')">🎤</button><button class="cdtl" onclick="cdAttClear('${id}')">✕</button></div>`;toast(cdY()?'Picture added! Give it a name 🖼️':'Picture added! 🖼️')}
 function cdPicName(pid,n){n=String(n||'').trim().slice(0,30);if(!n)return;const ps=cdPics();const p=ps.find(x=>x.id===pid);if(p){p.n=n;cdLsPut('pics',ps)}}
 function cdAttClear(id){delete CDATT[id];const b=$('#'+id+'_att');if(b)b.innerHTML=''}
 function cdAttTake(id){const pid=CDATT[id];if(!pid)return null;const ni=$('#'+id+'_attn');if(ni)cdPicName(pid,ni.value);cdAttClear(id);return cdPic(pid)||null}
+
+/* ---------- ✨ block maker: say or type what the block should do → the helper writes it, the app turns it into real blocks ---------- */
+function cdMkCmds(L){const has=t=>L.b.indexOf(t)>=0,kid=!cdY(),out=[];
+ if(L.w==='maze'){if(has('kd_go'))out.push('go');if(has('kd_left')||has('kd_right'))out.push('turn left','turn right');if(has('kd_rep'))out.push('do N times {  (N = 2 to 6)');
+  if(has('mz_fwd'))out.push('move forward');if(has('mz_turn'))out.push('turn left','turn right');if(has('cd_repeat'))out.push('repeat N times {');if(has('mz_until'))out.push('repeat until goal {');if(has('mz_while'))out.push('while path ahead|left|right {');if(has('mz_if')||has('mz_ifelse'))out.push('if path ahead|left|right {','} else {')}
+ else{if(has('kd_go'))out.push('go   (one step of 60)');if(has('kd_left'))out.push('turn left   (90)');if(has('kd_right'))out.push('turn right   (90)');if(has('kd_rep'))out.push('do N times {  (N = 2 to 6)');
+  if(has('ar_move'))out.push('move forward N','move backward N');if(has('ar_turn'))out.push('turn right N','turn left N   (N in degrees)');if(has('ar_jump'))out.push('jump forward N','jump backward N');if(has('cd_repeat'))out.push('repeat N times {');
+  if(has('ar_color'))out.push('colour red|orange|yellow|green|blue|purple|brown|black|white|rainbow');if(has('ar_width'))out.push('pen size N');if(has('ar_pen'))out.push('pen up','pen down');if(has('ar_circle'))out.push('circle N');if(has('ar_stamp'))out.push('stamp '+CD_STAMPS.join(' or '));if(has('ar_say'))out.push('say WORDS');if(has('ar_wait'))out.push('wait N')}
+ out.push('}   (closes a repeat / if)');return [...new Set(out)]}
+function cdParse(text,L){const has=t=>L.b.indexOf(t)>=0,maze=L.w==='maze';const root={list:[]};const st=[root];let id=0;const B=(type,fields)=>({type,id:'g'+Date.now().toString(36)+(++id),fields});
+ const add=b=>st[st.length-1].list.push(b);const open=(b,key)=>{add(b);const f={list:[],b,key};st.push(f)};const pd=w=>({ahead:'F',left:'L',right:'R'}[w]||'F');
+ const colours={red:'#E53935',orange:'#FB8C00',yellow:'#FDD835',green:'#43A047',blue:'#1E88E5',purple:'#8E24AA',brown:'#795548',black:'#222222',white:'#FFFFFF',rainbow:'rainbow'};
+ String(text||'').split('\n').forEach(raw=>{let ln=raw.replace(/^[\s\-*•\d.)]+(?=[a-z}])/i,'').trim();const lo=ln.toLowerCase();let m;if(!lo||/^name\s*:/.test(lo))return;
+  if(/^}\s*else\s*{?/.test(lo)){const f=st[st.length-1];if(st.length>1&&f.b&&(f.b.type==='mz_if'||f.b.type==='mz_ifelse')){f.b.inputs=f.b.inputs||{};if(f.list.length)f.b.inputs[f.key]={_l:f.list};if(has('mz_ifelse'))f.b.type='mz_ifelse';f.list=[];f.key='ELSE'}return}
+  if(/^}/.test(lo)){if(st.length>1){const f=st.pop();if(f.b){f.b.inputs=f.b.inputs||{};if(f.list.length)f.b.inputs[f.key]={_l:f.list}}else st[st.length-1].list.push(...f.list)}return}
+  const opener=/{\s*$/.test(lo);const flat=()=>{if(opener)st.push({list:[],b:null})};
+  if((m=/^(?:repeat|do)\s+(\d+)/.exec(lo))&&opener){const n=+m[1];if(has('kd_rep'))open(B('kd_rep',{N:String(Math.max(2,Math.min(6,n)))}),'DO');else if(has('cd_repeat'))open(B('cd_repeat',{N:Math.max(1,Math.min(100,n))}),'DO');else flat();return}
+  if(/^repeat until/.test(lo)&&opener){has('mz_until')?open(B('mz_until',{}),'DO'):flat();return}
+  if((m=/^while path (ahead|left|right)/.exec(lo))&&opener){has('mz_while')?open(B('mz_while',{P:pd(m[1])}),'DO'):flat();return}
+  if((m=/^if path (ahead|left|right)/.exec(lo))&&opener){has('mz_if')||has('mz_ifelse')?open(B(has('mz_if')?'mz_if':'mz_ifelse',{P:pd(m[1])}),'DO'):flat();return}
+  if(opener){flat();return}
+  if(/^(go|move forward|forward)$/.test(lo)||(maze&&/^move forward/.test(lo))){if(has('kd_go'))add(B('kd_go'));else if(has('mz_fwd'))add(B('mz_fwd'));else if(has('ar_move'))add(B('ar_move',{D:'F',N:100}));return}
+  if((m=/^turn (left|right)\s*(\d+)?/.exec(lo))){const Lt=m[1]==='left';if(has('ar_turn')&&!maze)add(B('ar_turn',{D:Lt?'L':'R',N:+(m[2]||90)}));else if(has(Lt?'kd_left':'kd_right'))add(B(Lt?'kd_left':'kd_right'));else if(has('mz_turn'))add(B('mz_turn',{D:Lt?'L':'R'}));return}
+  if((m=/^move (forward|backward)\s+(\d+)/.exec(lo))&&has('ar_move')){add(B('ar_move',{D:m[1]==='backward'?'B':'F',N:Math.min(400,+m[2])}));return}
+  if((m=/^jump (forward|backward)\s+(\d+)/.exec(lo))&&has('ar_jump')){add(B('ar_jump',{D:m[1]==='backward'?'B':'F',N:Math.min(400,+m[2])}));return}
+  if((m=/^colou?r\s+(\w+)/.exec(lo))&&has('ar_color')&&colours[m[1]]){add(B('ar_color',{C:colours[m[1]]}));return}
+  if((m=/^pen size\s+(\d+)/.exec(lo))&&has('ar_width')){add(B('ar_width',{N:Math.min(30,+m[1])}));return}
+  if((m=/^pen (up|down)/.exec(lo))&&has('ar_pen')){add(B('ar_pen',{D:m[1]==='up'?'U':'D'}));return}
+  if((m=/^circle\s+(\d+)/.exec(lo))&&has('ar_circle')){add(B('ar_circle',{N:Math.max(2,Math.min(190,+m[1]))}));return}
+  if((m=/^stamp\s+(\S+)/.exec(ln))&&has('ar_stamp')){add(B('ar_stamp',{E:CD_STAMPS.indexOf(m[1])>=0?m[1]:'⭐'}));return}
+  if((m=/^say\s+(.+)/i.exec(ln))&&has('ar_say')){add(B('ar_say',{T:m[1].replace(/^["']|["']$/g,'').slice(0,40)}));return}
+  if((m=/^wait\s+(\d+)/.exec(lo))&&has('ar_wait')){add(B('ar_wait',{N:Math.min(5,+m[1])}));return}});
+ while(st.length>1){const f=st.pop();if(f.b){f.b.inputs=f.b.inputs||{};if(f.list.length)f.b.inputs[f.key]={_l:f.list}}else st[st.length-1].list.push(...f.list)}
+ const link=list=>{for(let i=0;i<list.length-1;i++)list[i].next={block:list[i+1]};return list[0]||null};
+ /* inner lists were linked when they were stored as first-of-list only, so link every list as we go */
+ const deep=list=>{list.forEach(b=>{Object.keys(b.inputs||{}).forEach(k=>{const v=b.inputs[k];if(v&&v._l)b.inputs[k]={block:deep(v._l)}})});return link(list)};
+ return deep(root.list)}
+async function cdMkAI(){const K=CD.mk;if(!K)return;const i=$('#cdMkD');let t=(i&&i.value||'').trim();const at=cdAttTake('cdMkD');if(at&&!t)t='something like my picture "'+at.n+'"';if(!t)return toast(cdY()?'Type or say what your block should do 💭':'Say what it should do 🎤');
+ const y=cdY(),L=K.L,ans=$('#cdMkAns');if(ans)ans.textContent='💡 '+cdHelper()+' is making it…';
+ const q=`(Block maker) ${cdName()} (${y?'age 10':'age 5'}) is making their OWN coding block in a ${L.w==='maze'?'maze game (a robot moves on a grid of squares)':'drawing game (an artist draws lines; page is 400 x 400, starts facing up)'}.
+They want the block to: "${t}"
+Write the block using ONLY these commands, one per line, nothing else:
+${cdMkCmds(L).join('\n')}
+Rules: first line "NAME: " + a short fun name (1–3 words). Then the commands, one per line. Use { and } for repeat/if exactly as shown. Keep it short and simple (under 15 lines). Numbers must be whole numbers. Last line: "SAY: " + one short friendly sentence for the child saying what the block does and that they can change any number.`;
+ let r='';try{const x=await api('talk',CHILD.id,'story',q);r=String(x&&(x.text||x.say)||'')}catch(e){}if(CD.mk!==K)return;
+ const body=cdParse(r.replace(/```\w*/g,''),L);if(!body){if(ans)ans.textContent=y?'Hmm, I could not make that one. Try saying it a different way, or drag the blocks yourself ⬅️':'Try again!';return}
+ const nm=(/NAME:\s*(.+)/i.exec(r)||[])[1];const say=(/SAY:\s*(.+)/i.exec(r)||[])[1]||(y?'Here it is! Look at the blocks and change any number you like.':'Here it is!');
+ const ni=$('#cdMkN');if(ni&&!ni.value.trim()&&nm)ni.value=nm.replace(/["*]/g,'').trim().slice(0,24);
+ try{const d=K.ws.getBlocksByType('cd_mydef',false)[0];const old=d.getInputTargetBlock('DO');if(old)old.dispose(false);const b=Blockly.serialization.blocks.append(body,K.ws);d.getInput('DO').connection.connect(b.previousConnection)}catch(e){if(ans)ans.textContent='Could not put the blocks in – try again';return}
+ if(ans)ans.textContent='💡 '+say.trim();if(!y)sayFree(say,'en')}

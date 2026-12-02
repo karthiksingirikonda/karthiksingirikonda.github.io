@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v230 · Wed 2/12 6:36 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v231 · Wed 2/12 6:45 PM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -2685,7 +2685,7 @@ function pollThread(){const w=askWho();if(!w)return updateDot();const open=!$('#
 setInterval(()=>{if(document.visibilityState==='visible'&&(ADMIN||CHILD))pollThread()},60000);
 async function askSend(mode){mode=mode||'ask';askStopMic();const t=$('#askBox').value.trim();if(!t)return;$('#askBox').value='';
  const box=$('#thread');if(box){box.insertAdjacentHTML('beforeend',`<div class="pmsg">${mode==='change'?'🛠️ ':''}${esc(t)}</div><div class="cmsg" id="thinkC">• • •</div>`);box.scrollTop=box.scrollHeight}
- try{const sc=askScreenNow();if(KIDASK){const k=KIDASK;const list=await api('kidChat',k,t,sc+' | '+ASK_ANY+' | Reply only in simple English, even if the message is in Telugu.',mode);memPut(ckey('kidThread',[k]),list);drawThread(list,k);return}const list=await api('adminChat',ADMIN.token,t,sc+' | '+ASK_ANY,mode);memPut(ckey('adminThread',[ADMIN.token]),list);drawThread(list,'admin')}catch(e){const c=$('#thinkC');c&&c.remove()}}
+ try{const sc=askScreenNow();if(KIDASK){const k=KIDASK;const list=await api('kidChat',k,t,sc+' | '+ASK_ANY+(mode==='change'?' | '+ASK_QUICK:'')+' | Reply only in simple English, even if the message is in Telugu.',mode);memPut(ckey('kidThread',[k]),list);drawThread(list,k);return}const list=await api('adminChat',ADMIN.token,t,sc+' | '+ASK_ANY+(mode==='change'?' | '+ASK_QUICK:''),mode);memPut(ckey('adminThread',[ADMIN.token]),list);drawThread(list,'admin')}catch(e){const c=$('#thinkC');c&&c.remove()}}
 async function confirmP(id,yes){const box=$('#thread');if(box){box.insertAdjacentHTML('beforeend',`<div class="cmsg" id="thinkC">• • •</div>`);box.scrollTop=box.scrollHeight}
  try{if(KIDASK){const k=KIDASK;const list=await api('kidConfirm',k,id,yes);memPut(ckey('kidThread',[k]),list);drawThread(list,k);return}const list=await api('adminConfirm',ADMIN.token,id,yes);memPut(ckey('adminThread',[ADMIN.token]),list);drawThread(list,'admin')}catch(e){const c=$('#thinkC');c&&c.remove()}}
 function waitOk(id){try{return !!localStorage.getItem('ydWait_'+id)}catch(e){return false}}
@@ -2698,6 +2698,8 @@ function nowPrompt(id){const m=(THREAD||[]).find(x=>x.request&&x.request.id===id
 async function okReq(id){if(KIDASK){const k=KIDASK;await api('kidApprove',k,id);const t=await api('kidThread',k);memPut(ckey('kidThread',[k]),t);drawThread(t,k);return}await api('adminApproveRequest',ADMIN.token,id);pollThread()}
 // v227: App changes looks at the screen that is open RIGHT NOW (read again at every send), and can change any other screen too without asking the child to open it
 const ASK_ANY='The screen named here is the one open right now – use it when the message says "this", "here" or names nothing. If the message names a different screen or tile (for example Games, Songs, Homework, Learn, the home page or Ditya\'s screen), work on THAT screen directly; never ask the child to open it first.';
+// v231: App changes must catch the request in ONE go (it kept going round for 1–2 hours restating its own idea)
+const ASK_QUICK='HOW TO HANDLE A CHANGE REQUEST: Take the person at their exact words – do not add your own ideas or redesign. If the message mixes Telugu and English or is a dictated voice message, work out the meaning yourself. Reply with ONE short line saying exactly what will change (their words, on which screen), then make the change straight away (or give the one Yes button if a confirm is needed). Ask at most ONE short question, and only if the request truly cannot be done without it – never ask about things you can decide sensibly. Never repeat or re-explain a plan already given; if the person says yes / ok / do it / correct / same as I said, do it now. If they correct you, use the correction exactly and do it, without arguing or re-planning.';
 function askScreenNow(){const n=getNav()||{};const nm=screenName();const v=n.v||'home';const el=$('#askScreen');if(el)el.textContent=nm;return 'Open now: '+nm+' (screen id: '+v+(n.box?'/'+n.box:'')+(n.mode?'/'+n.mode:'')+')'}
 /* App changes box: hold the top bar (⠿) to move it, drag the ⤡ corner to make it bigger or smaller; goes back to normal when the app is opened again */
 let APOS=null;
@@ -2951,6 +2953,6 @@ function setPaidVoice(on){try{localStorage.setItem('ydPaidVoice',on?'1':'0')}cat
 <script src="edu/chars.js?v=v215"></script>
 <script src="edu.js?v=v215"></script>
 <script src="oly.js?v=v225"></script>
-<script src="coding.js?v=v230"></script>
+<script src="coding.js?v=v231"></script>
 </body>
 </html>
