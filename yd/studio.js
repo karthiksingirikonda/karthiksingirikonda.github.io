@@ -252,9 +252,9 @@ function l3Code(){const e=l3Check(1);if(e)return toast(e);l3Save();const l=L3.l;
 function l3ToMaze(l){/* code mode: walls stay walls, everything else is path; 🙂 start faces right, 🏁 = goal */const m=l.m.map(r=>r.split('').map(c=>c==='#'?'#':c==='F'?'G':c==='S'?'>':'.').join(''));return m}
 
 /* ---------- back + reopen ---------- */
-function studioBack(n){if(!n||!CHILD||!n.v||!/^code(2|3)/.test(String(n.v)))return false;if(n.v==='code2H'||n.v==='code3H'||n.v==='code3B'){sgStop();l3Stop();cdStop();openGames();return true}
+function studioBack(n){if(!n||!CHILD||!n.v||!/^code(2|3)/.test(String(n.v)))return false;if(n.v==='code3Ll'){try{qStop()}catch(e){}openGames();return true}if(n.v==='code3Le'){lv3Open();return true}if(n.v==='code3Lp'){try{qStop()}catch(e){}const w=LV3PLAY&&LV3PLAY.who;if(w&&w!=='yuvaan')lv3Shared(w);else lv3Open();return true}if(n.v==='code2H'||n.v==='code3H'||n.v==='code3B'){sgStop();l3Stop();cdStop();openGames();return true}
  if(n.v==='code2P'){sgStop();cdStop();openGame2D();return true}if(n.v==='code3E'){l3Stop();open3DBuild();return true}if(n.v==='code3G'){l3Stop();l3Edit(n.l);return true}return false}
-function studioRestore(n){if(n.v==='code2H')return openGame2D();if(n.v==='code2P')return sgOpen(n.g);if(n.v==='code3H')return open3DCode();if(n.v==='code3B')return open3DBuild();if(n.v==='code3E'||n.v==='code3G')return l3Edit(n.l);return openGames()}
+function studioRestore(n){if(/^code3L/.test(n.v))return lv3Open();if(n.v==='code2H')return openGame2D();if(n.v==='code2P')return sgOpen(n.g);if(n.v==='code3H')return open3DCode();if(n.v==='code3B')return open3DBuild();if(n.v==='code3E'||n.v==='code3G')return l3Edit(n.l);return openGames()}
 
 /* ---------- ✨ 3D level helper: say or type the level you want → the helper draws the grid for you (you can change any square after) ---------- */
 function l3IdeaBox(mode){return `<div class="cdmind" style="margin-top:8px"><b>💭 What 3D level is in your mind?</b><div class="cdfield ta"><textarea id="l3Idea" placeholder="e.g. a big maze with 5 gems and 2 enemies, a space castle, an ice path with boxes to jump…"></textarea>${cdTools('l3Idea')}</div><div id="l3Idea_att"></div><button class="cdbtn p" onclick="l3IdeaGo('${mode}')">✨ Build it with ${esc(cdHelper())}</button></div>`}
