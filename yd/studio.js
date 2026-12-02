@@ -1,7 +1,7 @@
 /* ---------- 🎮 Game makers (Wed 2/12/26) – Yuvaan's Games screen, next to "Build your 2D level":
    🎮 Build your 2D coding level – make a real 2D game with blocks (hero, things that fall/fly, score, lives, win/lose), play it with buttons.
    🧊 Build your 3D level – paint a level on a grid (walls, boxes to jump, gems, enemies, goal) and play it in 3D.
-   🤖 Make your 3D coding level – the 3D Maze course (15 levels + 🚀 Boost up) and his own 3D levels solved with code blocks.
+   🤖 Build your 3D coding level – the 3D Maze course (15 levels + 🚀 Boost up) and his own 3D levels solved with code blocks.
    Uses coding.js (blocks library, helper beside, 🎤/➕). 3D drawing library loads only when a 3D screen opens.
    Saved on the phone: ydCODE_<kid>_g2d (games), _l3d (3D levels). ---------- */
 const SG={run:null,raf:0,keys:{},ws:null};
@@ -183,7 +183,7 @@ function cd3Draw(W,fr){if(!CD3)return;const p=fr||{x:W.x,y:W.y,d:W.d};if(!fr){CD
 /* ---------- 🤖 Make your 3D coding level (hub) ---------- */
 function open3DCode(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();++NAVSEQ;cdStop();sgStop();cdCss();setNav({v:'code3H',id:CHILD.id});const st=cdSt();
  const N=cdNum('m3d');let d=0;for(let i=0;i<N;i++)if(st.done['m3d'+i])d++;const mine=sgList('l3d');
- render(`<b style="font-size:22px">🤖 Make your 3D coding level</b><div class="muted" style="margin-top:4px">Code the robot in a 3D world. Play the 3D course, or build your own 3D level and solve it with code blocks.</div>
+ render(`<b style="font-size:22px">🤖 Build your 3D coding level</b><div class="muted" style="margin-top:4px">Code the robot in a 3D world. Play the 3D course, or build your own 3D level and solve it with code blocks.</div>${l3IdeaBox('code')}
  <div class="kgrid"><button class="kt" style="background:#E0F2FE" onclick="cdCourse('m3d')"><span>🤖</span>3D Maze course<small style="font-weight:700;font-size:12px;opacity:.75">${d} / ${N} done</small></button>
  <button class="kt" style="background:#FFF3E0" onclick="l3New('code')"><span>🛠️</span>Build a 3D coding level<small style="font-weight:700;font-size:12px;opacity:.75">draw it, then code it</small></button></div>
  <div style="font-weight:800;margin-top:12px">My 3D levels (${mine.length})</div><div class="cdlv">${mine.map(l=>`<button onclick="l3Edit('${l.id}')">🧊 ${esc(l.n)}<div style="font-size:12px;opacity:.6;margin-top:4px">${l.won?'🎮 won':''} ${l.coded?'🤖 coded ⭐'+l.coded:''}</div></button>`).join('')||'<div class="muted">None yet.</div>'}</div>`,true)}
@@ -192,7 +192,7 @@ function open3DCode(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[
 const L3W=14,L3H=10;const L3T=[['#','🧱','Wall'],['.','⬜','Floor'],['b','📦','Box (jump on it)'],['*','💎','Gem'],['e','👾','Enemy'],['F','🏁','Goal'],['S','🙂','Start']];
 let L3=null;
 function open3DBuild(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();++NAVSEQ;cdStop();sgStop();l3Stop();cdCss();setNav({v:'code3B',id:CHILD.id});const mine=sgList('l3d');
- render(`<b style="font-size:22px">🧊 Build your 3D level</b><div class="muted" style="margin-top:4px">Paint walls, boxes, gems, enemies and a goal – then play it in 3D! You can also solve it with code.</div>
+ render(`<b style="font-size:22px">🧊 Build your 3D level</b><div class="muted" style="margin-top:4px">Paint walls, boxes, gems, enemies and a goal – then play it in 3D! You can also solve it with code.</div>${l3IdeaBox('play')}
  <div class="cdrow"><button class="cdbtn g" onclick="l3New('play')">➕ New 3D level</button></div>
  <div class="cdlv">${mine.map(l=>`<button onclick="l3Edit('${l.id}')">🧊 ${esc(l.n)}<div style="font-size:12px;opacity:.6;margin-top:4px">${{grass:'🌳',space:'🌌',ice:'🧊',lava:'🌋',candy:'🍭'}[l.th]||''} ${l.won?'🎮 won':'not won yet'}${l.coded?' · 🤖 ⭐'+l.coded:''}</div></button>`).join('')||'<div class="muted">No 3D levels yet.</div>'}</div>`,true)}
 function l3New(mode){const mine=sgList('l3d');const m=[...Array(L3H)].map((_,y)=>[...Array(L3W)].map((_,x)=>(y===0||x===0||y===L3H-1||x===L3W-1)?'#':'.').join(''));
@@ -200,6 +200,7 @@ function l3New(mode){const mine=sgList('l3d');const m=[...Array(L3H)].map((_,y)=
  const l={id:'l'+Date.now().toString(36),n:'My 3D level '+(mine.length+1),th:'grass',m:r.map(x=>x.join('')),ts:Date.now()};mine.unshift(l);sgPutList('l3d',mine.slice(0,30));l3Edit(l.id,mode)}
 function l3Edit(id,mode){++NAVSEQ;cdStop();sgStop();l3Stop();cdCss();const l=sgList('l3d').find(x=>x.id===id);if(!l)return open3DBuild();setNav({v:'code3E',id:CHILD.id,l:id});L3={l:JSON.parse(JSON.stringify(l)),tool:'#'};
  render(`<div class="cdtop"><b style="font-size:19px">🧊</b><div class="cdfield" style="max-width:320px"><input id="l3N" value="${esc(l.n)}" onchange="l3Name(this.value)">${cdTools('l3N')}</div></div><div id="l3N_att" style="display:none"></div>
+ <div class="cdbar">💭<div class="cdfield"><input id="l3Mind" placeholder="What 3D level is in your mind? Ask ${esc(cdHelper())} to build it…" onkeydown="if(event.key==='Enter')l3MindGo()">${cdTools('l3Mind')}</div><button class="cdbtn p" style="padding:8px 10px" onclick="l3MindGo()">✨ Ask</button></div><div id="l3Mind_att"></div><div id="l3Ans" style="font-weight:700;margin:2px 0 6px"></div>
  <div class="cdpick" id="l3Tools">${L3T.map(t=>`<button title="${t[2]}" class="${t[0]==='#'?'on':''}" onclick="l3Tool('${t[0]}',this)">${t[1]}<div style="font-size:11px;font-weight:700">${t[2].split(' ')[0]}</div></button>`).join('')}</div>
  <div class="cdpick">${Object.keys(SG3TH).map(k=>`<button class="${l.th===k?'on':''}" onclick="l3Theme('${k}',this)" style="font-size:15px">${{grass:'🌳 Grass',space:'🌌 Space',ice:'🧊 Ice',lava:'🌋 Lava',candy:'🍭 Candy'}[k]}</button>`).join('')}</div>
  <canvas id="l3Cv" width="560" height="400" style="width:100%;max-width:560px;border-radius:14px;box-shadow:0 2px 8px #0002;touch-action:none;background:#fff"></canvas>
@@ -254,3 +255,25 @@ function l3ToMaze(l){/* code mode: walls stay walls, everything else is path; �
 function studioBack(n){if(!n||!CHILD||!n.v||!/^code(2|3)/.test(String(n.v)))return false;if(n.v==='code2H'||n.v==='code3H'||n.v==='code3B'){sgStop();l3Stop();cdStop();openGames();return true}
  if(n.v==='code2P'){sgStop();cdStop();openGame2D();return true}if(n.v==='code3E'){l3Stop();open3DBuild();return true}if(n.v==='code3G'){l3Stop();l3Edit(n.l);return true}return false}
 function studioRestore(n){if(n.v==='code2H')return openGame2D();if(n.v==='code2P')return sgOpen(n.g);if(n.v==='code3H')return open3DCode();if(n.v==='code3B')return open3DBuild();if(n.v==='code3E'||n.v==='code3G')return l3Edit(n.l);return openGames()}
+
+/* ---------- ✨ 3D level helper: say or type the level you want → the helper draws the grid for you (you can change any square after) ---------- */
+function l3IdeaBox(mode){return `<div class="cdmind" style="margin-top:8px"><b>💭 What 3D level is in your mind?</b><div class="cdfield ta"><textarea id="l3Idea" placeholder="e.g. a big maze with 5 gems and 2 enemies, a space castle, an ice path with boxes to jump…"></textarea>${cdTools('l3Idea')}</div><div id="l3Idea_att"></div><button class="cdbtn p" onclick="l3IdeaGo('${mode}')">✨ Build it with ${esc(cdHelper())}</button></div>`}
+function l3IdeaGo(mode){const t=(($('#l3Idea')||{}).value||'').trim();cdAttTake('l3Idea');if(!t)return toast('Type or say your level idea 💭');l3New(mode);L3.l.n=t.slice(0,30);l3Save();const i=$('#l3Mind');if(i)i.value=t;l3MindGo(mode)}
+async function l3MindGo(mode){if(!L3)return;const i=$('#l3Mind');const t=(i&&i.value||'').trim();cdAttTake('l3Mind');if(!t)return toast('Type or say what level you want 💭');const ans=$('#l3Ans');if(ans)ans.textContent='💡 '+cdHelper()+' is building it…';const id=L3.l.id;
+ const q=`(3D level builder) ${cdName()} (age 10) wants a 3D game level: "${t}". Draw it as a grid of exactly ${L3H} lines, each exactly ${L3W} characters, using only:
+# wall   . floor   b box (low block to jump on)   * gem   e enemy (walks left-right)   S start (exactly one)   F goal (exactly one)
+Rules: the outside border is all #. There must be a clear way from S to F (boxes b are OK – the player can jump on them). Put every gem where the player can reach it. Keep enemies away from S.
+Reply with: line 1 "THEME: grass|space|ice|lava|candy", then the ${L3H} grid lines, then "SAY: " + one short friendly sentence for the child. No other words.`;
+ let r='';try{const x=await api('talk',CHILD.id,'story',q);r=String(x&&(x.text||x.say)||'')}catch(e){}if(!L3||L3.l.id!==id)return;
+ const g=l3FromText(r);if(!g){if(ans)ans.textContent='Hmm, I could not build that one. Try saying it another way, or paint it yourself 🖌️';return}
+ L3.l.m=g;const th=(/THEME:\s*(grass|space|ice|lava|candy)/i.exec(r)||[])[1];if(th)L3.l.th=th.toLowerCase();l3Save();l3Edit(id);const say=(/SAY:\s*(.+)/i.exec(r)||[])[1]||'Here is your level! Change any square you like, then press Play.';const a2=$('#l3Ans');if(a2)a2.textContent='💡 '+say.trim()}
+function l3FromText(r){const lines=String(r||'').replace(/```\w*/g,'').split('\n').map(x=>x.replace(/\s+$/,'')).filter(x=>/^[#.b*eSF ]{8,}$/.test(x.trim())).map(x=>x.trim().replace(/ /g,'.'));if(lines.length<5)return null;
+ const g=[...Array(L3H)].map((_,y)=>[...Array(L3W)].map((_,x)=>{const c=((lines[y]||'')[x])||'#';return (y===0||x===0||y===L3H-1||x===L3W-1)?'#':('#.b*eSF'.indexOf(c)>=0?c:'.')}));
+ const fix=(ch,dx,dy)=>{let first=null;g.forEach((r,y)=>r.forEach((c,x)=>{if(c===ch){if(first)r[x]='.';else first=[x,y]}}));if(!first){first=[dx,dy];g[dy][dx]=ch}return first};
+ const S=fix('S',1,1),F=fix('F',L3W-2,L3H-2);
+ /* make sure the goal can be reached: walk (boxes allowed); if not, open an L-shaped path from start to goal */
+ const seen={},q=[S];seen[S]=1;while(q.length){const [x,y]=q.shift();[[1,0],[-1,0],[0,1],[0,-1]].forEach(([a,b])=>{const nx=x+a,ny=y+b,c=(g[ny]||[])[nx];if(c&&c!=='#'&&!seen[[nx,ny]]){seen[[nx,ny]]=1;q.push([nx,ny])}})}
+ if(!seen[F]){let x=S[0],y=S[1];while(x!==F[0]){x+=x<F[0]?1:-1;if(g[y][x]==='#')g[y][x]='.'}while(y!==F[1]){y+=y<F[1]?1:-1;if(g[y][x]==='#')g[y][x]='.'}g[F[1]][F[0]]='F'}
+ const seen2={},q2=[S];seen2[S]=1;while(q2.length){const [x,y]=q2.shift();[[1,0],[-1,0],[0,1],[0,-1]].forEach(([a,b])=>{const nx=x+a,ny=y+b,c=(g[ny]||[])[nx];if(c&&c!=='#'&&!seen2[[nx,ny]]){seen2[[nx,ny]]=1;q2.push([nx,ny])}})}
+ g.forEach((r,y)=>r.forEach((c,x)=>{if(c==='*'&&!seen2[[x,y]])r[x]='.'}));
+ return g.map(r=>r.join(''))}

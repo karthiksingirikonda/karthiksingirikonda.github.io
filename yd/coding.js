@@ -257,7 +257,7 @@ function cdCss(){if(document.getElementById('cdCss'))return;const s=document.cre
 `;document.head.appendChild(s)}
 
 /* ---------- screens ---------- */
-function cdStop(){CD.run++;CD.busy=false;try{if(typeof CD3!=='undefined'&&CD3){CD3.dispose();CD3=null}}catch(e){}try{if(CD.ws){CD.ws.dispose();CD.ws=null}}catch(e){CD.ws=null}const h=document.getElementById('cdHelp');h&&h.remove();cdMkClose()}
+function cdStop(){CD.run++;CD.busy=false;try{if(CDREC){CDREC.want=false;CDREC.r&&CDREC.r.stop();CDREC=null}}catch(e){}try{if(typeof CD3!=='undefined'&&CD3){CD3.dispose();CD3=null}}catch(e){}try{if(CD.ws){CD.ws.dispose();CD.ws=null}}catch(e){CD.ws=null}const h=document.getElementById('cdHelp');h&&h.remove();cdMkClose()}
 function openCoding(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();++NAVSEQ;try{Voice.stop()}catch(e){}cdStop();cdCss();setNav({v:'codeH',id:CHILD.id});
  const st=cdSt(),y=cdY();const T=(bg,ic,label,sub,fn)=>`<button class="kt" style="background:${bg}" onclick="${fn}"><span>${ic}</span>${label}<small style="font-weight:700;font-size:12px;opacity:.75">${sub}</small></button>`;
  const prog=c=>{const L=cdNum(c);let d=0;for(let i=0;i<L;i++)if(st.done[c+i])d++;return d+' / '+L+' done'};
@@ -488,11 +488,20 @@ function cdPics(){return cdLsGet('pics')||[]}
 function cdPic(id){return cdPics().find(x=>x.id===id)}
 const CDIMG={};function cdImg(id){if(CDIMG[id])return CDIMG[id];const p=cdPic(id);if(!p)return null;const im=new Image();im.onload=()=>{if(CD.lv&&!CD.busy)try{cdDraw(cdWorld(CD.lv))}catch(e){}};im.src=p.src;CDIMG[id]=im;return im}
 let CDREC=null;
-function cdMic(id){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const b=$('#'+id+'_mic');if(CDREC){try{CDREC.stop()}catch(e){}return}
- if(!SR)return toast('This browser can\'t listen – open YD in Chrome');try{Voice.stop()}catch(e){}try{if(typeof Ears!=='undefined'&&Ears.on)Ears.stop()}catch(e){}try{releaseMic()}catch(e){}
- const el=$('#'+id);if(!el)return;const base=el.value?el.value.trim()+' ':'';const r=new SR();CDREC=r;r.lang='en-IN';r.continuous=false;r.interimResults=true;if(b){b.classList.add('on');b.textContent='■'}
- r.onresult=e=>{let t='';for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript;el.value=base+t.trim()};
- r.onerror=e=>{if(e.error==='not-allowed')toast('Please allow the microphone')};r.onend=()=>{CDREC=null;if(b){b.classList.remove('on');b.textContent='🎤'}};try{r.start()}catch(e){CDREC=null;if(b){b.classList.remove('on');b.textContent='🎤'}}}
+/* 🎤 voice typing – same way as the App changes mic: stop every other listener first, wait a moment, keep listening through pauses, tap again to stop */
+function cdMicUI(id,on){const b=$('#'+id+'_mic');if(!b)return;b.classList.toggle('on',!!on);b.textContent=on?'■':'🎤';b.title=on?'Tap to stop':'Speak'}
+function cdMic(id){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(CDREC){const was=CDREC;was.want=false;try{was.r&&was.r.stop()}catch(e){}CDREC=null;cdMicUI(was.id,0);return}
+ if(!SR)return toast('Voice typing needs Chrome – open YD in Chrome on the phone or laptop');const el=$('#'+id);if(!el)return;
+ try{Voice.stop()}catch(e){}try{Wake.stop()}catch(e){}try{Live.on&&Live.stop&&Live.stop()}catch(e){}try{if(typeof Ears!=='undefined'&&Ears.on)Ears.stop()}catch(e){}try{if(typeof TYPEREC!=='undefined'&&TYPEREC){TYPEREC.off=true;TYPEREC.abort()}}catch(e){}try{releaseMic()}catch(e){}
+ const st={id,want:true,txt:el.value?el.value.trim():'',tries:0,net:0,r:null};CDREC=st;cdMicUI(id,1);toast(cdY()?'🎤 Speak now… tap ■ to stop':'🎤 Talk now!');setTimeout(()=>cdMicTurn(st),400)}
+function cdMicTurn(st){if(CDREC!==st||!st.want)return;const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const r=new SR();st.r=r;r.lang='en-IN';r.continuous=true;r.interimResults=true;let fin='';
+ r.onresult=e=>{let inter='';fin='';for(let i=0;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t+' ';else inter+=t}const el=$('#'+st.id);if(el)el.value=(st.txt+' '+fin+inter).replace(/\s+/g,' ').trim()};
+ r.onerror=e=>{if(e.error==='aborted'||e.error==='no-speech')return;if(e.error==='network'){st.net++;return}
+  if(e.error==='not-allowed'||e.error==='service-not-allowed'||e.error==='audio-capture'){st.want=false;CDREC=null;cdMicUI(st.id,0);try{micBlocked(false,()=>toast('Tap 🎤 again'),()=>toast('Voice typing is not working here now – please type'))}catch(x){toast('Please allow the microphone, then tap 🎤 again')}}};
+ r.onend=()=>{if(fin.trim())st.txt=(st.txt+' '+fin.trim()).replace(/\s+/g,' ').trim();const el=$('#'+st.id);if(el&&st.txt)el.value=st.txt;if(CDREC!==st)return;
+  if(st.want&&st.tries<40&&st.net<6){st.tries++;setTimeout(()=>cdMicTurn(st),st.net?700:250);return}
+  CDREC=null;cdMicUI(st.id,0);if(st.net>=6)toast('Internet is weak – please type in the box')};
+ try{r.start()}catch(e){setTimeout(()=>{if(CDREC===st)cdMicTurn(st)},500)}}
 function cdMenuClose(){const m=$('#cdMenu');m&&m.remove()}
 function cdPlus(id,btn){cdMenuClose();const r=btn.getBoundingClientRect();const pics=cdPics();
  document.body.insertAdjacentHTML('beforeend',`<div class="cdmenu" id="cdMenu"><button onclick="cdMenuClose();cdPick('${id}',1)">📷 Take a photo</button><button onclick="cdMenuClose();cdPick('${id}',0)">🖼️ Choose a picture</button><button onclick="cdMenuClose();cdMic('${id}')">🎤 Speak instead of typing</button>${pics.length?`<button onclick="cdMenuClose();cdMyPics('${id}')">🗂️ My pictures (${pics.length})</button>`:''}${CD.ws?`<button onclick="cdMenuClose();cdMkOpen(CD.lv)">🧩 Make my own block</button>`:''}</div>`);
