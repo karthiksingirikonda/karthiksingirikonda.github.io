@@ -89,8 +89,8 @@ const CD_COURSES={
   {t:'A box',g:'Go and turn right, 4 times.',s:[170,230,0],sol:[['m',60],['t',90],['m',60],['t',90],['m',60],['t',90],['m',60]],b:['kd_go','kd_right'],max:8},
   {t:'Box with 🔁',g:'🔁 Do 4 times: Go, turn right.',s:[170,230,0],sol:[['r',4,[['m',60],['t',90]]]],b:['kd_go','kd_right','kd_rep','ar_color'],max:3}]}
 };
-const CD_FREE={art:{t:'Free build',g:'Draw anything you like! Colours, stamps, circles, say words – make your idea come alive.',s:[200,200,0],free:1,b:ARB.concat(['fn','mine'])},
- kart:{t:'Free draw',g:'Draw anything! Go, turn, colours and stickers.',s:[200,200,0],free:1,b:KDB.concat(['ar_color','ar_stamp','mine'])}};
+const CD_FREE={art:{t:'Free build',g:'Draw anything you like! Colours, stamps, your own pictures, circles, say words – make your idea come alive.',s:[200,200,0],free:1,b:ARB.concat(['ar_pic','fn','mine'])},
+ kart:{t:'Free draw',g:'Draw anything! Go, turn, colours, stickers and your pictures.',s:[200,200,0],free:1,b:KDB.concat(['ar_color','ar_stamp','ar_pic','mine'])}};
 
 /* ---------- load blocks library + define blocks ---------- */
 let CDLOAD=null;
@@ -129,6 +129,7 @@ function cdDefine(){const B=Blockly;
   {type:'ar_wait',message0:'⏱ wait %1 seconds',args0:[num('N',1,0,5)],...st,colour:CD_COL.fun},
   {type:'ar_speed',message0:'speed %1',args0:[{type:'field_dropdown',name:'S',options:[['🐢 slow','0.4'],['🚶 normal','1'],['🚀 fast','3']]}],...st,colour:CD_COL.fun},
   {type:'cd_mydef',message0:'🧩 my block does:',message1:'%1',args1:[{type:'input_statement',name:'DO'}],colour:CD_COL.mine}]);
+ B.Blocks.ar_pic={init(){this.appendDummyInput().appendField('🖼️ show my picture').appendField(new B.FieldDropdown(()=>{const p=cdPics();return p.length?p.map(x=>[x.n,x.id]):[['(add one with ➕)','none']]}),'P').appendField('size').appendField(new B.FieldNumber(120,20,400,1),'N');this.setPreviousStatement(true);this.setNextStatement(true);this.setColour(CD_COL.fun);this.setTooltip('Put your own picture on the drawing')}};
  cdState().mine.forEach(cdRegMine)}
 function cdState(){return cdSt()}
 function cdRegMine(m){Blockly.Blocks['my_'+m.id]={init(){this.jsonInit({message0:(m.e||'⭐')+' '+m.n,previousStatement:null,nextStatement:null,colour:m.c||CD_COL.mine,tooltip:'My own block'})}}}
@@ -165,6 +166,10 @@ function cdCss(){if(document.getElementById('cdCss'))return;const s=document.cre
 .cdovb{background:#fff;border-radius:20px;padding:14px;width:min(760px,100%);max-height:94vh;overflow:auto}
 .cdpick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cdpick button{border:2px solid #E5E7EB;background:#fff;border-radius:10px;font-size:20px;padding:4px 8px;min-width:40px}
 .cdpick button.on{border-color:#2A5FD6;background:#EEF2FF}
+.cdtl{border:0;border-radius:50%;width:40px;height:40px;flex:none;font-size:20px;background:#fff;box-shadow:0 1px 4px #0003;cursor:pointer}.cdtl.on{background:#C62828;color:#fff}
+.cdmenu{position:fixed;z-index:80;background:#fff;border-radius:16px;box-shadow:0 8px 30px #0004;padding:6px;display:flex;flex-direction:column;min-width:210px}
+.cdmenu button{border:0;background:none;text-align:left;padding:10px 12px;font:inherit;font-weight:800;font-size:16px;border-radius:10px}.cdmenu button:hover{background:#F3E8FF}
+.cdatt{display:flex;align-items:center;gap:8px;background:#fff;border:2px dashed #C4B5FD;border-radius:12px;padding:6px;margin:4px 0}.cdatt img{height:56px;border-radius:8px}.cdatt input{flex:1;min-width:0;border:1px solid #ddd;border-radius:8px;padding:6px;font:inherit}
 @media (max-width:820px){.cdwrap{flex-direction:column}.cdstage{width:100%;max-width:360px;margin:0 auto}.cdws{width:100%;height:62vh;flex:none}
  .cdh{width:auto;height:auto;min-height:0;max-height:42vh;margin:6px 0}.cdhm{min-height:70px}}
 .blocklyToolboxCategory{padding:4px 0}.blocklyTreeLabel{font-family:Nunito,sans-serif;font-weight:800;font-size:15px}
@@ -180,10 +185,11 @@ function openCoding(){if(!CHILD)return;if(typeof RESTING!=='undefined'&&RESTING[
  render(`<b style="font-size:22px">💻 Coding</b>
  <div class="cdmind" style="margin-top:8px"><b>💭 ${y?"What's in your mind?":'What do you want to make?'}</b><div class="muted" style="font-size:14px">${y?'Type your idea – a game, a drawing, a story. '+cdHelper()+' will sit next to you and help you build it, one step at a time.':'Tell '+cdHelper()+'! We will make it together.'}</div>
  <textarea id="cdIdea" placeholder="${y?'I want to make… (a rocket flying to the moon, a robot maze, a flower garden…)':'I want… (a house, a sun, a flower…)'}"></textarea>
+ <div class="cdrow" style="margin:-2px 0 8px">${cdTools('cdIdea')}</div><div id="cdIdea_att"></div>
  <button class="cdbtn p" onclick="cdIdeaGo()">✨ ${y?'Build it with ':'Make it with '}${esc(cdHelper())}</button></div>
  <div class="kgrid">${tiles}</div>`,true)}
-function cdIdeaGo(){const t=(($('#cdIdea')||{}).value||'').trim();if(!t)return toast(cdY()?'Type your idea first ✍️':'Type what you want 🖍️');const st=cdSt();const k=cdY()?'art':'kart';
- const p={id:'p'+Date.now(),n:t.slice(0,40),idea:t,k,ts:Date.now()};st.proj.unshift(p);st.proj=st.proj.slice(0,30);cdPut(st);cdOpen({p:p.id,first:1})}
+function cdIdeaGo(){let t=(($('#cdIdea')||{}).value||'').trim();const at=cdAttTake('cdIdea');if(!t&&at)t='Something with my picture: '+at.n;if(!t)return toast(cdY()?'Type your idea first ✍️':'Type what you want 🖍️');const st=cdSt();const k=cdY()?'art':'kart';
+ const p={id:'p'+Date.now(),n:t.slice(0,40),idea:t,k,ts:Date.now(),pic:at?at.id:''};st.proj.unshift(p);st.proj=st.proj.slice(0,30);cdPut(st);CD.firstAtt=at;cdOpen({p:p.id,first:1})}
 function cdCourse(c){++NAVSEQ;cdStop();cdCss();setNav({v:'codeC',id:CHILD.id,c});const C=CD_COURSES[c],st=cdSt();
  const btn=(L,i)=>{const dn=st.done[c+i],lk=i>0&&!st.done[c+(i-1)]&&!dn;return `<button class="${dn?'dn':''} ${lk?'lk':''}" onclick="${lk?"toast('Finish the level before this one first 🔒')":`cdOpen({c:'${c}',i:${i}})`}"><div style="font-size:13px;opacity:.7">Level ${i+1}</div>${esc(L.t)}<div style="font-size:14px;margin-top:4px">${dn?'⭐'.repeat(dn):lk?'🔒':'▶ play'}</div></button>`};
  render(`<b style="font-size:22px">${C.ic} ${C.t}</b><div class="cdlv">${C.lv.map(btn).join('')}</div>`,true)}
@@ -199,14 +205,14 @@ function cdLevel(o){if(o.p){const st=cdSt(),p=st.proj.find(x=>x.id===o.p);if(!p)
 async function cdOpen(o){++NAVSEQ;const SEQ=NAVSEQ;cdStop();cdCss();const L=cdLevel(o);if(!L)return openCoding();CD.lv=L;CD.lastRes='';CD.chat=cdLsGet('chat_'+L.key)||[];
  setNav({v:'codeP',id:CHILD.id,c:o.c,i:o.i,p:o.p});const y=cdY();
  render(`<div class="cdtop"><b style="font-size:19px">${L.proj?'🛠️':CD_COURSES[L.c].ic} ${esc(L.t)}</b>${L.c?`<span class="muted">Level ${L.i+1}</span>`:''}<span style="flex:1"></span><button class="cdbtn w" onclick="cdHelpOpen()">💡 ${esc(cdHelper())}</button></div>
- ${L.proj&&L.proj.idea?`<div class="cdgoal">💭 My idea: ${esc(L.proj.idea)}</div>`:`<div class="cdgoal">🎯 ${esc(L.g)} <button class="cdbtn w" style="padding:2px 8px;font-size:14px" onclick="sayFree(${esc(JSON.stringify(L.g))},'en')">🔊</button></div>`}
- <div class="cdbar">💭<input id="cdMind" placeholder="${y?"What's in your mind? Ask "+esc(cdHelper())+'…':'Ask '+esc(cdHelper())+'…'}" onkeydown="if(event.key==='Enter')cdMindGo()"><button class="cdbtn p" style="padding:8px 10px" onclick="cdMindGo()">Ask</button></div><div id="cdSlotM"></div>
+ ${L.proj&&L.proj.idea?`<div class="cdgoal">${L.proj.pic&&cdPic(L.proj.pic)?`<img src="${cdPic(L.proj.pic).src}" style="height:54px;border-radius:8px;vertical-align:middle;margin-right:6px">`:''}💭 My idea: ${esc(L.proj.idea)}</div>`:`<div class="cdgoal">🎯 ${esc(L.g)} <button class="cdbtn w" style="padding:2px 8px;font-size:14px" onclick="sayFree(${esc(JSON.stringify(L.g))},'en')">🔊</button></div>`}
+ <div class="cdbar">💭<input id="cdMind" placeholder="${y?"What's in your mind? Ask "+esc(cdHelper())+'…':'Ask '+esc(cdHelper())+'…'}" onkeydown="if(event.key==='Enter')cdMindGo()">${cdTools('cdMind')}<button class="cdbtn p" style="padding:8px 10px" onclick="cdMindGo()">Ask</button></div><div id="cdMind_att"></div><div id="cdSlotM"></div>
  <div class="cdwrap"><div class="cdstage"><canvas id="cdCv" width="400" height="400"></canvas>
   <div class="cdrow"><button class="cdbtn g" id="cdRunB" onclick="cdRunGo()">▶ Run</button><button class="cdbtn w" onclick="cdReset()">⟲ Reset</button>${L.max?`<span class="cdcount" id="cdCount"></span>`:''}</div>
   <div id="cdMsg"></div></div><div class="cdws" id="cdWs"><div class="card muted" style="margin:20px;text-align:center">Loading blocks…</div></div><div id="cdSlotD" style="display:contents"></div></div>`,true);
  cdDraw(cdWorld(L));
  try{await cdLoad()}catch(e){if(SEQ===NAVSEQ)$('#cdWs').innerHTML='<div class="card muted" style="margin:20px">Could not load blocks – check internet and open again.</div>';return}
- if(SEQ!==NAVSEQ)return;cdInject(L);if(o.first&&L.proj)cdAsk(`(My idea) I want to make: ${L.proj.idea}. Help me start.`,1);
+ if(SEQ!==NAVSEQ)return;cdInject(L);if(o.first&&L.proj){const at=CD.firstAtt;CD.firstAtt=null;cdAsk(`(My idea) I want to make: ${L.proj.idea}. Help me start.`,1,at)}
  else if(!y&&L.c&&L.i===0)setTimeout(()=>{if(SEQ===NAVSEQ)sayFree(L.g,'en')},600)}
 function cdToolbox(L){const has=t=>L.b.indexOf(t)>=0;const cats=[],y=cdY();
  const add=(name,col,types,key)=>{const t=types.filter(has);if(!t.length)return;cats.push({kind:'category',name,colour:col,contents:[{kind:'button',text:'➕ Make my own block',callbackKey:'cdMk'},...t.map(type=>({kind:'block',type}))]})};
@@ -214,7 +220,7 @@ function cdToolbox(L){const has=t=>L.b.indexOf(t)>=0;const cats=[],y=cdY();
  add(y?'Loops':'Again',CD_COL.loop,['cd_repeat','kd_rep','mz_until','mz_while']);
  add('If',CD_COL.logic,['mz_if','mz_ifelse']);
  add('Draw',CD_COL.draw,['ar_circle','ar_pen','ar_width']);
- add('Fun',CD_COL.fun,['ar_color','ar_stamp','ar_say','ar_wait','ar_speed']);
+ add('Fun',CD_COL.fun,['ar_color','ar_stamp','ar_pic','ar_say','ar_wait','ar_speed']);
  if(has('fn'))cats.push({kind:'category',name:'Functions',colour:CD_COL.fn,custom:'PROCEDURE'});
  cats.push({kind:'category',name:'⭐ My blocks',colour:CD_COL.mine,custom:'CDMINE'});
  return {kind:'categoryToolbox',contents:cats}}
@@ -264,7 +270,7 @@ function cdExec(json,W){const tops=(json&&json.blocks&&json.blocks.blocks)||[];c
    else if(t==='ar_move'){cdArtOp(W,f.D==='B'?'b':'m',+f.N||0);snap(id)}else if(t==='ar_jump'){cdArtOp(W,f.D==='B'?'jb':'j',+f.N||0);snap(id)}
    else if(t==='ar_turn'){cdArtOp(W,'t',(f.D==='L'?-1:1)*(+f.N||0));snap(id)}else if(t==='ar_circle'){cdArtOp(W,'c',+f.N||10);snap(id)}
    else if(t==='ar_color'){W.col=f.C||'#000'}else if(t==='ar_width'){W.wd=+f.N||4}else if(t==='ar_pen'){W.pen=f.D!=='U'}
-   else if(t==='ar_stamp'){W.items.push({k:'s',x:W.x,y:W.y,e:f.E||'⭐'});snap(id)}else if(t==='ar_say'){W.say=String(f.T||'').slice(0,60);snap(id)}
+   else if(t==='ar_stamp'){W.items.push({k:'s',x:W.x,y:W.y,e:f.E||'⭐'});snap(id)}else if(t==='ar_pic'){if(f.P&&f.P!=='none')W.items.push({k:'p',x:W.x,y:W.y,p:f.P,z:+f.N||120});snap(id)}else if(t==='ar_say'){W.say=String(f.T||'').slice(0,60);snap(id)}
    else if(t==='ar_wait'){W.wait=Math.min(5,+f.N||0);snap(id)}else if(t==='ar_speed'){W.spd=+f.S||1;snap(id)}}
   if(t==='cd_repeat'||t==='kd_rep'){const n=Math.min(200,+f.N||0);for(let i=0;i<n&&!done();i++)run(IN(b,'DO'),hl,depth)}
   else if(t==='mz_until'){let k=0;if(!IN(b,'DO')){err='loop';return}while(!done()&&W.w==='maze'){if(++k>400){err='loop';break}run(IN(b,'DO'),hl,depth)}}
@@ -284,7 +290,7 @@ function cdDraw(W,fr,hl){const cv=$('#cdCv');if(!cv)return;const g=cv.getContext
  g.fillStyle='#FFFFFF';g.fillRect(0,0,400,400);
  if(W.tgt){g.lineCap='round';W.tgt.forEach(s=>{g.strokeStyle='#DADDE3';g.lineWidth=12;g.beginPath();g.moveTo(s.x1,s.y1);g.lineTo(s.x2,s.y2);g.stroke()})}
  const n=fr?fr.n:W.items.length;g.lineCap='round';g.textAlign='center';g.textBaseline='middle';
- for(let i=0;i<n;i++){const it=W.items[i];if(it.k==='l'){g.strokeStyle=it.c;g.lineWidth=it.w;g.beginPath();g.moveTo(it.x1,it.y1);g.lineTo(it.x2,it.y2);g.stroke()}else{g.font='30px serif';g.fillText(it.e,it.x,it.y)}}
+ for(let i=0;i<n;i++){const it=W.items[i];if(it.k==='l'){g.strokeStyle=it.c;g.lineWidth=it.w;g.beginPath();g.moveTo(it.x1,it.y1);g.lineTo(it.x2,it.y2);g.stroke()}else if(it.k==='p'){const im=cdImg(it.p);if(im&&im.complete&&im.naturalWidth){const k=it.z/Math.max(im.naturalWidth,im.naturalHeight);g.drawImage(im,it.x-im.naturalWidth*k/2,it.y-im.naturalHeight*k/2,im.naturalWidth*k,im.naturalHeight*k)}}else{g.font='30px serif';g.fillText(it.e,it.x,it.y)}}
  const p=fr||{x:W.x,y:W.y,a:W.a,say:W.say};g.save();g.translate(p.x,p.y);g.rotate((p.a||0)*Math.PI/180);g.fillStyle='#FFB300';g.beginPath();g.moveTo(0,-16);g.lineTo(-9,6);g.lineTo(9,6);g.closePath();g.fill();g.restore();
  g.font='26px serif';g.fillText(y?'🧑‍🎨':'🐰',p.x,p.y+18);
  if(p.say){g.font='bold 16px Nunito,sans-serif';const tw=Math.min(300,g.measureText(p.say).width+20),bx=Math.max(4,Math.min(396-tw,p.x-tw/2)),by=Math.max(4,p.y-70);g.fillStyle='#fff';g.strokeStyle='#8E55C8';g.lineWidth=2;g.beginPath();g.roundRect?g.roundRect(bx,by,tw,30,10):g.rect(bx,by,tw,30);g.fill();g.stroke();g.fillStyle='#1F2A44';g.fillText(p.say,bx+tw/2,by+15)}}
@@ -314,23 +320,23 @@ function cdResult(L,W,R){const el=$('#cdMsg');const y=cdY(),nm=cdName();let ok=f
   if(!y)sayFree(why,'en');CD.lastRes=why}}
 
 /* ---------- helper beside the blocks ---------- */
-function cdHelpOpen(){let h=$('#cdHelp');const slot=$(matchMedia('(max-width:820px)').matches?'#cdSlotM':'#cdSlotD');if(!slot)return;if(h&&h.parentNode!==slot){h.remove();h=null}if(!h){slot.insertAdjacentHTML('beforeend',`<div class="cdh" id="cdHelp"><div class="cdhh">💡 ${esc(cdHelper())} <span style="font-weight:600;font-size:13px;opacity:.85">– your coding helper</span><span style="flex:1"></span><button class="cdbtn" style="background:#ffffff33;padding:4px 10px" onclick="cdHelpClose()">✕</button></div><div class="cdhm" id="cdHm"></div><div class="cdhi"><input id="cdHin" placeholder="Ask anything…" onkeydown="if(event.key==='Enter')cdHelpSend()"><button class="cdbtn p" onclick="cdHelpSend()">Send</button></div></div>`);h=$('#cdHelp')}
+function cdHelpOpen(){let h=$('#cdHelp');const slot=$(matchMedia('(max-width:820px)').matches?'#cdSlotM':'#cdSlotD');if(!slot)return;if(h&&h.parentNode!==slot){h.remove();h=null}if(!h){slot.insertAdjacentHTML('beforeend',`<div class="cdh" id="cdHelp"><div class="cdhh">💡 ${esc(cdHelper())} <span style="font-weight:600;font-size:13px;opacity:.85">– your coding helper</span><span style="flex:1"></span><button class="cdbtn" style="background:#ffffff33;padding:4px 10px" onclick="cdHelpClose()">✕</button></div><div class="cdhm" id="cdHm"></div><div id="cdHin_att"></div><div class="cdhi"><input id="cdHin" placeholder="Ask anything…" onkeydown="if(event.key==='Enter')cdHelpSend()">${cdTools('cdHin')}<button class="cdbtn p" onclick="cdHelpSend()">Send</button></div></div>`);h=$('#cdHelp')}
  h.classList.remove('hid');cdHelpDraw();setTimeout(cdResize,30)}
 function cdHelpClose(){const h=$('#cdHelp');h&&h.classList.add('hid');setTimeout(cdResize,30)}
 function cdHelpDraw(){const m=$('#cdHm');if(!m)return;const y=cdY();
  m.innerHTML=(CD.chat.length?'':`<div class="hp">Hi ${esc(cdName())}! 👋 ${y?"I'm right here. Tell me what you want to make, or ask me when you are stuck. I will help one small step at a time – you do the building!":"I'm here! Ask me anything."}</div>`)+
-  CD.chat.map(x=>x.r==='me'?`<div class="me">${esc(x.t)}</div>`:`<div class="hp">${esc(x.t)} <button style="border:0;background:none;font-size:16px;cursor:pointer" onclick="sayFree(${esc(JSON.stringify(x.t))},'en')">🔊</button></div>`).join('')+(CD.wait?'<div class="hp">• • •</div>':'');m.scrollTop=m.scrollHeight}
-function cdHelpSend(){const i=$('#cdHin');const t=(i&&i.value||'').trim();if(!t)return;i.value='';cdAsk(t)}
-function cdMindGo(){const i=$('#cdMind');const t=(i&&i.value||'').trim();if(!t)return toast(cdY()?'Type what is in your mind 💭':'Type here 🖍️');i.value='';cdAsk(t)}
+  CD.chat.map(x=>x.r==='me'?`<div class="me">${x.img&&cdPic(x.img)?`<img src="${cdPic(x.img).src}" style="display:block;max-width:160px;border-radius:10px;margin-bottom:4px">`:''}${esc(x.t)}</div>`:`<div class="hp">${esc(x.t)} <button style="border:0;background:none;font-size:16px;cursor:pointer" onclick="sayFree(${esc(JSON.stringify(x.t))},'en')">🔊</button></div>`).join('')+(CD.wait?'<div class="hp">• • •</div>':'');m.scrollTop=m.scrollHeight}
+function cdHelpSend(){const i=$('#cdHin');const t=(i&&i.value||'').trim();const at=cdAttTake('cdHin');if(!t&&!at)return;i.value='';cdAsk(t,0,at)}
+function cdMindGo(){const i=$('#cdMind');const t=(i&&i.value||'').trim();const at=cdAttTake('cdMind');if(at)return (i.value='',cdAsk(t,0,at));if(!t)return toast(cdY()?'Type what is in your mind 💭':'Type here 🖍️');i.value='';cdAsk(t)}
 function cdProgText(){if(!CD.ws)return '(nothing yet)';const json=Blockly.serialization.workspaces.save(CD.ws);const st=cdSt();const lines=[];
  const nm=b=>{const f=b.fields||{};switch(b.type){case 'cd_start':return 'when run';case 'mz_fwd':return 'move forward';case 'mz_turn':return 'turn '+(f.D==='L'?'left':'right');case 'cd_repeat':return 'repeat '+f.N+' times';case 'mz_until':return 'repeat until goal';case 'mz_while':return 'while path '+f.P;case 'mz_if':return 'if path '+({F:'ahead',L:'left',R:'right'}[f.P]);case 'mz_ifelse':return 'if path '+({F:'ahead',L:'left',R:'right'}[f.P])+' / else';
   case 'kd_go':return 'Go';case 'kd_left':return 'Turn left';case 'kd_right':return 'Turn right';case 'kd_rep':return 'Do '+f.N+' times';case 'ar_move':return 'move '+(f.D==='B'?'backward':'forward')+' '+f.N;case 'ar_turn':return 'turn '+(f.D==='L'?'left':'right')+' '+f.N+' degrees';case 'ar_jump':return 'jump '+(f.D==='B'?'backward':'forward')+' '+f.N;
-  case 'ar_color':return 'colour '+f.C;case 'ar_circle':return 'circle size '+f.N;case 'ar_stamp':return 'stamp '+f.E;case 'ar_say':return 'say "'+f.T+'"';case 'ar_pen':return 'pen '+(f.D==='U'?'up':'down');case 'ar_width':return 'pen size '+f.N;case 'ar_wait':return 'wait '+f.N;case 'ar_speed':return 'speed';
+  case 'ar_color':return 'colour '+f.C;case 'ar_circle':return 'circle size '+f.N;case 'ar_stamp':return 'stamp '+f.E;case 'ar_pic':{const q=cdPic(f.P);return 'show my picture "'+(q?q.n:'?')+'"'}case 'ar_say':return 'say "'+f.T+'"';case 'ar_pen':return 'pen '+(f.D==='U'?'up':'down');case 'ar_width':return 'pen size '+f.N;case 'ar_wait':return 'wait '+f.N;case 'ar_speed':return 'speed';
   case 'procedures_defnoreturn':return 'function "'+f.NAME+'":';case 'procedures_callnoreturn':return 'use function "'+((b.extraState||{}).name||'')+'"';default:{const m=st.mine.find(x=>'my_'+x.id===b.type);return m?'my block "'+m.n+'"':b.type}}};
  const walk=(b,d)=>{for(let x=b;x;x=x.next&&x.next.block){lines.push('  '.repeat(d)+nm(x));Object.entries(x.inputs||{}).forEach(([k,i])=>{if(i.block){if(k==='ELSE')lines.push('  '.repeat(d)+'else:');walk(i.block,d+1)}})}};
  ((json.blocks||{}).blocks||[]).forEach(b=>walk(b,0));return lines.join('\n').slice(0,1500)||'(nothing yet)'}
-async function cdAsk(text,auto){cdHelpOpen();const L=CD.lv;if(!L)return;const y=cdY();CD.chat.push({r:'me',t:text.replace(/^\(My idea\)\s*/,'💭 ')});CD.wait=1;cdHelpDraw();const SEQ=NAVSEQ;
- const blocks=[...new Set(L.b.filter(b=>b!=='mine'&&b!=='fn'))].map(b=>({mz_fwd:'move forward',mz_turn:'turn left/right',cd_repeat:'repeat N times',mz_until:'repeat until goal',mz_while:'while path',mz_if:'if path',mz_ifelse:'if path / else',kd_go:'Go',kd_left:'Turn left',kd_right:'Turn right',kd_rep:'Do N times',ar_move:'move forward/backward by pixels',ar_turn:'turn right/left by degrees',ar_jump:'jump (no line)',ar_color:'colour',ar_width:'pen size',ar_pen:'pen up/down',ar_circle:'circle',ar_stamp:'stamp a sticker emoji',ar_say:'say words',ar_wait:'wait',ar_speed:'speed'}[b]||b)).join(', ')+(L.b.indexOf('fn')>=0?', functions':'')+', my own blocks (➕)';
+async function cdAsk(text,auto,at){cdHelpOpen();const L=CD.lv;if(!L)return;const y=cdY();text=text||'Look at my picture!';CD.chat.push({r:'me',t:text.replace(/^\(My idea\)\s*/,'💭 '),img:at?at.id:''});if(at)text+=` (I added my picture "${at.n}". It is saved in my pictures; the 🖼️ show my picture block can put it on the drawing.)`;CD.wait=1;cdHelpDraw();const SEQ=NAVSEQ;
+ const blocks=[...new Set(L.b.filter(b=>b!=='mine'&&b!=='fn'))].map(b=>({mz_fwd:'move forward',mz_turn:'turn left/right',cd_repeat:'repeat N times',mz_until:'repeat until goal',mz_while:'while path',mz_if:'if path',mz_ifelse:'if path / else',kd_go:'Go',kd_left:'Turn left',kd_right:'Turn right',kd_rep:'Do N times',ar_move:'move forward/backward by pixels',ar_turn:'turn right/left by degrees',ar_jump:'jump (no line)',ar_color:'colour',ar_width:'pen size',ar_pen:'pen up/down',ar_circle:'circle',ar_stamp:'stamp a sticker emoji',ar_pic:'show my own picture (photos the child added with ➕)',ar_say:'say words',ar_wait:'wait',ar_speed:'speed'}[b]||b)).join(', ')+(L.b.indexOf('fn')>=0?', functions':'')+', my own blocks (➕)';
  const hist=CD.chat.slice(-9,-1).map(x=>(x.r==='me'?cdName():cdHelper())+': '+x.t).join('\n');
  const scr=L.free?'Free build: drawing canvas 400x400, the artist starts in the middle facing up.':(L.w==='maze'?`Maze puzzle "${L.t}": reach the goal. Map rows (# tree, . path, G goal, ^>v< start): ${L.m.join(' | ')}`:`Drawing puzzle "${L.t}": copy the grey picture.`)+` Task: ${L.g} Best answer uses ${L.max} blocks.`;
  const q=`(Coding helper) You are ${cdHelper()}, a kind coding helper sitting BESIDE ${cdName()} (${y?'age 10, Class 4':'age 5, LKG – use very short, very simple English words'}) while ${y?'he':'she'} builds a program with drag-and-drop blocks (like code.org) in the app's 💻 Coding section.
@@ -385,3 +391,33 @@ function codeBack(n){if(!n||!CHILD||!n.v||String(n.v).indexOf('code')!==0)return
  if(n.v==='codeP'){if(n.c){cdCourse(n.c);return true}const st=cdSt(),p=st.proj.find(x=>x.id===n.p);if(p&&p.k==='art'){cdProjects();return true}openCoding();return true}
  openCoding();return true}
 function codeRestore(n){if(n.v==='codeC')return cdCourse(n.c);if(n.v==='codeP')return cdOpen({c:n.c,i:n.i,p:n.p});if(n.v==='codeJ')return cdProjects();if(n.v==='codeM')return cdMineList();return openCoding()}
+
+/* ---------- 🎤 speak + ➕ pictures (beside every typing box: idea box, 💭 bar, helper chat) ---------- */
+function cdTools(id){return `<button class="cdtl" id="${id}_mic" title="Speak" onclick="cdMic('${id}')">🎤</button><button class="cdtl" title="More" onclick="cdPlus('${id}',this)">➕</button>`}
+function cdPics(){return cdLsGet('pics')||[]}
+function cdPic(id){return cdPics().find(x=>x.id===id)}
+const CDIMG={};function cdImg(id){if(CDIMG[id])return CDIMG[id];const p=cdPic(id);if(!p)return null;const im=new Image();im.onload=()=>{if(CD.lv&&!CD.busy)try{cdDraw(cdWorld(CD.lv))}catch(e){}};im.src=p.src;CDIMG[id]=im;return im}
+let CDREC=null;
+function cdMic(id){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const b=$('#'+id+'_mic');if(CDREC){try{CDREC.stop()}catch(e){}return}
+ if(!SR)return toast('This browser can\'t listen – open YD in Chrome');try{Voice.stop()}catch(e){}try{if(typeof Ears!=='undefined'&&Ears.on)Ears.stop()}catch(e){}try{releaseMic()}catch(e){}
+ const el=$('#'+id);if(!el)return;const base=el.value?el.value.trim()+' ':'';const r=new SR();CDREC=r;r.lang='en-IN';r.continuous=false;r.interimResults=true;if(b){b.classList.add('on');b.textContent='■'}
+ r.onresult=e=>{let t='';for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript;el.value=base+t.trim()};
+ r.onerror=e=>{if(e.error==='not-allowed')toast('Please allow the microphone')};r.onend=()=>{CDREC=null;if(b){b.classList.remove('on');b.textContent='🎤'}};try{r.start()}catch(e){CDREC=null;if(b){b.classList.remove('on');b.textContent='🎤'}}}
+function cdMenuClose(){const m=$('#cdMenu');m&&m.remove()}
+function cdPlus(id,btn){cdMenuClose();const r=btn.getBoundingClientRect();const pics=cdPics();
+ document.body.insertAdjacentHTML('beforeend',`<div class="cdmenu" id="cdMenu"><button onclick="cdMenuClose();cdPick('${id}',1)">📷 Take a photo</button><button onclick="cdMenuClose();cdPick('${id}',0)">🖼️ Choose a picture</button><button onclick="cdMenuClose();cdMic('${id}')">🎤 Speak instead of typing</button>${pics.length?`<button onclick="cdMenuClose();cdMyPics('${id}')">🗂️ My pictures (${pics.length})</button>`:''}${CD.ws?`<button onclick="cdMenuClose();cdMkOpen(CD.lv)">🧩 Make my own block</button>`:''}</div>`);
+ const m=$('#cdMenu');const mw=m.offsetWidth,mh=m.offsetHeight;m.style.left=Math.max(6,Math.min(innerWidth-mw-6,r.right-mw))+'px';m.style.top=(r.top-mh-6>6?r.top-mh-6:r.bottom+6)+'px';
+ setTimeout(()=>document.addEventListener('pointerdown',function f(e){if(!e.target.closest('#cdMenu')){cdMenuClose();document.removeEventListener('pointerdown',f,true)}},true),0)}
+function cdPick(id,cam){const inp=document.createElement('input');inp.type='file';inp.accept='image/*';if(cam)inp.capture='environment';inp.style.display='none';document.body.appendChild(inp);
+ inp.onchange=async()=>{const f=inp.files&&inp.files[0];inp.remove();if(!f)return;try{const src=await new Promise((res,rej)=>{const img=new Image();img.onload=()=>{const k=Math.min(1,420/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(img.src);res(c.toDataURL('image/jpeg',0.72))};img.onerror=rej;img.src=URL.createObjectURL(f)});
+  const ps=cdPics();const p={id:'i'+Date.now().toString(36),n:'Picture '+(ps.length+1),src};ps.push(p);while(ps.length>15)ps.shift();cdLsPut('pics',ps);cdAtt(id,p.id)}catch(e){toast('Could not open that picture')}};inp.click()}
+function cdMyPics(id){cdMenuClose();const ps=cdPics();$('#app').insertAdjacentHTML('beforeend',`<div class="cdov" id="cdPicsOv" onclick="if(event.target===this)this.remove()"><div class="cdovb"><b style="font-size:19px">🗂️ My pictures</b><div class="muted">Tap one to use it. Use them in drawings with 🖼️ show my picture.</div>
+ <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:10px">${ps.map(p=>`<div style="text-align:center"><img src="${p.src}" style="width:100%;height:100px;object-fit:cover;border-radius:12px;cursor:pointer" onclick="$('#cdPicsOv').remove();cdAtt('${id}','${p.id}')"><div style="font-weight:800;font-size:13px">${esc(p.n)} <button style="border:0;background:none" onclick="cdPicDel('${id}','${p.id}')">🗑️</button></div></div>`).join('')}</div>
+ <div class="cdrow"><button class="cdbtn w" onclick="$('#cdPicsOv').remove()">Close</button></div></div></div>`)}
+function cdPicDel(id,pid){cdLsPut('pics',cdPics().filter(x=>x.id!==pid));delete CDIMG[pid];const o=$('#cdPicsOv');o&&o.remove();if(cdPics().length)cdMyPics(id)}
+const CDATT={};
+function cdAtt(id,pid){CDATT[id]=pid;const box=$('#'+id+'_att');const p=cdPic(pid);if(!box||!p)return;
+ box.innerHTML=`<div class="cdatt"><img src="${p.src}"><input id="${id}_attn" value="${esc(p.n)}" placeholder="What is it?" onchange="cdPicName('${pid}',this.value)"><button class="cdtl" onclick="cdAttClear('${id}')">✕</button></div>`;toast(cdY()?'Picture added! Give it a name 🖼️':'Picture added! 🖼️')}
+function cdPicName(pid,n){n=String(n||'').trim().slice(0,30);if(!n)return;const ps=cdPics();const p=ps.find(x=>x.id===pid);if(p){p.n=n;cdLsPut('pics',ps)}}
+function cdAttClear(id){delete CDATT[id];const b=$('#'+id+'_att');if(b)b.innerHTML=''}
+function cdAttTake(id){const pid=CDATT[id];if(!pid)return null;const ni=$('#'+id+'_attn');if(ni)cdPicName(pid,ni.value);cdAttClear(id);return cdPic(pid)||null}
