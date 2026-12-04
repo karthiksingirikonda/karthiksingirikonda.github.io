@@ -156,6 +156,10 @@ P.cloud=o=>'<g fill="'+(o.c||'#90a4ae')+'"><circle cx="-24" cy="-10" r="16"/><ci
 P.wall=o=>'<rect x="-60" y="-90" width="120" height="90" fill="#bcaaa4" stroke="#6d4c41" stroke-width="2"/><g stroke="#8d6e63" stroke-width="1">'+[-70,-50,-30,-10].map(y=>'<path d="M-60 '+y+' H60"/>').join('')+'</g>'+(o.hole?'<circle cx="0" cy="-50" r="12" fill="#3e2723"/>':'');
 B.temple='<rect width="400" height="260" fill="#fff8e1"/><rect y="200" width="400" height="60" fill="#d7b98e"/><g transform="translate(200,200) scale(1.3)">'+P.temple({})+'</g>';
 B.pond='<rect width="400" height="260" fill="#e8f5e9"/><ellipse cx="200" cy="210" rx="210" ry="60" fill="#4fc3f7"/>';
+P.ant=o=>'<g fill="#3e2723"><circle cx="-8" cy="-4" r="3"/><circle cx="0" cy="-4" r="3.5"/><circle cx="9" cy="-5" r="4"/></g><path d="M-6 -2 l-3 4 M0 -2 l0 4 M6 -2 l3 4 M11 -8 l4 -5" stroke="#3e2723" stroke-width="1.2"/>';
+P.leaf=o=>'<path d="M-24 0 Q0 -22 24 0 Q0 10 -24 0Z" fill="#66bb6a" stroke="#2e7d32"/><path d="M-20 0 L20 0" stroke="#2e7d32"/>';
+P.camel=o=>LEGS([-22,-12,14,22],-30,30,'#c8a165')+'<path d="M-30 -30 Q-26 -64 -8 -50 Q2 -72 16 -48 Q22 -36 26 -34 L26 -30Z" fill="#d7b47a"/><path d="M22 -36 Q34 -60 40 -64" stroke="#d7b47a" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="46" cy="-64" rx="10" ry="6" fill="#d7b47a"/>'+EYE(46,-66);
+P.turmeric=o=>'<g fill="#fbc02d">'+[-40,-20,0,20,40].map(x=>'<circle cx="'+x+'" cy="-2" r="3"/>').join('')+'</g>';
 function draw(pic){if(!pic||!pic.bg)return '';let s='<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block" role="img" aria-hidden="true">'+CSS+(B[pic.bg]||B.palace);
  (pic.p||[]).forEach(it=>{const n=it[0],x=it[1],y=it[2],sc=it[3]||1,o=it[4]||{};const f=P[n];if(!f)return;
   s+='<g transform="translate('+x+','+y+') scale('+(o.f?-sc:sc)+','+sc+')"><g class="'+(AN[o.a]||'')+'">'+f(o)+'</g></g>'});
