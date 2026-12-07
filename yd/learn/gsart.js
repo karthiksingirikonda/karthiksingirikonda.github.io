@@ -57,7 +57,7 @@ P.stick=o=>'<line x1="-20" y1="0" x2="20" y2="-30" stroke="#795548" stroke-width
 P.road=o=>'<path d="M-200 0 L200 0" stroke="none"/>';
 P.cat=o=>'<ellipse cx="0" cy="-14" rx="22" ry="14" fill="#9e9e9e"/><circle cx="20" cy="-30" r="12" fill="#9e9e9e"/><path d="M12 -38 L10 -54 L18 -42 M28 -38 L30 -54 L22 -42" fill="#9e9e9e" stroke="#9e9e9e" stroke-width="3"/><circle cx="16" cy="-31" r="1.8" fill="#222"/><circle cx="24" cy="-31" r="1.8" fill="#222"/><path d="M-22 -14 Q-36 -30 -28 -40" stroke="#9e9e9e" stroke-width="5" fill="none"/>';
 P.vulture=o=>'<ellipse cy="-24" rx="18" ry="24" fill="#6d4c41"/><circle cy="-52" r="10" fill="#f48fb1"/><path d="M8 -52 l10 4 l-10 2Z" fill="#ffb300"/><circle cx="4" cy="-54" r="1.6" fill="#222"/><path d="M-6 -44 Q0 -38 6 -44" stroke="#fff" stroke-width="5" fill="none"/>';
-P.nest=o=>'<path d="M-22 0 Q0 14 22 0 Q14 -8 -14 -8Z" fill="#8d6e63" stroke="#5d4037"/><circle cx="-6" cy="-8" r="6" fill="#fff59d"/><circle cx="6" cy="-8" r="6" fill="#fff59d"/>';
+P.nest=o=>'<path d="M-22 0 Q0 14 22 0 Q14 -8 -14 -8Z" fill="#8d6e63" stroke="#5d4037"/>'+(o.empty?'':'<circle cx="-6" cy="-8" r="6" fill="#fff59d"/><circle cx="6" cy="-8" r="6" fill="#fff59d"/>');
 P.feather=o=>'<path d="M0 0 Q-6 -14 0 -26 Q6 -14 0 0Z" fill="#b0bec5"/><line x1="0" y1="2" x2="0" y2="-24" stroke="#78909c"/>';
 P.grass=o=>'<path d="M-40 0 Q-20 -30 0 0 Q20 -30 40 0Z" fill="#e6c36a"/>';
 P.cart=o=>'<rect x="-30" y="-30" width="60" height="20" fill="#a1887f"/><circle cx="-18" cy="-8" r="9" fill="#5d4037"/><circle cx="18" cy="-8" r="9" fill="#5d4037"/>';
@@ -160,9 +160,119 @@ P.ant=o=>'<g fill="#3e2723"><circle cx="-8" cy="-4" r="3"/><circle cx="0" cy="-4
 P.leaf=o=>'<path d="M-24 0 Q0 -22 24 0 Q0 10 -24 0Z" fill="#66bb6a" stroke="#2e7d32"/><path d="M-20 0 L20 0" stroke="#2e7d32"/>';
 P.camel=o=>LEGS([-22,-12,14,22],-30,30,'#c8a165')+'<path d="M-30 -30 Q-26 -64 -8 -50 Q2 -72 16 -48 Q22 -36 26 -34 L26 -30Z" fill="#d7b47a"/><path d="M22 -36 Q34 -60 40 -64" stroke="#d7b47a" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="46" cy="-64" rx="10" ry="6" fill="#d7b47a"/>'+EYE(46,-66);
 P.turmeric=o=>'<g fill="#fbc02d">'+[-40,-20,0,20,40].map(x=>'<circle cx="'+x+'" cy="-2" r="3"/>').join('')+'</g>';
+
+/* W29 (Mon 7/12/26): more animals, places and emoji props for Story time */
+P.dog=o=>LEGS([-20,-12,12,20],-18,18,o.c2||'#8d6e63')+'<ellipse cx="0" cy="-26" rx="24" ry="11" fill="'+(o.c||'#a1887f')+'"/><path d="M-22 -30 Q-34 -40 -30 -48" stroke="'+(o.c||'#a1887f')+'" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="26" cy="-38" r="12" fill="'+(o.c||'#a1887f')+'"/><ellipse cx="38" cy="-34" rx="7" ry="5" fill="'+(o.c||'#a1887f')+'"/><circle cx="44" cy="-35" r="2.5" fill="#222"/><path d="M18 -46 Q12 -34 18 -28" stroke="'+(o.c2||'#6d4c41')+'" stroke-width="6" fill="none" stroke-linecap="round"/>'+EYE(30,-41);
+P.donkey=o=>LEGS([-24,-15,14,23],-24,24,'#757575')+'<ellipse cx="0" cy="-34" rx="30" ry="14" fill="#9e9e9e"/><path d="M-28 -36 Q-38 -30 -36 -16" stroke="#9e9e9e" stroke-width="4" fill="none"/><path d="M22 -40 L34 -64 L48 -58 L36 -36Z" fill="#9e9e9e"/><ellipse cx="46" cy="-56" rx="9" ry="7" fill="#bdbdbd"/><path d="M34 -62 L30 -84 L38 -66Z M38 -62 L40 -84 L44 -64Z" fill="#9e9e9e" stroke="#616161" stroke-width="1"/>'+EYE(41,-62)+(o.load?'<rect x="-18" y="-60" width="34" height="18" rx="4" fill="#d7b47a" stroke="#8d6e63"/>':'');
+P.rabbit=o=>'<ellipse cx="0" cy="-12" rx="16" ry="12" fill="'+(o.c||'#f5f5f5')+'" stroke="#bdbdbd"/><circle cx="14" cy="-24" r="9" fill="'+(o.c||'#f5f5f5')+'" stroke="#bdbdbd"/><path d="M10 -32 Q6 -54 12 -54 Q16 -46 14 -32Z M16 -32 Q18 -54 24 -52 Q24 -44 18 -31Z" fill="'+(o.c||'#f5f5f5')+'" stroke="#bdbdbd"/><path d="M12 -48 Q12 -40 13 -34" stroke="#f8bbd0" stroke-width="2"/>'+EYE(17,-25)+'<circle cx="23" cy="-22" r="1.6" fill="#f48fb1"/><circle cx="-16" cy="-14" r="4" fill="#fff"/>';
+P.mouse=o=>'<ellipse cx="0" cy="-8" rx="13" ry="8" fill="#9e9e9e"/><path d="M-12 -8 Q-26 -6 -28 -16" stroke="#bdbdbd" stroke-width="2" fill="none"/><path d="M10 -12 L22 -6 L10 -2Z" fill="#9e9e9e"/><circle cx="8" cy="-15" r="5" fill="#bdbdbd"/><circle cx="8" cy="-15" r="2.5" fill="#f8bbd0"/>'+EYE(15,-9)+'<circle cx="22" cy="-6" r="1.5" fill="#f48fb1"/>';
+P.fish=o=>'<path d="M-20 0 Q0 -16 20 0 Q0 16 -20 0Z" fill="'+(o.c||'#ff9800')+'"/><path d="M-18 0 L-30 -10 L-30 10Z" fill="'+(o.c||'#ff9800')+'"/>'+EYE(10,-3);
+P.tortoise=o=>LEGS([-16,-8,6,12],-6,6,'#8d6e63')+'<path d="M-22 -6 Q0 -36 22 -6Z" fill="#558b2f" stroke="#33691e" stroke-width="1.5"/><path d="M-10 -10 L0 -24 L10 -10" stroke="#33691e" fill="none"/><ellipse cx="28" cy="-10" rx="8" ry="6" fill="#8d6e63"/>'+EYE(31,-12);
+P.goat=o=>LEGS([-18,-11,10,17],-18,18,'#6d4c41')+'<ellipse cx="0" cy="-26" rx="22" ry="11" fill="'+(o.c||'#efebe9')+'" stroke="#a1887f"/><path d="M16 -30 L28 -48 L38 -42 L28 -26Z" fill="'+(o.c||'#efebe9')+'" stroke="#a1887f"/><path d="M28 -46 Q20 -60 14 -54 M32 -46 Q30 -60 24 -58" stroke="#795548" stroke-width="2.5" fill="none"/><path d="M34 -40 L34 -32 L37 -38Z" fill="#a1887f"/>'+EYE(30,-42);
+P.sheep=o=>LEGS([-16,-9,8,15],-14,14,'#424242')+'<g fill="#fafafa" stroke="#bdbdbd">'+[-16,-6,4,14].map(x=>'<circle cx="'+x+'" cy="-24" r="10"/>').join('')+'<ellipse cx="0" cy="-20" rx="22" ry="10"/></g><ellipse cx="26" cy="-26" rx="8" ry="10" fill="#424242"/>'+'<circle cx="28" cy="-28" r="1.8" fill="#fff"/>';
+P.frog=o=>'<ellipse cx="0" cy="-10" rx="18" ry="11" fill="#66bb6a" stroke="#2e7d32"/><circle cx="-8" cy="-20" r="6" fill="#66bb6a" stroke="#2e7d32"/><circle cx="8" cy="-20" r="6" fill="#66bb6a" stroke="#2e7d32"/><circle cx="-8" cy="-21" r="2.5" fill="#222"/><circle cx="8" cy="-21" r="2.5" fill="#222"/><path d="M-8 -6 Q0 0 8 -6" stroke="#1b5e20" fill="none" stroke-width="1.5"/><path d="M-18 -2 l-8 2 M18 -2 l8 2" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>';
+P.crab=o=>'<ellipse cx="0" cy="-10" rx="18" ry="10" fill="#e53935"/><path d="M-16 -6 l-10 6 M-14 -2 l-8 8 M16 -6 l10 6 M14 -2 l8 8" stroke="#c62828" stroke-width="2.5"/><path d="M-14 -16 Q-26 -28 -18 -32 M14 -16 Q26 -28 18 -32" stroke="#c62828" stroke-width="3" fill="none"/><circle cx="-19" cy="-33" r="5" fill="#e53935"/><circle cx="19" cy="-33" r="5" fill="#e53935"/><circle cx="-5" cy="-18" r="2" fill="#222"/><circle cx="5" cy="-18" r="2" fill="#222"/>';
+P.owl=o=>'<ellipse cx="0" cy="-20" rx="14" ry="20" fill="#8d6e63"/><ellipse cx="0" cy="-14" rx="9" ry="12" fill="#d7ccc8"/><circle cx="-6" cy="-30" r="6" fill="#fff"/><circle cx="6" cy="-30" r="6" fill="#fff"/><circle cx="-6" cy="-30" r="3" fill="#222"/><circle cx="6" cy="-30" r="3" fill="#222"/><path d="M-2 -26 L0 -22 L2 -26Z" fill="#ffa000"/><path d="M-12 -38 L-8 -46 L-4 -38 M12 -38 L8 -46 L4 -38" fill="#8d6e63"/>';
+P.hen=o=>'<path d="M0 -2 L-4 0 M4 -2 L8 0" stroke="#ffa000" stroke-width="2"/><ellipse cx="0" cy="-14" rx="15" ry="12" fill="'+(o.c||'#fafafa')+'" stroke="#bdbdbd"/><path d="M-14 -16 Q-24 -30 -12 -24" fill="'+(o.c||'#fafafa')+'" stroke="#bdbdbd"/><circle cx="12" cy="-26" r="7" fill="'+(o.c||'#fafafa')+'" stroke="#bdbdbd"/><path d="M8 -32 Q12 -40 16 -32Z" fill="#e53935"/><path d="M18 -26 L24 -24 L18 -22Z" fill="#ffa000"/>'+EYE(14,-27);
+P.chick=o=>'<circle cx="0" cy="-8" r="8" fill="#fff176"/><circle cx="6" cy="-15" r="5" fill="#fff176"/><path d="M10 -15 L14 -14 L10 -12Z" fill="#ffa000"/>'+EYE(7,-16);
+P.bear=o=>LEGS([-20,-11,10,19],-20,20,'#4e342e')+'<ellipse cx="0" cy="-32" rx="28" ry="18" fill="#5d4037"/><circle cx="28" cy="-44" r="14" fill="#5d4037"/><circle cx="22" cy="-56" r="5" fill="#5d4037"/><circle cx="34" cy="-56" r="5" fill="#5d4037"/><ellipse cx="38" cy="-40" rx="6" ry="5" fill="#a1887f"/><circle cx="42" cy="-41" r="2" fill="#222"/>'+EYE(31,-47);
+P.croc=o=>'<path d="M-50 -6 Q-20 -18 20 -14 L56 -10 L56 -4 L20 -2 Q-20 2 -50 -6Z" fill="#558b2f" stroke="#33691e" stroke-width="1.5"/><path d="M22 -8 L54 -7" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 3"/>'+[-30,-15,0].map(x=>'<path d="M'+x+' -14 l4 -6 l4 6" fill="#33691e"/>').join('')+'<circle cx="20" cy="-17" r="4" fill="#c5e1a5"/>'+EYE(21,-17);
+P.bee=o=>'<ellipse cx="0" cy="0" rx="9" ry="6" fill="#fdd835" stroke="#222" stroke-width="1"/><path d="M-3 -5 v10 M3 -5 v10" stroke="#222" stroke-width="2"/><ellipse cx="-2" cy="-9" rx="5" ry="4" fill="#e3f2fd" opacity=".9"/><ellipse cx="4" cy="-9" rx="5" ry="4" fill="#e3f2fd" opacity=".9"/>';
+P.peacock=o=>'<g>'+[-60,-40,-20,0,20,40,60].map(a=>'<g transform="rotate('+a+')"><path d="M0 -10 Q-8 -50 0 -64 Q8 -50 0 -10Z" fill="#2e7d32"/><circle cy="-56" r="6" fill="#1565c0"/><circle cy="-56" r="3" fill="#fdd835"/></g>').join('')+'</g><ellipse cx="0" cy="-14" rx="10" ry="16" fill="#1565c0"/><circle cx="4" cy="-34" r="7" fill="#1565c0"/><path d="M4 -41 l-2 -7 M6 -41 l2 -7" stroke="#1565c0" stroke-width="1.5"/><path d="M10 -34 L16 -32 L10 -30Z" fill="#ffa000"/>'+EYE(6,-35)+'<path d="M-4 0 v4 M4 0 v4" stroke="#8d6e63" stroke-width="2"/>';
+P.em=o=>'<text x="0" y="0" text-anchor="middle" font-size="'+(o.s||40)+'">'+(o.t||'')+'</text>';
+P.cheer=o=>'<text x="0" y="0" text-anchor="middle" font-size="22" class="gsBob">'+(o.t||'')+'</text>';
+B.market='<rect width="400" height="260" fill="#fff3e0"/><rect y="200" width="400" height="60" fill="#d7b98e"/>'+[50,150,250,350].map((x,i)=>'<g transform="translate('+x+',150)"><rect x="-40" y="0" width="80" height="45" fill="#ffe0b2" stroke="#8d6e63"/><path d="M-46 0 L46 0 L40 -22 L-40 -22Z" fill="'+['#e53935','#43a047','#1e88e5','#fb8c00'][i]+'"/><path d="M-40 -22 v22 M40 -22 v22" stroke="#6d4c41"/></g>').join('');
+B.school='<rect width="400" height="260" fill="#e3f2fd"/><rect x="60" y="40" width="280" height="120" fill="#ffecb3" stroke="#8d6e63" stroke-width="2"/><rect x="90" y="60" width="220" height="70" fill="#2e7d32" stroke="#6d4c41" stroke-width="4"/><rect y="200" width="400" height="60" fill="#bcaaa4"/>';
+B.desert='<rect width="400" height="260" fill="#fff8e1"/><circle cx="330" cy="50" r="26" fill="#ffca28"/><path d="M0 200 Q100 160 200 190 Q300 160 400 195 L400 260 L0 260Z" fill="#ffcc80"/>';
+B.battlefield='<rect width="400" height="260" fill="#ffe0b2"/><rect y="195" width="400" height="65" fill="#a1887f"/>'+[40,360].map(x=>'<g transform="translate('+x+',195)">'+P.flag({c:'#e53935'})+'</g>').join('');
+B.bank='<rect width="400" height="260" fill="#e1f5fe"/><rect y="140" width="400" height="62" fill="#4fc3f7"/><path d="M0 165 Q40 158 80 165 T160 165 T240 165 T320 165 T400 165" stroke="#fff" stroke-width="2" fill="none" class="gsSway"/><rect y="200" width="400" height="60" fill="#8bc34a"/>';
+B.beach='<rect width="400" height="260" fill="#bbdefb"/><rect y="120" width="400" height="82" fill="#1e88e5"/><path d="M0 150 Q40 142 80 150 T160 150 T240 150 T320 150 T400 150" stroke="#e3f2fd" stroke-width="3" fill="none" class="gsSway"/><path d="M0 200 Q200 188 400 200 L400 260 L0 260Z" fill="#ffe0b2"/>';
+B.space='<rect width="400" height="260" fill="#0d1b3e"/>'+[[30,30],[90,80],[160,20],[230,60],[300,30],[370,90],[60,160],[340,170],[200,120]].map(a=>'<circle cx="'+a[0]+'" cy="'+a[1]+'" r="1.8" fill="#fff"/>').join('')+'<circle cx="300" cy="200" r="70" fill="#1e88e5"/><path d="M250 170 Q290 160 300 200 Q270 220 250 200Z" fill="#43a047"/>';
+
+
+/* W29: Story time scene from its emoji list (no loose emoji) – fromEmoji(list, bg, collection) */
+const EM={};const em=(list,v)=>list.split(' ').forEach(k=>EM[k]=v);
+em('👦 👦🏽 🧒 🧒🏽 🧑‍🎓',['c','boy']);em('👧 👧🏽 💃',['c','girl']);em('👨 👨🏽 🧑 🤵🏽 🧑‍🎨 🤵',['c','man']);em('🧔 🧔🏽',['c','man',{beard:1}]);
+em('👴 👴🏽 🧓 👨🏽‍🦳 👨‍🦳',['c','oldman']);em('👵 👵🏽',['c','woman',{c:'#8e7cc3'}]);em('👩 👩🏽 🙋‍♀️',['c','woman']);em('🧘 🧙',['c','sage']);
+em('🧑‍🌾 👨‍🌾',['c','villager']);em('💂 👮 🥷',['c','guard']);em('🧑‍⚖️ 👨‍⚖️',['c','man',{c:'#37474f',t:'#fff'}]);em('👩‍💼',['c','woman',{c:'#455a64'}]);em('🧑‍💼 👨‍💼',['c','man',{c:'#455a64',t:'#263238'}]);
+em('🧑‍🍳',['c','man',{c:'#fafafa',t:'#fff'}]);em('👨‍🏫',['c','man',{c:'#5d4037'}]);em('👩‍🏫 👩🏽‍🏫',['c','woman',{c:'#00897b'}]);em('👷',['c','man',{t:'#fdd835',c:'#fb8c00'}]);
+em('🦹',['c','man',{c:'#212121',t:'#212121'}]);em('👶 🍼',['c','baby']);em('👹 🧌 👺 🐉',['c','demon']);em('👻',['c','ghost']);em('🧚',['c','goddess',{c:'#ec407a'}]);
+em('🤴',['c','king']);em('👸',['c','queen']);em('👳 👳🏽',['c','man',{t:'#ff9800',c:'#795548'}]);em('🚶 🚶‍♂️ 🏃',['c','man',{},'walk']);em('🙇',['c','man',{arm:'namaste'}]);em('🙋',['c','boy',{arm:'up'}]);
+em('👨‍👩‍👧 👨‍👩‍👧‍👦',['fam']);em('👥 👬 👭',['crowd']);
+em('🐘',['a','elephant',{},0,1.05]);em('🐒 🐵',['a','monkey',{},0,1.2]);em('🦁',['a','lion',{},0,1.15]);em('🦊 🐺',['a','jackal',{},0,1.3]);em('🐯 🐅',['a','tiger',{},0,1.1]);em('🐍',['a','snake',{},0,1.3]);
+em('🐄 🐮',['a','cow',{},0,1.05]);em('🐂',['a','bull',{},0,1.05]);em('🐃',['a','buffalo',{},0,1.05]);em('🐎 🐴',['a','horse',{},0,1]);em('🦌',['a','deer',{},0,1.3]);em('🐈 🐱 🐈‍⬛',['a','cat',{},0,1.3]);
+em('🐜',['a','ant',{},0,2]);em('🐪 🐫',['a','camel',{},0,1]);em('🦚',['a','peacock',{},0,1]);em('🫏',['a','donkey',{},0,1]);em('🐇 🐰',['a','rabbit',{},0,1.4]);em('🐭 🐁',['a','mouse',{},0,1.7]);
+em('🐕 🐶',['a','dog',{},0,1.3]);em('🐢',['w','tortoise',{},0,1.6]);em('🐐',['a','goat',{},0,1.3]);em('🐑 🐏',['a','sheep',{},0,1.4]);em('🐸',['w','frog',{},0,1.5]);em('🦀',['w','crab',{},0,1.5]);
+em('🐟 🐠 🐡',['w','fish',{},0,1.6]);em('🐊',['w','croc',{},0,1.2]);em('🦢 🦆',['w','swan',{},0,1.3]);em('🐔 🐓',['a','hen',{},0,1.5]);em('🐣',['a','chick',{},0,1.7]);em('🥚',['p','nest',{},1.8]);em('🐻',['a','bear',{},0,1.1]);
+em('🐿️ 🦦',['a','mongoose',{},0,1.4]);em('🦉',['f','owl',{},0,1.4]);em('🦜',['f','parrot',{},0,1.5]);em('🐦',['f','bird',{},0,2.2]);em('🐦‍⬛',['f','bird',{c:'#263238'},0,2.2]);em('🕊️',['f','bird',{c:'#fafafa'},0,2.2]);
+em('🦅',['f','bird',{c:'#6d4c41'},0,2.8]);em('🐝',['f','bee',{},0,2]);
+em('🌳 🌲 🌴',['b','tree',{},0,1.7]);em('🏠 🏡 🏘️ 🏚️',['b','house',{},0,1.3]);em('🛖',['b','hut',{},0,1.4]);em('🛕',['b','temple',{},0,1]);em('⛰️ 🏔️ 🏞️ 🌋',['b','mountain',{},0,.9]);em('⛺',['b','tent',{},0,1]);
+em('☀️ 🌞 🌅 🌄',['k','sun']);em('🌙 🌕 🌑 🌛 🌜',['k','moon']);em('☁️',['k','cloud']);em('🌧️ ⛈️ 🌦️',['k','cloud',{rain:1}]);em('⭐ 🌟',['k','star']);
+em('🌸 🌼 🌻 💐 🌷 🌺 🥀',['p','flowers',{},1.6]);em('🌱 🌿 🍃 🍂 🌾',['p','grass',{},1.6]);em('🪨',['p','rock',{},1]);em('🕳️',['p','pit',{},1]);em('🔥',['p','fire',{},1.3]);em('🪷',['p','lotus',{},1.4]);
+em('🏺 🫙',['p','pot',{},1.3]);em('📜 📄 🧾 📝',['p','scroll',{},1.6]);em('💰 👛',['p','bag',{},1.5]);em('🪙 💵 💎',['p','coins',{},1.5]);em('🍚 🥣 🍲 🍛 🍽️ 🍱',['p','bowl',{},1.6]);em('🪵',['p','wood',{},1.3]);
+em('🪓',['p','axe',{},1.4]);em('🏹',['p','bow',{},1.3]);em('⚔️ 🗡️',['p','sword',{},1.3]);em('🥭',['p','mango',{},2]);em('🍎',['p','apple',{},2]);em('🧺',['p','basket',{},1.5]);em('🛏️',['p','bed',{},1.1]);
+em('🪔',['p','diya',{},2]);em('🥁',['p','drum',{},1.6]);em('📿',['p','necklace',{},1.6]);em('💍',['p','ring',{},2]);em('⛵ 🛶 🚣',['w','boat',{},0,1]);em('🔪',['p','knife',{},1.6]);em('🌳',['b','tree',{},0,1.7]);
+em('❤️ 💛 💙 💖 💕 💗 🧡 💚',['p','heart',{a:'pulse'},2,'sky']);em('🏛️ 🏰 🏯',['b','palacebld']);em('🔱',['p','em',{t:'🔱',s:46},1]);
+em('😂 😄 😆 😊 🙂 😇 😋 😌 🤗 😁 😃 😀 🥳 🤩 😍 🥰 😎 🤑 😏 🤭',['m','happy']);em('😢 😭',['m','cry']);em('😔 😞 😟 😓 😰 🥺 🤧 🥶 😩 😫 😥',['m','sad']);em('😠 😤 😡 🤬',['m','angry']);
+em('😲 😮 😳 😯 🤯 😵',['m','surprised']);em('😱 😨 😬',['m','scared']);em('🤔 🧐 🤨',['m','calm','❓']);em('😴 💤 🥱',['m','calm','💤']);em('🤫 🤐 😶',['m','calm']);
+em('🙏',['g','namaste']);em('🤕 🤒 😣 🤢 😖 😷 🥵 😕',['m','sad']);em('🤤 😉 🤣 😅 🥸 😺',['m','happy']);em('🧑‍⚕️ 👩‍⚕️ 👨‍⚕️',['c','doctor']);em('👩‍🌾',['c','woman',{c:'#7cb342'}]);em('👰 🧕',['c','woman',{c:'#e91e63'}]);em('🧍 🧗 🤷 🙅 👋 👍 ✌️ 🖐️',['c','man']);em('👨‍👦 👩‍👧 🧑‍🤝‍🧑',['crowd']);em('🧑‍🏫',['c','man',{c:'#5d4037'}]);em('🧑‍✈️ 🧑‍🔧',['c','man',{c:'#1565c0',t:'#1565c0'}]);em('🐀',['a','mouse',{},0,1.7]);em('🐷',['a','em',{t:'🐷',s:44}]);em('🪹',['p','nest',{empty:1},1.8]);em('✋ ☝️ 👉 👆 🫵',['g','point']);em('🙌 💪 👏 🎉 ✊ 🎊',['g','up']);em('🤝',['g','meet']);
+em('💡',['i','bulb']);em('🪺',['p','nest',{},1.8]);em('🍌',['p','em',{t:'🍌',s:40},1]);em('❓ ❔ 💭',['q']);em('💬 🗣️ 📢 📣',['say']);em('🌊',['h','river']);
+em('🔴 🟥 🟢 ⚫ 🟠 🔘 🔤 9️⃣ 🔟 ⬇️ ⬆️ ➡️ 🔄 🔀 ♻️ 🚫 ⚠️ 〰️ 💫 💢 🔺 🗯️',['x']);em('✨ ⭕ ✅ ❌ 🔵 🟡 🟤 🟫 ⚪ 👣 🐾 👀 👂 👁️ 👃 👄 🦶 🤲 🔢 ➕ ➖ 🔁 ⏩',['x']);
+const CAST={birbal:{'🤴':['c','akbar'],'👳':['c','birbal'],'👳🏽':['c','birbal']},tenali:{'👳':['c','man',{t:'#fff',c:'#ffb74d',beard:0}],'🧑':['c','man',{t:'#fff',c:'#ffb74d'}]},
+ mulla:{'🧔':['c','man',{beard:1,t:'#fff',c:'#2e7d32'}],'👳':['c','man',{beard:1,t:'#fff',c:'#2e7d32'}]},ramanna:{'🧑‍⚖️':['c','man',{t:'#ff9800',c:'#fff8e1'}],'👨‍⚖️':['c','man',{t:'#ff9800',c:'#fff8e1'}]},
+ krishna:{'👦':['c','boy'],'👦🏽':['c','boy']},bhoja:{'👳':['c','man',{t:'#fff',c:'#ffcc80'}]},betal:{'👻':['c','ghost'],'🧟':['c','ghost']}};
+const SKY={sun:[330,48,1],moon:[330,48,1.4],cloud:[90,55,1],star:[200,40,1.2]};
+const NIGHT={bank:'night',beach:'night',forest:'nightforest',village:'night',palace:'night',garden:'night',house:'room',river:'night',market:'night',mountain:'night',temple:'night',field:'night'};
+const BGMAP={river:'bank',sea:'beach',pond:'bank',house:'room',night:'night',sky:'sky',space:'space'};
+function fromEmoji(list,bg,col){const S=String.fromCharCode(0xFE0F);let B2=BGMAP[bg]||bg||'village';if(!B[B2])B2='village';
+ const ground=[],back=[],sky=[],moods=[],gest=[],sig=[];let water=0;const cast=CAST[col]||{};
+ (list||[]).forEach(e0=>{const e=e0.replace(new RegExp(S,'g'),''),e1=e.replace(/[\u{1F3FB}-\u{1F3FF}]/gu,'');const r=cast[e0]||cast[e]||cast[e1]||EM[e0]||EM[e]||EM[e+S]||EM[e1]||EM[e1+S];
+  if(!r){if(e==='👑'&&list.some(z=>/🤴|👸/.test(z)))return;ground.push(['em',{t:e0,s:44},1,'p']);return}
+  const k=r[0];
+  if(k==='c'||k==='a'||k==='w'||k==='f')ground.push([r[1],Object.assign({},r[2]||{}),r[4]||(k==='c'?.95:1),k,r[3]]);
+  else if(k==='fam'){ground.push(['man',{},.95,'c']);ground.push(['woman',{},.95,'c']);ground.push(['girl',{},.95,'c'])}
+  else if(k==='crowd')sig.push('crowd');
+  else if(k==='b')back.push([r[1],r[4]||1]);
+  else if(k==='k')sky.push([r[1],r[2]||{}]);
+  else if(k==='p')ground.push([r[1],Object.assign({},r[2]||{}),r[3]||1.4,'p',r[4]]);
+  else if(k==='m')moods.push([r[1],r[2]]);
+  else if(k==='g')gest.push(r[1]);
+  else if(k==='i')sig.push('bulb');else if(k==='q')sig.push('q');else if(k==='say')sig.push('say');
+  else if(k==='h'){water=1}});
+ if(water&&B2!=='bank'&&B2!=='beach')B2='bank';
+ if(sky.some(x=>x[0]==='moon')&&NIGHT[B2])B2=NIGHT[B2];
+ if(B2==='night'||B2==='nightforest')sky.forEach(x=>{if(x[0]==='sun')x[0]='moon'});
+ const ppl=ground.filter(g=>g[3]==='c');
+ if(sig.includes('crowd')&&ppl.length<2){ground.push(['villager',{},.85,'c']);ground.push(['villager2',{},.85,'c'])}
+ const G=ground.slice(0,5),n=G.length,gy=B2==='bank'||B2==='beach'?225:B2==='room'?215:205,out=[];
+ back.slice(0,2).forEach((b,i)=>{if(b[0]==='palacebld'){if(B2!=='palace'&&B2!=='night'&&B2!=='court')out.push(['temple',i?80:320,gy-5,.9]);return}
+  const x=i?70:330;out.push([b[0],x,b[0]==='mountain'?gy+5:gy-2,b[1]*(n>3?.85:1),{}])});
+ if(/^(field|garden|village|desert)$/.test(B2))for(let j=sky.length-1;j>=0;j--)if(sky[j][0]==='sun')sky.splice(j,1);
+ sky.slice(0,2).forEach((k,i)=>{const d=SKY[k[0]]||[200,50,1];out.push([k[0],i?70:d[0],d[1],d[2],k[1]])});
+ const xs=n===1?[200]:n===2?[135,265]:n===3?[95,200,305]:n===4?[70,160,250,335]:[55,130,200,270,345];
+ let pi=0,first=null,firstAny=null;
+ G.forEach((g,i)=>{const x=xs[i],o=g[1];let y=gy;const k=g[3];const setAny=()=>{if(!firstAny&&k!=='p')firstAny={x,y,k}};
+  if(k==='f'){const perch=back.some(b=>b[0]==='tree');y=perch?gy-95+((i%2)*14):gy-110+((i%2)*20)}
+  if(k==='w'&&(B2==='bank'||B2==='beach'))y=g[0]==='boat'?190:178;
+  if(g[4]==='sky')y=70;
+  if(k==='p')y=gy+4;
+  if(k==='c'){const m=moods[pi];if(m)o.m=m[0];if(gest[pi]&&gest[pi]!=='meet')o.arm=gest[pi];if(!first)first={x,y,o};pi++}
+  if(k==='c'&&!o.a)o.a=g[4]==='walk'?'walk':(pi===1?'bob':'');
+  if((k==='a'||k==='w'||k==='f'||k==='c')&&x>200&&!(k==='c'&&!o.arm))o.f=1;
+  if(k==='c'&&gest.includes('meet')&&x>200)o.f=1;
+  if(!o.m&&k==='c')o.m='calm';
+  setAny();out.push([g[0],x,y,g[2],o])});
+ const mood0=moods.find(m=>m[1])||(!ppl.length&&moods[0]?[moods[0][0],{happy:'😊',cry:'😢',sad:'😢',angry:'😠',surprised:'😲',scared:'😨',calm:''}[moods[0][0]]]:null);
+ const anchor=first?Object.assign({k:'c'},first):firstAny||(G.length?{x:xs[0],y:gy,k:'p'}:null);
+ if(anchor){const bx=Math.min(330,Math.max(70,anchor.x+(anchor.x>200?-55:55))),by=Math.max(70,anchor.y-(anchor.k==='c'?95:anchor.k==='f'?25:60));
+  if(sig.includes('bulb'))out.push(['bulb',anchor.x,by-10,1.3,{a:'pulse'}]);
+  else if(mood0&&mood0[1])out.push(['bubble',bx,by+10,.8,{t:mood0[1]}]);
+  else if(sig.includes('q'))out.push(['bubble',bx,by+10,.8,{t:'❓'}])}
+ return {bg:B2,p:out}}
+
 function draw(pic){if(!pic||!pic.bg)return '';let s='<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block" role="img" aria-hidden="true">'+CSS+(B[pic.bg]||B.palace);
  (pic.p||[]).forEach(it=>{const n=it[0],x=it[1],y=it[2],sc=it[3]||1,o=it[4]||{};const f=P[n];if(!f)return;
   s+='<g transform="translate('+x+','+y+') scale('+(o.f?-sc:sc)+','+sc+')"><g class="'+(AN[o.a]||'')+'">'+f(o)+'</g></g>'});
  return s+'</svg>'}
-window.GSART={draw,parts:Object.keys(P),bgs:Object.keys(B)};
+window.GSART={draw,fromEmoji,parts:Object.keys(P),bgs:Object.keys(B)};
 })();
