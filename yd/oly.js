@@ -465,7 +465,9 @@ function olyBank(D){if(D._bk)return D;D._bk=1;const pf=D.id+':';
   (t.qb||[]).forEach((b,i)=>T(pf+t.id+':q'+i,t.id,sec,()=>({q:[b[0],b[1]],a:[b[2][0],b[3][0]],w:[1,2,3].map(k=>[[b[2][k],b[3][k]],'']),x:[b[4],b[5]]})));
   (t.st||[]).forEach((tb,j)=>T(pf+t.id+':s'+j,t.id,sec,d=>olySortQ(tb,d)));
   (t.rp||[]).forEach((P,j)=>P[2].forEach((b,i)=>T(pf+t.id+':r'+j+'_'+i,t.id,sec,()=>({q:[b[0],b[1]],fig:olyPsg(P[0],P[1]),a:b[2][0],w:b[2].slice(1).map(x=>[x,'rdg']),x:[b[3],b[4]]}))))});return D}
-function olySortQ(tb,d){const G=tb.g,gi=OR.i(0,G.length-1),A=G[gi],oth=G.filter((g,k)=>k!==gi),om=[];oth.forEach(g=>g.m.forEach(m=>om.push({m,g})));
+const OLKS=new Set(['that','changes','electrical','electricity','mainly','into','place','house','plant','which','kind','device','what','with','does','found','natural','where','come','from','made','type','eats','lays','gives']);
+function olyLeak(m,g){const ws=((g.s?g.s[0]+' ':'')+(g.l?g.l[0]:'')).toLowerCase().split(/[^a-z]+/).filter(w=>w.length>=4&&!OLKS.has(w)),n=String(m[0]).toLowerCase();return ws.some(w=>n.indexOf(w.length>5?w.slice(0,w.length-1):w)>=0)}
+function olySortQ(tb,d){const G=tb.g,gi=OR.i(0,G.length-1),A0=G[gi],A=Object.assign({},A0,{m:A0.m.filter(m=>!olyLeak(m,A0))});if(!A.m.length)return null;const _gi=gi,oth=G.filter((g,k)=>k!==gi),om=[];oth.forEach(g=>g.m.forEach(m=>om.push({m,g})));
  const nt=(g,k)=>g.n?' '+g.n[k]:'',fx=s=>s.charAt(0).toUpperCase()+s.slice(1),forms=['is'];if(A.m.length>=3&&om.length&&!tb.nn)forms.push('not');if(tb.qc&&G.length+(tb.x?1:0)>=4)forms.push('cat');
  const f=d>=2&&forms.length>1?OR.p(forms.slice(1)):OR.p(forms);
  if(f==='is'){if(om.length<3)return null;const r=OR.p(A.m),ws=OR.pk(om,3);
@@ -1200,7 +1202,7 @@ function olyMkPut(m,k){k=k||CHILD.id;m.t=Date.now();const v=JSON.stringify(m);tr
 function olyMkRed(k){return olyMkSt(k).L.filter(x=>!x.fin).length}
 /* 30 questions of the same pattern: same question type first, then its close cousins in the same topic */
 function olyMkMake(q){const H=new Set([q.h]),S=olySeen(),out=[],d=q.d||1;
- const tryT=(tids,max,fresh)=>{if(!tids.length)return;for(let k=0;k<max&&out.length<30;k++){const tid=tids[k%tids.length],s=olySeed(),x=olyBuildS(tid,d,s);if(x&&!H.has(x.h)&&!(fresh&&S.has(x.h))){H.add(x.h);out.push([tid,d,s])}}};
+ const DD=[d,d,Math.min(3,d+1),Math.max(1,d-1),3],tryT=(tids,max,fresh)=>{if(!tids.length)return;for(let k=0;k<max&&out.length<30;k++){const tid=tids[k%tids.length],s=olySeed(),dd=DD[Math.floor(k/tids.length)%DD.length],x=olyBuildS(tid,dd,s);if(x&&!H.has(x.h)&&!(fresh&&S.has(x.h))){H.add(x.h);out.push([tid,dd,s])}}};
  const kind=String(q.g).split(':')[2],kin=kind?olyTopicT(q.tp).filter(t=>String(t).split(':')[2]&&String(t).split(':')[2][0]===kind[0]):[];
  tryT([q.g],160,1);tryT([q.g],60,0);tryT(OR.sh(kin.filter(t=>t!==q.g)),240,1);tryT(OR.sh(olyTopicT(q.tp)),300,1);tryT(OR.sh(olyTopicT(q.tp)),200,0);return out}
 function olyMkAdd(q,pi,typed,pk){try{if(!q||!CHILD)return;const m=olyMkSt(),ps=olyMkMake(q);if(!ps.length)return;
