@@ -16,7 +16,8 @@ function openHomeGames(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;
  <div class="kgrid">`+T('#E0F2FE','🫧',hgT('Bubble Pop','బుడగలు'),'bubbles',hgT('Pop them all','అన్నీ పగలగొట్టు'))+T('#E9F7E2','🦖',hgT('Dino Catch','డైనో పట్టు'),'dino',hgT('Catch the dinos','డైనోలను పట్టు'))+T('#FFF3E0','🎯',hgT('Jump on the answer','జవాబు మీద దూకు'),'answer',k?hgT('Colours & numbers','రంగులు, అంకెలు'):hgT('Maths & more','లెక్కలు'))
  +T('#F3EEFF','🐸',hgT('Floor Hopscotch','తొక్కుడు బిళ్ళ'),'hop',k?hgT('Letters in order','అక్షరాలు వరుసగా'):hgT('Tables in order','ఎక్కాలు వరుసగా'))+T('#FDEBF3','🎹',hgT('Floor Piano','నేల పియానో'),'piano',hgT('Copy the tune','పాట అనుకరించు'))+T('#E0F7FA','🐟',hgT('Pond Fish Catch','చేపలు పట్టు'),'fish',hgT('Catch when they stop','ఆగినప్పుడు పట్టు'))
  +T('#E9F7E2','⚽',hgT('Wall Goal Kick','గోల్ కిక్'),'goal',hgT('Kick a soft ball','మెత్తని బంతి తన్ను'))+T('#FFF6D6','🔨',hgT('Maths Whack-a-Mole','ఎలుకను కొట్టు'),'mole',k?hgT('Find the number','అంకె వెతుకు'):hgT('Stomp the answer','జవాబు తొక్కు'))
- +T('#FDEBF3','🎈',hgT('Balloon Shapes','బెలూన్ ఆకారాలు'),'shapes',k?hgT('Find the shape','ఆకారం వెతుకు'):hgT('Sides & corners','భుజాలు, మూలలు'))+T('#EDE7F6','🌟',hgT('Star Catcher','నక్షత్రాలు పట్టు'),'stars',k?hgT('Catch the number','అంకె పట్టు'):hgT('Times tables','ఎక్కాలు'))+T('#E0F7FA','🪨',hgT('Spelling Stones','స్పెల్లింగ్ రాళ్ళు'),'spell',k?hgT('Hop the letters','అక్షరాలు దూకు'):hgT('Spell the picture','బొమ్మ పేరు స్పెల్ చేయి'))+`</div>
+ +T('#FDEBF3','🎈',hgT('Balloon Shapes','బెలూన్ ఆకారాలు'),'shapes',k?hgT('Find the shape','ఆకారం వెతుకు'):hgT('Sides & corners','భుజాలు, మూలలు'))+T('#EDE7F6','🌟',hgT('Star Catcher','నక్షత్రాలు పట్టు'),'stars',k?hgT('Catch the number','అంకె పట్టు'):hgT('Times tables','ఎక్కాలు'))+T('#E0F7FA','🪨',hgT('Spelling Stones','స్పెల్లింగ్ రాళ్ళు'),'spell',k?hgT('Hop the letters','అక్షరాలు దూకు'):hgT('Spell the picture','బొమ్మ పేరు స్పెల్ చేయి'))
+ +T('#E8EAF6','🃏',hgT('Memory Match','జతలు వెతుకు'),'match',k?hgT('Find the same pictures','ఒకే బొమ్మలు వెతుకు'):hgT('Sum and answer pairs','లెక్క, జవాబు జతలు'))+T('#E9F7E2','🚦',hgT('Traffic Light','ట్రాఫిక్ లైట్'),'traffic',k?hgT('Go on green, freeze on red','ఆకుపచ్చకు దూకు, ఎరుపుకు ఆగు'):hgT('Number rules + freeze','సంఖ్యల నియమం + ఆగు'))+`</div>
  <div class="card" style="margin-top:12px"><b>${hgT('How to play','ఎలా ఆడాలి')}</b>
  <div class="row" style="gap:6px;margin:8px 0;flex-wrap:wrap">${[['cam','📷 '+hgT('Camera','కెమెరా')],['tap','👆 '+hgT('Tap only','టచ్ మాత్రమే')]].map(([m,l])=>`<button class="${mode===m?'primary':''}" onclick="hgSetMode('${m}')">${l}</button>`).join('')}</div>
  ${mode==='cam'?`<div class="muted" style="font-size:14px;line-height:1.5">${cal?'✅ '+hgT('Floor / wall set up. Pictures line up with the camera.','నేల / గోడ సెట్ అయింది.'):'🖥️ '+hgT('Screen mode: stand in front of the camera and wave or jump at the pictures (like a mirror).','స్క్రీన్ మోడ్: కెమెరా ముందు నిలబడి బొమ్మల వైపు చేయి ఊపు లేదా దూకు (అద్దంలా).')}</div>
@@ -74,12 +75,12 @@ function hgKey(e){if(e.key==='Escape'){hgStop();openHomeGames()}}
 let HGAC=null;function hgBeep(f,d,type){try{HGAC=HGAC||new (window.AudioContext||window.webkitAudioContext)();const o=HGAC.createOscillator(),g=HGAC.createGain();o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(.25,HGAC.currentTime);g.gain.exponentialRampToValueAtTime(.001,HGAC.currentTime+(d||.15));o.connect(g).connect(HGAC.destination);o.start();o.stop(HGAC.currentTime+(d||.15))}catch(e){}}
 
 /* ===== the games =====
-   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202) + shapes · stars · spell.
+   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202) + shapes · stars · spell + match · traffic.
    Every target stands still while it can be hit (camera never mistakes the projected picture for a child). */
 const HG_COL=['#E53935','#1E88E5','#43A047','#FDD835','#FB8C00','#8E24AA','#EC407A','#00ACC1'];
 const HG_CN={'#E53935':['red','ఎరుపు'],'#1E88E5':['blue','నీలం'],'#43A047':['green','ఆకుపచ్చ'],'#FDD835':['yellow','పసుపు'],'#FB8C00':['orange','నారింజ'],'#8E24AA':['purple','ఊదా'],'#EC407A':['pink','గులాబీ'],'#00ACC1':['sky blue','ఆకాశ నీలం']};
-const HG_BG={dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E',shapes:'#13204A',stars:'#070B24',spell:'#0B3B4A'};
-const HG_QG=['shapes','stars','spell'];   // question games added later: one hit per camera frame, pause between questions
+const HG_BG={match:'#16213E',traffic:'#1B1F24',dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E',shapes:'#13204A',stars:'#070B24',spell:'#0B3B4A'};
+const HG_QG=['shapes','stars','spell','match','traffic'];   // question games added later: one hit per camera frame, pause between questions
 const HG_SAY={bubbles:['Pop the bubbles!','బుడగలను పగలగొట్టు!'],dino:['Catch the dinos!','డైనోలను పట్టు!'],fish:['Catch the fish when they stop!','చేపలు ఆగినప్పుడు పట్టు!'],goal:['Kick the ball at the targets!','బంతిని గుర్తుల మీదకు తన్ను!']};
 const hgPick=(a,n)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
 const HG_NOTES=[262,294,330,349,392,440,494,523],HG_NN=['Sa','Ri','Ga','Ma','Pa','Dha','Ni','Sa'];
@@ -101,6 +102,7 @@ function hgCountdown(n){if(!HG)return;const q=document.getElementById('hgQ');q.t
  HG.t0=performance.now();const g=HG.game;q.textContent='';
  if(g==='answer')hgNewQ();else if(g==='hop')hgNewHop();else if(g==='piano')hgPianoSetup();else if(g==='mole')hgMoleQ();
  else if(g==='shapes')hgShapeQ();else if(g==='stars')hgStarQ();else if(g==='spell')hgNewSpell();
+ else if(g==='match')hgNewMatch();else if(g==='traffic')hgTrafficStart();
  else sayFree(hgT(HG_SAY[g][0],HG_SAY[g][1]),LLANG);
  HG.raf=requestAnimationFrame(hgLoop)}
 function hgR(){return (HG.kid?0.11:0.085)*(HG.game==='goal'?1.2:1)}
@@ -108,7 +110,7 @@ function hgRad(it){return it.r||hgR()}
 function hgFree(top){for(let t=0;t<40;t++){const x=.12+Math.random()*.76,y=top?.16+Math.random()*.42:.18+Math.random()*.7;if(HG.items.every(i=>Math.hypot(i.x-x,(i.y-y)*.6)>hgR()*2.4))return[x,y]}return null}
 /* region of a target in screen share (half width, half height) */
 function hgBox(it){const W=HG.cv.width,H=HG.cv.height;if(it.w)return[it.w/2,it.h/2];const rp=hgRad(it)*Math.min(W,H);return[rp/W,rp/H]}
-function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano','spell'].indexOf(g)>=0)return;
+function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano','spell','match'].indexOf(g)>=0)return;if(g==='traffic')return hgTrafficSpawn(now);
  if(g==='mole')return hgMoleSpawn(now);if(g==='shapes')return hgShapeSpawn(now);if(g==='stars')return hgStarSpawn(now);
  const max=g==='fish'?(kid?3:4):g==='goal'?3:kid?3:5,el=(now-HG.t0)/HG.dur,gap=g==='goal'?2200:kid?1300:Math.max(450,1000-el*500);
  if(HG.items.length>=max||now-HG.last<gap)return;const p=hgFree(g==='goal');if(!p)return;HG.last=now;
@@ -202,10 +204,49 @@ function hgNewSpell(){if(!HG)return;const kid=HG.kid,now=performance.now(),[w,pi
  HG.items=ls.map((l,i)=>{const[c,r]=cells[i];return{x:(c+.5)/cols,y:.4+r*(ch+.08),w:cw,h:ch,stone:1,c:sc[i%4],l,born:now,life:1e9}});
  HG.q={w,pic,next:0};hgSpellBar();sayFree(kid?hgT('Hop '+ls.join(', ')+'. '+w,ls.join(', ')+' – అక్షరాలు వరుసగా దూకు'):hgT('Spell '+w.toLowerCase(),w.toLowerCase()+' – స్పెల్ చేయి'),LLANG)}
 function hgSpellBar(){const q=HG.q,el=document.getElementById('hgQ');if(!el||!q)return;const sh=q.w.split('').map((c,i)=>i<q.next?c:'_').join(' ');el.textContent=q.pic+' '+(HG.kid?q.w+'  ·  ':'')+sh}
+/* 🃏 memory match: cards lie still face-down – jump on two to turn them over and find the pairs (Ditya: same pictures, 6 cards · Yuvaan: a sum and its answer, 12 cards) */
+const HG_MP=['🐘','🦁','🐟','🦋','🐢','🐰','🦜','🐮','🐶','🐱'];
+function hgNewMatch(){if(!HG)return;const kid=HG.kid,now=performance.now(),cols=kid?3:4,rows=kid?2:3,np=cols*rows/2;let faces=[];
+ if(kid)hgPick(HG_MP,np).forEach((e,i)=>{faces.push({k:i,l:e,e:1},{k:i,l:e,e:1})});
+ else{const used=new Set();let i=0;while(faces.length<np*2){const a=3+Math.floor(Math.random()*7),b=2+Math.floor(Math.random()*8),p=a*b;if(used.has(p))continue;used.add(p);faces.push({k:i,l:a+'×'+b},{k:i,l:String(p)});i++}}
+ faces=hgPick(faces,faces.length);const cw=.92/cols,ch=.66/rows;
+ HG.items=faces.map((f,i)=>({x:.04+cw*(i%cols+.5),y:.27+ch*(Math.floor(i/cols)+.5),w:cw-.03,h:ch-.04,card:1,k:f.k,l:f.l,em:f.e,c:HG_COL[(i>>1)%8],born:now,life:1e9}));
+ HG.q={open:[],pairs:0,np,wait:0};hgMatchBar();sayFree(kid?hgT('Find the pairs! Jump on two cards.','జతలు వెతుకు! రెండు కార్డుల మీద దూకు.'):hgT('Find each sum and its answer!','ప్రతి లెక్కకు దాని జవాబు వెతుకు!'),LLANG)}
+function hgMatchBar(){const q=HG.q,el=document.getElementById('hgQ');if(!el||!q)return;el.textContent='🃏 '+hgT('Pairs','జతలు')+' '+q.pairs+'/'+q.np}
+function hgMatchHit(it,now){const q=HG.q;if(!q||q.wait||it.open||it.done)return;it.open=1;it.glow=now;hgBeep(660,.12);q.open.push(it);
+ if(q.open.length<2)return;const[a,b]=q.open;q.wait=1;q.open=[];
+ if(a.k===b.k){a.done=b.done=1;q.pairs++;HG.score+=2;hgBeep(880,.15);hgBeep(1320,.2);HG.fx.push({x:a.x,y:a.y,t:now,good:true},{x:b.x,y:b.y,t:now,good:true});hgMatchBar();
+  if(q.pairs>=q.np){HG.score+=3;sayFree(hgT('All pairs found!','అన్ని జతలు దొరికాయి!'),LLANG);HG.tm=setTimeout(hgNewMatch,1500)}else HG.tm=setTimeout(()=>{if(HG&&HG.q===q)q.wait=0},450)}
+ else{hgBeep(200,.3,'square');HG.tm=setTimeout(()=>{if(!HG||HG.q!==q)return;const t=performance.now();a.open=b.open=0;a.born=b.born=t;a.shake=b.shake=t;q.wait=0},HG.kid?1300:900)}}
+/* 🚦 traffic light: stomp the pads on green, freeze on red! (Ditya: any fruit · Yuvaan: only numbers that fit the rule, shorter greens) */
+const HG_TR=[['even','EVEN numbers','సరి సంఖ్యలు',n=>n%2===0],['odd','ODD numbers','బేసి సంఖ్యలు',n=>n%2===1],['m3','numbers in the 3 times table','3 ఎక్కంలోని సంఖ్యలు',n=>n%3===0],['m5','numbers in the 5 times table','5 ఎక్కంలోని సంఖ్యలు',n=>n%5===0],['big','numbers bigger than 50','50 కంటే పెద్ద సంఖ్యలు',n=>n>50]];
+function hgTrafficStart(){if(!HG)return;HG.items=[];HG.q={ph:'red',until:0,rule:null};hgTrafficPhase('green',performance.now())}
+function hgTrafficPhase(ph,now){const q=HG.q,kid=HG.kid,rnd=(a,b)=>a+Math.random()*(b-a);q.ph=ph;
+ q.until=now+(ph==='green'?(kid?rnd(4500,6500):rnd(2500,5000)):ph==='yellow'?(kid?1300:800):(kid?rnd(2500,3500):rnd(1500,3800)));
+ if(ph==='green'){if(!kid){const r=hgPick(HG_TR,1)[0];if(!q.rule||Math.random()<.5)q.rule=r;}
+  hgBeep(880,.15);sayFree(kid?hgT('Green! Go go go!','ఆకుపచ్చ! దూకు దూకు!'):hgT('Green! Stomp '+q.rule[1].toLowerCase(),'ఆకుపచ్చ! '+q.rule[2]+' తొక్కు'),LLANG)}
+ else if(ph==='yellow')hgBeep(600,.2);
+ else{hgBeep(220,.4,'square');sayFree(hgT('Red! Freeze!','ఎరుపు! ఆగు!'),LLANG)}hgTrafficBar()}
+function hgTrafficBar(){const q=HG.q,el=document.getElementById('hgQ');if(!el||!q)return;
+ el.textContent=q.ph==='red'?'🔴 '+hgT('FREEZE!','ఆగు!'):q.ph==='yellow'?'🟡 '+hgT('Slow…','నెమ్మది…'):'🟢 '+(HG.kid?hgT('Go! Stomp the fruits','దూకు! పండ్లు తొక్కు'):hgT('Stomp '+q.rule[1],q.rule[2]+' తొక్కు'))}
+function hgTrafficTick(now){const q=HG.q;if(!q||!q.ph||now<q.until)return;hgTrafficPhase(q.ph==='green'?'yellow':q.ph==='yellow'?'red':'green',now)}
+function hgTrafficSpawn(now){const q=HG.q;if(!q||!q.ph)return;const kid=HG.kid,max=kid?3:4;if(HG.items.length>=max||now-HG.last<(kid?1100:750))return;
+ let p=null;for(let t=0;t<40&&!p;t++){const x=.12+Math.random()*.76,y=.36+Math.random()*.52;if(HG.items.every(i=>Math.hypot(i.x-x,(i.y-y)*.6)>hgR()*2.4))p=[x,y]}if(!p)return;HG.last=now;
+ const it={x:p[0],y:p[1],born:now,life:kid?7000:4500,c:HG_COL[Math.floor(Math.random()*6)]};
+ if(kid)it.e=['🍎','🍌','🍇','🍓','🍊','🥭'][Math.floor(Math.random()*6)];
+ else{const ok=q.rule?q.rule[3]:()=>true,hasRight=HG.items.some(i=>ok(i.n));let n=2+Math.floor(Math.random()*98);if(!hasRight||Math.random()<.5)for(let k=0;k<50&&!ok(n);k++)n=2+Math.floor(Math.random()*98);it.n=n;it.l=String(n)}
+ HG.items.push(it)}
+function hgTrafficHit(it,now){const q=HG.q,kid=HG.kid;if(!q||!q.ph)return;
+ if(q.ph==='red'){HG.score=Math.max(0,HG.score-(kid?1:2));hgBeep(150,.35,'sawtooth');HG.fx.push({x:it.x,y:it.y,t:now,good:false});it.shake=now;it.born=now;if(!q.said||now-q.said>2500){q.said=now;sayFree(hgT('Red means freeze!','ఎరుపు అంటే ఆగాలి!'),LLANG)}return}
+ if(!kid&&q.rule&&!q.rule[3](it.n)){HG.score=Math.max(0,HG.score-1);hgBeep(180,.3,'square');HG.fx.push({x:it.x,y:it.y,t:now,good:false});it.shake=now;it.born=now;return}
+ HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:true});HG.score+=1;hgBeep(600+Math.random()*500,.12)}
+function hgTrafficDraw(c,W,H,M){const q=HG.q;if(!q||!q.ph)return;const r=M*.035,cx=W/2,cy=H*.175;c.fillStyle='#263238';hgRR(c,cx-r*4.2,cy-r*1.35,r*8.4,r*2.7,r*.8);c.fill();
+ [['red','#E53935'],['yellow','#FDD835'],['green','#43A047']].forEach(([p,col],i)=>{c.globalAlpha=q.ph===p?1:.18;c.fillStyle=col;c.beginPath();c.arc(cx+(i-1)*r*2.7,cy,r,0,7);c.fill()});c.globalAlpha=1}
 function hgHit(it,now){const g=HG.game;if(HG_QG.indexOf(g)>=0&&HG.q&&HG.q.wait)return;
  if(g==='piano'){if(HG.q.listen||(it.hitAt&&now-it.hitAt<450))return;it.hitAt=now;it.glow=now;hgBeep(HG_NOTES[it.n],.45,'triangle');const q=HG.q;
   if(it.n===q.tune[q.pos]){q.pos++;if(q.pos>=q.tune.length){HG.score+=q.len;q.len=Math.min(8,q.len+1);sayFree(hgT('Well played!','బాగా వాయించావు!'),LLANG);q.listen=true;HG.tm=setTimeout(hgPianoTune,1300)}}
   else{hgBeep(150,.3,'square');q.len=Math.max(HG.kid?2:3,q.len-1);q.listen=true;sayFree(hgT('Listen again','మళ్ళీ విను'),LLANG);HG.tm=setTimeout(hgPianoTune,1300)}return}
+ if(g==='match')return hgMatchHit(it,now);if(g==='traffic')return hgTrafficHit(it,now);
  HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:!it.bad});
  if(g==='answer'){if(String(it.ans)===String(HG.q.right)){HG.score+=2;hgBeep(880,.15);hgBeep(1320,.2);sayFree(hgT('Yes!','అవును!'),LLANG);HG.items=[];HG.tm=setTimeout(hgNewQ,900)}
   else{HG.miss++;hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.items.push(it);HG.fx.pop()}return}
@@ -239,19 +280,22 @@ function hgMotion(now){const c=HG.cam;if(!c||!c.v.videoWidth)return;const W=160,
   if(n>4&&m/n>need){hgHit(it,now);if(['answer','hop','mole'].indexOf(HG.game)>=0||HG_QG.indexOf(HG.game)>=0)return}}}
 function hgRR(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)return hgEnd();const g=HG.game;
- hgSpawn(now);if(['answer','hop','piano','spell'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
+ if(g==='traffic')hgTrafficTick(now);hgSpawn(now);if(['answer','hop','piano','spell','match'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
  if(HG.mode==='cam'&&now-(HG.lm||0)>66){HG.lm=now;try{hgMotion(now)}catch(e){}}
  const c=HG.ctx,W=HG.cv.width,H=HG.cv.height,M=Math.min(W,H),r0=hgR()*M;c.fillStyle=HG_BG[g]||'#000';c.fillRect(0,0,W,H);
  if(g==='goal'){c.strokeStyle='#ffffff55';c.lineWidth=M*.006;c.strokeRect(W*.06,H*.1,W*.88,H*.56);for(let i=1;i<12;i++){c.beginPath();c.moveTo(W*(.06+i*.88/12),H*.1);c.lineTo(W*(.06+i*.88/12),H*.66);c.stroke()}}
  if(g==='mole'){c.fillStyle='#1A0F07';for(const h of HG_HOLES){c.beginPath();c.ellipse(h[0]*W,h[1]*H+r0*.55,r0*1.25,r0*.45,0,0,7);c.fill()}}
  if(g==='stars'){c.fillStyle='#ffffff55';for(const s of HG_SKY){c.beginPath();c.arc(s[0]*W,s[1]*H,M*.002*s[2],0,7);c.fill()}}   // still sky: nothing moves where a star can be caught
  if(g==='fish'||g==='spell'){c.strokeStyle='#ffffff18';c.lineWidth=M*.004;for(let i=0;i<6;i++){c.beginPath();for(let x=0;x<=W;x+=W/40)c.lineTo(x,H*(.2+i*.14)+Math.sin(x/W*12+now/900+i)*M*.01);c.stroke()}}
+ if(g==='traffic')hgTrafficDraw(c,W,H,M);
  c.textAlign='center';c.textBaseline='middle';
  for(const it of HG.items){let px=it.x*W,py=it.y*H;const age=now-it.born;if(it.shake&&now-it.shake<400)px+=Math.sin(now/25)*12;
   if(it.swim&&age<0){const k=1+age/it.swim;px=(it.sx+(it.x-it.sx)*k)*W;py=(it.sy+(it.y-it.sy)*k)*H}
   if(it.w){const w=it.w*W,h=it.h*H,gl=it.glow&&now-it.glow<450;c.globalAlpha=1;
    if(it.stone){c.fillStyle='#00000055';c.beginPath();c.ellipse(px,py+h*.08,w/2,h/2.2,0,0,7);c.fill();c.fillStyle=it.c;c.beginPath();c.ellipse(px,py,w/2,h/2.2,0,0,7);c.fill();c.lineWidth=M*.008;c.strokeStyle='#ECEFF1';c.stroke();
     c.fillStyle='#1F2A44';c.font=`900 ${Math.round(Math.min(w,h)*.5)}px system-ui`;c.fillText(it.l,px,py+h*.03)}
+   else if(it.card){const up=it.open||it.done;c.globalAlpha=it.done?.55:1;c.fillStyle=up?'#FFFDF6':it.c;hgRR(c,px-w/2,py-h/2,w,h,M*.025);c.fill();c.lineWidth=M*.008;c.strokeStyle=gl?'#FFD54F':'#fff';c.stroke();
+    if(up){c.fillStyle='#1F2A44';c.font=`900 ${Math.round(Math.min(w,h)*(it.em?.55:it.l.length>3?.28:.36))}px system-ui,"Noto Color Emoji"`;c.fillText(it.l,px,py+h*.03)}else{c.fillStyle='#ffffffcc';c.font=`900 ${Math.round(Math.min(w,h)*.45)}px system-ui`;c.fillText('?',px,py+h*.03)}c.globalAlpha=1}
    else if(it.key){c.fillStyle=gl?'#FFD54F':it.c;hgRR(c,px-w/2,py-h/2,w,h,M*.02);c.fill();c.lineWidth=M*.006;c.strokeStyle='#333';c.stroke();c.fillStyle='#333';c.font=`900 ${Math.round(M*.05)}px system-ui`;c.fillText(it.l,px,py+h*.32);
     c.fillStyle=HG_COL[it.n%8];c.beginPath();c.arc(px,py+h*.12,M*.025,0,7);c.fill()}
    else{c.fillStyle=it.c+'CC';hgRR(c,px-w/2,py-h/2,w,h,M*.03);c.fill();c.lineWidth=M*.01;c.strokeStyle='#fff';c.stroke();c.fillStyle='#fff';c.font=`900 ${Math.round(Math.min(w,h)*.5)}px system-ui`;c.fillText(it.l,px,py)}
@@ -432,7 +476,47 @@ const HM_ITEMS=[
   return[boat(0,'carton closed, spout taped = the boat'),boat(1,'2 sticks stick out at the back'),boat(2,'rubber band across the stick ends'),boat(3,'paddle held in the middle of the band'),HM_E(['🔄','🛶','💦'],'wind it, let go – it paddles!')]})(),
  safe:['Play with water only when a grown-up is with you – never go alone near a bucket, tank or pond.','A grown-up cuts the plastic lid.','Keep the twisted rubber band away from your eyes and face – it can snap.','Wipe up spilled water so nobody slips.'],
  safe_te:['పెద్దవాళ్ళు దగ్గర ఉన్నప్పుడే నీళ్ళతో ఆడాలి – బకెట్, ట్యాంక్, చెరువు దగ్గరకు ఎప్పుడూ ఒంటరిగా వెళ్ళకూడదు.','ప్లాస్టిక్ మూత పెద్దవాళ్ళు కోయాలి.','మెలిపెట్టిన రబ్బర్ బ్యాండ్‌ను కళ్ళకు, ముఖానికి దూరంగా ఉంచు – అది తెగి తగలవచ్చు.','ఒలికిన నీళ్ళు తుడిచేయి – ఎవరూ జారి పడకూడదు.'],
- sci:['How it works: twisting the rubber band stores energy in it. When you let go, it untwists and spins the paddle. The paddle pushes water backwards, and the water pushes the boat forwards. Old river steamboats had big paddle wheels that worked the same way!','ఎలా పని చేస్తుంది: రబ్బర్ బ్యాండ్‌ను మెలిపెడితే దాంట్లో శక్తి దాగుంటుంది. వదలగానే అది విప్పుకుంటూ తెడ్డును తిప్పుతుంది. తెడ్డు నీటిని వెనక్కి నెడుతుంది, నీళ్ళు పడవను ముందుకు నెడతాయి. పాత నదీ పడవలకు ఇలాగే పని చేసే పెద్ద తెడ్డు చక్రాలు ఉండేవి!']}];
+ sci:['How it works: twisting the rubber band stores energy in it. When you let go, it untwists and spins the paddle. The paddle pushes water backwards, and the water pushes the boat forwards. Old river steamboats had big paddle wheels that worked the same way!','ఎలా పని చేస్తుంది: రబ్బర్ బ్యాండ్‌ను మెలిపెడితే దాంట్లో శక్తి దాగుంటుంది. వదలగానే అది విప్పుకుంటూ తెడ్డును తిప్పుతుంది. తెడ్డు నీటిని వెనక్కి నెడుతుంది, నీళ్ళు పడవను ముందుకు నెడతాయి. పాత నదీ పడవలకు ఇలాగే పని చేసే పెద్ద తెడ్డు చక్రాలు ఉండేవి!']},
+{id:'kaleido',ic:'🔮',bg:'#F3E8FF',n:['Kaleidoscope tube','కెలిడోస్కోప్ గొట్టం'],time:['45 minutes','45 నిమిషాలు'],cost:'₹30',level:['Both · grown-up cuts','ఇద్దరూ · పెద్దవాళ్ళు కోస్తారు'],
+ about:['A tube with three shiny strips inside. Look through it at the light, turn it, and a few beads become a beautiful flower pattern that keeps changing!','లోపల మూడు మెరిసే పట్టీలు ఉన్న గొట్టం. వెలుతురు వైపు చూస్తూ తిప్పితే, కొన్ని పూసలే అందమైన పువ్వు ఆకారంగా మారుతూ ఉంటాయి!'],
+ mat:[['1 empty kitchen-roll tube (or a chips tube)','1 ఖాళీ కిచెన్ రోల్ గొట్టం (లేదా చిప్స్ డబ్బా)','at home'],['Shiny silver card ("mirror board") – NOT a glass mirror','మెరిసే వెండి అట్ట ("మిర్రర్ బోర్డ్") – గాజు అద్దం కాదు','stationery shop ₹20'],['2 circles of clear plastic (from a box lid or packet)','2 పారదర్శక ప్లాస్టిక్ వృత్తాలు (డబ్బా మూత లేదా ప్యాకెట్ నుంచి)','at home'],['A few small beads, sequins or bits of coloured paper','కొన్ని చిన్న పూసలు, మెరుపు ముక్కలు లేదా రంగు కాగితం ముక్కలు','at home / ₹10'],['1 piece of tracing paper or butter paper','1 ట్రేసింగ్ పేపర్ లేదా బటర్ పేపర్ ముక్క','at home'],['Black paper, tape, glue, sketch pens; scissors and a cutter (grown-up only)','నల్ల కాగితం, టేప్, గ్లూ, స్కెచ్ పెన్నులు; కత్తెర, కట్టర్ (పెద్దవాళ్ళు మాత్రమే)','at home']],
+ steps:[['Cut 3 shiny strips','3 మెరిసే పట్టీలు కోయి','A grown-up cuts 3 strips of the silver card, all the same size – as long as the tube and about 3 cm wide.','పెద్దవాళ్ళు వెండి అట్టతో 3 పట్టీలు కోస్తారు – అన్నీ ఒకే సైజు, గొట్టం అంత పొడవు, సుమారు 3 సెం.మీ. వెడల్పు.'],
+  ['Make a triangle','త్రిభుజం చేయి','Lay the 3 strips side by side, shiny side down, with a tiny gap between them. Tape them together, then fold them into a long triangle with the shiny sides INSIDE. Tape it closed.','3 పట్టీలను మెరిసే వైపు కిందకు పక్కపక్కనే పెట్టు, మధ్యలో చిన్న ఖాళీ ఉంచు. వాటిని టేప్ చేసి, మెరిసే వైపులు లోపలికి ఉండేలా పొడవాటి త్రిభుజంగా మడువు. టేప్‌తో మూసేయి.'],
+  ['Into the tube','గొట్టంలోకి','Slide the triangle into the tube. If it wobbles, stuff a little paper round it so it stays still in the middle.','త్రిభుజాన్ని గొట్టంలోకి దూర్చు. కదులుతుంటే, మధ్యలో కదలకుండా ఉండేలా దాని చుట్టూ కొంచెం కాగితం కూరు.'],
+  ['The bead box','పూసల పెట్టె','Tape one plastic circle over one end of the tube. Put the beads on it, then make a short ring of card round the edge and tape the second plastic circle on top, so the beads are shut in but can still tumble. Cover the outside with tracing paper.','ఒక ప్లాస్టిక్ వృత్తాన్ని గొట్టం ఒక చివర టేప్ చేయి. దాని మీద పూసలు వేసి, అంచు చుట్టూ చిన్న అట్ట ఉంగరం చేసి, పైన రెండో ప్లాస్టిక్ వృత్తం టేప్ చేయి – పూసలు లోపలే ఉండి దొర్లుతూ ఉండాలి. బయట ట్రేసింగ్ పేపర్ అతికించు.'],
+  ['The eye hole','కంటి రంధ్రం','Cover the other end with black paper. A grown-up pokes a small round hole in the middle, the size of a pencil. Decorate the tube!','ఇంకో చివరను నల్ల కాగితంతో మూసేయి. పెద్దవాళ్ళు మధ్యలో పెన్సిల్ అంత చిన్న రంధ్రం చేస్తారు. గొట్టాన్ని అలంకరించు!'],
+  ['Look and turn','చూసి తిప్పు','Point the bead end at a bright window or a lamp (never the sun!). Look through the eye hole and slowly turn the tube. Every turn makes a new pattern – no two are the same!','పూసల చివరను వెలుగుతున్న కిటికీ లేదా దీపం వైపు పెట్టు (సూర్యుడి వైపు ఎప్పుడూ కాదు!). కంటి రంధ్రంలోంచి చూస్తూ గొట్టాన్ని నెమ్మదిగా తిప్పు. తిప్పిన ప్రతిసారి కొత్త ఆకారం – ఏ రెండూ ఒకేలా ఉండవు!']],
+ pics:(()=>{const L='#5D4037',cap=t=>`<text x="160" y="170" font-size="14" font-weight="700" fill="${L}" text-anchor="middle">${t}</text>`,strip=(x,y)=>`<rect x="${x}" y="${y}" width="230" height="22" rx="3" fill="#CFD8DC" stroke="#78909C" stroke-width="2"/><line x1="${x+10}" y1="${y+6}" x2="${x+80}" y2="${y+6}" stroke="#fff" stroke-width="3"/>`;
+  const flower=(()=>{let o='';const cols=['#E53935','#1E88E5','#FDD835','#43A047','#8E24AA','#FB8C00'];for(let i=0;i<6;i++){const a=i*60;o+=`<g transform="rotate(${a} 160 85)"><ellipse cx="160" cy="52" rx="13" ry="26" fill="${cols[i]}" opacity=".85"/><circle cx="160" cy="30" r="6" fill="${cols[(i+2)%6]}"/><polygon points="160,60 170,75 150,75" fill="#fff" opacity=".7"/></g>`}return o+`<circle cx="160" cy="85" r="10" fill="#FFF59D"/>`})();
+  return[HM_S(strip(45,30)+strip(45,62)+strip(45,94)+`<text x="160" y="140" font-size="14" fill="${L}" text-anchor="middle">same size · as long as the tube · 3 cm wide</text>`+cap('3 shiny strips')),
+   HM_S(`<polygon points="160,30 225,140 95,140" fill="#ECEFF1" stroke="#78909C" stroke-width="6"/><polygon points="160,48 210,132 110,132" fill="#FFFDF6"/><text x="160" y="112" font-size="13" font-weight="700" fill="#78909C" text-anchor="middle">shiny inside</text>`+cap('fold into a triangle (end view)')),
+   HM_S(`<rect x="40" y="60" width="240" height="60" rx="30" fill="#D7B48A" stroke="#8D6E63" stroke-width="3"/><polygon points="60,74 270,74 270,106 60,106" fill="#CFD8DC" opacity=".8"/><text x="160" y="96" font-size="13" font-weight="700" fill="#455A64" text-anchor="middle">triangle inside</text>`+cap('slide the triangle into the tube')),
+   HM_S(`<rect x="70" y="40" width="90" height="100" rx="8" fill="#E3F2FD" stroke="#64B5F6" stroke-width="3"/><rect x="170" y="40" width="90" height="100" rx="8" fill="#E3F2FD" stroke="#64B5F6" stroke-width="3"/><g font-size="18"><text x="190" y="80">🔴</text><text x="220" y="105">🟡</text><text x="195" y="125">🔵</text><text x="230" y="70">🟢</text></g><text x="115" y="95" font-size="13" font-weight="700" fill="#1565C0" text-anchor="middle">plastic</text>`+cap('beads shut in between 2 plastic circles')),
+   HM_S(`<circle cx="160" cy="85" r="55" fill="#212121"/><circle cx="160" cy="85" r="8" fill="#FFF9C4"/><text x="245" y="60" font-size="13" font-weight="700" fill="#5D4037" text-anchor="start">black paper</text>`+cap('small eye hole in the middle')),
+   HM_S(`<circle cx="160" cy="85" r="70" fill="#1A237E"/>`+flower+cap('turn it – a new pattern every time!'))]})(),
+ safe:['Use shiny card only – never real glass mirrors, they can break and cut.','A grown-up does all cutting and poking.','Never look at the sun through it, or through anything – it can hurt your eyes.','Beads are a choking risk – Ditya makes the bead box with a grown-up, and spare beads go back in their box.'],
+ safe_te:['మెరిసే అట్ట మాత్రమే వాడాలి – నిజమైన గాజు అద్దాలు ఎప్పుడూ వద్దు, పగిలి కోసుకుపోతాయి.','కోయడం, రంధ్రాలు చేయడం అన్నీ పెద్దవాళ్ళే చేయాలి.','దీని ద్వారా గానీ, దేని ద్వారా గానీ సూర్యుడిని ఎప్పుడూ చూడవద్దు – కళ్ళకు హాని.','పూసలు గొంతులో ఇరుక్కోవచ్చు – దిత్య పూసల పెట్టెను పెద్దవాళ్ళతో కలిసి చేయాలి, మిగిలిన పూసలు డబ్బాలో పెట్టాలి.'],
+ sci:['How it works: light bounces off shiny surfaces – that is called reflection. The three strips bounce the picture of the beads back and forth many times, so you see it copied all the way round, like a flower. A scientist named David Brewster made the first kaleidoscope about 200 years ago. The name means "seeing beautiful shapes"!','ఎలా పని చేస్తుంది: వెలుతురు మెరిసే ఉపరితలాల మీద తగిలి వెనక్కి వస్తుంది – దాన్ని పరావర్తనం అంటారు. మూడు పట్టీలు పూసల బొమ్మను అటూ ఇటూ చాలాసార్లు తిప్పి పంపుతాయి, అందుకే అది చుట్టూ పువ్వులా కాపీ అయి కనిపిస్తుంది. డేవిడ్ బ్రూస్టర్ అనే శాస్త్రవేత్త సుమారు 200 ఏళ్ళ క్రితం మొదటి కెలిడోస్కోప్ తయారు చేశాడు. ఆ పేరుకు అర్థం "అందమైన ఆకారాలు చూడటం"!']},
+{id:'launch',ic:'🥄',bg:'#FFF8E1',n:['Ice-cream stick launcher','ఐస్‌క్రీమ్ పుల్లల లాంచర్'],time:['30 minutes','30 నిమిషాలు'],cost:'₹20',level:['Both','ఇద్దరూ'],
+ about:['Seven ice-cream sticks and rubber bands make a little launcher that flings paper balls into cups. Then play a target game!','ఏడు ఐస్‌క్రీమ్ పుల్లలు, రబ్బర్ బ్యాండ్లతో కాగితపు బంతులను కప్పుల్లోకి విసిరే చిన్న లాంచర్. తర్వాత గురి ఆట ఆడు!'],
+ mat:[['7 ice-cream sticks','7 ఐస్‌క్రీమ్ పుల్లలు','at home / ₹10'],['4–5 rubber bands','4–5 రబ్బర్ బ్యాండ్లు','at home'],['1 plastic bottle cap','1 ప్లాస్టిక్ బాటిల్ మూత','at home'],['Glue or double-sided tape','గ్లూ లేదా డబుల్ సైడ్ టేప్','at home'],['Soft paper balls or cotton balls (the "ammo")','మెత్తని కాగితపు బంతులు లేదా దూది ఉండలు','at home'],['3 paper cups and a pen (targets)','3 పేపర్ కప్పులు, పెన్ (గురులు)','at home']],
+ steps:[['The stack','పుల్లల దొంతర','Put 5 sticks in a pile. Wrap a rubber band tightly round each end so the pile is strong and does not slip.','5 పుల్లలను ఒకదాని మీద ఒకటి పెట్టు. దొంతర జారకుండా గట్టిగా ఉండేలా రెండు చివర్లకు రబ్బర్ బ్యాండ్ బిగుతుగా చుట్టు.'],
+  ['The arm','చేయి','Put the last 2 sticks together and wrap a rubber band round ONE end only.','మిగిలిన 2 పుల్లలను కలిపి, ఒక్క చివరకు మాత్రమే రబ్బర్ బ్యాండ్ చుట్టు.'],
+  ['Join them','కలుపు','Gently open the 2 sticks like a mouth and push the stack in between them, close to the banded end. Wrap a rubber band in a cross shape where they meet, to hold the stack in place.','2 పుల్లలను నోరులా మెల్లగా తెరిచి, దొంతరను వాటి మధ్యలో బ్యాండ్ ఉన్న చివర దగ్గరగా దూర్చు. అవి కలిసే చోట దొంతర కదలకుండా రబ్బర్ బ్యాండ్‌ను ఇంటూ (X) ఆకారంలో చుట్టు.'],
+  ['The basket','బుట్ట','Glue the bottle cap on the free end of the top stick, open side up. Let it dry for a few minutes.','పై పుల్ల వదులుగా ఉన్న చివర బాటిల్ మూతను నోరు పైకి ఉండేలా అతికించు. కొన్ని నిమిషాలు ఆరనివ్వు.'],
+  ['Launch!','విసురు!','Put a paper ball in the cap. Hold the bottom stick down on the table, press the cap down with one finger and let go. Whoosh!','మూతలో కాగితపు బంతి పెట్టు. కింది పుల్లను టేబుల్ మీద నొక్కి పట్టుకుని, మూతను ఒక వేలితో కిందకు నొక్కి వదిలేయి. ఝుమ్!'],
+  ['Target game','గురి ఆట','Stand 3 cups at different distances and write 1, 2 and 3 points on them. Take turns – who scores the most with 5 balls? Try sliding the stack forwards or backwards: does the ball fly further?','3 కప్పులను వేర్వేరు దూరాల్లో పెట్టి వాటి మీద 1, 2, 3 పాయింట్లు రాయి. వంతులు వేసుకోండి – 5 బంతులతో ఎవరు ఎక్కువ స్కోర్ చేస్తారు? దొంతరను ముందుకు, వెనక్కి జరిపి చూడు: బంతి ఇంకా దూరం వెళ్తుందా?']],
+ pics:(()=>{const L='#5D4037',cap=t=>`<text x="160" y="170" font-size="14" font-weight="700" fill="${L}" text-anchor="middle">${t}</text>`,stk=(x,y,w,a)=>`<rect x="${x}" y="${y}" width="${w}" height="10" rx="5" fill="#E0C08A" stroke="#A1887F" stroke-width="1.5" ${a?`transform="rotate(${a} ${x} ${y+5})"`:''}/>`,band=(x,y,h)=>`<rect x="${x}" y="${y}" width="7" height="${h}" rx="2" fill="#E53935"/>`;
+  const pile=(x,y)=>[0,1,2,3,4].map(i=>stk(x,y+i*10,110)).join('')+band(x+8,y-3,56)+band(x+95,y-3,56);
+  return[HM_S(pile(105,55)+cap('5 sticks, a band round each end')),
+   HM_S(stk(60,90,220)+stk(60,80,220)+band(64,74,28)+cap('2 sticks, a band at ONE end')),
+   HM_S(stk(60,130,220)+`<rect x="60" y="118" width="220" height="10" rx="5" fill="#E0C08A" stroke="#A1887F" stroke-width="1.5" transform="rotate(-12 60 123)"/>`+band(64,113,28)+`<g>`+[0,1,2,3,4].map(i=>`<rect x="120" y="${82+i*9}" width="18" height="8" rx="2" fill="#D7B48A" stroke="#A1887F"/>`).join('')+`</g><path d="M114 96 l30 26 M114 122 l30 -26" stroke="#E53935" stroke-width="4"/><text x="129" y="74" font-size="12" font-weight="700" fill="${L}" text-anchor="middle">stack</text>`+cap('stack pushed between them, X band')),
+   HM_S(stk(60,130,220)+`<rect x="60" y="118" width="220" height="10" rx="5" fill="#E0C08A" stroke="#A1887F" stroke-width="1.5" transform="rotate(-12 60 123)"/>`+`<path d="M246 66 h36 l-4 18 h-28 Z" fill="#1E88E5" stroke="#0D47A1" stroke-width="2"/><text x="264" y="58" font-size="12" font-weight="700" fill="${L}" text-anchor="middle">cap</text>`+cap('bottle cap glued on the top stick')),
+   HM_E(['👇','🥄','💨','⚪'],'press the cap down, let go – whoosh!'),
+   HM_E(['🥤','🥤','🥤','🏆'],'cups = 1, 2, 3 points')]})(),
+ safe:['Launch only soft paper or cotton balls – never stones, marbles or anything hard.','Never aim at people, faces or animals – only at the cups.','Keep fingers out of the way when you let go – the stick snaps up fast.'],
+ safe_te:['మెత్తని కాగితపు లేదా దూది ఉండలు మాత్రమే విసరాలి – రాళ్ళు, గోలీలు, గట్టి వస్తువులు ఎప్పుడూ వద్దు.','మనుషులు, ముఖాలు, జంతువుల వైపు ఎప్పుడూ గురి పెట్టవద్దు – కప్పుల వైపు మాత్రమే.','వదిలేటప్పుడు వేళ్ళు అడ్డం ఉంచకు – పుల్ల వేగంగా పైకి లేస్తుంది.'],
+ sci:['How it works: the launcher is a lever – a stick that turns round a point called the fulcrum (here, the stack). When you press the arm down it bends and stores energy, like a spring. Let go and that energy turns into movement, flinging the ball. Moving the stack changes how far it flies!','ఎలా పని చేస్తుంది: లాంచర్ ఒక మీట (లీవర్) – ఒక బిందువు చుట్టూ తిరిగే పుల్ల, ఆ బిందువును ఆధారం (ఫల్క్రమ్) అంటారు (ఇక్కడ దొంతరే ఆధారం). చేయిని కిందకు నొక్కితే అది వంగి స్ప్రింగ్ లాగా శక్తిని దాచుకుంటుంది. వదలగానే ఆ శక్తి కదలికగా మారి బంతిని విసురుతుంది. దొంతరను జరిపితే బంతి వెళ్ళే దూరం మారుతుంది!']}];
 
 
 function hmDone(id){try{return localStorage.getItem('ydHM_'+CHILD.id+'_'+id)==='1'}catch(e){return false}}
