@@ -33,7 +33,7 @@ P.boy=o=>'<g transform="scale(.8)">'+person(o,{robe:'#29b6f6',sash:'#fff',hat:'<
 P.horse=o=>'<path d="M-40 -40 Q-10 -55 30 -44 L44 -62 Q52 -70 58 -60 L56 -44 Q46 -40 42 -30 L40 -28 Q10 -20 -36 -24 Q-48 -30 -40 -40Z" fill="#8d5524" stroke="'+OUT+'" stroke-width="1.5"/><path d="M44 -66 L40 -76 L48 -68Z" fill="#8d5524"/><circle cx="50" cy="-58" r="2" fill="#222"/><path d="M42 -64 Q30 -60 34 -48" stroke="#3e2723" stroke-width="5" fill="none"/><path d="M-40 -38 Q-56 -30 -52 -14" stroke="#3e2723" stroke-width="5" fill="none"/>'+
  '<g class="gsLeg"><rect x="-34" y="-26" width="7" height="26" fill="#6d3b16"/><rect x="24" y="-28" width="7" height="28" fill="#6d3b16"/></g><g class="gsLeg2"><rect x="-22" y="-26" width="7" height="26" fill="#6d3b16"/><rect x="12" y="-28" width="7" height="28" fill="#6d3b16"/></g><path d="M-14 -46 Q0 -52 14 -46 L12 -38 L-12 -38Z" fill="#c62828"/>';
 P.rider=o=>P.horse(o)+'<g transform="translate(-2,-24) scale(.82)">'+P.akbar({m:o.m,arm:'hold'})+'</g><path d="M-22 -50 Q0 -58 22 -50 L20 -34 L-20 -34Z" fill="#c62828" stroke="#f2c14e" stroke-width="2"/><path d="M-8 -36 L-12 -22 M8 -36 L12 -22" stroke="#7b3fa0" stroke-width="6" stroke-linecap="round"/>';
-P.deer=o=>'<path d="M-24 -26 Q0 -36 22 -28 L30 -42 Q36 -48 40 -40 L36 -30 Q30 -24 24 -18 Q0 -12 -22 -16Z" fill="#c68642"/><path d="M33 -46 l-4 -10 m4 10 l4 -10 m-2 4 l4 -2" stroke="#6d4c41" stroke-width="2"/><circle cx="36" cy="-38" r="1.6" fill="#222"/><g fill="#fff" opacity=".8"><circle cx="-6" cy="-26" r="2"/><circle cx="4" cy="-28" r="2"/><circle cx="-14" cy="-22" r="2"/></g><g class="gsLeg"><rect x="-18" y="-18" width="4" height="18" fill="#8d5524"/><rect x="16" y="-20" width="4" height="20" fill="#8d5524"/></g><g class="gsLeg2"><rect x="-10" y="-18" width="4" height="18" fill="#8d5524"/><rect x="8" y="-20" width="4" height="20" fill="#8d5524"/></g>';
+P.deer=o=>'<path d="M-24 -26 Q0 -36 22 -28 L30 -42 Q36 -48 40 -40 L36 -30 Q30 -24 24 -18 Q0 -12 -22 -16Z" fill="'+(o.c||'#c68642')+'"/><path d="M33 -46 l-4 -10 m4 10 l4 -10 m-2 4 l4 -2" stroke="#6d4c41" stroke-width="2"/><circle cx="36" cy="-38" r="1.6" fill="#222"/><g fill="#fff" opacity=".8"><circle cx="-6" cy="-26" r="2"/><circle cx="4" cy="-28" r="2"/><circle cx="-14" cy="-22" r="2"/></g><g class="gsLeg"><rect x="-18" y="-18" width="4" height="18" fill="#8d5524"/><rect x="16" y="-20" width="4" height="20" fill="#8d5524"/></g><g class="gsLeg2"><rect x="-10" y="-18" width="4" height="18" fill="#8d5524"/><rect x="8" y="-20" width="4" height="20" fill="#8d5524"/></g>';
 P.tree=o=>'<rect x="-7" y="-60" width="14" height="60" fill="#795548"/><circle cy="-80" r="34" fill="'+(o.c||'#2e7d32')+'"/><circle cx="-24" cy="-62" r="22" fill="'+(o.c||'#388e3c')+'"/><circle cx="24" cy="-62" r="22" fill="'+(o.c||'#43a047')+'"/>';
 P.bush=o=>'<circle cx="-16" cy="-12" r="16" fill="#558b2f"/><circle cx="6" cy="-18" r="20" fill="#689f38"/><circle cx="24" cy="-10" r="13" fill="#558b2f"/>';
 P.bird=o=>'<path d="M-10 0 Q0 -10 10 0 Q0 -4 -10 0Z" fill="'+(o.c||'#29b6f6')+'"/><circle cx="8" cy="-4" r="4" fill="'+(o.c||'#29b6f6')+'"/><path d="M12 -4 l5 1 l-5 1Z" fill="#ffa000"/><circle cx="9" cy="-5" r="1" fill="#222"/><path d="M-4 -2 Q-2 -12 4 -4" fill="#0288d1"/>';
@@ -190,6 +190,41 @@ B.beach='<rect width="400" height="260" fill="#bbdefb"/><rect y="120" width="400
 B.space='<rect width="400" height="260" fill="#0d1b3e"/>'+[[30,30],[90,80],[160,20],[230,60],[300,30],[370,90],[60,160],[340,170],[200,120]].map(a=>'<circle cx="'+a[0]+'" cy="'+a[1]+'" r="1.8" fill="#fff"/>').join('')+'<circle cx="300" cy="200" r="70" fill="#1e88e5"/><path d="M250 170 Q290 160 300 200 Q270 220 250 200Z" fill="#43a047"/>';
 
 
+
+
+/* W31 (Mon 7/12/26): Ramayana & Mahabharata characters */
+const BLUE='#6f9fe6',WBOW='<path d="M28 -96 Q48 -58 28 -18" stroke="#6d4c41" stroke-width="3.5" fill="none"/><path d="M28 -96 L28 -18" stroke="#eee" stroke-width="1"/>',
+ WMACE='<rect x="25" y="-72" width="4" height="48" fill="#8d6e63"/><circle cx="27" cy="-78" r="10" fill="#fbc02d" stroke="#b8860b" stroke-width="1.5"/>',
+ FEATHER='<g transform="translate(0,-76)"><path d="M7 -22 Q16 -42 5 -48 Q-1 -36 7 -22Z" fill="#2e7d32"/><circle cx="7" cy="-39" r="3.2" fill="#1565c0"/><circle cx="7" cy="-39" r="1.4" fill="#fdd835"/></g>',
+ FLUTE2='<rect x="-6" y="-68" width="40" height="4" rx="2" fill="#8d6e63" transform="rotate(-8)"/>',
+ LONGHAIR='<path d="M-15 -4 Q-20 18 -14 26 L-10 0Z M15 -4 Q20 18 14 26 L10 0Z" fill="'+HAIR+'"/><path d="M-15 -8 Q0 -22 15 -8 Q0 -14 -15 -8Z" fill="'+HAIR+'"/>',
+ SMCROWN=c=>'<g transform="translate(0,2) scale(.8)">'+CROWN(c||'#ffd54f')+'</g>',
+ WBEARD='<path d="M-12 8 Q0 30 12 8 Q0 14 -12 8Z" fill="#eee"/>';
+const WPN=(o,def)=>{const w=o.w===undefined?def:o.w;return w==='bow'?WBOW:w==='mace'?WMACE:w==='flute'?FLUTE2:''};
+P.rama=o=>person(o,{robe:o.c||'#fbc02d',sash:'#e53935',skin:BLUE,hat:CROWN(),extra:''})+WPN(o,'bow');
+P.lakshmana=o=>person(o,{robe:o.c||'#ff7043',sash:'#ffd54f',hat:SMCROWN(),extra:''})+WPN(o,'bow');
+P.bharata=o=>person(o,{robe:o.c||'#8e24aa',sash:'#ffd54f',hat:SMCROWN(),extra:''})+WPN(o,'');
+P.sita=o=>person(o,{robe:o.c||'#e53935',sash:'#ffd54f',hat:LONGHAIR+SMCROWN(),extra:'<circle cy="-7" r="1.6" fill="#e53935"/>'});
+P.ravana=o=>{let h='';[-34,-22,22,34].forEach((x,i)=>{h+='<g transform="translate('+x+','+(-78+Math.abs(x)/4)+') scale(.62)"><circle r="15" fill="#a1887f" stroke="'+OUT+'"/><circle cx="-5" cy="-1" r="1.8" fill="#222"/><circle cx="5" cy="-1" r="1.8" fill="#222"/><path d="M-6 7 Q0 4 6 7" stroke="#7a2e2e" stroke-width="2" fill="none"/>'+CROWN()+'</g>'});return h+person(Object.assign({m:'angry'},o),{robe:'#263238',sash:'#c62828',skin:'#a1887f',hat:CROWN(),extra:MUST})+WPN(o,'')};
+P.hanuman=o=>(o.w===undefined||o.w==='mace'?WMACE.replace('x="25"','x="20"').replace('cx="27"','cx="22"'):'')+P.monkey(o).replace(/#8d6e63/g,'#ef6c00').replace(/#6d4c41/g,'#e65100').replace(/#a1887f/g,'#ffb74d')+'<g transform="translate(0,-60) scale(.7)">'+CROWN()+'</g>';
+P.vanara=o=>P.monkey(o)+(o.crown?'<g transform="translate(0,-60) scale(.7)">'+CROWN()+'</g>':'');
+P.krishna=o=>person(o,{robe:o.c||'#fdd835',sash:'#e53935',skin:BLUE,hat:SMCROWN(),extra:''})+FEATHER+WPN(o,'flute');
+P.arjuna=o=>person(o,{robe:o.c||'#1565c0',sash:'#ffd54f',hat:SMCROWN(),extra:MUST})+WPN(o,'bow');
+P.bhima=o=>person(o,{robe:o.c||'#5d4037',sash:'#ffd54f',skin:SK2,hat:SMCROWN(),extra:MUST})+WPN(o,'mace');
+P.yudhishthira=o=>person(o,{robe:o.c||'#fafafa',sash:'#ffd54f',hat:CROWN(),extra:MUST})+WPN(o,'');
+P.draupadi=o=>person(o,{robe:o.c||'#7b1fa2',sash:'#ffd54f',skin:SK2,hat:LONGHAIR+SMCROWN(),extra:'<circle cy="-7" r="1.6" fill="#e53935"/>'});
+P.kunti=o=>person(o,{robe:o.c||'#f5f5f5',sash:'#90a4ae',hat:LONGHAIR,extra:''});
+P.bhishma=o=>person(o,{robe:o.c||'#fafafa',sash:'#ffd54f',hat:'<path d="M-14 -8 Q0 -22 14 -8" stroke="#eee" stroke-width="5" fill="none"/>'+SMCROWN(),extra:WBEARD})+WPN(o,'bow');
+P.drona=o=>person(o,{robe:o.c||'#ef6c00',skin:SK2,hat:'<path d="M-14 -6 Q0 -30 14 -6 Q0 -14 -14 -6Z" fill="#eee"/>',extra:WBEARD})+WPN(o,'bow');
+P.karna=o=>person(o,{robe:o.c||'#ff8f00',sash:'#ffd54f',hat:SMCROWN(),extra:'<circle cx="-15" cy="4" r="3" fill="#ffd54f"/><circle cx="15" cy="4" r="3" fill="#ffd54f"/>'})+'<path d="M-15 -56 L15 -56 L18 -30 L-18 -30Z" fill="#ffca28" opacity=".85"/>'+WPN(o,'bow');
+P.duryodhana=o=>person(Object.assign({m:'angry'},o),{robe:o.c||'#b71c1c',sash:'#212121',hat:CROWN(),extra:MUST})+WPN(o,'mace');
+P.dasharatha=o=>person(o,{robe:o.c||'#c62828',sash:'#f2c14e',hat:CROWN(),extra:WBEARD});
+P.kaikeyi=o=>person(o,{robe:o.c||'#4a148c',sash:'#f2c14e',hat:LONGHAIR+SMCROWN(),extra:''});
+P.vibhishana=o=>person(o,{robe:o.c||'#2e7d32',sash:'#ffd54f',skin:'#a1887f',hat:CROWN(),extra:MUST});
+P.shabari=o=>person(Object.assign({arm:'hold'},o),{robe:o.c||'#a1887f',skin:SK2,hat:'<path d="M-15 -4 Q-18 -18 0 -19 Q18 -18 15 -4" fill="#eee"/>',extra:''});
+P.chariot=o=>'<path d="M-40 -16 L30 -16 L36 -46 L-34 -46Z" fill="#ffca28" stroke="#b8860b" stroke-width="1.5"/><circle cx="-14" cy="-12" r="14" fill="none" stroke="#6d4c41" stroke-width="4"/><circle cx="-14" cy="-12" r="3" fill="#6d4c41"/><path d="M30 -30 L60 -24" stroke="#6d4c41" stroke-width="3"/><path d="M-30 -46 L-30 -90" stroke="#6d4c41" stroke-width="2"/><path d="M-30 -90 L-8 -84 L-30 -78Z" fill="'+(o.c||'#e53935')+'"/>';
+P.mountainp=o=>'<path d="M-50 0 L-10 -70 L10 -50 L30 -80 L60 0Z" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/><path d="M-10 -70 L-2 -56 L10 -50Z M30 -80 L38 -64 L22 -66Z" fill="#a5d6a7"/>';
+P.lac=o=>P.house(o)+'<g transform="translate(-10,-50)">'+P.fire({})+'</g><g transform="translate(18,-40) scale(.7)">'+P.fire({})+'</g>';
 
 /* W30 (Mon 7/12/26): everyday objects for Story time */
 P.drop=o=>'<path d="M0 -40 Q-18 -14 -14 -6 Q0 10 14 -6 Q18 -14 0 -40Z" fill="#4fc3f7" stroke="#0288d1" stroke-width="1.5"/><ellipse cx="-5" cy="-14" rx="3" ry="6" fill="#e1f5fe"/>';
