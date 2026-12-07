@@ -17,7 +17,8 @@ function openHomeGames(){if(CHILD&&RESTING[CHILD.id])return showRest();++NAVSEQ;
  +T('#F3EEFF','🐸',hgT('Floor Hopscotch','తొక్కుడు బిళ్ళ'),'hop',k?hgT('Letters in order','అక్షరాలు వరుసగా'):hgT('Tables in order','ఎక్కాలు వరుసగా'))+T('#FDEBF3','🎹',hgT('Floor Piano','నేల పియానో'),'piano',hgT('Copy the tune','పాట అనుకరించు'))+T('#E0F7FA','🐟',hgT('Pond Fish Catch','చేపలు పట్టు'),'fish',hgT('Catch when they stop','ఆగినప్పుడు పట్టు'))
  +T('#E9F7E2','⚽',hgT('Wall Goal Kick','గోల్ కిక్'),'goal',hgT('Kick a soft ball','మెత్తని బంతి తన్ను'))+T('#FFF6D6','🔨',hgT('Maths Whack-a-Mole','ఎలుకను కొట్టు'),'mole',k?hgT('Find the number','అంకె వెతుకు'):hgT('Stomp the answer','జవాబు తొక్కు'))
  +T('#FDEBF3','🎈',hgT('Balloon Shapes','బెలూన్ ఆకారాలు'),'shapes',k?hgT('Find the shape','ఆకారం వెతుకు'):hgT('Sides & corners','భుజాలు, మూలలు'))+T('#EDE7F6','🌟',hgT('Star Catcher','నక్షత్రాలు పట్టు'),'stars',k?hgT('Catch the number','అంకె పట్టు'):hgT('Times tables','ఎక్కాలు'))+T('#E0F7FA','🪨',hgT('Spelling Stones','స్పెల్లింగ్ రాళ్ళు'),'spell',k?hgT('Hop the letters','అక్షరాలు దూకు'):hgT('Spell the picture','బొమ్మ పేరు స్పెల్ చేయి'))
- +T('#E8EAF6','🃏',hgT('Memory Match','జతలు వెతుకు'),'match',k?hgT('Find the same pictures','ఒకే బొమ్మలు వెతుకు'):hgT('Sum and answer pairs','లెక్క, జవాబు జతలు'))+T('#E9F7E2','🚦',hgT('Traffic Light','ట్రాఫిక్ లైట్'),'traffic',k?hgT('Go on green, freeze on red','ఆకుపచ్చకు దూకు, ఎరుపుకు ఆగు'):hgT('Number rules + freeze','సంఖ్యల నియమం + ఆగు'))+`</div>
+ +T('#E8EAF6','🃏',hgT('Memory Match','జతలు వెతుకు'),'match',k?hgT('Find the same pictures','ఒకే బొమ్మలు వెతుకు'):hgT('Sum and answer pairs','లెక్క, జవాబు జతలు'))+T('#E9F7E2','🚦',hgT('Traffic Light','ట్రాఫిక్ లైట్'),'traffic',k?hgT('Go on green, freeze on red','ఆకుపచ్చకు దూకు, ఎరుపుకు ఆగు'):hgT('Number rules + freeze','సంఖ్యల నియమం + ఆగు'))
+ +T('#FFF3E0','🧩',hgT('Odd One Out','ఏది వేరు?'),'odd',k?hgT('Find the different one','వేరుగా ఉన్నది వెతుకు'):hgT('Rules & facts','నియమాలు, విషయాలు'))+T('#E0F7FA','🔁',hgT('What Comes Next?','తర్వాత ఏది?'),'next',k?hgT('Picture patterns','బొమ్మల వరుస'):hgT('Number patterns','సంఖ్యల వరుస'))+`</div>
  <div class="card" style="margin-top:12px"><b>${hgT('How to play','ఎలా ఆడాలి')}</b>
  <div class="row" style="gap:6px;margin:8px 0;flex-wrap:wrap">${[['cam','📷 '+hgT('Camera','కెమెరా')],['tap','👆 '+hgT('Tap only','టచ్ మాత్రమే')]].map(([m,l])=>`<button class="${mode===m?'primary':''}" onclick="hgSetMode('${m}')">${l}</button>`).join('')}</div>
  ${mode==='cam'?`<div class="muted" style="font-size:14px;line-height:1.5">${cal?'✅ '+hgT('Floor / wall set up. Pictures line up with the camera.','నేల / గోడ సెట్ అయింది.'):'🖥️ '+hgT('Screen mode: stand in front of the camera and wave or jump at the pictures (like a mirror).','స్క్రీన్ మోడ్: కెమెరా ముందు నిలబడి బొమ్మల వైపు చేయి ఊపు లేదా దూకు (అద్దంలా).')}</div>
@@ -75,12 +76,12 @@ function hgKey(e){if(e.key==='Escape'){hgStop();openHomeGames()}}
 let HGAC=null;function hgBeep(f,d,type){try{HGAC=HGAC||new (window.AudioContext||window.webkitAudioContext)();const o=HGAC.createOscillator(),g=HGAC.createGain();o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(.25,HGAC.currentTime);g.gain.exponentialRampToValueAtTime(.001,HGAC.currentTime+(d||.15));o.connect(g).connect(HGAC.destination);o.start();o.stop(HGAC.currentTime+(d||.15))}catch(e){}}
 
 /* ===== the games =====
-   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202) + shapes · stars · spell + match · traffic.
+   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202) + shapes · stars · spell + match · traffic + odd · next.
    Every target stands still while it can be hit (camera never mistakes the projected picture for a child). */
 const HG_COL=['#E53935','#1E88E5','#43A047','#FDD835','#FB8C00','#8E24AA','#EC407A','#00ACC1'];
 const HG_CN={'#E53935':['red','ఎరుపు'],'#1E88E5':['blue','నీలం'],'#43A047':['green','ఆకుపచ్చ'],'#FDD835':['yellow','పసుపు'],'#FB8C00':['orange','నారింజ'],'#8E24AA':['purple','ఊదా'],'#EC407A':['pink','గులాబీ'],'#00ACC1':['sky blue','ఆకాశ నీలం']};
-const HG_BG={match:'#16213E',traffic:'#1B1F24',dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E',shapes:'#13204A',stars:'#070B24',spell:'#0B3B4A'};
-const HG_QG=['shapes','stars','spell','match','traffic'];   // question games added later: one hit per camera frame, pause between questions
+const HG_BG={odd:'#2A1B3D',next:'#0F2B3A',match:'#16213E',traffic:'#1B1F24',dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E',shapes:'#13204A',stars:'#070B24',spell:'#0B3B4A'};
+const HG_QG=['shapes','stars','spell','match','traffic','odd','next'];   // question games added later: one hit per camera frame, pause between questions
 const HG_SAY={bubbles:['Pop the bubbles!','బుడగలను పగలగొట్టు!'],dino:['Catch the dinos!','డైనోలను పట్టు!'],fish:['Catch the fish when they stop!','చేపలు ఆగినప్పుడు పట్టు!'],goal:['Kick the ball at the targets!','బంతిని గుర్తుల మీదకు తన్ను!']};
 const hgPick=(a,n)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
 const HG_NOTES=[262,294,330,349,392,440,494,523],HG_NN=['Sa','Ri','Ga','Ma','Pa','Dha','Ni','Sa'];
@@ -103,6 +104,7 @@ function hgCountdown(n){if(!HG)return;const q=document.getElementById('hgQ');q.t
  if(g==='answer')hgNewQ();else if(g==='hop')hgNewHop();else if(g==='piano')hgPianoSetup();else if(g==='mole')hgMoleQ();
  else if(g==='shapes')hgShapeQ();else if(g==='stars')hgStarQ();else if(g==='spell')hgNewSpell();
  else if(g==='match')hgNewMatch();else if(g==='traffic')hgTrafficStart();
+ else if(g==='odd')hgOddQ();else if(g==='next')hgNextQ();
  else sayFree(hgT(HG_SAY[g][0],HG_SAY[g][1]),LLANG);
  HG.raf=requestAnimationFrame(hgLoop)}
 function hgR(){return (HG.kid?0.11:0.085)*(HG.game==='goal'?1.2:1)}
@@ -110,7 +112,7 @@ function hgRad(it){return it.r||hgR()}
 function hgFree(top){for(let t=0;t<40;t++){const x=.12+Math.random()*.76,y=top?.16+Math.random()*.42:.18+Math.random()*.7;if(HG.items.every(i=>Math.hypot(i.x-x,(i.y-y)*.6)>hgR()*2.4))return[x,y]}return null}
 /* region of a target in screen share (half width, half height) */
 function hgBox(it){const W=HG.cv.width,H=HG.cv.height;if(it.w)return[it.w/2,it.h/2];const rp=hgRad(it)*Math.min(W,H);return[rp/W,rp/H]}
-function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano','spell','match'].indexOf(g)>=0)return;if(g==='traffic')return hgTrafficSpawn(now);
+function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano','spell','match','odd','next'].indexOf(g)>=0)return;if(g==='traffic')return hgTrafficSpawn(now);
  if(g==='mole')return hgMoleSpawn(now);if(g==='shapes')return hgShapeSpawn(now);if(g==='stars')return hgStarSpawn(now);
  const max=g==='fish'?(kid?3:4):g==='goal'?3:kid?3:5,el=(now-HG.t0)/HG.dur,gap=g==='goal'?2200:kid?1300:Math.max(450,1000-el*500);
  if(HG.items.length>=max||now-HG.last<gap)return;const p=hgFree(g==='goal');if(!p)return;HG.last=now;
@@ -242,11 +244,54 @@ function hgTrafficHit(it,now){const q=HG.q,kid=HG.kid;if(!q||!q.ph)return;
  HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:true});HG.score+=1;hgBeep(600+Math.random()*500,.12)}
 function hgTrafficDraw(c,W,H,M){const q=HG.q;if(!q||!q.ph)return;const r=M*.035,cx=W/2,cy=H*.175;c.fillStyle='#263238';hgRR(c,cx-r*4.2,cy-r*1.35,r*8.4,r*2.7,r*.8);c.fill();
  [['red','#E53935'],['yellow','#FDD835'],['green','#43A047']].forEach(([p,col],i)=>{c.globalAlpha=q.ph===p?1:.18;c.fillStyle=col;c.beginPath();c.arc(cx+(i-1)*r*2.7,cy,r,0,7);c.fill()});c.globalAlpha=1}
+/* 🧩 odd one out: 3 pads belong together, 1 does not – stomp the odd one (Ditya: 3 of a kind + 1 from another group · Yuvaan: a number rule or a science fact, the reason is said after) */
+const HG_ODK=[['fruits','పండ్లు',['🍎','🍌','🍇','🍓','🍊','🥭','🍉']],['animals','జంతువులు',['🐶','🐱','🐮','🐘','🦁','🐰','🐵']],['vehicles','వాహనాలు',['🚗','🚌','🚲','🚂','✈️','🚜','🛵']],['flowers','పువ్వులు',['🌸','🌻','🌹','🌷','🌼','🌺']]];
+const HG_ODY=[[['🐝','🦋','🐞'],'🕷️','The spider has 8 legs – insects have 6.','సాలీడుకు 8 కాళ్ళు – కీటకాలకు 6 కాళ్ళు.'],[['🐬','🐳','🦭'],'🦈','The shark is a fish – the others come up to breathe air, like us.','సొరచేప ఒక చేప – మిగతావి మనలాగే పైకి వచ్చి గాలి పీలుస్తాయి.'],
+ [['🥕','🥔','🧅'],'🍎','The apple grows on a tree – the others grow under the ground.','ఆపిల్ చెట్టు మీద కాస్తుంది – మిగతావి నేల లోపల పెరుగుతాయి.'],[['☀️','⭐','💡'],'🌙','The Moon makes no light of its own – it shines with sunlight.','చంద్రుడికి సొంత వెలుగు లేదు – సూర్యకాంతితో మెరుస్తాడు.'],
+ [['🐧','🐔','🦚'],'🦇','The bat is not a bird – it is a mammal, like a cow or a dog.','గబ్బిలం పక్షి కాదు – ఆవు, కుక్క లాగా అది క్షీరదం.'],[['🌵','🐪','🦂'],'🐧','The penguin lives in icy cold places – the others live in the desert.','పెంగ్విన్ మంచు చలి ప్రదేశాల్లో ఉంటుంది – మిగతావి ఎడారిలో ఉంటాయి.'],
+ [['🚗','🚌','🚲'],'🚤','The boat goes on water – the others go on the road.','పడవ నీటి మీద వెళ్తుంది – మిగతావి రోడ్డు మీద వెళ్తాయి.']];
+const hgRnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+function hgOddQ(){if(!HG)return;const kid=HG.kid,now=performance.now();let opts,right,why;
+ if(kid){const[A,B]=hgPick(HG_ODK,2),three=hgPick(A[2],3);right=hgPick(B[2],1)[0];opts=hgPick(three.concat([right]),4);why=hgT('Yes! The others are all '+A[0]+'.','అవును! మిగతావన్నీ '+A[1]+'.')}
+ else if(Math.random()<.4){const f=hgPick(HG_ODY,1)[0];right=f[1];opts=hgPick(f[0].concat([right]),4);why=hgT(f[2],f[3])}
+ else{const t=Math.random();let three,x;
+  if(t<.5){const k=hgRnd(3,9);three=hgPick([2,3,4,5,6,7,8,9,10],3).map(i=>i*k);do{x=k*hgRnd(2,10)+(Math.random()<.5?1:-1)}while(three.indexOf(x)>=0);why=hgT(x+' is not in the '+k+' times table.',x+' '+k+' ఎక్కంలో లేదు.')}
+  else if(t<.75){const ev=Math.random()<.5;three=[];while(three.length<3){const n=hgRnd(10,99);if(n%2===(ev?0:1)&&three.indexOf(n)<0)three.push(n)}x=hgRnd(10,99);if(x%2===(ev?0:1))x++;
+   why=ev?hgT(x+' is odd – the others are even.',x+' బేసి సంఖ్య – మిగతావి సరి సంఖ్యలు.'):hgT(x+' is even – the others are odd.',x+' సరి సంఖ్య – మిగతావి బేసి సంఖ్యలు.')}
+  else{three=hgPick([4,9,16,25,36,49,64,81],3);do{x=hgRnd(10,90)}while([16,25,36,49,64,81].indexOf(x)>=0);why=hgT(x+' is not a square number. Squares are like 4 = 2×2 and 9 = 3×3.',x+' వర్గ సంఖ్య కాదు. 4 = 2×2, 9 = 3×3 లాంటివి వర్గ సంఖ్యలు.')}
+  right=String(x);opts=hgPick(three.map(String).concat([right]),4)}
+ const n=opts.length,em=kid||!/^\d+$/.test(right);
+ HG.items=opts.map((o,i)=>({x:(i+.5)/n,y:.6+(i%2?.1:-.04),c:HG_COL[(i+2)%8],e:em?o:null,l:em?null:o,born:now,life:1e9,ans:o}));
+ HG.q={right,why,wait:0};const q=kid?hgT('Which one is different?','ఏది వేరుగా ఉంది?'):hgT('Stomp the odd one out!','వేరుగా ఉన్నదాన్ని తొక్కు!');
+ document.getElementById('hgQ').textContent='🧩 '+q;sayFree(q,LLANG)}
+/* 🔁 what comes next: a pattern is shown – stomp what comes next (Ditya: picture patterns AB, AAB, ABC · Yuvaan: number patterns, the rule is said after) */
+const HG_NXP=['🍎','🍌','🍇','🐶','🐱','🐸','⭐','🌙','🚗','🎈','🌸','⚽'];
+function hgNextQ(){if(!HG)return;const kid=HG.kid,now=performance.now();let seq,right,opts,why;
+ if(kid){const[a,b,c,x]=hgPick(HG_NXP,4),ty=hgPick(['AB','AAB','ABC','ABB'],1)[0],unit={AB:[a,b],AAB:[a,a,b],ABC:[a,b,c],ABB:[a,b,b]}[ty],len=unit.length*2+hgRnd(0,unit.length-1);
+  const full=[];while(full.length<len+1)full.push(...unit);seq=full.slice(0,len);right=full[len];opts=hgPick([right].concat(hgPick([...new Set(unit.concat([x]))].filter(e=>e!==right),2)),3);
+  why=hgT('Yes! The pattern goes on.','అవును! వరుస అలాగే కొనసాగుతుంది.')}
+ else{const t=Math.random();let st;
+  if(t<.25){const a=hgRnd(1,20),k=hgRnd(2,9);seq=[0,1,2,3].map(i=>a+i*k);right=a+4*k;st=k;why=hgT('Add '+k+' each time.','ప్రతిసారి '+k+' కలుపు.')}
+  else if(t<.45){const k=hgRnd(3,9),a=hgRnd(5*k,99);seq=[0,1,2,3].map(i=>a-i*k);right=a-4*k;st=k;why=hgT('Take away '+k+' each time.','ప్రతిసారి '+k+' తీసివేయి.')}
+  else if(t<.65){const a=hgRnd(1,5);seq=[0,1,2,3].map(i=>a*2**i);right=a*16;st=a*8;why=hgT('Double it each time.','ప్రతిసారి రెట్టింపు చేయి.')}
+  else if(t<.85){const a=hgRnd(1,10);seq=[a,a+1,a+3,a+6];right=a+10;st=4;why=hgT('Add 1, then 2, then 3, then 4.','1, తర్వాత 2, తర్వాత 3, తర్వాత 4 కలుపు.')}
+  else{const a=hgRnd(2,10),u=hgRnd(3,6),d=hgRnd(1,u-1);seq=[a,a+u,a+u-d,a+2*u-d,a+2*u-2*d];right=a+3*u-2*d;st=u;why=hgT('Add '+u+', take away '+d+', again and again.',u+' కలుపు, '+d+' తీసివేయి – మళ్ళీ మళ్ళీ.')}
+  const s=new Set([right]);for(const w of [right+st,right-st,right+1,right-1,right+2,right+10,right-10])if(s.size<4&&w>0&&seq.indexOf(w)<0)s.add(w);
+  right=String(right);opts=hgPick([...s].map(String),4);seq=seq.map(String)}
+ const n=opts.length;HG.items=opts.map((o,i)=>({x:(i+.5)/n,y:.66+(i%2?.08:-.02),c:HG_COL[(i+3)%8],e:kid?o:null,l:kid?null:o,born:now,life:1e9,ans:o}));
+ HG.q={seq,right,why,wait:0};const q=hgT('What comes next?','తర్వాత ఏది వస్తుంది?');document.getElementById('hgQ').textContent='🔁 '+q;sayFree(q,LLANG)}
+function hgNextDraw(c,W,H,M){const q=HG.q;if(!q||!q.seq)return;const parts=q.seq.concat([q.done?q.right:'?']),txt=parts.join(HG.kid?' ':', ');
+ let fs=M*.11;c.font=`900 ${fs}px system-ui,"Noto Color Emoji"`;const w=c.measureText(txt).width;if(w>W*.9){fs*=W*.9/w;c.font=`900 ${fs}px system-ui,"Noto Color Emoji"`}
+ c.fillStyle='#ffffff14';hgRR(c,W*.03,H*.25,W*.94,fs*1.8,M*.03);c.fill();c.textAlign='center';c.textBaseline='middle';c.fillStyle=q.done?'#FFD54F':'#fff';c.fillText(txt,W/2,H*.25+fs*.9)}
+function hgPickHit(it,now){const q=HG.q,g=HG.game;if(!q||q.wait)return;
+ if(String(it.ans)===String(q.right)){q.wait=1;q.done=1;HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:true});HG.score+=HG.kid?2:3;hgBeep(880,.15);hgBeep(1320,.2);
+  const el=document.getElementById('hgQ');if(el)el.textContent='✅ '+q.why;sayFree(q.why,LLANG);HG.tm=setTimeout(g==='odd'?hgOddQ:hgNextQ,HG.kid?2000:2800)}
+ else{hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.fx.push({x:it.x,y:it.y,t:now,good:false});if(!HG.kid)HG.score=Math.max(0,HG.score-1)}}
 function hgHit(it,now){const g=HG.game;if(HG_QG.indexOf(g)>=0&&HG.q&&HG.q.wait)return;
  if(g==='piano'){if(HG.q.listen||(it.hitAt&&now-it.hitAt<450))return;it.hitAt=now;it.glow=now;hgBeep(HG_NOTES[it.n],.45,'triangle');const q=HG.q;
   if(it.n===q.tune[q.pos]){q.pos++;if(q.pos>=q.tune.length){HG.score+=q.len;q.len=Math.min(8,q.len+1);sayFree(hgT('Well played!','బాగా వాయించావు!'),LLANG);q.listen=true;HG.tm=setTimeout(hgPianoTune,1300)}}
   else{hgBeep(150,.3,'square');q.len=Math.max(HG.kid?2:3,q.len-1);q.listen=true;sayFree(hgT('Listen again','మళ్ళీ విను'),LLANG);HG.tm=setTimeout(hgPianoTune,1300)}return}
- if(g==='match')return hgMatchHit(it,now);if(g==='traffic')return hgTrafficHit(it,now);
+ if(g==='match')return hgMatchHit(it,now);if(g==='traffic')return hgTrafficHit(it,now);if(g==='odd'||g==='next')return hgPickHit(it,now);
  HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:!it.bad});
  if(g==='answer'){if(String(it.ans)===String(HG.q.right)){HG.score+=2;hgBeep(880,.15);hgBeep(1320,.2);sayFree(hgT('Yes!','అవును!'),LLANG);HG.items=[];HG.tm=setTimeout(hgNewQ,900)}
   else{HG.miss++;hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.items.push(it);HG.fx.pop()}return}
@@ -280,7 +325,7 @@ function hgMotion(now){const c=HG.cam;if(!c||!c.v.videoWidth)return;const W=160,
   if(n>4&&m/n>need){hgHit(it,now);if(['answer','hop','mole'].indexOf(HG.game)>=0||HG_QG.indexOf(HG.game)>=0)return}}}
 function hgRR(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)return hgEnd();const g=HG.game;
- if(g==='traffic')hgTrafficTick(now);hgSpawn(now);if(['answer','hop','piano','spell','match'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
+ if(g==='traffic')hgTrafficTick(now);hgSpawn(now);if(['answer','hop','piano','spell','match','odd','next'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
  if(HG.mode==='cam'&&now-(HG.lm||0)>66){HG.lm=now;try{hgMotion(now)}catch(e){}}
  const c=HG.ctx,W=HG.cv.width,H=HG.cv.height,M=Math.min(W,H),r0=hgR()*M;c.fillStyle=HG_BG[g]||'#000';c.fillRect(0,0,W,H);
  if(g==='goal'){c.strokeStyle='#ffffff55';c.lineWidth=M*.006;c.strokeRect(W*.06,H*.1,W*.88,H*.56);for(let i=1;i<12;i++){c.beginPath();c.moveTo(W*(.06+i*.88/12),H*.1);c.lineTo(W*(.06+i*.88/12),H*.66);c.stroke()}}
@@ -288,6 +333,7 @@ function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)retu
  if(g==='stars'){c.fillStyle='#ffffff55';for(const s of HG_SKY){c.beginPath();c.arc(s[0]*W,s[1]*H,M*.002*s[2],0,7);c.fill()}}   // still sky: nothing moves where a star can be caught
  if(g==='fish'||g==='spell'){c.strokeStyle='#ffffff18';c.lineWidth=M*.004;for(let i=0;i<6;i++){c.beginPath();for(let x=0;x<=W;x+=W/40)c.lineTo(x,H*(.2+i*.14)+Math.sin(x/W*12+now/900+i)*M*.01);c.stroke()}}
  if(g==='traffic')hgTrafficDraw(c,W,H,M);
+ if(g==='next')hgNextDraw(c,W,H,M);
  c.textAlign='center';c.textBaseline='middle';
  for(const it of HG.items){let px=it.x*W,py=it.y*H;const age=now-it.born;if(it.shake&&now-it.shake<400)px+=Math.sin(now/25)*12;
   if(it.swim&&age<0){const k=1+age/it.swim;px=(it.sx+(it.x-it.sx)*k)*W;py=(it.sy+(it.y-it.sy)*k)*H}
@@ -516,7 +562,46 @@ const HM_ITEMS=[
    HM_E(['🥤','🥤','🥤','🏆'],'cups = 1, 2, 3 points')]})(),
  safe:['Launch only soft paper or cotton balls – never stones, marbles or anything hard.','Never aim at people, faces or animals – only at the cups.','Keep fingers out of the way when you let go – the stick snaps up fast.'],
  safe_te:['మెత్తని కాగితపు లేదా దూది ఉండలు మాత్రమే విసరాలి – రాళ్ళు, గోలీలు, గట్టి వస్తువులు ఎప్పుడూ వద్దు.','మనుషులు, ముఖాలు, జంతువుల వైపు ఎప్పుడూ గురి పెట్టవద్దు – కప్పుల వైపు మాత్రమే.','వదిలేటప్పుడు వేళ్ళు అడ్డం ఉంచకు – పుల్ల వేగంగా పైకి లేస్తుంది.'],
- sci:['How it works: the launcher is a lever – a stick that turns round a point called the fulcrum (here, the stack). When you press the arm down it bends and stores energy, like a spring. Let go and that energy turns into movement, flinging the ball. Moving the stack changes how far it flies!','ఎలా పని చేస్తుంది: లాంచర్ ఒక మీట (లీవర్) – ఒక బిందువు చుట్టూ తిరిగే పుల్ల, ఆ బిందువును ఆధారం (ఫల్క్రమ్) అంటారు (ఇక్కడ దొంతరే ఆధారం). చేయిని కిందకు నొక్కితే అది వంగి స్ప్రింగ్ లాగా శక్తిని దాచుకుంటుంది. వదలగానే ఆ శక్తి కదలికగా మారి బంతిని విసురుతుంది. దొంతరను జరిపితే బంతి వెళ్ళే దూరం మారుతుంది!']}];
+ sci:['How it works: the launcher is a lever – a stick that turns round a point called the fulcrum (here, the stack). When you press the arm down it bends and stores energy, like a spring. Let go and that energy turns into movement, flinging the ball. Moving the stack changes how far it flies!','ఎలా పని చేస్తుంది: లాంచర్ ఒక మీట (లీవర్) – ఒక బిందువు చుట్టూ తిరిగే పుల్ల, ఆ బిందువును ఆధారం (ఫల్క్రమ్) అంటారు (ఇక్కడ దొంతరే ఆధారం). చేయిని కిందకు నొక్కితే అది వంగి స్ప్రింగ్ లాగా శక్తిని దాచుకుంటుంది. వదలగానే ఆ శక్తి కదలికగా మారి బంతిని విసురుతుంది. దొంతరను జరిపితే బంతి వెళ్ళే దూరం మారుతుంది!']},
+{id:'feeder',ic:'🐦',bg:'#E8F5E9',n:['Bottle Bird Feeder','సీసా పక్షి దాణా పెట్టె'],time:['40 minutes','40 నిమిషాలు'],cost:'₹0',level:['Both · grown-up cuts','ఇద్దరూ · పెద్దవాళ్ళు కోస్తారు'],
+ about:['Turn an old plastic bottle into a bird feeder. Hang it near a window, fill it with grains and watch sparrows, mynas and parrots come for a snack!','పాత ప్లాస్టిక్ సీసాను పక్షుల దాణా పెట్టెగా మార్చు. కిటికీ దగ్గర వేలాడదీసి, గింజలు నింపి – పిచ్చుకలు, గోరింకలు, చిలుకలు తినడానికి రావడం చూడు!'],
+ mat:[['1 empty 1-litre plastic bottle with its cap (washed and dried)','మూతతో 1 ఖాళీ 1-లీటర్ ప్లాస్టిక్ సీసా (కడిగి, ఆరబెట్టినది)','at home'],['2 wooden spoons, pencils or thin sticks (the perches)','2 చెక్క గరిటెలు, పెన్సిళ్ళు లేదా సన్నని పుల్లలు (కూర్చునే కొమ్మలు)','at home'],['About 1 metre of string','సుమారు 1 మీటర్ దారం','at home'],['Bird food: broken rice, bajra or jowar, unsalted seeds','పక్షుల తిండి: నూకలు, సజ్జలు లేదా జొన్నలు, ఉప్పు లేని గింజలు','at home'],['A small shallow bowl for water','నీళ్ళ కోసం చిన్న వెడల్పాటి గిన్నె','at home'],['A marker; a cutter or scissors (grown-up only)','మార్కర్; కట్టర్ లేదా కత్తెర (పెద్దవాళ్ళు మాత్రమే)','at home']],
+ steps:[['Mark the holes','రంధ్రాలు గుర్తించు','Draw 2 small dots on opposite sides of the bottle, about a hand above the bottom. Draw 2 more dots a little higher, a quarter of the way round.','సీసా అడుగు నుంచి సుమారు ఒక చేయి ఎత్తులో, ఎదురెదురు వైపులా 2 చిన్న చుక్కలు పెట్టు. కొంచెం పైన, పావు వంతు తిరిగిన చోట ఇంకో 2 చుక్కలు పెట్టు.'],
+  ['Push in the perches','కొమ్మలు దూర్చు','A grown-up pokes a hole at each dot. Push each spoon or stick straight through two opposite holes, so it sticks out on both sides – birds will stand on these.','పెద్దవాళ్ళు ప్రతి చుక్క దగ్గర రంధ్రం చేస్తారు. ప్రతి గరిటె లేదా పుల్లను ఎదురెదురు రంధ్రాల గుండా నేరుగా దూర్చు – రెండు వైపులా బయటకు ఉండాలి. పక్షులు వీటి మీద నిలబడతాయి.'],
+  ['Food windows','తిండి కిటికీలు','Just above each perch end, a grown-up cuts a small round window, about the size of a coin. Birds peck the grains through these.','ప్రతి కొమ్మ చివర కొంచెం పైన, పెద్దవాళ్ళు నాణెం అంత చిన్న గుండ్రని కిటికీ కోస్తారు. పక్షులు వీటి గుండా గింజలు పొడుచుకుని తింటాయి.'],
+  ['Fill and hang','నింపి వేలాడదీయి','Fill the bottle with grains using a paper funnel and close the cap. Tie the string tightly round the neck. A grown-up hangs it from a window grill or a branch, high up where cats cannot jump.','కాగితపు గరాటుతో సీసాలో గింజలు నింపి మూత పెట్టు. మెడ చుట్టూ దారం గట్టిగా కట్టు. పెద్దవాళ్ళు దాన్ని కిటికీ గ్రిల్‌కు లేదా కొమ్మకు, పిల్లులు ఎగరలేనంత ఎత్తులో వేలాడదీస్తారు.'],
+  ['Water and watch','నీళ్ళు పెట్టి చూడు','Put the bowl of clean water nearby. Sit quietly inside and watch from the window. Keep a bird diary: which birds came, and at what time? Fill it again when it is empty and wash it every week.','దగ్గరలో శుభ్రమైన నీళ్ళ గిన్నె పెట్టు. లోపల నిశ్శబ్దంగా కూర్చుని కిటికీ నుంచి చూడు. పక్షుల డైరీ రాయి: ఏ పక్షులు వచ్చాయి, ఎన్ని గంటలకు? ఖాళీ అయితే మళ్ళీ నింపు, ప్రతి వారం కడుగు.']],
+ pics:(()=>{const L='#5D4037',cap=t=>`<text x="160" y="172" font-size="14" font-weight="700" fill="${L}" text-anchor="middle">${t}</text>`,
+  bottle=(n,grain)=>`<rect x="135" y="22" width="22" height="14" rx="3" fill="#1E88E5"/><path d="M138 36 L154 36 L162 52 L170 60 L170 150 Q170 156 164 156 L128 156 Q122 156 122 150 L122 60 L130 52 Z" fill="#E1F5FE" stroke="#4FC3F7" stroke-width="3"/>`+(grain?`<rect x="124" y="92" width="44" height="62" rx="4" fill="#FFE082"/>`:'')+
+   `<circle cx="125" cy="128" r="3.5" fill="#37474F"/><circle cx="167" cy="128" r="3.5" fill="#37474F"/><circle cx="146" cy="100" r="3.5" fill="#37474F"/>`+
+   (n>0?`<rect x="92" y="125" width="108" height="7" rx="3" fill="#A1887F"/><rect x="138" y="97" width="16" height="7" rx="3" fill="#8D6E63"/>`:'')+(n>1?`<circle cx="110" cy="116" r="6" fill="#5D4037" stroke="#fff" stroke-width="2"/><circle cx="182" cy="116" r="6" fill="#5D4037" stroke="#fff" stroke-width="2"/>`:'');
+  return[HM_S(bottle(0,0)+`<text x="215" y="104" font-size="13" font-weight="700" fill="${L}">dots</text><path d="M212 100 L172 126" stroke="${L}" stroke-width="1.5"/>`+cap('2 dots opposite · 2 more a little higher')),
+   HM_S(bottle(1,0)+`<text x="236" y="132" font-size="13" font-weight="700" fill="${L}">perch</text>`+cap('sticks go right through – perches')),
+   HM_S(bottle(2,0)+`<text x="236" y="116" font-size="13" font-weight="700" fill="${L}">window</text>`+cap('coin-size window above each perch')),
+   HM_S(`<rect x="60" y="14" width="200" height="8" fill="#455A64"/><line x1="146" y1="22" x2="146" y2="36" stroke="${L}" stroke-width="2"/>`+bottle(2,1)+`<text x="226" y="150" font-size="30">🐈</text><text x="214" y="104" font-size="13" font-weight="700" fill="#C62828">cat can't reach</text>`+cap('hang it high, away from cats')),
+   HM_E(['🐦','🥣','📒','👀'],'water bowl · bird diary · watch quietly')]})(),
+ safe:['A grown-up does all the cutting and poking.','A grown-up hangs the feeder – never climb on a chair, wall or window alone.','Wash your hands after filling the feeder or touching it.','Watch birds from far – never touch birds, eggs or nests.','Give plain grains only – no salty, spicy, sweet or oily food.'],
+ safe_te:['కోయడం, రంధ్రాలు చేయడం అన్నీ పెద్దవాళ్ళే చేయాలి.','దాణా పెట్టెను పెద్దవాళ్ళే వేలాడదీయాలి – కుర్చీ, గోడ, కిటికీ మీద ఒంటరిగా ఎప్పుడూ ఎక్కవద్దు.','దాణా పెట్టె నింపిన తర్వాత లేదా ముట్టుకున్న తర్వాత చేతులు కడుక్కో.','పక్షులను దూరం నుంచే చూడు – పక్షులు, గుడ్లు, గూళ్ళను ఎప్పుడూ ముట్టుకోవద్దు.','మామూలు గింజలు మాత్రమే పెట్టు – ఉప్పు, కారం, తీపి, నూనె ఉన్న తిండి వద్దు.'],
+ sci:['How it works: flying uses a lot of energy, so small birds must eat many times a day. In cities there are fewer trees and wild seeds, so a feeder and a bowl of water really help them – most of all in hot summers. Birds remember where they found food and come back, and other birds follow them. Watching and counting birds is real science: Salim Ali, the Birdman of India, loved watching birds from the time he was a boy!','ఎలా పని చేస్తుంది: ఎగరడానికి చాలా శక్తి కావాలి, అందుకే చిన్న పక్షులు రోజుకు చాలాసార్లు తినాలి. నగరాల్లో చెట్లు, అడవి గింజలు తక్కువ, అందుకే దాణా పెట్టె, నీళ్ళ గిన్నె వాటికి నిజంగా సహాయం చేస్తాయి – ముఖ్యంగా ఎండాకాలంలో. తిండి దొరికిన చోటును పక్షులు గుర్తుపెట్టుకుని మళ్ళీ వస్తాయి, వాటి వెనక వేరే పక్షులూ వస్తాయి. పక్షులను చూసి లెక్కపెట్టడం నిజమైన సైన్స్: భారత పక్షి మనిషి సలీం అలీకి చిన్నప్పటి నుంచే పక్షులను చూడటం చాలా ఇష్టం!']},
+{id:'windcup',ic:'🌬️',bg:'#E3F2FD',n:['Paper-cup Wind Meter','పేపర్ కప్పుల గాలి మీటర్'],time:['45 minutes','45 నిమిషాలు'],cost:'₹10',level:['Both · grown-up pins','ఇద్దరూ · పెద్దవాళ్ళు పిన్ గుచ్చుతారు'],
+ about:['Four paper cups spin round on a pencil when the wind blows. Count the turns to find out how windy it is today – just like a real weather station!','గాలి వీస్తే పెన్సిల్ మీద నాలుగు పేపర్ కప్పులు గుండ్రంగా తిరుగుతాయి. ఎన్నిసార్లు తిరిగిందో లెక్కపెట్టి ఈ రోజు గాలి ఎంత ఉందో తెలుసుకో – నిజమైన వాతావరణ కేంద్రం లాగా!'],
+ mat:[['5 paper cups','5 పేపర్ కప్పులు','at home / ₹10'],['2 long drinking straws','2 పొడవాటి స్ట్రాలు','at home'],['1 new pencil with an eraser on top','పైన రబ్బరు ఉన్న 1 కొత్త పెన్సిల్','at home'],['1 drawing pin (a grown-up handles it)','1 డ్రాయింగ్ పిన్ (పెద్దవాళ్ళు మాత్రమే పట్టుకోవాలి)','at home'],['Tape and a red sketch pen','టేప్, ఎరుపు స్కెచ్ పెన్','at home'],['A lump of clay or a bottle filled with sand (the stand)','మట్టి ముద్ద లేదా ఇసుక నింపిన సీసా (స్టాండ్)','at home']],
+ steps:[['The middle cup','మధ్య కప్పు','A grown-up pokes 4 small holes evenly round one cup, a little below the rim, and 1 hole in the middle of its bottom.','పెద్దవాళ్ళు ఒక కప్పు అంచు కొంచెం కింద, సమానంగా చుట్టూ 4 చిన్న రంధ్రాలు, దాని అడుగు మధ్యలో 1 రంధ్రం చేస్తారు.'],
+  ['Cross the straws','స్ట్రాలు అడ్డంగా','Push the 2 straws through the holes so they make a plus sign (+) inside the cup.','2 స్ట్రాలను రంధ్రాల గుండా దూర్చు – కప్పు లోపల అవి ప్లస్ గుర్తు (+) లాగా ఉండాలి.'],
+  ['Add 4 cups','4 కప్పులు అతికించు','Tape one cup on each straw end, lying on its side. All the cup mouths must face the same way round, as if they are chasing each other. Colour one cup red – it is your counting cup.','ప్రతి స్ట్రా చివర ఒక కప్పును పక్కకు పడుకోబెట్టి టేప్ చేయి. అన్ని కప్పుల నోళ్ళు ఒకదాన్నొకటి తరుముతున్నట్టు ఒకే దిశలో ఉండాలి. ఒక కప్పుకు ఎరుపు రంగు వేయి – అదే లెక్కపెట్టే కప్పు.'],
+  ['Pin it on the pencil','పెన్సిల్ మీద పిన్ చేయి','Push the pencil, eraser up, through the bottom hole. A grown-up pushes the pin through the middle of the + into the eraser. Spin it with a finger – it should turn easily. Stand the pencil in the clay or sand bottle.','పెన్సిల్‌ను రబ్బరు పైకి ఉండేలా అడుగు రంధ్రంలోంచి దూర్చు. పెద్దవాళ్ళు + మధ్యలో పిన్‌ను రబ్బరులోకి గుచ్చుతారు. వేలితో తిప్పి చూడు – సులభంగా తిరగాలి. పెన్సిల్‌ను మట్టిలో లేదా ఇసుక సీసాలో నిలబెట్టు.'],
+  ['Measure the wind','గాలిని కొలువు','Take it to the balcony or terrace with a grown-up. Count how many times the red cup goes round in 30 seconds. Write it down every day – which day was the windiest?','పెద్దవాళ్ళతో బాల్కనీకి లేదా డాబా మీదకు తీసుకెళ్ళు. 30 సెకన్లలో ఎరుపు కప్పు ఎన్నిసార్లు తిరిగిందో లెక్కపెట్టు. ప్రతి రోజూ రాసుకో – ఏ రోజు గాలి ఎక్కువగా వీచింది?']],
+ pics:(()=>{const L='#5D4037',cap=t=>`<text x="160" y="172" font-size="14" font-weight="700" fill="${L}" text-anchor="middle">${t}</text>`,
+  top=(cups)=>`<line x1="96" y1="80" x2="224" y2="80" stroke="#90CAF9" stroke-width="6" stroke-linecap="round"/><line x1="160" y1="20" x2="160" y2="140" stroke="#90CAF9" stroke-width="6" stroke-linecap="round"/><circle cx="160" cy="80" r="18" fill="#fff" stroke="#78909C" stroke-width="3"/><circle cx="160" cy="80" r="4" fill="#E53935"/>`+
+   (cups?[[224,80,0],[160,140,90],[96,80,180],[160,20,270]].map(([x,y,a],i)=>`<g transform="rotate(${a} ${x} ${y})"><path d="M${x-6} ${y-4} L${x-6} ${y+22} Q${x+12} ${y+18} ${x+12} ${y+9} Q${x+12} ${y} ${x-6} ${y-4} Z" fill="${i?'#fff':'#E53935'}" stroke="#78909C" stroke-width="2.5"/></g>`).join(''):'');
+  return[HM_S(`<path d="M120 40 L200 40 L188 140 L132 140 Z" fill="#fff" stroke="#78909C" stroke-width="3"/>`+[136,160,184].map(x=>`<circle cx="${x}" cy="54" r="4" fill="#37474F"/>`).join('')+`<circle cx="160" cy="140" r="4" fill="#37474F"/><text x="250" y="58" font-size="13" font-weight="700" fill="${L}">4 holes</text><text x="250" y="144" font-size="13" font-weight="700" fill="${L}">1 hole</text>`+cap('4 holes round the rim · 1 in the bottom')),
+   HM_S(top(0)+cap('2 straws make a + (seen from the top)')),
+   HM_S(top(1)+`<path d="M200 30 A64 56 0 0 1 236 106" fill="none" stroke="#43A047" stroke-width="3" stroke-dasharray="6 5"/>`+cap('cups all face the same way · one is red')),
+   HM_S(`<rect x="152" y="70" width="16" height="80" fill="#FBC02D" stroke="#F57F17" stroke-width="2"/><rect x="152" y="62" width="16" height="12" rx="3" fill="#F48FB1"/><line x1="70" y1="60" x2="250" y2="60" stroke="#90CAF9" stroke-width="6" stroke-linecap="round"/><circle cx="160" cy="56" r="6" fill="#B0BEC5" stroke="#455A64" stroke-width="2"/><ellipse cx="160" cy="152" rx="40" ry="10" fill="#A1887F"/><text x="230" y="40" font-size="13" font-weight="700" fill="${L}">pin (grown-up)</text>`+cap('pin through the + into the eraser')),
+   HM_E(['🌬️','🔴','⏱️','📒'],'count red-cup turns in 30 seconds')]})(),
+ safe:['A grown-up does the poking and handles the drawing pin – keep pins away from little hands.','Go to the balcony or terrace only with a grown-up, and stay away from the edge.','Never measure the wind during a storm, thunder or lightning – stay indoors.'],
+ safe_te:['రంధ్రాలు పెద్దవాళ్ళే చేయాలి, డ్రాయింగ్ పిన్ పెద్దవాళ్ళే పట్టుకోవాలి – పిన్నులను చిన్న పిల్లలకు దూరంగా ఉంచాలి.','బాల్కనీకి లేదా డాబా మీదకు పెద్దవాళ్ళతో మాత్రమే వెళ్ళాలి, అంచుకు దూరంగా ఉండాలి.','తుఫాను, ఉరుములు, మెరుపులు ఉన్నప్పుడు గాలిని ఎప్పుడూ కొలవవద్దు – ఇంట్లోనే ఉండు.'],
+ sci:['How it works: wind is moving air. It pushes harder on the open mouth of a cup than on its round back, so the cups chase each other round and round. Stronger wind = more turns. Weather stations use a machine like this, called an anemometer, to measure how fast the wind blows.','ఎలా పని చేస్తుంది: గాలి అంటే కదులుతున్న వాయువు. అది కప్పు గుండ్రని వెనక భాగం కంటే తెరిచిన నోటిని ఎక్కువగా నెడుతుంది, అందుకే కప్పులు ఒకదాన్నొకటి తరుముతూ గుండ్రంగా తిరుగుతాయి. గాలి బలంగా ఉంటే ఎక్కువసార్లు తిరుగుతాయి. వాతావరణ కేంద్రాలు గాలి ఎంత వేగంగా వీస్తుందో కొలవడానికి ఇలాంటి యంత్రం వాడతాయి – దాన్ని ఎనిమోమీటర్ అంటారు.']}];
 
 
 function hmDone(id){try{return localStorage.getItem('ydHM_'+CHILD.id+'_'+id)==='1'}catch(e){return false}}
