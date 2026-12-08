@@ -1,12 +1,12 @@
 /* 🏠 Home Games engine – loaded by home.js (hgLoad) the first time any Home Game is opened.
    Start, countdown, targets, hits, camera motion, drawing loop and the end screen; each game's own questions and drawings are in home/g_<game>.js. */
 /* ===== the games =====
-   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202) + shapes · stars · spell + match · traffic + odd · next + clock · money + tel · pizza + move · map + beat · opp + build · cmp + cal · spot + sound · bin + tool · order + pack · clue + blocks · mirror + gear · lift + bag · rail + ring · stick.
+   bubbles · dino · answer (v190) + hop · piano · fish · goal · mole (v202) + shapes · stars · spell + match · traffic + odd · next + clock · money + tel · pizza + move · map + beat · opp + build · cmp + cal · spot + sound · bin + tool · order + pack · clue + blocks · mirror + gear · lift + bag · rail + ring · stick + pyr · fold.
    Every target stands still while it can be hit (camera never mistakes the projected picture for a child). */
 const HG_COL=['#E53935','#1E88E5','#43A047','#FDD835','#FB8C00','#8E24AA','#EC407A','#00ACC1'];
 const HG_CN={'#E53935':['red','ఎరుపు'],'#1E88E5':['blue','నీలం'],'#43A047':['green','ఆకుపచ్చ'],'#FDD835':['yellow','పసుపు'],'#FB8C00':['orange','నారింజ'],'#8E24AA':['purple','ఊదా'],'#EC407A':['pink','గులాబీ'],'#00ACC1':['sky blue','ఆకాశ నీలం']};
-const HG_BG={ring:'#1E2236',stick:'#1F2A24',bag:'#2A1E33',rail:'#1E2A1A',gear:'#262A33',lift:'#1B2B3A',blocks:'#232B1A',mirror:'#1A2242',pack:'#2B2A14',clue:'#14233A',tool:'#1E2B33',order:'#26213A',sound:'#2A1B3D',bin:'#16301C',cal:'#3A1C1C',spot:'#1C2E3A',build:'#2A2138',cmp:'#14302B',beat:'#2A1530',opp:'#14283F',move:'#123B2A',map:'#173418',tel:'#2B1A33',pizza:'#3A1F12',clock:'#1B2A41',money:'#203A1E',odd:'#2A1B3D',next:'#0F2B3A',match:'#16213E',traffic:'#1B1F24',dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E',shapes:'#13204A',stars:'#070B24',spell:'#0B3B4A'};
-const HG_QG=['shapes','stars','spell','match','traffic','odd','next','clock','money','tel','pizza','move','map','beat','opp','build','cmp','cal','spot','sound','bin','tool','order','pack','clue','blocks','mirror','gear','lift','bag','rail','ring','stick'];   // question games added later: one hit per camera frame, pause between questions
+const HG_BG={pyr:'#2A1D17',fold:'#1A2A3A',ring:'#1E2236',stick:'#1F2A24',bag:'#2A1E33',rail:'#1E2A1A',gear:'#262A33',lift:'#1B2B3A',blocks:'#232B1A',mirror:'#1A2242',pack:'#2B2A14',clue:'#14233A',tool:'#1E2B33',order:'#26213A',sound:'#2A1B3D',bin:'#16301C',cal:'#3A1C1C',spot:'#1C2E3A',build:'#2A2138',cmp:'#14302B',beat:'#2A1530',opp:'#14283F',move:'#123B2A',map:'#173418',tel:'#2B1A33',pizza:'#3A1F12',clock:'#1B2A41',money:'#203A1E',odd:'#2A1B3D',next:'#0F2B3A',match:'#16213E',traffic:'#1B1F24',dino:'#0B2A12',fish:'#06324A',goal:'#0D3B16',mole:'#2E1B0E',piano:'#111',hop:'#1A1A2E',shapes:'#13204A',stars:'#070B24',spell:'#0B3B4A'};
+const HG_QG=['shapes','stars','spell','match','traffic','odd','next','clock','money','tel','pizza','move','map','beat','opp','build','cmp','cal','spot','sound','bin','tool','order','pack','clue','blocks','mirror','gear','lift','bag','rail','ring','stick','pyr','fold'];   // question games added later: one hit per camera frame, pause between questions
 const HG_SAY={bubbles:['Pop the bubbles!','బుడగలను పగలగొట్టు!'],dino:['Catch the dinos!','డైనోలను పట్టు!'],fish:['Catch the fish when they stop!','చేపలు ఆగినప్పుడు పట్టు!'],goal:['Kick the ball at the targets!','బంతిని గుర్తుల మీదకు తన్ను!']};
 const hgPick=(a,n)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
 const HG_NOTES=[262,294,330,349,392,440,494,523],HG_NN=['Sa','Ri','Ga','Ma','Pa','Dha','Ni','Sa'];
@@ -44,6 +44,7 @@ function hgCountdown(n){if(!HG)return;const q=document.getElementById('hgQ');q.t
  else if(g==='gear')hgGearQ();else if(g==='lift')hgLiftQ();
  else if(g==='bag')hgBagQ();else if(g==='rail')hgRailQ();
  else if(g==='ring')hgRingQ();else if(g==='stick')hgStickQ();
+ else if(g==='pyr')hgPyrQ();else if(g==='fold')hgFoldQ();
  else sayFree(hgT(HG_SAY[g][0],HG_SAY[g][1]),LLANG);
  HG.raf=requestAnimationFrame(hgLoop)}
 function hgR(){return (HG.kid?0.11:0.085)*(HG.game==='goal'?1.2:1)}
@@ -53,7 +54,7 @@ function hgFree(top){for(let t=0;t<40;t++){const x=.12+Math.random()*.76,y=top?.
 function hgOffX(x,y){const st=HG.st,W=st.clientWidth,H=st.clientHeight,r=hgR()*Math.min(W,H);return x*W+r<W-80||y*H+r<H-80}
 /* region of a target in screen share (half width, half height) */
 function hgBox(it){const W=HG.cv.width,H=HG.cv.height;if(it.w)return[it.w/2,it.h/2];const rp=hgRad(it)*Math.min(W,H);return[rp/W,rp/H]}
-function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano','spell','match','odd','next','clock','money','tel','pizza','move','map','beat','opp','build','cmp','cal','spot','sound','bin','tool','order','pack','clue','blocks','mirror','gear','lift','bag','rail','ring','stick'].indexOf(g)>=0)return;if(g==='traffic')return hgTrafficSpawn(now);
+function hgSpawn(now){const g=HG.game,kid=HG.kid;if(['answer','hop','piano','spell','match','odd','next','clock','money','tel','pizza','move','map','beat','opp','build','cmp','cal','spot','sound','bin','tool','order','pack','clue','blocks','mirror','gear','lift','bag','rail','ring','stick','pyr','fold'].indexOf(g)>=0)return;if(g==='traffic')return hgTrafficSpawn(now);
  if(g==='mole')return hgMoleSpawn(now);if(g==='shapes')return hgShapeSpawn(now);if(g==='stars')return hgStarSpawn(now);
  const max=g==='fish'?(kid?3:4):g==='goal'?3:kid?3:5,el=(now-HG.t0)/HG.dur,gap=g==='goal'?2200:kid?1300:Math.max(450,1000-el*500);
  if(HG.items.length>=max||now-HG.last<gap)return;const p=hgFree(g==='goal');if(!p)return;HG.last=now;
@@ -91,13 +92,13 @@ function hgLines(c,t,x,cy,mw,fs,max,left){let L;fs=Math.round(fs);do{c.font=`800
  const lh=(fs+1)*1.2;L.slice(0,max).forEach((l,i,a)=>c.fillText(l,x,cy+(i-(a.length-1)/2)*lh))}
 function hgPickHit(it,now){const q=HG.q,g=HG.game;if(!q||q.wait)return;
  if(String(it.ans)===String(q.right)){q.wait=1;q.done=1;HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:true});HG.score+=HG.kid?2:3;hgBeep(880,.15);hgBeep(1320,.2);
-  HG.items=[];const el=document.getElementById('hgQ');if(el)el.textContent='✅ '+hgT('Right!','సరైనది!');hgWhyShow(q.why);sayFree(q.why,LLANG);const nx=window[{odd:'hgOddQ',next:'hgNextQ',clock:'hgClockQ',money:'hgMoneyQ',tel:'hgTelQ',pizza:'hgPizzaQ',move:'hgMoveQ',map:'hgMapQ',beat:'hgBeatQ',opp:'hgOppQ',build:'hgBuildQ',cmp:'hgCmpQ',cal:'hgCalQ',spot:'hgSpotQ',sound:'hgSoundQ',bin:'hgBinQ',tool:'hgToolQ',order:'hgOrderQ',pack:'hgPackQ',clue:'hgClueQ',blocks:'hgBlkQ',mirror:'hgMirQ',gear:'hgGearQ',lift:'hgLiftQ',bag:'hgBagQ',rail:'hgRailQ',ring:'hgRingQ',stick:'hgStickQ'}[g]||'hgNextQ'];HG.tm=setTimeout(()=>{hgWhyHide();nx()},g==='move'?(HG.kid?4500:3800):HG.kid?2000:2800)}
+  HG.items=[];const el=document.getElementById('hgQ');if(el)el.textContent='✅ '+hgT('Right!','సరైనది!');hgWhyShow(q.why);sayFree(q.why,LLANG);const nx=window[{odd:'hgOddQ',next:'hgNextQ',clock:'hgClockQ',money:'hgMoneyQ',tel:'hgTelQ',pizza:'hgPizzaQ',move:'hgMoveQ',map:'hgMapQ',beat:'hgBeatQ',opp:'hgOppQ',build:'hgBuildQ',cmp:'hgCmpQ',cal:'hgCalQ',spot:'hgSpotQ',sound:'hgSoundQ',bin:'hgBinQ',tool:'hgToolQ',order:'hgOrderQ',pack:'hgPackQ',clue:'hgClueQ',blocks:'hgBlkQ',mirror:'hgMirQ',gear:'hgGearQ',lift:'hgLiftQ',bag:'hgBagQ',rail:'hgRailQ',ring:'hgRingQ',stick:'hgStickQ',pyr:'hgPyrQ',fold:'hgFoldQ'}[g]||'hgNextQ'];HG.tm=setTimeout(()=>{hgWhyHide();nx()},g==='move'?(HG.kid?4500:3800):HG.kid?2000:2800)}
  else{hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.fx.push({x:it.x,y:it.y,t:now,good:false});if(!HG.kid)HG.score=Math.max(0,HG.score-1);if(g==='beat'){q.listen=1;HG.tm=setTimeout(()=>hgBeatPlay(q),700)}}}
 function hgHit(it,now){const g=HG.game;if(HG_QG.indexOf(g)>=0&&HG.q&&HG.q.wait)return;
  if(g==='piano'){if(HG.q.listen||(it.hitAt&&now-it.hitAt<450))return;it.hitAt=now;it.glow=now;hgBeep(HG_NOTES[it.n],.45,'triangle');const q=HG.q;
   if(it.n===q.tune[q.pos]){q.pos++;if(q.pos>=q.tune.length){HG.score+=q.len;q.len=Math.min(8,q.len+1);sayFree(hgT('Well played!','బాగా వాయించావు!'),LLANG);q.listen=true;HG.tm=setTimeout(hgPianoTune,1300)}}
   else{hgBeep(150,.3,'square');q.len=Math.max(HG.kid?2:3,q.len-1);q.listen=true;sayFree(hgT('Listen again','మళ్ళీ విను'),LLANG);HG.tm=setTimeout(hgPianoTune,1300)}return}
- if(g==='match')return hgMatchHit(it,now);if(g==='traffic')return hgTrafficHit(it,now);if(g==='beat'&&HG.q&&HG.q.listen)return;if(g==='odd'||g==='next'||g==='clock'||g==='money'||g==='tel'||g==='pizza'||g==='move'||g==='map'||g==='beat'||g==='opp'||g==='build'||g==='cmp'||g==='cal'||g==='spot'||g==='sound'||g==='bin'||g==='tool'||g==='order'||g==='pack'||g==='clue'||g==='blocks'||g==='mirror'||g==='gear'||g==='lift'||g==='bag'||g==='rail'||g==='ring'||g==='stick')return hgPickHit(it,now);
+ if(g==='match')return hgMatchHit(it,now);if(g==='traffic')return hgTrafficHit(it,now);if(g==='beat'&&HG.q&&HG.q.listen)return;if(g==='odd'||g==='next'||g==='clock'||g==='money'||g==='tel'||g==='pizza'||g==='move'||g==='map'||g==='beat'||g==='opp'||g==='build'||g==='cmp'||g==='cal'||g==='spot'||g==='sound'||g==='bin'||g==='tool'||g==='order'||g==='pack'||g==='clue'||g==='blocks'||g==='mirror'||g==='gear'||g==='lift'||g==='bag'||g==='rail'||g==='ring'||g==='stick'||g==='pyr'||g==='fold')return hgPickHit(it,now);
  HG.items=HG.items.filter(i=>i!==it);HG.fx.push({x:it.x,y:it.y,t:now,c:it.c,good:!it.bad});
  if(g==='answer'){if(String(it.ans)===String(HG.q.right)){HG.score+=2;hgBeep(880,.15);hgBeep(1320,.2);sayFree(hgT('Yes!','అవును!'),LLANG);HG.items=[];HG.tm=setTimeout(hgNewQ,900)}
   else{HG.miss++;hgBeep(180,.3,'square');it.shake=now;it.born=now;HG.items.push(it);HG.fx.pop()}return}
@@ -131,7 +132,7 @@ function hgMotion(now){const c=HG.cam;if(!c||!c.v.videoWidth)return;const W=160,
   if(n>4&&m/n>need){hgHit(it,now);if(['answer','hop','mole'].indexOf(HG.game)>=0||HG_QG.indexOf(HG.game)>=0)return}}}
 function hgRR(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)return hgEnd();const g=HG.game;
- if(g==='traffic')hgTrafficTick(now);hgSpawn(now);if(['answer','hop','piano','spell','match','odd','next','clock','money','tel','pizza','move','map','beat','opp','build','cmp','cal','spot','sound','bin','tool','order','pack','clue','blocks','mirror','gear','lift','bag','rail','ring','stick'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
+ if(g==='traffic')hgTrafficTick(now);hgSpawn(now);if(['answer','hop','piano','spell','match','odd','next','clock','money','tel','pizza','move','map','beat','opp','build','cmp','cal','spot','sound','bin','tool','order','pack','clue','blocks','mirror','gear','lift','bag','rail','ring','stick','pyr','fold'].indexOf(g)<0)HG.items=HG.items.filter(it=>{if(now-it.born>it.life-(it.swim||0)){if(!it.bad&&g!=='mole')HG.miss++;return false}return true});
  if(HG.mode==='cam'&&now-(HG.lm||0)>66){HG.lm=now;try{hgMotion(now)}catch(e){}}
  const c=HG.ctx,W=HG.cv.width,H=HG.cv.height,M=Math.min(W,H),r0=hgR()*M;c.fillStyle=HG_BG[g]||'#000';c.fillRect(0,0,W,H);
  if(g==='goal'){c.strokeStyle='#ffffff55';c.lineWidth=M*.006;c.strokeRect(W*.06,H*.1,W*.88,H*.56);for(let i=1;i<12;i++){c.beginPath();c.moveTo(W*(.06+i*.88/12),H*.1);c.lineTo(W*(.06+i*.88/12),H*.66);c.stroke()}}
@@ -166,6 +167,8 @@ function hgLoop(now){if(!HG)return;const left=HG.dur-(now-HG.t0);if(left<=0)retu
  if(g==='rail')hgRailDraw(c,W,H,M);
  if(g==='ring')hgRingDraw(c,W,H,M);
  if(g==='stick')hgStickDraw(c,W,H,M);
+ if(g==='pyr')hgPyrDraw(c,W,H,M);
+ if(g==='fold')hgFoldDraw(c,W,H,M);
  c.textAlign='center';c.textBaseline='middle';
  for(const it of HG.items){let px=it.x*W,py=it.y*H;const age=now-it.born;if(it.shake&&now-it.shake<400)px+=Math.sin(now/25)*12;
   if(it.swim&&age<0){const k=1+age/it.swim;px=(it.sx+(it.x-it.sx)*k)*W;py=(it.sy+(it.y-it.sy)*k)*H}
