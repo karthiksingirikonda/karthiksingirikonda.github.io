@@ -170,7 +170,7 @@ function mem(){try{return JSON.parse(localStorage.getItem('ydGuess_'+CHILD.id)||
 function memPut(o){try{localStorage.setItem('ydGuess_'+CHILD.id,JSON.stringify(Object.assign(mem(),o)))}catch(e){}}
 const kidD=()=>CHILD&&CHILD.id==='ditya';
 function game(g){return GUESS_GAMES.find(x=>x.id===g)||GUESS_GAMES[0]}
-function say(parts){try{Voice.stop()}catch(e){}const my=GS&&GS.tok;(async()=>{for(const p of parts){if(!p||!GS||GS.tok!==my)break;try{await sayFree(p.t,p.l)}catch(e){}}})()}
+function say(parts){try{Voice.stop()}catch(e){}const my=GS&&GS.tok,here=typeof ydHere==='function'?ydHere():()=>true;(async()=>{for(const p of parts){if(!p||!GS||GS.tok!==my||!here())break;try{await sayFree(p.t,p.l)}catch(e){}}})()}
 function dots(){const G=game(GS.g);return `<div class="gsDots">${G.items.map((_,k)=>`<i class="${k<GS.i?'d':k===GS.i?'n':''}"></i>`).join('')}</div>`}
 function head(){return `<div class="gsHd"><b>🖼️ ${gT('Guess the picture','బొమ్మని ఊహించు')}</b><span class="muted" style="font-weight:800">${GS.i+1} / ${game(GS.g).items.length}</span><button class="gsX" aria-label="Close" onclick="guessList()">✖</button></div>`}
 function clueLine(it){if(it.k==='shadow')return ['Whose shadow is this?','ఇది ఎవరి నీడ?'];if(it.k==='part')return ['A close look! What is it?','దగ్గరగా చూడు! ఇది ఏమిటి?'];return [it.hint,it.hint_te]}

@@ -53,7 +53,7 @@ const _confirmP=confirmP;confirmP=function(id,yes){if(yes)return toast('Passed t
 /* wording: nothing on screen says the app changes itself */
 try{KT.yuvaan.ph='Ask me something, or tell Dad an idea';KT.yuvaan.empty='Hi Yuvaan! Ask me something. Want something new or different in the app? Type it and tap 💡 Tell Dad – Dad will check it.';
  KT.ditya.ph='ఏం కావాలో చెప్పు';KT.ditya.empty='హాయ్ దిత్యా! ఏదైనా అడుగు. యాప్‌లో ఏదైనా కొత్తది కావాలంటే 💡 Tell Dad నొక్కు – నాన్న చూస్తారు.'}catch(e){}
-function fabLabel(){const f=document.getElementById('askFab');if(f&&!f.dataset.yd19){f.dataset.yd19='1';f.setAttribute('aria-label','Ask');const d=f.querySelector('.dot');f.textContent='✦ Ask';if(d)f.appendChild(d)}
+function fabLabel(){const f=document.getElementById('askFab');if(f&&!f.dataset.yd19){f.dataset.yd19='1';f.setAttribute('aria-label','Ask');const d=f.querySelector('.dot');f.innerHTML='✦<span class="fabW"> Ask</span>';if(d)f.appendChild(d)}
  document.querySelectorAll('button[onclick="askOpen()"]').forEach(b=>{if(/App changes/.test(b.textContent))b.textContent=b.textContent.replace(/🛠️?\s*App changes/,'✦ Ask')})}
 fabLabel();setInterval(fabLabel,2000);
 
