@@ -492,7 +492,7 @@ function olyBuild(tid,d){const t=OT[tid];if(!t)return null;for(let g=0;g<8;g++){
  if(L.length<4)continue;const o=OR.sh(L);
  return {h:olyHash(tid+'|'+r.q[0]+'|'+(r.fig||'')+'|'+R0.key),g:tid,tp:t.tp,sec:t.sec[0],d:d||1,ol:'imo',cl:4,lv:1,q:r.q,fig:r.fig||'',o,a:o.indexOf(R0),x:r.x}}
  return null}
-function olyFresh(tids,d,avoid){const S=olySeen(),L=OR.sh(tids);for(let round=0;round<2;round++)for(const tid of L){for(let k=0;k<(round?40:6);k++){const q=olyBuildS(tid,d,olySeed());if(q&&!S.has(q.h)&&!(avoid&&avoid.has(q.h)))return q}}return null}
+function olyFresh(tids,d,avoid){const S=olySeen(),L=OR.sh(tids);for(let round=0;round<2;round++)for(const tid of L){for(let k=0;k<(round?40:6);k++){const q=olyBuildS(tid,d,olySeed());if(q&&!S.has(q.h)&&!(avoid&&avoid.has(q.h)))return q}}return olyAgain(tids,d,avoid)}
 /* ---- mistake memory ---- */
 const OMT={count:['counting one too many or too few','Count slowly and touch each one. Ask: does the first one count? Is anything counted twice?','ఒకటి ఎక్కువ/తక్కువ లెక్కపెట్టడం','నెమ్మదిగా, ఒక్కొక్కటి తాకుతూ లెక్కపెట్టు. మొదటిది లెక్కలోకి వస్తుందా? ఏదైనా రెండుసార్లు లెక్కపెట్టామా?'],
  dir:['mixing up the direction','Draw a small arrow on rough paper and turn the paper with it. Right = clockwise.','దిశ తారుమారు అవడం','రఫ్ పేపర్‌పై చిన్న బాణం గీసి, దానితో పాటు పేపర్ తిప్పు. కుడి = గడియారం దిశ.'],
@@ -628,7 +628,7 @@ function olyQDraw(){const Q=OLQ;if(!Q)return;const q=Q.q,T2=Q.T,o=olySt(),pr=o.p
   :`<div class="eduTop"><span>✏️ ${oT('Practice','సాధన')}</span><span>${Q.tp==='mix'?oT('Mixed','కలగలుపు'):T2?esc(oL(T2.n)):''}</span></div><div class="oCnt"><span>✏️ ${Q.tp==='mix'?Q.n:pr.n} ${oT('done','చేశావు')}</span><span>✅ ${Q.tp==='mix'?Q.r:pr.r}</span><span>🔥 ${o.strk||0}</span>${Q.fixN?`<span style="background:#FEF3C7;color:#92400E">🔧 ${oT('Fix-it','సరిచేద్దాం')} ${Q.fixN} / 3</span>`:''}</div>`;
  const xb=Q.st?olyFbHTML(Q):Q.typ?olyTypHTML(Q):'';
  const last=Q.last?`<div class="oLast">🧠 <b>${oT('Last time also','పోయినసారి కూడా')}</b> ${esc(oL(Q.last.n))} ${oT('happened. No worries – here is the trick:','జరిగింది. పర్వాలేదు – ఇదిగో ట్రిక్:')}<div style="font-weight:800;margin-top:6px">💡 ${esc(oL(Q.last.k))}</div><div class="muted" style="margin-top:4px">${oT('Next: 3 quick fix-it questions.','తర్వాత: 3 చిన్న సరిచేసే ప్రశ్నలు.')}</div></div>`:'';
- render(head+(Q.tp==='mix'||Q.mode==='pr'?lLangSeg('olyQDraw()'):lLangSeg('olyQDraw()'))+olyQHTML(q)+`<button class="ghost" style="min-height:40px;margin-top:6px" onclick="olySay(${esc(JSON.stringify(oL(q.q)))},oLang())">🔊 ${oT('Read the question','ప్రశ్న చదువు')}</button>`+
+ render(head+(Q.tp==='mix'||Q.mode==='pr'?lLangSeg('olyQDraw()'):lLangSeg('olyQDraw()'))+olyAgainTag(q)+olyQHTML(q)+`<button class="ghost" style="min-height:40px;margin-top:6px" onclick="olySay(${esc(JSON.stringify(oL(q.q)))},oLang())">🔊 ${oT('Read the question','ప్రశ్న చదువు')}</button>`+
   `<div style="margin-top:4px">${olyOptsHTML(q,Q.st,Q.pick)}</div>`+last+xb+(Q.st?`<div class="eduNav"><button class="primary" onclick="olyQNext()">${Q.mode==='mk'&&Q.done?oT('Mistake fixed – see it','తప్పు సరైంది – చూడు'):Q.mode==='tt'&&!Q.fix.length&&Q.i+1>=Q.qs.length?oT('See my result','నా ఫలితం చూడు'):oT('Next','తర్వాత')} ›</button></div>`:'')+(Q.mode==='pr'||Q.mode==='mk'?`<button class="ghost" style="width:100%;margin-top:8px" onclick="${Q.mode==='mk'?`olyMistakes('${Q.mid}')`:'olyPractice()'}">✋ ${oT('Stop for now','ఇప్పటికి ఆపు')}</button>`:'')+'<div style="height:90px"></div>',true)}
 function olyPick(i,tok){const Q=OLQ;if(!Q||Q.st)return;const q=Q.q;if(tok==null){Q.typ=0;Q.typed=null;if(q.o[i]&&q.o[i].nota){Q.pick=i;Q.typ=1;olyQDraw();setTimeout(()=>{const e=$('#oTyp');if(e)e.focus()},60);return}}
  const ok=tok!=null?!!tok:i===q.a,o=olySt();Q.pick=i;Q.st=ok?'ok':'no';
@@ -1315,7 +1315,7 @@ function olyLibPut(b,k){k=k||CHILD.id;b.t=Date.now();if(b.L.length>6000)b.L=b.L.
  let L=b.L,sv=JSON.stringify({t:b.t,L});while(sv.length>45000&&L.length>50){L=L.slice(Math.ceil(L.length*0.15));sv=JSON.stringify({t:b.t,L})}olyPush('gearolylib_'+k,sv)}
 const oLibKey=e=>e[0]+'|'+e[5]+'|'+e[10];
 function olyLibMerge(s,k){const b=olyLibSt(k),have=new Set(b.L.map(oLibKey));let n=0;(s.L||[]).forEach(e=>{if(Array.isArray(e)&&!have.has(oLibKey(e))){b.L.push(e);have.add(oLibKey(e));n++}});if(n){b.L.sort((a,c)=>a[0]-c[0]);try{localStorage.setItem('ydOlyLib_'+k,JSON.stringify(b))}catch(e){}}}
-function olyLibAdd(q,p,ty,ok,m,pk,xn){try{if(!q||!q.rs||!CHILD)return;const b=olyLibSt();b.L.push([Date.now(),pk||OLP,q.tp,q.rs[0],q.rs[1],q.rs[2],q.nf||0,p==null?-1:p,ok?1:0,m||'pr',xn||0,ty==null?'':String(ty).slice(0,40)]);olyLibPut(b)}catch(e){console.warn('lib add',e)}}
+function olyLibAdd(q,p,ty,ok,m,pk,xn){try{if(!q||!q.rs||!CHILD)return;olyNeedCheck(pk||OLP,q.tp);const b=olyLibSt();b.L.push([Date.now(),pk||OLP,q.tp,q.rs[0],q.rs[1],q.rs[2],q.nf||0,p==null?-1:p,ok?1:0,m||'pr',xn||0,ty==null?'':String(ty).slice(0,40)]);olyLibPut(b)}catch(e){console.warn('lib add',e)}}
 function olyLibQ(e){const q=olyBuildS(e[3],e[4],e[5]);return q?olyNotaMaybe(q,e[6]||0):null}
 function olyLibExam(n){return olyLibSt().L.filter(e=>e[9]==='ex'&&e[10]===n)}
 const oMode={pr:['Practice','సాధన'],tt:['Topic test','అంశ పరీక్ష'],mk:['Mistakes practice','తప్పుల సాధన'],ex:['Exam','పరీక్ష']};
@@ -1348,3 +1348,28 @@ async function olyExamRev(n){olyStop();const SEQ=NAVSEQ;olyCss();setNav({pk:OLP,
  <div class="card"><b>${esc(r.d||'')}</b> · ${esc(r.ol||'')} · <b>${r.m!=null?r.m+' / '+r.of:''}</b><div class="oChips"><span style="background:#DCFCE7;color:#166534">✓ ${ok}</span><span style="background:#FEE2E2;color:#991B1B">✗ ${E.length-ok-sk}</span><span style="background:#F1F5F9;color:#334155">⏭ ${sk} ${oT('not answered','జవాబు ఇవ్వనివి')}</span></div><div class="muted" style="font-size:13px">${oT('Wrong and not-answered ones are open. Tap any question to open or close it.','తప్పులు, జవాబు ఇవ్వనివి తెరిచి ఉంటాయి. ఏ ప్రశ్న నొక్కినా తెరుచుకుంటుంది / మూసుకుంటుంది.')}</div></div>
  ${E.map((e,i)=>{const q=olyLibQ(e);if(!q)return '';const k=n+'_'+i,op=OLXO[k]!=null?OLXO[k]:!e[8];return `<div class="oMk${e[8]?' g':''}${op?' on':''}"><button class="oMkH" onclick="OLXO['${k}']=${!op};olyExamRev(${n})"><span class="oMkN" style="background:${e[8]?'#16A34A':e[7]<0?'#64748B':'#DC2626'}">${i+1}</span><span class="t" style="font-weight:600;font-size:15px">${op?'':esc(oL(q.q).slice(0,80))+(oL(q.q).length>80?'…':'')}</span><span class="ar">${op?'▴':'▾'}</span></button>${op?olyLibItem(q,e):''}</div>`}).join('')}
  <button class="ghost" style="width:100%;margin-top:10px" onclick="olyRegister()">📊 ${oT('Register','రిజిస్టర్')}</button><div style="height:90px"></div>`,true)}
+
+/* ================= W28 C (Tue 8/12/26): never a dead end + top-up list =================
+   A – when every fresh question of the asked topic(s) has been seen, questions come back as "Round 2": his wrong ones first (from 📚 My questions),
+       then the rest in a new order; nothing repeats inside a round; when a round is used up the next round starts.
+   B – topics that are ≥70% used (written questions) or already in Round 2 are listed in the family data key gearolyneed_<child>, so the weekly
+       top-up run knows where to add new questions. */
+function olySeen2(k){k=k||CHILD.id;try{return new Set(JSON.parse(localStorage.getItem('ydOlySeen2_'+k)||'[]'))}catch(e){return new Set()}}
+function olySeen2Put(S,k){k=k||CHILD.id;try{localStorage.setItem('ydOlySeen2_'+k,JSON.stringify([...S].slice(-8000)))}catch(e){}}
+function olyAgain(tids,d,avoid){const set=new Set(tids),S2=olySeen2(),take=q=>{if(!q)return null;q.again=1;S2.add(q.h);olySeen2Put(S2);olyNeedMark(q.tp);return q};
+ const ok=q=>q&&!S2.has(q.h)&&!(avoid&&avoid.has(q.h));
+ /* wrong ones first */
+ const W=olyLibSt().L.filter(e=>!e[8]&&set.has(e[3])).reverse();for(const e of W){const q=olyBuildS(e[3],e[4],e[5]);if(ok(q))return take(q)}
+ const L=OR.sh(tids);for(let r=0;r<2;r++){for(const tid of L){for(let k=0;k<(r?30:4);k++){const q=olyBuildS(tid,d,olySeed());if(ok(q))return take(q)}}}
+ /* this round is used up – start the next round for these topics */
+ let cleared=0;
+ for(const tid of L){for(let k=0;k<20;k++){const q=olyBuildS(tid,d,olySeed());if(q&&S2.has(q.h)){S2.delete(q.h);cleared++}}}
+ if(!cleared)return null;olySeen2Put(S2);for(const tid of L){for(let k=0;k<30;k++){const q=olyBuildS(tid,d,olySeed());if(ok(q))return take(q)}}return null}
+function olyAgainTag(q){return q&&q.again?`<div style="background:#FEF3C7;color:#92400E;border-radius:12px;padding:6px 10px;margin:6px 0;font-size:14px;font-weight:700">🔁 ${oT('Round 2 – you finished every new question here. Let\'s see how much you remember!','రౌండ్ 2 – ఇక్కడ కొత్త ప్రశ్నలన్నీ చేసేశావు. ఎంత గుర్తుందో చూద్దాం!')}</div>`:''}
+function olyNeedSt(k){k=k||CHILD.id;try{return Object.assign({t:0,L:{}},JSON.parse(localStorage.getItem('ydOlyNeed_'+k)||'null')||{})}catch(e){return {t:0,L:{}}}}
+function olyNeedPut(n,k){k=k||CHILD.id;n.t=Date.now();try{localStorage.setItem('ydOlyNeed_'+k,JSON.stringify(n))}catch(e){}olyPush('gearolyneed_'+k,JSON.stringify(n))}
+function olyNeedMark(tp,used,of){if(!tp||!CHILD)return;const n=olyNeedSt(),k=(OLP||'')+'|'+tp,o=n.L[k]||{};if(o.r2&&used==null)return;n.L[k]=Object.assign(o,{at:oDay()},used==null?{r2:1}:{used,of});olyNeedPut(n)}
+/* written-question use per topic (from 📚 My questions): ≥70% → on the top-up list */
+function olyNeedCheck(pk,tp){try{const D=OLYD[pk];if(!D||!tp)return;const W=olyTopicT(tp).filter(t=>/:[qr]\d/.test(String(t)));if(W.length<10)return;
+ const Wset=new Set(W),done=new Set(olyLibSt().L.filter(e=>e[1]===pk&&e[2]===tp&&Wset.has(e[3])).map(e=>e[3]));const n=olyNeedSt(),k=pk+'|'+tp,o=n.L[k];
+ if(done.size/W.length>=0.7&&(!o||o.used!==done.size)){n.L[k]=Object.assign(o||{},{used:done.size,of:W.length,at:oDay()});olyNeedPut(n)}}catch(e){}}
