@@ -54,6 +54,8 @@ function eduMyCl(){const c=String((CHILD&&(CHILD.cls||CHILD.class||CHILD.grade))
 function eduFind(id){for(const c of EDUIX.ch){const k=c.ls.findIndex(l=>l.id===id);if(k>=0)return{c,k}}return null}
 function eduClN(cl){const c=(EDUIX.classes||[]).find(x=>x.id===cl);return c?c.n:cl}
 function eduSjOf(cl,sj){return (EDUIX.subj[cl]||[]).find(s=>s.id===sj)||{n:sj,ic:'📘'}}
+/* 🌌 Big ideas lessons ("big":1) use the picture-walk player in edu/big.js – loaded only when such a lesson opens */
+let EDUBIG=null;function eduBigLoad(){return EDUBIG=EDUBIG||new Promise(r=>{const s=document.createElement('script');s.src='edu/big.js?v='+encodeURIComponent(APPVER);s.onload=()=>r(true);s.onerror=()=>{EDUBIG=null;s.remove();r(false)};document.head.appendChild(s)})}
 function eduStop(){++NAVSEQ;try{Voice.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}if(EDV)EDV.tok++;EDV=null;window.YD_RATE=0}
 
 /* ===== Home ===== */
@@ -88,7 +90,7 @@ async function openEduSubj(cl,sj){eduStop();const SEQ=NAVSEQ;eduCss();await eduI
 
 /* ===== Lesson player ===== */
 async function openEduLesson(id,sec){eduStop();const SEQ=NAVSEQ;eduCss();await eduIdx();const f=eduFind(id);if(!f)return openEdu();let ch;try{ch=await eduCh(f.c.id)}catch(e){toast(eT('Could not open the lesson','పాఠం తెరవలేకపోయాం'));return}if(SEQ!==NAVSEQ)return;
- const l=ch.ls.find(x=>x.id===id);setNav({v:'eduL',id:CHILD.id,l:id});const st=eduSt();st.last=id;st.cl=f.c.cl;eduSave(st);
+ const l=ch.ls.find(x=>x.id===id);if(l&&l.big&&typeof eduBigMid!=='function'){const ok=await eduBigLoad();if(SEQ!==NAVSEQ)return;if(!ok){toast(eT('Could not open the lesson','పాఠం తెరవలేకపోయాం'));return}}setNav({v:'eduL',id:CHILD.id,l:id});const st=eduSt();st.last=id;st.cl=f.c.cl;eduSave(st);
  EDV={l,c:f.c,sec:sec||'steps',i:0,tok:0,chk:null};eduDraw();eduSay()}
 function eduLines(){return EDV.l[EDV.sec]||[]}
 function eduBoardRows(){const L=eduLines();let rows=[];for(let k=0;k<=EDV.i&&k<L.length;k++){if(L[k].b)rows=L[k].b.slice();if(L[k].a)rows=rows.concat(L[k].a)}return rows}
@@ -98,6 +100,7 @@ function eduDraw(){const E=EDV;if(!E)return;const l=E.l,c=E.c,S=eduSjOf(c.cl,c.s
  const top=`<div class="eduTop"><span>🎓 ${eT('Education','చదువు')}</span><span>${esc(eduClN(c.cl))}</span><span>${S.ic} ${esc(eT(S.n,S.n_te))}</span></div><b style="font-size:20px">${esc(eT(l.t,l.t_te))}</b>${eduHasTe()?lLangSeg('eduDraw();eduSay()'):''}`;
  let mid='';
  if(E.sec==='check'){mid=eduChkHTML()}
+ else if(l.big&&typeof eduBigMid==='function'){mid=eduBigMid(E)}
  else if(E.sec==='home'){const h=l.home;mid=`<div class="eduBoard" style="cursor:default"><div class="lab">🔬 ${eT('Try at home','ఇంట్లో ప్రయత్నించు')}</div><div class="r sm" style="font-size:22px">${esc(h.t)}</div></div>
   <div class="eduHome" style="margin-top:8px"><b>${eT('You need','కావాల్సినవి')}:</b><ul>${h.need.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><b>${eT('Steps','చేసే విధానం')}:</b><ol>${h.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
   <div class="eduGU">👨‍👩‍👧 ${esc(h.grownup||eT('Do it with a grown-up nearby.','పెద్దవాళ్ళు దగ్గర ఉండగా చేయి.'))}</div></div>`}
@@ -110,7 +113,7 @@ function eduDraw(){const E=EDV;if(!E)return;const l=E.l,c=E.c,S=eduSjOf(c.cl,c.s
  render(top+mid+btns,true)}
 function eduStep(d){const E=EDV;if(!E)return;const n=E.i+d,L=eduLines();if(n<0)return;if(n>=L.length){if(E.sec==='steps')return eduGo('check');return}E.i=n;eduDraw();eduSay()}
 function eduGo(sec){const E=EDV;if(!E)return;E.tok++;try{speechSynthesis.cancel()}catch(e){}if(sec==='check'){E.sec='check';E.chk={i:0,st:null};eduDraw();eduChkSay();return}E.sec=sec;E.i=0;eduDraw();if(sec!=='home')eduSay()}
-async function eduSay(){const E=EDV;if(!E)return;if(E.sec==='check')return eduChkSay();if(E.sec==='home'){const h=E.l.home;return eduSpeak([h.t].concat(h.steps).join('. '),null)}const s=eduLines()[E.i];if(!s)return;
+async function eduSay(){const E=EDV;if(!E)return;if(E.sec==='check')return eduChkSay();if(E.sec==='home'){if(E.l.big&&typeof eduBigHomeSay==='function')return eduBigHomeSay();const h=E.l.home;return eduSpeak([h.t].concat(h.steps).join('. '),null)}const s=eduLines()[E.i];if(!s)return;
  const te=LLANG==='te'&&s.te;await eduSpeak(te?s.te:s.en,s.w,te?'te':'en')}
 async function eduSpeak(text,who,lang){const E=EDV;if(!E)return;const tok=++E.tok;try{speechSynthesis.cancel()}catch(e){}
  const C=who?$('#eduC'+who):null;if(C)C.classList.add('talk');window.YD_RATE=.8;

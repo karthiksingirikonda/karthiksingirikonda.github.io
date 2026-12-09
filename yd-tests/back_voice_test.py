@@ -48,6 +48,8 @@ FLOWS = [
     ('education_lesson', ['yuvaan'], ["openEduLesson('c4-ti1')", 'wait:1500', "click:#app button[onclick='eduSay()']"]),
     ('education_lesson', ['ditya'], ["(async()=>{await openEdu('lkg');const b=document.querySelector('#app [onclick^=\"openEduSubj\"]');b&&b.click()})()", 'wait:1200',
                                     "document.querySelector('#app [onclick^=\"openEduLesson\"]').click()", 'wait:1500', "click:#app button[onclick='eduSay()']"]),
+    ('big_ideas_lesson', ['yuvaan'], ["openEduLesson('c4-bi-dim')", 'wait:1500', "click:#eduBoard", 'wait:300', "click:#app button[onclick='eduSay()']"]),
+    ('big_ideas_lesson', ['ditya'], ["openEduLesson('lkg-bi-dot')", 'wait:1500', "click:#eduBoard", 'wait:300', "click:#app button[onclick='eduSay()']"]),
     ('olympiad_learn', ['yuvaan'], ["olyTopic('lr-alpha')", 'wait:1500', "click:#app button[onclick='olyTSay()']"]),
     ('olympiad_practice', ['yuvaan'], ["olyPQ('lr-alpha')", 'wait:1500', "(()=>{const b=document.querySelector('#app [onclick*=\"olySay\"],#app [onclick*=\"Say(\"]');if(b)b.click();else olySay(OLQ.q.q[0],'en')})()"]),
     ('olympiad_exam', ['yuvaan'], ["olyExamGo()", 'wait:1500', "olySay('Question one. Read it carefully and pick the answer.','en')"]),
@@ -61,7 +63,7 @@ FLOWS = [
 # Where app Back / phone Back must land for each flow (screen name saved in ydNav.v)
 BACK_TO = {'story_time': 'st', 'story_wisdom_item': 'st', 'how_things_work': 'st', 'good_stories': 'learnSec', 'ramayana': 'learnSec',
            'mahabharata': 'learnSec', 'indian_history': 'learnSec', 'telugu_proverbs': 'learnSec', 'words_proverb': 'htw', 'words_twister': 'htw',
-           'explore_book': 'exCat', 'explore_check': 'exCat', 'explore_quiz': 'exCat', 'explore_wisdom_key': 'exCat', 'education_lesson': 'eduS',
+           'explore_book': 'exCat', 'explore_check': 'exCat', 'explore_quiz': 'exCat', 'explore_wisdom_key': 'exCat', 'education_lesson': 'eduS', 'big_ideas_lesson': 'eduS',
            'olympiad_learn': 'olyL', 'olympiad_practice': 'olyP', 'olympiad_exam': 'oly', 'olympiad_mistakes': 'oly', 'guess_picture': 'guess',
            'home_made': 'hm', 'coding_level': 'codeC'}
 
