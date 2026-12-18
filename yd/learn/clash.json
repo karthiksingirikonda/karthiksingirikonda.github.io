@@ -1,0 +1,102 @@
+{
+"id": "clash",
+"items": [
+{
+"id": "cola",
+"ic": "🥤",
+"en": "Coca-Cola vs Pepsi",
+"te": "కోకా-కోలా vs పెప్సీ",
+"grp": {
+"en": "Food and drink",
+"te": "ఆహారం, పానీయాలు"
+},
+"yr": "1886 – today",
+"y": {
+"en": {
+"sec": [
+[
+"🧭 Before we start",
+"A company is a group of people who make something and sell it to earn money. A brand is the name and look people remember, like the red Coca-Cola writing or the blue Pepsi circle. When two companies sell almost the same thing to the same people, they become rivals. Each one keeps trying new ideas so that you pick it and not the other. That fight is called a clash. Coca-Cola and Pepsi have been in a clash for more than 130 years, and it is one of the most famous business fights in the world."
+],
+[
+"🥤 Meet Coca-Cola",
+"Coca-Cola started in 1886 in Atlanta, a city in the USA. A chemist named John Pemberton mixed a sweet brown syrup and sold it with fizzy water in a chemist shop, at 5 cents a glass. In the first year only a few glasses a day were sold. His helper Frank Robinson gave it the name and wrote it in the curly letters we still see today.\nA businessman, Asa Candler, bought the recipe and became its first big salesman: free-drink coupons, calendars and signboards everywhere.\nThe big idea came in 1899: Coca-Cola let other people build bottling factories and sell Coke in bottles all over the country, paying almost nothing for that right. In 1915 it got its own curvy bottle, so that people could know a Coke even in the dark."
+],
+[
+"⚙️ How Coca-Cola earns money",
+"Coca-Cola mostly does not fill the bottles itself. It makes the secret syrup (called concentrate) and sells it to bottlers, partner companies in each area. They add water, sugar and gas, fill the bottles, and send them to shops. Coca-Cola spends its effort on the recipe and on ads, so people keep wanting Coke.\nThis is why Coke is sold in almost every country. The company also owns many other drinks: Sprite, Fanta, Thums Up, Limca, Maaza, Minute Maid and Kinley water. It makes ONLY drinks."
+],
+[
+"🥤 Meet Pepsi",
+"Pepsi started in 1893 in New Bern, a small town in the USA. A chemist, Caleb Bradham, made a drink called \"Brad's Drink\" and in 1898 renamed it Pepsi-Cola.\nPepsi had a hard start. After the First World War sugar prices jumped, Pepsi had bought a lot of costly sugar, and in 1923 the company went bankrupt. It was sold, struggled again, and nearly died a second time in 1931.\nToday Pepsi belongs to PepsiCo, a huge company that sells both drinks and snacks: Pepsi, 7UP, Mirinda, Mountain Dew, Gatorade, and also Lay's, Kurkure, Doritos and Quaker oats. More than half of its money now comes from food, not drinks."
+],
+[
+"📅 Timeline",
+[
+"Read the line from top to bottom: red = Coca-Cola, blue = Pepsi."
+],
+"<svg viewBox=\"0 0 340 348\" width=\"100%\" style=\"display:block;margin-top:8px;font-family:sans-serif\"><line x1=\"46\" y1=\"8\" x2=\"46\" y2=\"342\" stroke=\"#bbb\" stroke-width=\"2\"/><text x=\"0\" y=\"20\" font-size=\"12\" font-weight=\"700\">1886</text><circle cx=\"46\" cy=\"16\" r=\"6\" fill=\"#E53935\"/><text x=\"58\" y=\"20\" font-size=\"12\">Coca-Cola is born (Atlanta)</text><text x=\"0\" y=\"46\" font-size=\"12\" font-weight=\"700\">1893</text><circle cx=\"46\" cy=\"42\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"46\" font-size=\"12\">Pepsi is born (New Bern)</text><text x=\"0\" y=\"72\" font-size=\"12\" font-weight=\"700\">1899</text><circle cx=\"46\" cy=\"68\" r=\"6\" fill=\"#E53935\"/><text x=\"58\" y=\"72\" font-size=\"12\">Coke bottling rights sold for $1</text><text x=\"0\" y=\"98\" font-size=\"12\" font-weight=\"700\">1915</text><circle cx=\"46\" cy=\"94\" r=\"6\" fill=\"#E53935\"/><text x=\"58\" y=\"98\" font-size=\"12\">Coke's famous curvy bottle</text><text x=\"0\" y=\"124\" font-size=\"12\" font-weight=\"700\">1923</text><circle cx=\"46\" cy=\"120\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"124\" font-size=\"12\">Pepsi goes bankrupt</text><text x=\"0\" y=\"150\" font-size=\"12\" font-weight=\"700\">1934</text><circle cx=\"46\" cy=\"146\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"150\" font-size=\"12\">Pepsi: twice as much, same price</text><text x=\"0\" y=\"176\" font-size=\"12\" font-weight=\"700\">1965</text><circle cx=\"46\" cy=\"172\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"176\" font-size=\"12\">PepsiCo joins with Frito-Lay snacks</text><text x=\"0\" y=\"202\" font-size=\"12\" font-weight=\"700\">1975</text><circle cx=\"46\" cy=\"198\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"202\" font-size=\"12\">The Pepsi Challenge</text><text x=\"0\" y=\"228\" font-size=\"12\" font-weight=\"700\">1977</text><circle cx=\"46\" cy=\"224\" r=\"6\" fill=\"#E53935\"/><text x=\"58\" y=\"228\" font-size=\"12\">Coke leaves India; Thums Up born</text><text x=\"0\" y=\"254\" font-size=\"12\" font-weight=\"700\">1985</text><circle cx=\"46\" cy=\"250\" r=\"6\" fill=\"#E53935\"/><text x=\"58\" y=\"254\" font-size=\"12\">New Coke flop, Classic returns</text><text x=\"0\" y=\"280\" font-size=\"12\" font-weight=\"700\">1990</text><circle cx=\"46\" cy=\"276\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"280\" font-size=\"12\">Pepsi enters India</text><text x=\"0\" y=\"306\" font-size=\"12\" font-weight=\"700\">1993</text><circle cx=\"46\" cy=\"302\" r=\"6\" fill=\"#E53935\"/><text x=\"58\" y=\"306\" font-size=\"12\">Coke returns, buys Thums Up</text><text x=\"0\" y=\"332\" font-size=\"12\" font-weight=\"700\">2023</text><circle cx=\"46\" cy=\"328\" r=\"6\" fill=\"#1E4FD8\"/><text x=\"58\" y=\"332\" font-size=\"12\">Dr Pepper ties Pepsi in USA</text></svg>"
+],
+[
+"⚔️ Clash 1 · Twice as much for the same price (1930s)",
+"When people had very little money (the Great Depression), Pepsi sold a big 12-ounce bottle for 5 cents, the same price as a small Coke bottle. Their song said: twice as much for a nickel!\nFamilies loved getting more for the same money, and Pepsi was saved.\nWho won? Pepsi, because it found a small door to enter: value for money.\nLesson: when you are small, don't copy the leader – offer something the leader is not offering."
+],
+[
+"⚔️ Clash 2 · The young people's drink (1960s)",
+"Coke was the old, trusted drink of everyone's parents. So Pepsi called itself the drink of the young, the Pepsi Generation. Its ads showed teenagers having fun.\nYoung people liked feeling that Pepsi was 'theirs'.\nWho won? Pepsi grew fast with young buyers, but Coke stayed No. 1 overall.\nLesson: you don't have to win everyone. Pick one group and serve them really well."
+],
+[
+"⚔️ Clash 3 · The Pepsi Challenge (1975)",
+"Pepsi set up tables in shopping malls. People drank from two cups without knowing which was which (a blind test) and picked the one they liked. Many picked Pepsi, and Pepsi showed this on TV again and again.\nOne secret: Pepsi is a little sweeter, and in one small sip the sweeter drink often feels nicer.\nWho won? Pepsi won the headlines and made Coke nervous.\nLesson: a simple, fair-looking test that people can see with their own eyes is very powerful."
+],
+[
+"⚔️ Clash 4 · New Coke – the big mistake (1985)",
+"Worried by the Pepsi Challenge, Coca-Cola did something shocking: in April 1985 it changed its 99-year-old recipe and made a sweeter 'New Coke'.\nPeople were angry! They phoned, wrote letters and even stored old Coke at home. Pepsi laughed and gave its workers a holiday, saying Coke had 'blinked'.\nAfter only 79 days, Coca-Cola brought the old drink back as 'Coca-Cola Classic'. Sales then went UP, because people realised how much they loved it.\nWho won? Pepsi won the moment, but Coke won the end – people's love for the old Coke was stronger than ever.\nLesson: what people love is not only the taste, it is the memories. Listen to your customers, and if you make a mistake, say so quickly and fix it."
+],
+[
+"⚔️ Clash 5 · Stars and big ads (1980s–today)",
+"Both companies began paying famous singers, film stars and sports players to appear in their ads. Pepsi often used pop stars and young heroes; Coca-Cola used feelings like family, Christmas and happiness (its red Santa ads made red Santa famous).\nWho won? Both. These ads made colas a part of festivals, cricket matches and films.\nLesson: people buy feelings, not just things. A brand is the feeling in your heart when you see the name."
+],
+[
+"🇮🇳 Clash 6 · The India story",
+"Coca-Cola was sold in India for many years. In 1977 a new Indian law asked foreign companies to reduce their share and Coca-Cola was also asked to share its secret formula. Coke said no and left India.\nAn Indian company, Parle, made its own cola in 1977 – Thums Up – with a strong, spicy taste. It became India's favourite cola.\nPepsi entered India in 1990. When Coca-Cola came back in 1993, it found Thums Up ruling the market, so it bought Thums Up, Limca, Gold Spot and Maaza from Parle.\nCoke first tried to push Thums Up aside to sell Coke instead, but Thums Up fans went to Pepsi. So Coke changed its plan and made Thums Up its fighter against Pepsi.\nIn the 1996 cricket World Cup, Coca-Cola was the official drink. Pepsi could not use the World Cup name, so it made funny ads saying 'Nothing official about it!' – and people remembered Pepsi's ads more.\nIn 2021 Thums Up became the first Indian drink to sell more than 1 billion dollars in a year.\nLesson: a strong local brand can beat a world brand. Respect what local people love."
+],
+[
+"⚔️ Clash 7 · Drinks or snacks? (1965–today)",
+"In 1965 Pepsi joined with Frito-Lay, a chips company, and became PepsiCo. Its idea: people eat chips WITH a drink, so sell both.\nCoca-Cola chose the opposite: only drinks, but every kind – juices, water, tea, coffee, sports drinks and sugar-free colas.\nToday PepsiCo earns almost twice as much money as Coca-Cola because of its snacks. But Coca-Cola keeps a bigger part of every rupee as profit, because selling syrup costs less than making chips.",
+"<svg viewBox=\"0 0 340 108\" width=\"100%\" style=\"display:block;margin-top:8px;font-family:sans-serif\"><text x=\"0\" y=\"16\" font-size=\"13\" font-weight=\"700\">Money earned in 2025 (US$ billion)</text><text x=\"0\" y=\"46\" font-size=\"12\">Coca-Cola</text><rect x=\"95\" y=\"33\" width=\"89\" height=\"20\" rx=\"4\" fill=\"#E53935\"/><text x=\"189\" y=\"48\" font-size=\"12\" font-weight=\"700\">47.9 bn</text><text x=\"0\" y=\"80\" font-size=\"12\">PepsiCo</text><rect x=\"95\" y=\"67\" width=\"175\" height=\"20\" rx=\"4\" fill=\"#1E4FD8\"/><text x=\"275\" y=\"82\" font-size=\"12\" font-weight=\"700\">93.9 bn</text></svg>"
+],
+[
+"📊 Where they stand now",
+"In 2025, PepsiCo earned about 93.9 billion US dollars and Coca-Cola about 47.9 billion.\nIn the soda race in the USA, Coca-Cola is far ahead. In 2023 a different drink, Dr Pepper, tied with Pepsi for second place – so Pepsi slipped from the No. 2 spot it held for about 40 years.\nPeople now want less sugar, so both are pushing zero-sugar drinks. Coca-Cola Zero Sugar grew 14% in 2025.",
+"<svg viewBox=\"0 0 340 210\" width=\"100%\" style=\"display:block;margin-top:8px;font-family:sans-serif\"><text x=\"0\" y=\"16\" font-size=\"13\" font-weight=\"700\">US soda shares, 2023 (% of all soda)</text><text x=\"0\" y=\"46\" font-size=\"12\">Coca-Cola</text><rect x=\"95\" y=\"33\" width=\"175\" height=\"20\" rx=\"4\" fill=\"#E53935\"/><text x=\"275\" y=\"48\" font-size=\"12\" font-weight=\"700\">19.2%</text><text x=\"0\" y=\"80\" font-size=\"12\">Dr Pepper</text><rect x=\"95\" y=\"67\" width=\"75\" height=\"20\" rx=\"4\" fill=\"#7B1F2E\"/><text x=\"175\" y=\"82\" font-size=\"12\" font-weight=\"700\">8.3%</text><text x=\"0\" y=\"114\" font-size=\"12\">Pepsi</text><rect x=\"95\" y=\"101\" width=\"75\" height=\"20\" rx=\"4\" fill=\"#1E4FD8\"/><text x=\"175\" y=\"116\" font-size=\"12\" font-weight=\"700\">8.3%</text><text x=\"0\" y=\"148\" font-size=\"12\">Sprite</text><rect x=\"95\" y=\"135\" width=\"73\" height=\"20\" rx=\"4\" fill=\"#2E9E4B\"/><text x=\"173\" y=\"150\" font-size=\"12\" font-weight=\"700\">8.1%</text><text x=\"0\" y=\"182\" font-size=\"12\">Diet Coke</text><rect x=\"95\" y=\"169\" width=\"71\" height=\"20\" rx=\"4\" fill=\"#9E9E9E\"/><text x=\"171\" y=\"184\" font-size=\"12\" font-weight=\"700\">7.8%</text></svg>"
+],
+[
+"🏆 Who is winning?",
+[
+"As a cola: Coca-Cola. It is the No. 1 soda in the world and in the USA.",
+"As a company size: PepsiCo, thanks to chips and snacks.",
+"In India: Coca-Cola's Thums Up is the top cola, with Pepsi close behind.",
+"The real winner: both! The fight made both of them try harder, and both grew into giants."
+]
+],
+[
+"💡 What we can learn",
+[
+"Small players win by being different, not by copying (Pepsi's bigger bottle, young people's drink).",
+"Listen to your customers before changing something they love (New Coke).",
+"Own a clear idea in people's minds: Coke = happiness and tradition, Pepsi = young and fun.",
+"Fix mistakes fast and honestly – Coke turned a mistake into a win in 79 days.",
+"Two smart rivals make each other better. A good competitor is a good teacher."
+]
+],
+[
+"❓ Think about it",
+"If you started a new drink in your school canteen, which idea would you borrow – Pepsi's 'more for the same price', or Coca-Cola's 'happy feeling'? Why? And what would make YOUR drink different from both?"
+]
+]
+}
+}
+}
+]
+}
