@@ -1,44 +1,46 @@
-/* W-count – Ditya's own voice counts the seconds 1–100 in the timers (Wed 23/12/26).
-   The voice is private: it is never in this public folder. A parent adds the file once (Parents → Today),
-   it is kept on the family record (same place as the home photos) and each family device keeps a copy. */
+/* W-count – family voices count the seconds in the timers (Wed 23/12/26).
+   4 minutes: Nanna in Hindi, Ditya in English, Amma in Telugu, Yuvaan in English – 1 to 59, then "1 minute over"; after 4 minutes it repeats.
+   voices.bin is locked (encrypted). The family code that opens it is typed once by a parent (Parents → Today) and kept on the private family record. */
 (function(){
-const KID='ditya',MAX=100,PART=45000,LS='ydCV';
+const KID='ditya',KEY='gearvoicekey',LS='ydCVkey',FILE='voices.bin?v=1';
 const CV=window.CV={ready:false,buf:null,m:null,ctx:null,run:null};
 const $$=s=>document.querySelector(s);
 const off=w=>{try{return localStorage.getItem('ydCVoff_'+w)==='1'}catch(e){return false}};
 function store(v){try{v?localStorage.setItem(LS,v):localStorage.removeItem(LS)}catch(e){}}
 function ctx(){if(!CV.ctx)CV.ctx=new (window.AudioContext||window.webkitAudioContext)();if(CV.ctx.state==='suspended')CV.ctx.resume().catch(()=>{});return CV.ctx}
-async function use(txt){const d=JSON.parse(txt);if(d.yd!=='count-voice'||!d.a||!Array.isArray(d.m)||d.m.length!==MAX+1)throw new Error('not the voice file');
- const b=atob(d.a),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
- const O=window.OfflineAudioContext||window.webkitOfflineAudioContext;CV.buf=await new O(1,1,48000).decodeAudioData(u.buffer);CV.m=d.m;CV.ready=true}
+let bin=null;
+async function use(code){code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(code.length!==25)throw new Error('code');
+ if(!bin){const f=await fetch(FILE);if(!f.ok)throw new Error('net');bin=new Uint8Array(await f.arrayBuffer())}
+ const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('yd-voices:'+code)),k=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']);
+ let d;try{d=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.slice(0,12)},k,bin.slice(12)))}catch(e){throw new Error('code')}
+ const n=new DataView(d.buffer).getUint32(0),head=JSON.parse(new TextDecoder().decode(d.slice(4,4+n)));
+ const O=window.OfflineAudioContext||window.webkitOfflineAudioContext;CV.buf=await new O(1,1,48000).decodeAudioData(d.slice(4+n).buffer);CV.v=head.v;CV.ready=true;bin=null;return code}
 CV.sync=async function(){let l='';try{l=localStorage.getItem(LS)||''}catch(e){}
- if(l)try{await use(l)}catch(e){store('');l=''}
- try{const d=await api('gameLoad',KID)||{};const h=d.gearvoice?JSON.parse(d.gearvoice):null;
-  if(!h||!h.n){if(d.gearvoice!==undefined&&l){store('');CV.ready=false}return}
-  let s='';for(let i=1;i<=h.n;i++)s+=d['gearvoice'+i]||'';
-  if(s.length===h.len&&s!==l){await use(s);store(s)}}catch(e){}};
-/* parents: add / remove */
-CV.pick=async function(inp){const f=inp.files&&inp.files[0];if(!f)return;let s='';try{s=(await f.text()).trim();await use(s)}catch(e){return toast('This is not the numbers voice file')}
- const n=Math.ceil(s.length/PART);toast('Saving…');
- try{for(let i=1;i<=n;i++)await api('gameSave',KID,'gearvoice'+i,s.slice((i-1)*PART,i*PART));await api('gameSave',KID,'gearvoice',JSON.stringify({n:n,len:s.length,at:Date.now()}));store(s);toast('Saved ✓ – the timers now count in Ditya’s voice');cvCard()}catch(e){toast('Not saved – please check internet')}};
-CV.clear=async function(){if(!confirm('Remove Ditya’s counting voice from all devices?'))return;try{await api('gameSave',KID,'gearvoice','{"n":0}');for(let i=1;i<=4;i++)await api('gameSave',KID,'gearvoice'+i,'');store('');CV.ready=false;CV.stop();toast('Removed');cvCard()}catch(e){toast('Not saved – please check internet')}};
-CV.test=function(){CV.start('test',Date.now(),()=>{},10);setTimeout(()=>{if(CV.run&&CV.run.w==='test')CV.stop()},11000)};
+ if(l)try{await use(l)}catch(e){if(e.message==='code'){store('');l=''}}
+ try{const d=await api('gameLoad',KID)||{};const k=d[KEY]||'';if(k&&(k!==l||!CV.ready)){await use(k);store(k)}else if(d[KEY]===''&&l){store('');CV.ready=false}}catch(e){}};
+/* parents: type the code once / remove */
+CV.save=async function(){const i=$$('#cvCode');let c;try{c=await use(i&&i.value)}catch(e){return toast(e.message==='code'?'This code is not right – please check it':'Please check internet and try again')}
+ try{await api('gameSave',KID,KEY,c);store(c);toast('Saved ✓ – the timers now count in your voices')}catch(e){toast('Not saved – please check internet')}cvCard()};
+CV.clear=async function(){if(!confirm('Are you sure? This removes the counting voices from all devices.'))return;try{await api('gameSave',KID,KEY,'');store('');CV.ready=false;CV.stop();toast('Removed');cvCard()}catch(e){toast('Not saved – please check internet')}};
+CV.test=function(i){CV.start('test',Date.now()-i*60000,()=>{},i*60+5);setTimeout(()=>{if(CV.run&&CV.run.w==='test')CV.stop()},6000)};
 window.cvCard=function(){const b=$$('#cvBox');if(b)b.innerHTML=inner()};
-function inner(){return `<b>🔢 Counting voice for timers</b><div class="muted" style="font-size:13px">${CV.ready?'Ditya’s voice is on: 1 to 100, one number every second.':'Add the numbers voice file once. It stays private in the family record.'}</div>
- <div class="grid2" style="margin-top:8px">${CV.ready?'<button class="ghost" onclick="CV.test()">▶ Hear 1 to 10</button><button class="ghost" onclick="CV.clear()">Remove</button>':''}<label class="ghost" style="display:block;text-align:center;padding:12px;border-radius:12px;border:1px solid #D5DCEB;cursor:pointer">${CV.ready?'Change file':'📎 Add voice file'}<input type="file" accept=".json,application/json,text/plain" style="display:none" onchange="CV.pick(this)"></label></div>`}
+function inner(){return `<b>🔢 Counting voices for timers</b><div class="muted" style="font-size:13px">${CV.ready?'On: Nanna (Hindi) → Ditya (English) → Amma (Telugu) → Yuvaan (English), one minute each.':'Type the family voice code once. All family devices then get the voices.'}</div>
+ ${CV.ready?`<div class="grid2" style="margin-top:8px">${CV.v.map((v,i)=>`<button class="ghost" onclick="CV.test(${i})">▶ ${v.who}</button>`).join('')}</div><button class="ghost" style="width:100%;margin-top:8px" onclick="CV.clear()">Remove voices</button>`:`<div class="row" style="margin-top:8px"><input id="cvCode" placeholder="Voice code" autocomplete="off" style="flex:1;min-width:0"><button class="primary" onclick="CV.save()">Save</button></div>`}`}
 CV.card=()=>`<div class="card" id="cvBox">${inner()}</div>`;
 /* one number */
-function play(k,at){const c=ctx(),e=CV.m[k],s=c.createBufferSource();s.buffer=CV.buf;s.connect(c.destination);s.start(Math.max(at,c.currentTime),e[0],e[1]);return s}
-CV.say=function(k){if(!CV.ready||k<1||k>MAX||off('routine'))return false;try{window.speechSynthesis&&speechSynthesis.cancel();play(k,0);return true}catch(e){return false}};
-/* second k after t0 → number k; after 100 it starts again at 1 */
-CV.num=s=>s<1?0:((s-1)%MAX)+1;
+function play(k,at,vi){const c=ctx(),e=CV.v[vi].m[k],s=c.createBufferSource();s.buffer=CV.buf;s.connect(c.destination);s.start(Math.max(at,c.currentTime),e[0],e[1]);return s}
+CV.say=function(k,vi){if(!CV.ready||k<1||k>59||off('routine'))return false;try{window.speechSynthesis&&speechSynthesis.cancel();play(k,0,(vi||0)%CV.v.length);return true}catch(e){return false}};
+/* second s after the start → number 1–60 (60 = "1 minute over") and whose minute it is */
+CV.num=s=>s<1?0:((s-1)%60)+1;
+CV.who=s=>Math.floor(Math.max(0,s-1)/60)%4;
+CV.line=s=>{const m=Math.floor(s/60),v=CV.v[CV.who(s)];return v.who+' · '+v.lang+(m?' · '+m+' min over':'')};
 const quiet=()=>{try{if(speechSynthesis.speaking)return true}catch(e){}const v=(getNav()||{}).v;return (CV.run&&CV.run.w==='timer'&&/^(talk|hw|hwItem|class|routine)/.test(v||''))};
 CV.on=w=>CV.ready&&!off(w);
 CV.start=function(w,t0,show,max){CV.stop();const r=CV.run={w:w,t0:t0,next:Math.floor((Date.now()-t0)/1000)+1,shown:-1,src:[],show:show};try{ctx()}catch(e){}
  r.i=setInterval(()=>{if(w==='routine'&&!document.getElementById('rtCount')){CV.stop();try{clearInterval(RT.timer);RT.audio&&RT.audio.pause()}catch(e){}return}const el=Date.now()-t0,s=Math.floor(el/1000);
   if(s!==r.shown){r.shown=s;show(CV.num(s),s)}
   if(r.next<=s)r.next=s+1;                                           // came back from the background: carry on with the right number
-  if(CV.ready&&(!max||r.next<=max)&&(w==='test'||!off(w))&&r.next*1000-el<260){const k=CV.num(r.next),wait=(r.next*1000-el)/1000;r.next++;if(!quiet())try{const c=ctx();r.src=r.src.slice(-2);r.src.push(play(k,c.currentTime+wait))}catch(e){}}},40);return r};
+  if(CV.ready&&(!max||r.next<=max)&&(w==='test'||!off(w))&&r.next*1000-el<260){const k=CV.num(r.next),vi=CV.who(r.next),wait=(r.next*1000-el)/1000;r.next++;if(!quiet())try{const c=ctx();r.src=r.src.slice(-2);r.src.push(play(k,c.currentTime+wait,vi))}catch(e){}}},40);return r};
 CV.stop=function(w){const r=CV.run;if(!r||(w&&r.w!==w))return;clearInterval(r.i);r.src.forEach(s=>{try{s.stop()}catch(e){}});CV.run=null};
 CV.btn=w=>CV.ready?`<button class="ghost" style="width:100%;margin-top:8px" onclick="CV.flip('${w}',this)">${off(w)?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'}</button>`:'';
 CV.flip=function(w,b){const o=!off(w);try{localStorage.setItem('ydCVoff_'+w,o?'1':'0')}catch(e){}if(o&&CV.run)CV.run.src.forEach(s=>{try{s.stop()}catch(e){}});if(b)b.textContent=o?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'};
