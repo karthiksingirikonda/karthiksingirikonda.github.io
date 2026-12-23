@@ -117,7 +117,7 @@ async function eduSay(){const E=EDV;if(!E)return;if(E.sec==='check')return eduCh
  const te=LLANG==='te'&&s.te;await eduSpeak(te?s.te:s.en,s.w,te?'te':'en')}
 async function eduSpeak(text,who,lang){const E=EDV;if(!E)return;const tok=++E.tok;try{speechSynthesis.cancel()}catch(e){}
  const C=who?$('#eduC'+who):null;if(C)C.classList.add('talk');window.YD_RATE=.8;
- try{const parts=(eduPlain(text).match(/[^.!?।]+[.!?।]*\s*/g)||[eduPlain(text)]).map(x=>x.trim()).filter(Boolean);
+ try{const parts=(eduPlain(text).match(/(?:[^.!?।]|\.(?=\d))+[.!?।]*\s*/g)||[eduPlain(text)]).map(x=>x.trim()).filter(Boolean);
   for(const p of parts){if(!EDV||EDV.tok!==tok)break;await Promise.race([sayFree(p,lang||'en').catch(()=>{}),new Promise(r=>setTimeout(r,p.split(/\s+/).length*650+5000))]);if(!EDV||EDV.tok!==tok)break;await new Promise(r=>setTimeout(r,350))}}
  finally{window.YD_RATE=0;const C2=who?$('#eduC'+who):null;if(C2&&(!EDV||EDV.tok===tok))C2.classList.remove('talk')}}
 

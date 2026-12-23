@@ -562,7 +562,7 @@ const ONO=[['Good try! Let us see the easy way.','మంచి ప్రయత�
 function olyPts(o,p,en,te){o.pts=(o.pts||0)+p;o.pl=(o.pl||[]).concat([{d:oDay(),p,w:[en,te]}]).slice(-80);toast('⭐ +'+p+' · '+oT(en,te))}
 /* ---- voice ---- */
 async function olySay(text,lang,who,slow){const V=OLV||(OLV={tok:0});const tok=++V.tok;try{speechSynthesis.cancel()}catch(e){}const C=who?$('#eduC'+who):null;if(C)C.classList.add('talk');window.YD_RATE=slow?.62:.8;
- try{const plain=String(text||'').replace(/<[^>]+>/g,' ').replace(/[*~^_]/g,'').replace(/\[|\]/g,'');const parts=(plain.match(/[^.!?।]+[.!?।]*\s*/g)||[plain]).map(x=>x.trim()).filter(Boolean);
+ try{const plain=String(text||'').replace(/<[^>]+>/g,' ').replace(/[*~^_]/g,'').replace(/\[|\]/g,'');const parts=(plain.match(/(?:[^.!?।]|\.(?=\d))+[.!?।]*\s*/g)||[plain]).map(x=>x.trim()).filter(Boolean);
   for(const p of parts){if(!OLV||OLV.tok!==tok)break;await Promise.race([sayFree(p,lang||'en').catch(()=>{}),new Promise(r=>setTimeout(r,p.split(/\s+/).length*700+5000))]);if(!OLV||OLV.tok!==tok)break;await new Promise(r=>setTimeout(r,slow?600:300))}}
  finally{window.YD_RATE=0;const C2=who?$('#eduC'+who):null;if(C2&&(!OLV||OLV.tok===tok))C2.classList.remove('talk')}}
 const oLang=()=>(!OLYEN&&typeof LLANG!=='undefined'&&LLANG==='te')?'te':'en';

@@ -85,7 +85,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v741 · Thu 24/12 5:18 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v742 · Thu 24/12 5:19 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -346,7 +346,7 @@ const VoiceOld=(()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecog
   lang=voiceLang(text,lang);const L={te:'te-IN',en:'en-IN',hi:'hi-IN'}[lang]||'te-IN';await voicesReady();if(tok!==spkTok)return;const v=pickVoice(L);
   if(!v&&L!=='en-IN'){if(!warned[L]){warned[L]=1;toast((L==='te-IN'?'Telugu':'Hindi')+' voice is not on this device – on the laptop, open YD in Edge to hear it')}return}
   talking=true;try{Wake.stop()}catch(e){}const h=$('#micHint');if(h)h.textContent='🔊 Speaking…';
-  const parts=(String(text).match(/[^.!?।]+[.!?।]*["')]*\s*/g)||[String(text)]).map(x=>x.trim()).filter(Boolean);
+  const parts=(String(text).match(/(?:[^.!?।]|\.(?=\d))+[.!?।]*["')]*\s*/g)||[String(text)]).map(x=>x.trim()).filter(Boolean);
   try{for(const p of parts){if(tok!==spkTok)break;let r=await say1(p,L,v,tok);if(r==='retry'&&tok===spkTok){await nap(250);r=await say1(p,L,v,tok)}
    if(r==='stop')break;if(r!=='ok'){toast('Voice error: '+r+' – check the laptop sound / open YD in Edge');break}}}
   finally{if(tok===spkTok)talking=false}}
@@ -771,7 +771,7 @@ async function exPlay(id,safeKey){++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();setNav(
  exScene(0)}
 function exRe(){if(EXV)exScene(Math.max(0,EXV.i))}
 function exPauseT(){if(!EXV)return;EXV.auto=!EXV.auto;const p=$('#exPause');if(p)p.textContent=EXV.auto?'⏸':'▶';if(!EXV.auto)Voice.stop();else exScene(EXV.i)}
-function exSplit(t){return (String(t).match(/[^.!?।]+[.!?।]*["'’)]*\s*/g)||[String(t)]).map(x=>x.trim()).filter(Boolean)}
+function exSplit(t){return (String(t).match(/(?:[^.!?।]|\.(?=\d))+[.!?।]*["'’)]*\s*/g)||[String(t)]).map(x=>x.trim()).filter(Boolean)}
 async function exSpeak(parts,tok){const sp=[...document.querySelectorAll('.exTx .s')];for(let k=0;k<parts.length;k++){if(!EXV||EXV.tok!==tok)return false;sp.forEach(x=>x.classList.remove('on'));if(sp[k])sp[k].classList.add('on');
   const ms=Math.max(1800,parts[k].split(/\s+/).length*420+900);await Promise.race([sayFree(parts[k],LLANG).catch(()=>{}),new Promise(r=>setTimeout(r,ms+4000))]);await new Promise(r=>setTimeout(r,250))}
  sp.forEach(x=>x.classList.remove('on'));return true}
