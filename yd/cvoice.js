@@ -2,7 +2,7 @@
    4 minutes: Nanna in Hindi, Ditya in English, Amma in Telugu, Yuvaan in English – 1 to 59, then "1 minute over"; after 4 minutes it repeats.
    voices.bin is locked (encrypted). The family code that opens it is typed once by a parent (Parents → Today) and kept on the private family record. */
 (function(){
-const KID='ditya',KEY='gearvoicekey',LS='ydCVkey',FILE='voices.bin?v=1';
+const KID='ditya',KEY='gearvoicekey',LS='ydCVkey',FILE='voices.bin?v=2';
 const CV=window.CV={ready:false,buf:null,m:null,ctx:null,run:null};
 const $$=s=>document.querySelector(s);
 const off=w=>{try{return localStorage.getItem('ydCVoff_'+w)==='1'}catch(e){return false}};
