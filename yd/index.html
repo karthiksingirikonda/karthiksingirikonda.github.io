@@ -2358,12 +2358,12 @@ function localCommand(said){const s=said.toLowerCase();
  return false}
 function bigBox(html){let b=$('#bigTimer');if(!b){b=document.createElement('div');b.id='bigTimer';b.style.cssText='position:fixed;top:62px;right:12px;background:#1F2A44;color:#fff;border-radius:16px;padding:8px 16px;text-align:center;z-index:8;font-size:30px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer';b.onclick=tmOpen;document.body.appendChild(b)}b.innerHTML=html}
 function mmss(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
-function startStopwatch(){const t0=Date.now();clearInterval(SW&&SW.i);SW={t0:t0,i:setInterval(()=>bigBox(mmss((Date.now()-t0)/1000)+'<div style="font-size:13px">⏱ stopwatch · tap</div>'),500)};$('#bigTimer')||bigBox('0:00');Voice.speak('Stopwatch started!','en')}
-function stopStopwatch(){if(!SW)return;const sec=(Date.now()-SW.t0)/1000;clearInterval(SW.i);SW=null;bigBox(mmss(sec)+'<div style="font-size:15px">done</div>');setTimeout(()=>{const b=$('#bigTimer');b&&b.remove()},4000);if(CHILD)api('logTimer',CHILD.id,'stopwatch','',Math.round(sec));Voice.speak(Math.floor(sec/60)+' minutes '+Math.round(sec%60)+' seconds in total. Nice!','en')}
-function startTimer(sec,quiet){clearInterval(TM&&TM.i);const end=Date.now()+sec*1000;TM={sec:sec,end:end,i:setInterval(()=>{const left=(end-Date.now())/1000;bigBox(mmss(left)+'<div style="font-size:13px">⏲ timer · tap</div>');if(left<=0){clearInterval(TM.i);TM=null;const b=$('#bigTimer');b&&b.remove();if(CHILD)api('logTimer',CHILD.id,'timer','',sec);Voice.speak('Time is up! How much is done? How much more time do you need?','en')}},500)};if(!quiet)Voice.speak('Timer set for '+Math.round(sec/60)+' minutes.','en')}
-function pauseTimer(){if(!TM||TM.paused!=null)return;clearInterval(TM.i);TM.paused=Math.max(0,(TM.end-Date.now())/1000);bigBox(mmss(TM.paused)+'<div style="font-size:15px">paused</div>');Voice.speak('Timer paused. Tell me when to start again.','en')}
-function resumeTimer(){if(!TM||TM.paused==null)return;startTimer(TM.paused,true);Voice.speak('Timer started again.','en')}
-function stopTimer(){if(!TM)return;clearInterval(TM.i);TM=null;const b=$('#bigTimer');b&&b.remove();Voice.speak('Timer is off.','en')}
+function startStopwatch(){const t0=Date.now();clearInterval(SW&&SW.i);if(window.CV&&CV.on('timer')){clearInterval(TM&&TM.i);TM=null;SW={t0:t0,i:0};bigBox('0');CV.start('timer',t0,(n,s)=>bigBox('<span id="cvN">'+n+'</span><div style="font-size:13px">⏱ '+mmss(s)+' · tap</div>'));return}SW={t0:t0,i:setInterval(()=>bigBox(mmss((Date.now()-t0)/1000)+'<div style="font-size:13px">⏱ stopwatch · tap</div>'),500)};$('#bigTimer')||bigBox('0:00');Voice.speak('Stopwatch started!','en')}
+function stopStopwatch(){if(!SW)return;const sec=(Date.now()-SW.t0)/1000;clearInterval(SW.i);SW=null;window.CV&&CV.stop('timer');bigBox(mmss(sec)+'<div style="font-size:15px">done</div>');setTimeout(()=>{const b=$('#bigTimer');b&&b.remove()},4000);if(CHILD)api('logTimer',CHILD.id,'stopwatch','',Math.round(sec));Voice.speak(Math.floor(sec/60)+' minutes '+Math.round(sec%60)+' seconds in total. Nice!','en')}
+function startTimer(sec,quiet){clearInterval(TM&&TM.i);const cv=window.CV&&CV.on('timer');if(cv){clearInterval(SW&&SW.i);SW=null}const full=quiet&&TM&&TM.full||sec,end=Date.now()+sec*1000;if(cv)CV.start('timer',end-full*1000,(n,s)=>{if(TM)bigBox('<span id="cvN">'+n+'</span><div style="font-size:13px">⏲ '+mmss(full-s)+' left · tap</div>')},Math.round(full));TM={sec:sec,full:full,end:end,i:setInterval(()=>{const left=(end-Date.now())/1000;if(!cv)bigBox(mmss(left)+'<div style="font-size:13px">⏲ timer · tap</div>');if(left<=(cv?-0.95:0)){clearInterval(TM.i);TM=null;window.CV&&CV.stop('timer');const b=$('#bigTimer');b&&b.remove();if(CHILD)api('logTimer',CHILD.id,'timer','',sec);Voice.speak('Time is up! How much is done? How much more time do you need?','en')}},cv?100:500)};if(!quiet&&!cv)Voice.speak('Timer set for '+Math.round(sec/60)+' minutes.','en')}
+function pauseTimer(){if(!TM||TM.paused!=null)return;clearInterval(TM.i);window.CV&&CV.stop('timer');TM.paused=Math.max(0,(TM.end-Date.now())/1000);bigBox(mmss(TM.paused)+'<div style="font-size:15px">paused</div>');Voice.speak('Timer paused. Tell me when to start again.','en')}
+function resumeTimer(){if(!TM||TM.paused==null)return;startTimer(TM.paused,true);if(!(window.CV&&CV.on('timer')))Voice.speak('Timer started again.','en')}
+function stopTimer(){if(!TM)return;clearInterval(TM.i);TM=null;window.CV&&CV.stop('timer');const b=$('#bigTimer');b&&b.remove();Voice.speak('Timer is off.','en')}
 
 /* ---------- routines with music (brushing, washroom, ready, exercise) ---------- */
 const PICS={ // simple stick-figure pictures, drawn here (no copyright issues)
@@ -2422,7 +2422,7 @@ function exPlan(kid){const d=kid==='ditya'; // same plan for both children (they
  return L.map(x=>{const beat=Math.max(3,x[5]);/* medium speed for both */return{pic:x[0],title:x[1],screenEn:x[2],cue:d?x[1]+'. '+x[3]:x[1]+'. '+x[2],cueLang:d?'te':'en',count:x[4],beat:beat,intro:8,seconds:8+x[4]*beat,setup:!!x[6]}})}
 function picSvg(k){return `<svg viewBox="0 0 120 130" width="100%" height="200" fill="none" stroke="#2A5FD6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${esc(k)}">${PICS[k]||PICS.rest}</svg>`}
 let RT=null;
-async function openRoutine(name){const SEQ=++NAVSEQ;setNav({v:'routine',id:CHILD.id,name:name});Voice.stop();const r=await api('getRoutine',CHILD.id,name);RT={name:name,steps:name==='exercise'?exPlan(CHILD.id):r.steps,music:r.music,i:0,timer:null};
+async function openRoutine(name){const SEQ=++NAVSEQ;window.CV&&CV.stop('routine');if(RT){clearInterval(RT.timer);RT.cueSeq=(RT.cueSeq||0)+1}setNav({v:'routine',id:CHILD.id,name:name});Voice.stop();const r=await api('getRoutine',CHILD.id,name);RT={name:name,steps:name==='exercise'?exPlan(CHILD.id):r.steps,music:r.music,i:0,timer:null};
  if(SEQ!==NAVSEQ)return;render(`<div style="font-size:22px;font-weight:800;text-transform:capitalize">${esc(name)}</div>
  <div class="card" style="text-align:center"><div style="display:flex;gap:8px;align-items:center"><div id="rtPic" style="flex:1;min-width:0"></div>${name==='exercise'?`<div id="camBox" class="hidden" style="position:relative;flex:1;min-width:0"><video id="camVid" playsinline muted style="width:100%;border-radius:12px;transform:scaleX(-1);display:block"></video><canvas id="camCv" style="position:absolute;left:0;top:0;width:100%;height:100%;transform:scaleX(-1)"></canvas></div>`:''}</div><div id="rtTitle" style="font-size:24px;font-weight:800"></div><div id="rtText" class="muted" style="font-size:17px"></div>
  <div id="rtCount" style="font-size:52px;font-weight:800;color:#2A5FD6;margin-top:6px">0:00</div><div id="rtStep" class="muted"></div></div>
@@ -2430,21 +2430,24 @@ async function openRoutine(name){const SEQ=++NAVSEQ;setNav({v:'routine',id:CHILD
  ${r.options.length>1?`<select onchange="api('chooseMusic',CHILD.id,'${name}',this.value).then(()=>openRoutine('${name}'))" style="margin-top:8px"><option>Change my music…</option>${r.options.map(o=>`<option value="${o.id}">${esc(o.title)}</option>`).join('')}</select>`:''}<div id="rtMusic"></div></div>`}
  ${name==='exercise'?`<div class="card" style="text-align:center"><div id="camMsg" class="muted" style="font-size:17px;margin-top:6px"></div><button class="ghost" id="camBtn" style="margin-top:6px" onclick="camToggle()">📷 Check me with camera</button></div>`:''}
  <div class="row hidden" id="rtNav" style="gap:8px"><button class="ghost" style="flex:1;min-height:52px;font-size:18px" onclick="rtJump(-1)">⏮ Back</button><button class="ghost" style="flex:1;min-height:52px;font-size:18px" onclick="rtJump(1)">⏭ Skip</button></div>
- <button class="primary" id="rtGo" style="min-height:64px;font-size:20px" onclick="rtStart()">Start</button>`,true)}
-function rtJump(d){if(!RT)return;whistleStop();clearInterval(RT.timer);RT.waiting=0;clearInterval(RT.reask);rtEarsStop();RT.readyDone=0;$('#rtStep').textContent='';RT.i=Math.max(0,RT.i+d);rtStep()}
+ <button class="primary" id="rtGo" style="min-height:64px;font-size:20px" onclick="rtStart()">Start</button>${window.CV?CV.btn('routine'):''}`,true)}
+function rtJump(d){if(!RT)return;window.CV&&CV.stop('routine');RT.cued=0;RT.cueSeq=(RT.cueSeq||0)+1;Voice.stop();whistleStop();clearInterval(RT.timer);RT.waiting=0;clearInterval(RT.reask);rtEarsStop();RT.readyDone=0;$('#rtStep').textContent='';RT.i=Math.max(0,RT.i+d);rtStep()}
 async function rtStart(){$('#rtGo').classList.add('hidden');const nv=$('#rtNav');if(nv)nv.classList.remove('hidden');try{if(navigator.wakeLock)RT.lock=await navigator.wakeLock.request('screen')}catch(e){}
  if(RT.name==='exercise'){whistleUnlock();if(!CAM.on)camToggle()}if(RT.music&&RT.name!=='exercise'){const m=RT.music;if(m.kind==='youtube'){const id=(m.link.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/)||[])[1];if(id)$('#rtMusic').innerHTML=`<iframe width="100%" height="90" style="border:0;border-radius:12px;margin-top:8px" src="https://www.youtube.com/embed/${id}?autoplay=1&loop=1&playlist=${id}" allow="autoplay"></iframe>`}
   else{const id=(m.link.match(/\/d\/([^/]+)/)||m.link.match(/id=([^&]+)/)||[])[1];const a=new Audio(id?'https://drive.google.com/uc?export=download&id='+id:m.link);a.loop=true;a.play().catch(()=>{});RT.audio=a}}
  rtStep()}
 function rtStep(){const s=RT.steps[RT.i];if(!s)return rtEnd();
  if(RT.name==='exercise'&&rtNeedsSetup(s,RT.steps[RT.i-1])&&!RT.readyDone){RT.readyDone=1;return rtAskReady(s)}RT.readyDone=0;CAM.reset(s);$('#rtPic').innerHTML=picSvg(s.pic);$('#rtTitle').textContent=s.title;$('#rtText').textContent=s.screenEn+(s.reps?' · '+s.reps+' times':'');$('#rtStep').textContent='Step '+(RT.i+1)+' of '+RT.steps.length;
- Voice.speak(s.cue||s.cueTe,s.cueLang||'te');const t0=Date.now(),end=t0+s.seconds*1000;const said={};let cnt=0;
+ const cv=!s.count&&window.CV&&CV.on('routine');clearInterval(RT.timer);
+ if(cv&&!RT.cued){RT.cued=1;const my=RT.cueSeq=(RT.cueSeq||0)+1,rt=RT;$('#rtCount').textContent='0';Promise.race([Promise.resolve(Voice.speak(s.cue||s.cueTe,s.cueLang||'te')).catch(()=>{}),new Promise(r=>setTimeout(r,12000))]).then(()=>{if(RT===rt&&rt.cueSeq===my&&document.getElementById('rtCount'))rtStep()});return}
+ RT.cued=0;if(!cv)Voice.speak(s.cue||s.cueTe,s.cueLang||'te');const t0=Date.now(),end=t0+s.seconds*1000;
+ if(cv)CV.start('routine',t0,(n,x)=>{const c=$('#rtCount');if(!c)return CV.stop('routine');c.textContent=n;$('#rtStep').textContent='Step '+(RT.i+1)+' of '+RT.steps.length+' · '+mmss(s.seconds-x)+' left'},s.seconds);const said={};let cnt=0;
  if(s.count)$('#rtText').textContent=s.screenEn+' · '+s.count+' counts';
  if(s.count&&RT.name==='exercise'&&s.pic!=='breath'&&s.pic!=='walk')return exCamStep(s);
- clearInterval(RT.timer);RT.timer=setInterval(()=>{const left=Math.ceil((end-Date.now())/1000);if(!s.count)$('#rtCount').textContent=mmss(left);
-  if(s.hint)[30,20,10].forEach(x=>{if(left===x&&!said[x]){said[x]=1;Voice.speak(x+' seconds left!','en')}});
+ clearInterval(RT.timer);RT.timer=setInterval(()=>{const left=Math.ceil((end-Date.now())/1000);if(!s.count&&!cv)$('#rtCount').textContent=mmss(left);
+  if(s.hint&&!cv)[30,20,10].forEach(x=>{if(left===x&&!said[x]){said[x]=1;Voice.speak(x+' seconds left!','en')}});
   if(s.count){const el=Date.now()-t0;if(el<s.intro*1000){$('#rtCount').textContent='Get ready…'}else{const k=Math.min(s.count,Math.floor((el-s.intro*1000)/(s.beat*1000))+1);$('#rtCount').textContent=k+' / '+s.count;if(k>cnt){cnt=k;cntSay(k);$('#rtStep').textContent='Step '+(RT.i+1)+' of '+RT.steps.length+' · '+mmss(left)+' left'}}}
-  if(left<=0){clearInterval(RT.timer);RT.i++;if(RT.name==='exercise')rtBell();else rtStep()}},250)}
+  if(cv?Date.now()>end+950:left<=0){clearInterval(RT.timer);window.CV&&CV.stop('routine');RT.i++;if(RT.name==='exercise')rtBell();else rtStep()}},250)}
 /* W36 – alarm beep at the end of each exercise; rings until Continue is tapped (Mon 23/11/26) */
 let WH={ctx:null,t:null};
 function whistleUnlock(){try{if(!WH.ctx)WH.ctx=new (window.AudioContext||window.webkitAudioContext)();if(WH.ctx.state==='suspended')WH.ctx.resume()}catch(e){}}
@@ -2457,7 +2460,7 @@ function rtBell(){const last=!RT.steps[RT.i];const nx=RT.steps[RT.i];try{Voice.s
  $('#rtStep').innerHTML='<button class="green" id="rtContBtn" style="min-height:64px;font-size:22px;width:100%;margin-top:8px" onclick="rtContinue()">▶ Continue</button>';whistleStart()}
 function rtContinue(){whistleStop();$('#rtStep').textContent='';if(!RT.steps[RT.i])return rtEnd();RT.readyDone=1;rtStep()}
 const EN_CNT=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
-function cntSay(k){const dk=CHILD&&CHILD.id==='ditya';const t=(dk?TE_CNT:EN_CNT)[k]||String(k);try{const ss=window.speechSynthesis;if(!ss)return;ss.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=dk?'te-IN':'en-IN';u.rate=1;const vs=ss.getVoices().filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(u.lang.toLowerCase()));if(vs.length)u.voice=vs[0];ss.resume();ss.speak(u)}catch(e){}}
+function cntSay(k){if(window.CV&&CV.say(k))return;const dk=CHILD&&CHILD.id==='ditya';const t=(dk?TE_CNT:EN_CNT)[k]||String(k);try{const ss=window.speechSynthesis;if(!ss)return;ss.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=dk?'te-IN':'en-IN';u.rate=1;const vs=ss.getVoices().filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(u.lang.toLowerCase()));if(vs.length)u.voice=vs[0];ss.resume();ss.speak(u)}catch(e){}}
 /* W37 – count only when the camera sees the exercise really being done (Wed 25/11/26) */
 // which body points to watch, how much they must move in one count (share of the picture), and an optional form check
 const EXCHK={headUD:[[0],.03],headSide:[[0,7,8],.03],head:[[0,7,8],.03],shoulder:[[11,12],.015],wrist:[[15,16],.012],waist:[[11,12,23,24],.03],toe:[[0],.18,'toe'],knee:[[25,26],.03],ankle:[[27,28],.012],butterfly:[[25,26],.04],squat:[[23,24],.07,'squat'],circles:[[15,16],.15,'circles'],jacks:[[15,16,27,28],.15,'jacks']};
@@ -2545,7 +2548,7 @@ function camCheck(p,st,s,who){const pre=who?who+', ':'';
  st.prev=p.map(q=>({x:q.x,y:q.y}));
  if(Date.now()-st.lastMove>6000){camSay(st,(who?who:'Come on')+', keep moving!');st.lastMove=Date.now();return 'keep moving!'}
  return 'moving ✅'}
-function rtEnd(){whistleStop();clearInterval(RT.timer);const nv=$('#rtNav');if(nv)nv.classList.add('hidden');RT.waiting=0;clearInterval(RT.reask);rtEarsStop();camStop();if(RT.audio)RT.audio.pause();$('#rtMusic').innerHTML='';try{RT.lock&&RT.lock.release()}catch(e){}
+function rtEnd(){whistleStop();window.CV&&CV.stop('routine');clearInterval(RT.timer);const nv=$('#rtNav');if(nv)nv.classList.add('hidden');RT.waiting=0;clearInterval(RT.reask);rtEarsStop();camStop();if(RT.audio)RT.audio.pause();$('#rtMusic').innerHTML='';try{RT.lock&&RT.lock.release()}catch(e){}
  $('#rtTitle').textContent='All done!';$('#rtText').textContent='Great job – Amma will check your star.';$('#rtCount').textContent='★';$('#rtPic').innerHTML='';
  api('claimStar',CHILD.id,'Routine: '+RT.name,'');api('logTimer',CHILD.id,'routine',RT.name,RT.steps.reduce((a,s)=>a+s.seconds,0));Voice.speak('Super! You did really well!','en')}
 
@@ -2641,7 +2644,7 @@ async function adminHome(tab){adminPrefetch();const SEQ=++NAVSEQ;setNav({v:'admi
  const d=await api('adminToday',ADMIN.token);let body='';
  const kidOpts=`<option value="yuvaan">Yuvaan</option><option value="ditya">Ditya Sree</option><option value="both">Both</option>`;
  if(tab==='today'){body=voiceCard()+['yuvaan','ditya'].map(k=>{const t=d[k];const n=d.children.find(c=>c.id===k);return `<div class="card"><b>${esc(n.name)}</b> <span class="muted">helper: ${esc(n.helperName)}${n.nameChosenOn?' (chosen '+esc(n.nameChosenOn)+')':''}</span><div class="muted">Stars today: ${t.starsApproved} approved, ${t.starsWaiting} waiting</div></div>`}).join('')+
-  `<div class="card"><b>Yuvaan's homework</b>${d.homework.map(h=>`<div class="row" style="justify-content:space-between"><span>${esc(h.subject)}</span><span class="muted">${esc(h.status)} ${h.minutes?h.minutes+' min':''}</span></div>`).join('')||'<div class="muted">None added</div>'}</div>`+hpCard()+`<div class="card"><b>📱 Parents' sign-in on this device</b><div class="muted" style="font-size:13px">Only parents' devices show 🔒 Parents and Amma / Nanna sign-in. Remove it here if this is a child's device.</div><button class="ghost" style="width:100%;margin-top:8px" onclick="try{localStorage.removeItem('ydParentDev')}catch(e){}adminLock();toast('Removed from this device')">Remove from this device</button></div>`+securityCard()}
+  `<div class="card"><b>Yuvaan's homework</b>${d.homework.map(h=>`<div class="row" style="justify-content:space-between"><span>${esc(h.subject)}</span><span class="muted">${esc(h.status)} ${h.minutes?h.minutes+' min':''}</span></div>`).join('')||'<div class="muted">None added</div>'}</div>`+hpCard()+(window.CV?CV.card():'')+`<div class="card"><b>📱 Parents' sign-in on this device</b><div class="muted" style="font-size:13px">Only parents' devices show 🔒 Parents and Amma / Nanna sign-in. Remove it here if this is a child's device.</div><button class="ghost" style="width:100%;margin-top:8px" onclick="try{localStorage.removeItem('ydParentDev')}catch(e){}adminLock();toast('Removed from this device')">Remove from this device</button></div>`+securityCard()}
  if(tab==='live'){const L=await api('adminLive',ADMIN.token);body=liveCards(L);setTimeout(()=>{const n=getNav()||{};if(n.v==='admin'&&n.tab==='live'&&!(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#app textarea,#app input')))adminHome('live')},15000)}
  if(tab==='stars'){body=(d.waitingStars.map(s=>`<div class="card"><b>${esc(s.child)}</b> · ${esc(s.item)} <div class="muted">${esc(s.date)} ${esc(s.proof)}</div><div class="grid2" style="margin-top:10px"><button class="green" onclick="decide('${s.id}',true)">Approve</button><button class="danger" onclick="decide('${s.id}',false)">No</button></div></div>`).join('')||'<div class="card muted">No stars waiting.</div>')+
   `<div class="card"><b>Give a star</b><label>Child<select id="gsKid">${kidOpts}</select></label><label>For<input id="gsItem" placeholder="e.g. Helped at home"></label><button class="green" style="margin-top:8px" onclick="giveStar()">Give star</button></div>`}
@@ -2926,7 +2929,7 @@ function tmOpen(){tmClose();const d=document.createElement('div');d.id='tmPanel'
  <div class="kgrid">${[1,2,5,10,15,20,30,45,60].map(m=>`<button class="kt sm" onclick="tmStart(${m})"><span>⏲</span>${m} min</button>`).join('')}</div>
  <div class="row" style="margin-top:8px"><input id="tmMin" type="number" min="1" max="240" placeholder="Other minutes" style="flex:1"><button class="primary" onclick="tmStart(+$('#tmMin').value)">Start</button></div>
  <div class="muted" style="font-weight:800;margin-top:12px">STOPWATCH</div>
- <button class="green" style="width:100%;min-height:52px" onclick="startStopwatch();tmClose()">▶ Start stopwatch</button></div>`;
+ <button class="green" style="width:100%;min-height:52px" onclick="startStopwatch();tmClose()">▶ Start stopwatch</button>${window.CV?CV.btn('timer'):''}</div>`;
  d.onclick=tmClose;document.body.appendChild(d)}
 function tmStart(m){m=Math.round(+m);if(!(m>0&&m<=240))return toast('Type the minutes (1 to 240)');tmClose();startTimer(m*60)}
 
@@ -3019,5 +3022,6 @@ function setPaidVoice(on){try{localStorage.setItem('ydPaidVoice',on?'1':'0')}cat
 <script src="level3d.js?v=v235"></script>
 <script src="access.js?v=v433"></script>
 <script src="guess.js?v=v433"></script>
+<script src="cvoice.js?v=v636"></script>
 </body>
 </html>
