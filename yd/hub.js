@@ -42,7 +42,7 @@ const H={
 };
 async function open(k){const h=H[k];if(!h)return openChild(CHILD.id);if(CHILD&&RESTING[CHILD.id]&&!/^(cls|day)$/.test(k))return showRest();++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();from(h.up);setNav({v:'hub',id:CHILD.id,h:k});
  const c=(await counts())[CHILD.id]||{};if(SEQ!==NAVSEQ)return;
- render(`<b style="font-size:22px">${h.ic} ${esc(h.t())}</b>`+lLangSeg(`YDH.open('${k}')`)+`<div class="kgrid ygrid hubg">${h.L(c).map(x=>tile(x[0],x[1],x[2],x[3],/^YDH\./.test(x[4])?x[4]:`YDH.go('${k}',()=>{${x[4]}})`,x[5])).join('')}</div>`,true)}
+ render(`<b style="font-size:22px">${h.ic} ${esc(h.t())}</b>`+lLangSeg(`YDH.open('${k}')`)+(k==='learn'&&window.YDFind?YDFind.top():'')+`<div class="kgrid ygrid hubg"${k==='learn'?' style="margin-top:12px"':''}>${h.L(c).map(x=>tile(x[0],x[1],x[2],x[3],/^YDH\./.test(x[4])?x[4]:`YDH.go('${k}',()=>{${x[4]}})`,x[5])).join('')}</div>`,true)}
 window.YDH={open,go:(k,f)=>{from(k);f()},from};
 openLearn=function(){return open('learn')};
 /* the home screens */
