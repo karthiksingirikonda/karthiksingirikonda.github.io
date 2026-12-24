@@ -1,7 +1,7 @@
 /* 🧰 Home made "maze" – loaded on demand by home.js when the project is opened. */
 hmReg({id:'maze',ic:'🌀',bg:'#E0F2FE',n:['Marble Maze Box','గోలీల చిక్కుదారి'],time:['1 hour','1 గంట'],cost:'₹20',level:['Both','ఇద్దరూ'],
  about:['Build a maze in a box lid with straws and card walls, then tilt it to roll a marble from start to home.','పెట్టె మూతలో స్ట్రాలు, అట్ట గోడలతో చిక్కుదారి చేసి, వంచుతూ గోలీని మొదటి నుంచి ఇంటికి చేర్చు.'],
- mat:[['A shoe-box lid or tray','షూ బాక్స్ మూత లేదా ట్రే','at home'],['Straws or thin card strips (walls)','స్ట్రాలు లేదా సన్న అట్ట పట్టీలు (గోడలు)','at home'],['1 marble (or a small bead ball)','1 గోలీ (లేదా చిన్న పూస బంతి)','₹5'],['Glue, scissors, sketch pens','గ్లూ, కత్తెర, స్కెచ్ పెన్నులు','at home']],
+ mat:[['A shoe-box lid or tray','షూ బాక్స్ మూత లేదా ట్రే','at home'],['Straws or thin card strips (walls)','స్ట్రాలు లేదా సన్న అట్ట పట్టీలు (గోడలు)','at home'],['1 marble (or a small bead ball)','1 గోలీ (లేదా చిన్న పూస బంతి)','₹5'],['Glue, scissors, a pencil, sketch pens','గ్లూ, కత్తెర, పెన్సిల్, స్కెచ్ పెన్నులు','at home']],
  steps:[['Draw the path','దారి గీయి','With a pencil draw a winding path in the lid from START to HOME. Add a few dead ends to make it tricky.','పెన్సిల్‌తో మూతలో START నుంచి HOME వరకు వంకర దారి గీయి. కష్టంగా ఉండేలా కొన్ని మూసిన దారులు కూడా పెట్టు.'],
   ['Glue the walls','గోడలు అతికించు','Cut straws to size and glue them along both sides of the path. Let the glue dry for 15 minutes.','స్ట్రాలను సైజుకు కోసి దారి రెండు వైపులా అతికించు. గ్లూ 15 నిమిషాలు ఆరనివ్వు.'],
   ['Add traps','ఉచ్చులు పెట్టు','Draw a few red circles – if the marble stops there, start again! Decorate START and HOME.','కొన్ని ఎర్ర వృత్తాలు గీయి – గోలీ అక్కడ ఆగితే మళ్ళీ మొదలుపెట్టు! START, HOME అలంకరించు.'],

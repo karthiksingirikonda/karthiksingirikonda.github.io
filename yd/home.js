@@ -247,3 +247,8 @@ function hmFinish(id,ok){if(ok){try{localStorage.setItem('ydHM_'+CHILD.id+'_'+id
    If that happened, open the screen now. */
 (()=>{try{const a=document.getElementById('app'),n=getNav()||{};if(!a||a.innerHTML.trim()||typeof CHILD==='undefined'||!CHILD||CHILD.id!==n.id)return;
  if(n.v==='hg'||n.v==='hgPlay')openHomeGames();else if(n.v==='hm')openHomeMade();else if(n.v==='hmItem')openHomeMadeItem(n.it)}catch(e){}})();
+
+/* words of a craft drawing that would be cut at the edge are made a little smaller and moved inside */
+window.hmFit=function(){document.querySelectorAll('#app svg text').forEach(t=>{if(!/[A-Za-z\u0c00-\u0c7f]/.test(t.textContent)||t.dataset.fit)return;const v=t.ownerSVGElement.viewBox.baseVal;if(!v||!v.width)return;let b;try{b=t.getBBox()}catch(e){return}if(!b.width)return;t.dataset.fit=1;
+ const m=v.width-8;if(b.width>m){t.setAttribute('font-size',(parseFloat(getComputedStyle(t).fontSize)*m/b.width).toFixed(2));b=t.getBBox()}const dx=b.x<v.x+3?v.x+4-b.x:b.x+b.width>v.x+v.width-3?v.x+v.width-4-b.x-b.width:0,dy=b.y+b.height>v.y+v.height+1?v.y+v.height-b.y-b.height:0;if(dx||dy)t.setAttribute('transform',`translate(${dx.toFixed(1)} ${dy.toFixed(1)}) `+(t.getAttribute('transform')||''))})};
+(function(){const o=openHomeMadeItem;openHomeMadeItem=function(){const r=o.apply(this,arguments);[60,400,1500].forEach(d=>setTimeout(()=>{if((getNav()||{}).v==='hmItem')hmFit()},d));return r}})();

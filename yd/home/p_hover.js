@@ -2,7 +2,7 @@
 hmReg({id:'hover',ic:'🛸',bg:'#F1F8E9',n:['CD Hovercraft','CD హోవర్‌క్రాఫ్ట్'],time:['30 minutes','30 నిమిషాలు'],cost:'₹10',level:['Both','ఇద్దరూ'],
  about:['An old CD, a push-pull bottle cap and a balloon make a hovercraft that floats on a cushion of air and glides across the floor.','పాత CD, పుష్-పుల్ బాటిల్ మూత, బెలూన్‌తో గాలి మెత్త మీద తేలుతూ నేల మీద జారే హోవర్‌క్రాఫ్ట్.'],
  mat:[['1 old CD or DVD','1 పాత CD లేదా DVD','at home'],['Push-pull cap from a water bottle','వాటర్ బాటిల్ పుష్-పుల్ మూత','at home'],['1 balloon','1 బెలూన్','₹5'],['Glue or strong tape (or a hot glue gun – grown-up only)','గ్లూ లేదా గట్టి టేప్ (లేదా హాట్ గ్లూ గన్ – పెద్దవాళ్ళు మాత్రమే)','at home']],
- steps:[['Seal the cap','మూత అతికించు','Glue the push-pull cap over the hole in the middle of the CD. No air should leak round the sides. Let it dry.','పుష్-పుల్ మూతను CD మధ్య రంధ్రం మీద అతికించు. పక్కల నుంచి గాలి కారకూడదు. ఆరనివ్వు.'],
+ steps:[['Seal the cap','మూత అతికించు','Glue the push-pull cap over the hole in the middle of the CD. No air should leak round the sides. Let it dry.','పుష్-పుల్ మూతను CD మధ్య రంధ్రం మీద అతికించు. పక్కల నుంచి గాలి బయటికి పోకూడదు. ఆరనివ్వు.'],
   ['Close the cap','మూత మూసు','Push the cap closed (down) before you fit the balloon.','బెలూన్ పెట్టే ముందు మూతను మూసి (కిందకు) ఉంచు.'],
   ['Balloon on','బెలూన్ తొడుగు','Blow up the balloon, twist its neck so no air escapes, and stretch it over the cap.','బెలూన్ ఊది, గాలి పోకుండా మెడ మెలిపెట్టి, మూత మీద తొడుగు.'],
   ['Hover!','తేలు!','Put the CD on a smooth floor or table, pull the cap open and give it a tiny push. It glides with almost no rubbing!','CDని నున్నని నేల లేదా టేబుల్ మీద పెట్టి, మూత తెరిచి కొంచెం నెట్టు. దాదాపు రాపిడి లేకుండా జారుతుంది!']],
