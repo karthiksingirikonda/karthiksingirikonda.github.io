@@ -87,7 +87,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v896 · Fri 25/12 4:18 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v897 · Fri 25/12 4:31 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -2661,6 +2661,7 @@ async function adminHome(tab){adminPrefetch();const SEQ=++NAVSEQ;setNav({v:'admi
  if(tab==='hw'){HWFILES=[];const L=await api('adminHomework',ADMIN.token);body=hwAdminForm()+hwAdminList(L)}
  if(tab==='hwr'){body=hwrBody()}
  if(tab==='cls'){body=clrBody()}
+ if(tab==='lrn'){body=window.YDRep?YDRep.body():''}
  if(tab==='tt'){const rows=await api('adminGetTimetable',ADMIN.token,'yuvaan');body=`<div class="card"><b>Yuvaan – timetable</b>${rows.map(r=>`<div class="row" style="justify-content:space-between;border-bottom:1px solid #EEF1F7;padding:8px 0"><span><b>${esc(t12(r.time))}</b> ${esc(r.activity)}</span><span class="muted">${esc(r.days)}</span></div>`).join('')}</div>
   <div class="card"><b>Add a slot</b><label>Child<select id="tKid">${kidOpts}</select></label><label>Days<input id="tDays" value="Mon,Tue,Wed,Thu,Fri"></label><label>Time<input id="tTime" type="time"></label><label>Activity<input id="tAct"></label><button class="green" style="margin-top:8px" onclick="addSlot()">Save slot</button></div>`}
  if(tab==='vid'){body=`<div class="card"><label>Child<select id="vKid">${kidOpts}</select></label><label>Title<input id="vTitle"></label><label>Facebook link or Google Drive link<input id="vLink" placeholder="Paste link"></label><button class="green" style="margin-top:8px" onclick="addVid()">Save video</button><div class="muted" style="margin-top:8px">Facebook links play inside the app. To make questions from a reel, upload the saved video to Drive – it is processed from Karthik's side.</div></div>`}
@@ -3040,6 +3041,7 @@ function setPaidVoice(on){try{localStorage.setItem('ydPaidVoice',on?'1':'0')}cat
 <script src="make.js?v=v893"></script>
 <script src="hub.js?v=v893"></script>
 <script src="find.js?v=v893"></script>
+<script src="report.js?v=v897"></script>
 <script src="awake.js?v=v872"></script>
 <script src="brush.js?v=v872"></script>
 </body>

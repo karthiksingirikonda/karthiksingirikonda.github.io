@@ -17,7 +17,7 @@ async function sync(){const k=kid();if(SY[k]&&Date.now()-SY[k]<60000)return;SY[k
  try{const d=await Promise.race([api('gameLoad',k),new Promise((_,j)=>setTimeout(()=>j('slow'),4000))]);const s=d&&d.gearfree?JSON.parse(d.gearfree):null;if(!s)return;
   const o=get(k);o.seen=mx(o.seen,s.seen);o.c=mx(o.c,s.c);if(s.d===o.d){o.n=mx(o.n,s.n);o.k=mx(o.k,s.k);if(!o.ky)o.ky=s.ky||null}putL(o,k)}catch(e){}}
 const left=(tab,o)=>{o=o||get();return Math.max(0,FREE+MORE*(o.k[tab]||0)-(o.n[tab]||0))};
-function take(tab,sid){const o=get();o.n[tab]=(o.n[tab]||0)+1;if(sid)o.seen[sid]=1;put(o)}
+function take(tab,sid){const o=get();o.n[tab]=(o.n[tab]||0)+1;if(sid)o.seen[sid]=Date.now();put(o)}
 const T=(te,en)=>stT(te,en);
 function bar(tab){const n=left(tab);return `<div class="card f10bar" style="background:${n?'#E8F5E9':'#FFF3E0'};padding:10px 14px"><b>${n?'🎁 '+T(`ఈ రోజు ఇంకా ${n} కొత్తవి ఫ్రీ`,`${n} more new ones free today`):'🔑 '+T('ఈ రోజు 10 కొత్తవి చూసేశావు!','You have opened 10 new ones today!')}</b><div class="muted" style="font-size:13px">${n?T('ఏదైనా నొక్కు. పాతవి ఎప్పుడూ ఫ్రీ.','Tap any one. Old ones are always free.'):T('నాలుగు చిన్న పనులు చేస్తే ఇంకో 5 తెరుచుకుంటాయి. పాతవి ఎప్పుడూ ఫ్రీ.','Do four small things and 5 more open. Old ones are always free.')}</div></div>`}
 const ic=(tab,seen)=>seen?'▶':(left(tab)?'🆕':'🔑');
