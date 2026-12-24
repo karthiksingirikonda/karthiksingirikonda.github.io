@@ -3,7 +3,7 @@
 const HG_OPK=[['🐘','big','పెద్ద','🐭','small','చిన్న'],['🔥','hot','వేడి','🧊','cold','చల్లని'],['☀️','day','పగలు','🌙','night','రాత్రి'],['😀','happy','సంతోషం','😢','sad','బాధ'],['🐆','fast','వేగం','🐢','slow','నెమ్మది'],
  ['⬆️','up','పైకి','⬇️','down','కిందికి'],['📖','open','తెరిచిన','📕','closed','మూసిన'],['😃','awake','మేలుకొని','😴','asleep','నిద్రలో'],['📢','loud','గట్టిగా','🤫','quiet','నిశ్శబ్దం'],['🦒','tall','పొడవు','🐧','short','పొట్టి']];
 const HG_OPY=[['brave','ధైర్యమైన','cowardly','పిరికి','bold','సాహసమైన'],['ancient','ప్రాచీన','modern','ఆధునిక','old','పాత'],['arrive','చేరుకో','depart','బయలుదేరు','reach','చేరు'],['increase','పెంచు','decrease','తగ్గించు','grow','పెరుగు'],
- ['generous','ఉదారమైన','selfish','స్వార్థమైన','kind','దయగల'],['victory','విజయం','defeat','ఓటమి','win','గెలుపు'],['expand','విస్తరించు','shrink','కుంచించు','stretch','సాగదీయు'],['permanent','శాశ్వత','temporary','తాత్కాలిక','lasting','నిలిచి ఉండే'],
+ ['generous','ఉదారమైన','selfish','స్వార్థమైన','kind','దయగల'],['victory','విజయం','defeat','ఓటమి','win','గెలుపు'],['remember','గుర్తుంచుకో','forget','మరచిపో','recall','గుర్తుచేసుకో'],['permanent','శాశ్వత','temporary','తాత్కాలిక','lasting','నిలిచి ఉండే'],
  ['accept','అంగీకరించు','refuse','తిరస్కరించు','agree','ఒప్పుకో'],['difficult','కష్టమైన','easy','సులభమైన','hard','కఠినమైన'],['polite','మర్యాదగల','rude','మొరటు','gentle','సౌమ్యమైన'],['noisy','గోలగా ఉండే','silent','నిశ్శబ్దమైన','loud','బిగ్గరగా'],
  ['borrow','అప్పు తీసుకో','lend','అప్పు ఇవ్వు','take','తీసుకో'],['import','దిగుమతి','export','ఎగుమతి','bring in','లోపలికి తెచ్చు'],['float','తేలు','sink','మునుగు','drift','కొట్టుకుపోవు'],['natural','సహజ','artificial','కృత్రిమ','real','నిజమైన']];
 function hgOppQ(){if(!HG)return;const kid=HG.kid,now=performance.now();let right,opts,q,why,w,lab;

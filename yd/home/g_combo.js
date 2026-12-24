@@ -25,7 +25,7 @@ function hgComboQ(){if(!HG)return;const kid=HG.kid,rr=Math.random(),L=['A','B','
     const nums=[m,ns+np,np];if(new Set(nums).size<3){nums[1]=m-1;nums[2]=m+2}if(new Set(nums).size<3)continue;
     Q={ty:'count',S,P,C:[],m,right:'n'+m,opts:hgPick(nums,3).map(v=>({l:String(v),ans:'n'+v})),
      q:hgT('How many different outfits?','ఎన్ని వేరువేరు జతలు?'),
-     say:hgT('Teddy has '+ns+' shirts and '+np+' shorts. Each shirt can go with each shorts. How many different outfits can he make?','టెడ్డీ దగ్గర '+ns+' చొక్కాలు, '+np+' నిక్కర్లు ఉన్నాయి. ప్రతి చొక్కానూ ప్రతి నిక్కరుతో వేసుకోవచ్చు. ఎన్ని వేరువేరు జతలు చేయగలడు?'),
+     say:hgT('Teddy has '+ns+' shirts and '+np+' shorts. Each shirt can go with any of the shorts. How many different outfits can he make?','టెడ్డీ దగ్గర '+ns+' చొక్కాలు, '+np+' నిక్కర్లు ఉన్నాయి. ప్రతి చొక్కానూ ప్రతి నిక్కరుతో వేసుకోవచ్చు. ఎన్ని వేరువేరు జతలు చేయగలడు?'),
      why:hgT('Each shirt makes '+np+' outfits: '+np+' + '+np+' = '+m+'. Adding the clothes, '+ns+' + '+np+', is not the same!','ఒక్కో చొక్కాతో '+np+' జతలు: '+np+' + '+np+' = '+m+'. బట్టలను కూడితే ('+ns+' + '+np+') సరిపోదు!'),dt:m+' '+hgT('outfits','జతలు')}}}
   else{
    if(rr<.3){/* shirts × shorts (× caps) */const ns=hgRnd(2,5),np=hgRnd(2,4),nc=Math.random()<.4?hgRnd(2,3):0,m=ns*np*(nc||1),add=ns+np+nc;
@@ -36,7 +36,7 @@ function hgComboQ(){if(!HG)return;const kid=HG.kid,rr=Math.random(),L=['A','B','
      say:nc?hgT('You have '+ns+' shirts, '+np+' shorts and '+nc+' caps. An outfit is one of each. How many different outfits?','నీ దగ్గర '+ns+' చొక్కాలు, '+np+' నిక్కర్లు, '+nc+' టోపీలు ఉన్నాయి. ఒక్కొక్కటి ఒకటి వేసుకుంటే ఒక జత. ఎన్ని వేరువేరు జతలు?')
       :hgT('You have '+ns+' shirts and '+np+' shorts. How many different outfits can you make?','నీ దగ్గర '+ns+' చొక్కాలు, '+np+' నిక్కర్లు ఉన్నాయి. ఎన్ని వేరువేరు జతలు చేయగలవు?'),
      why:nc?hgT(ns+' × '+np+' = '+(ns*np)+' shirt-and-shorts pairs, and each one goes with '+nc+' caps: '+(ns*np)+' × '+nc+' = '+m+'. Adding ('+add+') counts clothes, not outfits!',ns+' × '+np+' = '+(ns*np)+' చొక్కా-నిక్కరు జతలు, ఒక్కోదానితో '+nc+' టోపీలు: '+(ns*np)+' × '+nc+' = '+m+'. కూడితే ('+add+') బట్టలు లెక్కవుతాయి, జతలు కాదు!')
-      :hgT('Every shirt goes with every shorts: '+ns+' × '+np+' = '+m+'. Adding ('+add+') counts clothes, not outfits!','ప్రతి చొక్కా ప్రతి నిక్కరుతో: '+ns+' × '+np+' = '+m+'. కూడితే ('+add+') బట్టలు లెక్కవుతాయి, జతలు కాదు!'),
+      :hgT('Every shirt goes with all the shorts: '+ns+' × '+np+' = '+m+'. Adding ('+add+') counts clothes, not outfits!','ప్రతి చొక్కా ప్రతి నిక్కరుతో: '+ns+' × '+np+' = '+m+'. కూడితే ('+add+') బట్టలు లెక్కవుతాయి, జతలు కాదు!'),
      dt:(nc?ns+' × '+np+' × '+nc:ns+' × '+np)+' = '+m}}
    else if(rr<.55){/* handshakes */const n=hgRnd(4,7),m=n*(n-1)/2,two=n*(n-1);const nums=[m,two];[n*n,m+n,m-1].forEach(v=>{if(nums.indexOf(v)<0&&nums.length<3)nums.push(v)});
     Q={ty:'hand',n,m,right:'n'+m,opts:hgPick(nums,3).map(v=>({l:String(v),ans:'n'+v})),
@@ -79,7 +79,7 @@ function hgComboDraw(c,W,H,M){const q=HG.q;if(!q||!q.cbq)return;const Q=q.cbq,do
  else if(Q.ty==='count'){const rows=[[Q.S,hgCbShirt],[Q.P,hgCbShorts]].concat(Q.C.length?[[Q.C,hgCbCap]]:[]),m=Q.m;
   const showAll=done&&!Q.C.length&&m<=20;
   if(!showAll){const s=Math.min(W*.13,bh*.16);rows.forEach(([a,f],r)=>{const y=y0+bh*(.14+r*.22),sp=Math.min(W*.16,W*.8/a.length);a.forEach((v,i)=>f(c,W/2+(i-(a.length-1)/2)*sp,y,s,v))});
-   if(done)lab('✅ '+Q.dt,W/2,y0+bh*.86,M*.04,'#FFD54F');else lab(hgT('🤔 Each shirt goes with each shorts','🤔 ప్రతి చొక్కా ప్రతి నిక్కరుతో'),W/2,y0+bh*.86,M*.036)}
+   if(done)lab('✅ '+Q.dt,W/2,y0+bh*.86,M*.04,'#FFD54F');else lab(hgT('🤔 Each shirt goes with all the shorts','🤔 ప్రతి చొక్కా ప్రతి నిక్కరుతో'),W/2,y0+bh*.86,M*.036)}
   else{/* every outfit: a row for each shirt */const ns=Q.S.length,np=Q.P.length,sx=W*.8/np,sy=bh*.9/ns,s=Math.min(sx*.55,sy*.5);
    Q.S.forEach((a,i)=>Q.P.forEach((b,j)=>hgCbFitDraw(c,[a,b],W*.1+sx*(j+.5),y0+bh*.05+sy*(i+.5),s)))}}
  else if(Q.ty==='hand'){const n=Q.n,cx=W/2,cy=y0+bh*.46,R=Math.min(W*.34,bh*.36),P=[...Array(n)].map((v,i)=>[cx+R*Math.cos(-Math.PI/2+i*2*Math.PI/n),cy+R*Math.sin(-Math.PI/2+i*2*Math.PI/n)]);
