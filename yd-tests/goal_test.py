@@ -18,7 +18,7 @@ with sync_playwright() as p:
             if lang=='en':g.screenshot(path=O+f'gl_home_{kid}.png',full_page=True)
             g.evaluate("[...document.querySelectorAll('#app .kt')].find(b=>/openGoal/.test(b.getAttribute('onclick'))).click()");g.wait_for_timeout(700)
             if lang=='te':ck('chosen opens',V()=='goal' and 'ఇదే' not in A());g.evaluate('YDGoal.list()');g.wait_for_timeout(200)
-            ck('list',V()=='goalp' and g.locator('#app .kt').count()==29 and W(),V());g.screenshot(path=O+f'gl_list_{kid}_{lang}.png',full_page=True)
+            ck('list',V()=='goalp' and g.locator('#app .kt').count()==41 and W(),V());g.screenshot(path=O+f'gl_list_{kid}_{lang}.png',full_page=True)
             for i,ic,te,en in ids:
                 g.evaluate(f"YDGoal.show('{i}')");g.wait_for_function(f"YDGoal.G&&YDGoal.G.id==='{i}'&&getNav().j==='{i}'");t=A();ck(i,V()=='goal' and W() and 'undefined' not in t and (te if lang=='te' else en) in t and g.locator('#app li').count()>=14,t[:80])
                 if i in('doctor','singer'):g.screenshot(path=O+f'gl_{i}_{kid}_{lang}.png',full_page=True)

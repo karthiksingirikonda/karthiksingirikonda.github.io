@@ -9,7 +9,7 @@ let Q='',ON=false,IX={},SH=30;
 const KIND={ex:['🧭',['అన్వేషణ','Explore']],st:['🌙',['కథల సమయం','Story time']],htw:['🔭',['ఎలా పనిచేస్తుంది?','How things work']],stories:['🌟',['నీతి కథలు','Good stories']],epics:['🏹',['రామాయణం & మహాభారతం','Ramayana & Mahabharata']],history:['🏰',['భారత చరిత్ర','Indian history']],proverbs:['🗣️',['సామెతల కథలు','Proverb stories']],clash:['🚀',['ఎదుగుదల & పోటీలు','Rise & Rivals']],edu:['🎓',['చదువు','Education']],goal:['🎯',['ఉద్యోగాలు','Jobs']],hm:['🧰',['ఇంట్లో తయారీ','Home made']]};
 const kn=k=>T(KIND[k][1][0],KIND[k][1][1]);
 /* ---------- the list of everything ---------- */
-async function all(){const id=CHILD.id;if(IX[id])return IX[id];const A=[],add=(k,ic,te,en,more,open,seen)=>A.push({k,ic:ic||KIND[k][0],te:te||en||'',en:en||te||'',h:nz([te,en].concat(more||[]).join(' ')),ne:nz(en),nt:nz(te),al:k==='edu'?[]:(more||[]).map(nz),open,seen});
+async function all(){const id=CHILD.id;if(IX[id])return IX[id];const A=[],add=(k,ic,te,en,more,open,seen)=>A.push({k,ic:ic||KIND[k][0],te:te||en||'',en:en||te||'',w:more||[],open,seen});
  const safe=p=>Promise.resolve(p).catch(()=>null),[ex,st,ed,gl,ti]=await Promise.all([safe(exIndex()),safe(stIndex()),safe(eduIdx()),safe(fetch('learn/goal/index.json').then(r=>r.json())),safe(fetch('learn/titles.json?v='+encodeURIComponent(APPVER)).then(r=>r.json()))]);
  if(ex)Object.values(ex.items).forEach(x=>{if(exVis(x))add('ex',x.ic,x.t_te,x.t_en,x.alias,`exOpen('${x.id}')`,()=>!!exGet().u[x.id])});
  if(st){const hw=k=>/^hw\d/.test(st.s[k].c),ks=st.order.concat(Object.keys(st.s).filter(k=>hw(k)&&!st.s[k].hide&&!st.order.includes(k)));ks.forEach(k=>{const s=st.s[k];if(!s||s.hide)return;const c=(st.cols||[]).find(c=>c.id===s.c)||{};add(hw(k)?'htw':'st',s.ic,s.tte,s.ten,[c.te,c.en],`F10.st('${k}')`,()=>!!stGet().u[k])})}
@@ -20,7 +20,9 @@ async function all(){const id=CHILD.id;if(IX[id])return IX[id];const A=[],add=(k
  if(ex&&st&&ed&&ti)IX[id]=A;return A}
 /* ---------- finding ---------- */
 const STOP=new Set('a an the of in on is are was do does did what why how when where who which tell me about show i want to know please story lesson book read open గురించి చెప్పు అంటే ఏమిటి ఏంటి ఎలా ఎందుకు ఒక కథ పాఠం పుస్తకం చూపించు కావాలి నాకు చదువు తెరువు'.split(' '));
-function look(A,q){q=nz(q);const w0=q.split(' ').filter(Boolean);let w=w0.filter(x=>!STOP.has(x));if(!w.length)w=w0;if(!w.length)return [];
+/* the plain words are made only at the first search, so opening Learn stays quick */
+function plain(A){for(const x of A)if(x.h==null){x.ne=nz(x.en);x.nt=nz(x.te);const m=x.w.map(nz);x.al=x.k==='edu'?[]:m;x.h=x.nt+' '+x.ne+' '+m.join(' ')}}
+function look(A,q){plain(A);q=nz(q);const w0=q.split(' ').filter(Boolean);let w=w0.filter(x=>!STOP.has(x));if(!w.length)w=w0;if(!w.length)return [];
  const wb=(h,x)=>h.startsWith(x)||h.includes(' '+x),run=(W,any)=>{const R=[];for(const x of A){let n=0;for(const y of W)if(y.length<3?(' '+x.h+' ').includes(' '+y+' '):wb(x.h,y))n++;if(any?!n:n<W.length)continue;const p=W.join(' ');R.push([(x.ne===p||x.nt===p?0:x.al.includes(p)?.5:wb(x.ne,p)||wb(x.nt,p)?1:W.every(y=>wb(x.ne,y)||wb(x.nt,y))?2:3)-(any?n:0)+(x.k==='edu'?.4:0)+Math.min(.3,x.ne.length/400),x])}return R.sort((a,b)=>a[0]-b[0]).map(r=>r[1])};
  let r=run(w);const y=w.map(x=>SYN[x]||x);if(y.join()!==w.join()){const z=run(y);r=r.concat(z.filter(x=>!r.includes(x)))}if(r.length)return r;
  const cut=w.map(x=>/[\u0c00-\u0c7f]/.test(x)?(x.length>4?x.slice(0,-2):x):x.length>4?x.replace(/(ies|es|s|ing)$/,''):x);r=run(cut);if(r.length)return r;
