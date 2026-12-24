@@ -23,6 +23,7 @@ UA = 'Mozilla/5.0 (Linux; Android 14; SM-S928B) AppleWebKit/537.36 (KHTML, like 
 # Each flow: (name, kids, steps). A step is JS (awaited) or 'click:<selector>' or 'wait:<ms>'.
 # Helper JS available in the page: __pick(...) defined in PRE below.
 PRE = r"""
+if (window.YDMORAL) window.YDMORAL.length = 0;   // the one good line before a new item has its own test
 window.__stKey = async (hw) => { const ix = await stIndex(); return ix.order.concat(Object.keys(ix.s)).find(k => ix.s[k] && !ix.s[k].hide && (hw ? /^hw\d/.test(ix.s[k].c) : !/^hw\d/.test(ix.s[k].c))); };
 window.__exBook = async (withCk) => { const ix = await exIndex(); for (const id of ix.order) { const it = ix.items[id]; if (!it || it.cat === 'safety') continue; try { const C = await exCat(it.cat); const b = C.find(x => x.id === id); if (!b) continue; const L = b.lv[exPickLv(b)]; if (!L) continue; if (withCk && !(L.ck && L.ck.length)) continue; return id; } catch (e) {} } };
 window.__full = tab => { const o = F10.get(); o.n[tab] = 10; o.t = Date.now(); localStorage.setItem("ydF10_" + CHILD.id, JSON.stringify(o)); };
