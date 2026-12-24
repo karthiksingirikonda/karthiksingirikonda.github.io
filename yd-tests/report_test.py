@@ -25,7 +25,9 @@ with sync_playwright() as p:
     g.evaluate("YDMake.start('snake');YDMake.save()");g.wait_for_timeout(300)
     ck('rows kept',{'gearedu','gearfree','geargoal','gearmk'}<=set(STORE.get('yuvaan',{})),list(STORE.get('yuvaan',{})))
     # another device: nothing stored there
+    n0=len(json.loads(STORE['yuvaan']['gearex_yuvaan'])['u'])
     h=dev();h.evaluate("openChild('yuvaan')");h.wait_for_timeout(200);h.evaluate("openEdu('c4')");h.wait_for_timeout(900);ck('lesson ticks reach another device',h.evaluate("Object.keys(eduSt().done||{}).length")==2 and h.evaluate("getNav().v")=='edu')
+    h.evaluate("openChild('yuvaan')");h.wait_for_timeout(200);h.evaluate("openExplore()");h.wait_for_timeout(900);ck('a new phone keeps the opened books',n0==4 and h.evaluate("Object.keys(exGet().u).length")==4 and len(json.loads(STORE['yuvaan']['gearex_yuvaan'])['u'])==4,(n0,h.evaluate("Object.keys(exGet().u).length")))
     h.evaluate("ADMIN={token:'t'};ADMIN_VIEW&&0;adminHome('lrn')");h.wait_for_selector('#lrnOut summary',timeout=15000);t=h.inner_text('#lrnOut');print(t[:700])
     ck('two kids','Yuvaan' in t and 'Ditya' in t);ck('goal','Pilot' in t);ck('width',h.evaluate('document.documentElement.scrollWidth<=391'));h.screenshot(path=O+'rep.png',full_page=True)
     x=h.evaluate('YDRep.text()');print(x);ck('28 wide',max(map(len,x.split('\n')))<=28,max(map(len,x.split('\n'))));ck('copy counts','Explore books' in x)

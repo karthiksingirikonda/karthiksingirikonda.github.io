@@ -87,7 +87,7 @@ let saveT=null;function memSave(){clearTimeout(saveT);saveT=setTimeout(()=>{try{
 const ckey=(fn,args)=>fn+'|'+JSON.stringify(fn.startsWith('admin')?args.slice(1):args);
 const memGet=k=>MEM.data[k]===undefined?undefined:JSON.parse(JSON.stringify(MEM.data[k]));
 function memPut(k,v){MEM.data[k]=v;memSave()}
-let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v915 · Fri 25/12 4:54 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
+let LASTVIEW=null,PENDINGVIEW=null,QUIET=false,NAVSEQ=0;const APPVER='v916 · Fri 25/12 5:03 AM';const PHONE=/Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent);let TYPEREC=null;const inflight={};
 function rerender(){const nv=getNav();if(nv&&nv.v==='admin')return;if(NAVSEQ!==RENDERSEQ)return;const ae=document.activeElement;if(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))return;const b=memGet(ckey('getBoot',[]));if(b&&typeof BOOT!=='undefined'&&BOOT){BOOT=b;if(CHILD)CHILD=BOOT.children.find(c=>c.id===CHILD.id)||CHILD}if(LASTVIEW&&!$('#askPanel:not(.hidden)')&&!RT){QUIET=true;try{LASTVIEW()}catch(e){}setTimeout(()=>QUIET=false,50)}}
 function refreshKey(fn,args,k,quiet){if(inflight[k])return inflight[k];inflight[k]=net(fn,args,quiet).then(d=>{const old=JSON.stringify(MEM.data[k]);memPut(k,d);if(old!==JSON.stringify(d))rerender();return d}).finally(()=>delete inflight[k]);return inflight[k]}
 let bundleT=null;function refreshBundle(delay){clearTimeout(bundleT);bundleT=setTimeout(()=>{net('getBundle',[]).then(b=>{let changed=false;Object.keys(b).forEach(k=>{if(JSON.stringify(MEM.data[k])!==JSON.stringify(b[k])){MEM.data[k]=b[k];changed=true}});memSave();if(changed)rerender()}).catch(()=>{})},delay||0)}
@@ -1109,8 +1109,9 @@ function exKeyQ(){const P=EXP;if(!P)return;const SEQ=NAVSEQ,it=P.key,q=it.q;exXC
   const st=stGet();st.l=st.l||{};const r=st.l[it.id]||(st.l[it.id]={h:0,w:0});r.h=(r.h||0)+1;if(first){if(r.w>0)r.w--}else r.w=(r.w||0)+1;stPut(st);
   exIndex().then(ix=>{if(SEQ!==NAVSEQ)return;const b=ix.items[P.book];render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:60px">🌟</div><div style="font-size:26px;font-weight:900">${stT('భలే! ఇప్పుడు నీ పుస్తకం','Well done! Now your book')}</div><div style="font-size:20px;margin-top:8px">${b.ic} ${esc(exT(b,'t'))}</div><div style="margin-top:16px">${ydNextBtn(`exStart('${P.book}')`,'📖 '+stT('నా పుస్తకానికి వెళ్ళు','Go to my book'))}</div></div>`,true);ydIdleArm();sayFree(stT('భలే! ఇప్పుడు నీ పుస్తకం.','Well done! Now your book.'),LLANG)})})}
 /* one-time fresh start of Explore (W12-7): clears the test progress on this phone and the family record */
-(function(){try{['yuvaan','ditya'].forEach(k=>{if(!localStorage.getItem('ydEXr1_'+k)){localStorage.removeItem('ydEX_'+k);localStorage.setItem('ydEXr1_'+k,'1');localStorage.setItem('ydEXz_'+k,'1')}})}catch(e){}})();
-const exSync0=exSync;exSync=async function(){try{if(localStorage.getItem('ydEXz_'+CHILD.id)){localStorage.removeItem('ydEXz_'+CHILD.id);const o={u:{},d:{},k:0,say:[],req:[],ck:{}};exPut(o);return}}catch(e){}return exSync0()};
+(function(){try{['yuvaan','ditya'].forEach(k=>{if(!localStorage.getItem('ydEXr1_'+k)){localStorage.removeItem('ydEX_'+k);localStorage.setItem('ydEXr1_'+k,'1')}})}catch(e){}})();
+/* Fri 25/12/26: the old one-time restart is over – a new phone must bring the child's books from the family record, never empty it */
+const exSync0=exSync;exSync=async function(){try{localStorage.removeItem('ydEXz_'+CHILD.id)}catch(e){}return exSync0()};
 
 /* ---------- 🔭 How things work + 🗣️ Words & fun (W103) ---------- */
 const HTW_SOON=[];
@@ -3043,6 +3044,7 @@ function setPaidVoice(on){try{localStorage.setItem('ydPaidVoice',on?'1':'0')}cat
 <script src="make.js?v=v893"></script>
 <script src="hub.js?v=v893"></script>
 <script src="find.js?v=v893"></script>
+<script src="remember.js?v=v916"></script>
 <script src="report.js?v=v897"></script>
 <script src="print.js?v=v911"></script>
 <script src="awake.js?v=v872"></script>
