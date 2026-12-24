@@ -56,7 +56,7 @@ details summary{cursor:pointer;color:var(--parb);font-size:14px;margin-top:8px}
 <main id="app"></main>
 <div class="bar" id="bar"><span id="barT"></span><button onclick="stopAll()">■ Stop</button></div>
 <script>
-const APPVER='Test 21 – Adi to Bhishma';
+const APPVER='Test 22 – Adi to Drona';
 const COUNTER_URL='';
 const BRAND='DHARMA VAANI',BRAND_TE='ధర్మ వాణి',OFFER='Offered as a seva by <b class="kn">Karthik Singirikonda</b> &amp; family';
 /* Only ready books are listed. A new book is added here when it is fully written. */
@@ -64,8 +64,8 @@ const BOOKS=[
  {id:'gita',te:'భగవద్గీత',en:'Bhagavad Gita',hi:'भगवद्गीता',ico:'🪔',kind:'flat',note:{te:'18 అధ్యాయాలు · 700 శ్లోకాలు',en:'18 chapters · 700 verses',hi:'18 अध्याय · 700 श्लोक'}},
  {id:'ramayana',te:'రామాయణం',en:'Ramayana',hi:'रामायण',ico:'🏹',kind:'kanda',u1:'sarga',u2:'sargas',note:{te:'7 కాండలు · 648 సర్గలు · 23,291 శ్లోకాలు',en:'7 Kandas · 648 chapters · 23,291 verses',hi:'7 काण्ड · 648 सर्ग · 23,291 श्लोक'}},
  {id:'bhagavatam',te:'శ్రీమద్భాగవతం',en:'Srimad Bhagavatam',hi:'श्रीमद्भागवत',ico:'🦚',kind:'kanda',u1:'ch',u2:'chs',note:{te:'12 స్కంధాలు · 335 అధ్యాయాలు · 14,088 శ్లోకాలు',en:'12 Skandhas · 335 chapters · 14,088 verses',hi:'12 स्कन्ध · 335 अध्याय · 14,088 श्लोक'}},
- {id:'mahabharata',te:'మహాభారతం',en:'Mahabharata',hi:'महाभारत',ico:'🐚',kind:'kanda',u1:'ch',u2:'chs',note:{te:'ఆది పర్వం, సభా పర్వం, అరణ్య పర్వం, విరాట పర్వం, ఉద్యోగ పర్వం, భీష్మ పర్వం · 1074 అధ్యాయాలు · 43,673 శ్లోకాలు · మిగతా పర్వాలు ఒక్కొక్కటిగా',en:'Adi Parva, Sabha Parva, Aranya Parva, Virata Parva, Udyoga Parva, Bhishma Parva · 1074 chapters · 43,673 verses · other parvas one by one',hi:'आदि पर्व, सभा पर्व, आरण्यक पर्व, विराट पर्व, उद्योग पर्व, भीष्म पर्व · 1074 अध्याय · 43,673 श्लोक · बाकी पर्व एक-एक करके'}}];
-const NEWS=[{id:'mbh-6',to:'mahabharata',te:'✨ కొత్తగా: మహాభారతం – ఆది పర్వం, సభా పర్వం, అరణ్య పర్వం, విరాట పర్వం, ఉద్యోగ పర్వం, భీష్మ పర్వం',en:'✨ New: Mahabharata – Adi Parva, Sabha Parva, Aranya Parva, Virata Parva, Udyoga Parva, Bhishma Parva',hi:'✨ नया: महाभारत – आदि पर्व, सभा पर्व, आरण्यक पर्व, विराट पर्व, उद्योग पर्व, भीष्म पर्व'}];
+ {id:'mahabharata',te:'మహాభారతం',en:'Mahabharata',hi:'महाभारत',ico:'🐚',kind:'kanda',u1:'ch',u2:'chs',note:{te:'ఆది పర్వం, సభా పర్వం, అరణ్య పర్వం, విరాట పర్వం, ఉద్యోగ పర్వం, భీష్మ పర్వం, ద్రోణ పర్వం · 1277 అధ్యాయాలు · 53,671 శ్లోకాలు · మిగతా పర్వాలు ఒక్కొక్కటిగా',en:'Adi Parva, Sabha Parva, Aranya Parva, Virata Parva, Udyoga Parva, Bhishma Parva, Drona Parva · 1277 chapters · 53,671 verses · other parvas one by one',hi:'आदि पर्व, सभा पर्व, आरण्यक पर्व, विराट पर्व, उद्योग पर्व, भीष्म पर्व, द्रोण पर्व · 1277 अध्याय · 53,671 श्लोक · बाकी पर्व एक-एक करके'}}];
+const NEWS=[{id:'mbh-7',to:'mahabharata',te:'✨ కొత్తగా: మహాభారతం – ఆది పర్వం, సభా పర్వం, అరణ్య పర్వం, విరాట పర్వం, ఉద్యోగ పర్వం, భీష్మ పర్వం, ద్రోణ పర్వం',en:'✨ New: Mahabharata – Adi Parva, Sabha Parva, Aranya Parva, Virata Parva, Udyoga Parva, Bhishma Parva, Drona Parva',hi:'✨ नया: महाभारत – आदि पर्व, सभा पर्व, आरण्यक पर्व, विराट पर्व, उद्योग पर्व, भीष्म पर्व, द्रोण पर्व'}];
 const L={
  verses:{te:'శ్లోకాలు',en:'verses',hi:'श्लोक'},listen:{te:'▶ వినండి',en:'▶ Listen',hi:'▶ सुनें'},listenAll:{te:'▶ మొత్తం వినండి',en:'▶ Listen to all',hi:'▶ पूरा सुनें'},
  stop:{te:'■ ఆపు',en:'■ Stop',hi:'■ रोकें'},kid:{te:'👧👦 పిల్లలకు:',en:'👧👦 For children:',hi:'👧👦 बच्चों के लिए:'},
@@ -135,7 +135,7 @@ function home(){setTtl(BRAND);CUR=null;
  app.innerHTML=instBar()+`<div class="row" style="justify-content:center;margin:6px 0 10px">${langSeg()}</div>`+newsBanner()+voiceWarn('home')+
  `<div style="font-weight:800;margin:14px 2px 8px">${T('pinned')}</div><div class="pins">`+
  BOOKS.map(b=>`<button class="pin" onclick="go('${b.id}')"><div class="ico">${b.ico}</div><div style="font-size:19px;font-weight:800">${b[LANG]||b.en}</div><div class="muted" style="font-size:12.5px">${b.note[LANG]}</div></button>`).join('')+
- `<button class="pin" style="grid-column:1/-1;flex-direction:row;gap:14px;background:#E9F6EC;border-color:#A9D8B6" onclick="go('kids')"><div class="ico" style="background:#fff;font-size:20px;white-space:nowrap">👧👦</div><div style="text-align:left"><div style="font-size:19px;font-weight:800">${LANG==='hi'?'केवल बच्चों के लिए':LANG==='en'?'For children only':'పిల్లల కోసం మాత్రమే'}</div><div class="muted" style="font-size:12.5px">${LANG==='hi'?'9,136 श्लोक – अर्थ और सीख, उदाहरण के साथ':LANG==='en'?'9,136 verses – meaning and lesson with an example':'9,136 శ్లోకాలు – అర్థం, ఉదాహరణతో నీతి'}</div></div></button></div><div class="card muted" style="text-align:center">${T('more')}</div><div class="foot">${OFFER}<br>${APPVER}</div>`}
+ `<button class="pin" style="grid-column:1/-1;flex-direction:row;gap:14px;background:#E9F6EC;border-color:#A9D8B6" onclick="go('kids')"><div class="ico" style="background:#fff;font-size:20px;white-space:nowrap">👧👦</div><div style="text-align:left"><div style="font-size:19px;font-weight:800">${LANG==='hi'?'केवल बच्चों के लिए':LANG==='en'?'For children only':'పిల్లల కోసం మాత్రమే'}</div><div class="muted" style="font-size:12.5px">${LANG==='hi'?'9,593 श्लोक – अर्थ और सीख, उदाहरण के साथ':LANG==='en'?'9,593 verses – meaning and lesson with an example':'9,593 శ్లోకాలు – అర్థం, ఉదాహరణతో నీతి'}</div></div></button></div><div class="card muted" style="text-align:center">${T('more')}</div><div class="foot">${OFFER}<br>${APPVER}</div>`}
 
 /* ---------- Gita-style book: chapters → verses ---------- */
 function flatList(b,d){setTtl(b[LANG]||b.en);CUR=null;
