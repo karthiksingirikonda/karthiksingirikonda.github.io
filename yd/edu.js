@@ -94,6 +94,7 @@ async function openEduLesson(id,sec){eduStop();const SEQ=NAVSEQ;eduCss();await e
  EDV={l,c:f.c,sec:sec||'steps',i:0,tok:0,chk:null};eduDraw();eduSay()}
 function eduLines(){return EDV.l[EDV.sec]||[]}
 function eduBoardRows(){const L=eduLines();let rows=[];for(let k=0;k<=EDV.i&&k<L.length;k++){if(L[k].b)rows=L[k].b.slice();if(L[k].a)rows=rows.concat(L[k].a)}return rows}
+function eduHomeL(h){const te=LLANG==='te'&&h.t_te&&h.steps_te;return te?{t:h.t_te,need:h.need_te||h.need,steps:h.steps_te,grownup:h.grownup?(h.grownup_te||h.grownup):'',lang:'te'}:{t:h.t,need:h.need,steps:h.steps,grownup:h.grownup,lang:'en'}}
 function eduHasTe(){const l=EDV.l;return (l.steps||[]).some(s=>s.te)}
 const EDU_SEC={steps:['📖','Lesson','పాఠం'],trick:['🧠','Memory trick','గుర్తుంచుకునే ట్రిక్'],why:['💡','Why it works','ఎందుకు ఇలా'],beyond:['🚀','Beyond the book','పుస్తకం దాటి']};
 function eduDraw(){const E=EDV;if(!E)return;const l=E.l,c=E.c,S=eduSjOf(c.cl,c.sj),k=CHILD.id==='ditya';const L=eduLines(),s=L[E.i]||{},last=E.i>=L.length-1;
@@ -101,7 +102,7 @@ function eduDraw(){const E=EDV;if(!E)return;const l=E.l,c=E.c,S=eduSjOf(c.cl,c.s
  let mid='';
  if(E.sec==='check'){mid=eduChkHTML()}
  else if(l.big&&typeof eduBigMid==='function'){mid=eduBigMid(E)}
- else if(E.sec==='home'){const h=l.home;mid=`<div class="eduBoard" style="cursor:default"><div class="lab">🔬 ${eT('Try at home','ఇంట్లో ప్రయత్నించు')}</div><div class="r sm" style="font-size:22px">${esc(h.t)}</div></div>
+ else if(E.sec==='home'){const h=eduHomeL(l.home);mid=`<div class="eduBoard" style="cursor:default"><div class="lab">🔬 ${eT('Try at home','ఇంట్లో ప్రయత్నించు')}</div><div class="r sm" style="font-size:22px">${esc(h.t)}</div></div>
   <div class="eduHome" style="margin-top:8px"><b>${eT('You need','కావాల్సినవి')}:</b><ul>${h.need.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><b>${eT('Steps','చేసే విధానం')}:</b><ol>${h.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
   <div class="eduGU">👨‍👩‍👧 ${esc(h.grownup||eT('Do it with a grown-up nearby.','పెద్దవాళ్ళు దగ్గర ఉండగా చేయి.'))}</div></div>`}
  else{const rows=eduBoardRows(),sec=EDU_SEC[E.sec];const cap=eT(s.en,s.te);const lab=y=>k?`<b>${y==='b'?'Yuvaan':'Ditya'}</b>`:'';
@@ -113,7 +114,7 @@ function eduDraw(){const E=EDV;if(!E)return;const l=E.l,c=E.c,S=eduSjOf(c.cl,c.s
  render(top+mid+btns,true)}
 function eduStep(d){const E=EDV;if(!E)return;const n=E.i+d,L=eduLines();if(n<0)return;if(n>=L.length){if(E.sec==='steps')return eduGo('check');return}E.i=n;eduDraw();eduSay()}
 function eduGo(sec){const E=EDV;if(!E)return;E.tok++;try{speechSynthesis.cancel()}catch(e){}if(sec==='check'){E.sec='check';E.chk={i:0,st:null};eduDraw();eduChkSay();return}E.sec=sec;E.i=0;eduDraw();if(sec!=='home')eduSay()}
-async function eduSay(){const E=EDV;if(!E)return;if(E.sec==='check')return eduChkSay();if(E.sec==='home'){if(E.l.big&&typeof eduBigHomeSay==='function')return eduBigHomeSay();const h=E.l.home;return eduSpeak([h.t].concat(h.steps).join('. '),null)}const s=eduLines()[E.i];if(!s)return;
+async function eduSay(){const E=EDV;if(!E)return;if(E.sec==='check')return eduChkSay();if(E.sec==='home'){if(E.l.big&&typeof eduBigHomeSay==='function')return eduBigHomeSay();const h=eduHomeL(E.l.home);return eduSpeak([h.t].concat(h.steps).join('. '),null,h.lang)}const s=eduLines()[E.i];if(!s)return;
  const te=LLANG==='te'&&s.te;await eduSpeak(te?s.te:s.en,s.w,te?'te':'en')}
 async function eduSpeak(text,who,lang){const E=EDV;if(!E)return;const tok=++E.tok;try{speechSynthesis.cancel()}catch(e){}
  const C=who?$('#eduC'+who):null;if(C)C.classList.add('talk');window.YD_RATE=.8;
