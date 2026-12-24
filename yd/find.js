@@ -10,14 +10,14 @@ const KIND={ex:['🧭',['అన్వేషణ','Explore']],st:['🌙',['కథ�
 const kn=k=>T(KIND[k][1][0],KIND[k][1][1]);
 /* ---------- the list of everything ---------- */
 async function all(){const id=CHILD.id;if(IX[id])return IX[id];const A=[],add=(k,ic,te,en,more,open,seen)=>A.push({k,ic:ic||KIND[k][0],te:te||en||'',en:en||te||'',h:nz([te,en].concat(more||[]).join(' ')),ne:nz(en),nt:nz(te),al:k==='edu'?[]:(more||[]).map(nz),open,seen});
- const safe=p=>Promise.resolve(p).catch(()=>null),[ex,st,ed,gl,...ls]=await Promise.all([safe(exIndex()),safe(stIndex()),safe(eduIdx()),safe(fetch('learn/goal/index.json').then(r=>r.json()))].concat(['stories','epics','history','proverbs'].concat(dit()?[]:['clash']).map(s=>safe(lLoad(s)))));
+ const safe=p=>Promise.resolve(p).catch(()=>null),[ex,st,ed,gl,ti]=await Promise.all([safe(exIndex()),safe(stIndex()),safe(eduIdx()),safe(fetch('learn/goal/index.json').then(r=>r.json())),safe(fetch('learn/titles.json?v='+encodeURIComponent(APPVER)).then(r=>r.json()))]);
  if(ex)Object.values(ex.items).forEach(x=>{if(exVis(x))add('ex',x.ic,x.t_te,x.t_en,x.alias,`exOpen('${x.id}')`,()=>!!exGet().u[x.id])});
  if(st){const hw=k=>/^hw\d/.test(st.s[k].c),ks=st.order.concat(Object.keys(st.s).filter(k=>hw(k)&&!st.s[k].hide&&!st.order.includes(k)));ks.forEach(k=>{const s=st.s[k];if(!s||s.hide)return;const c=(st.cols||[]).find(c=>c.id===s.c)||{};add(hw(k)?'htw':'st',s.ic,s.tte,s.ten,[c.te,c.en],`F10.st('${k}')`,()=>!!stGet().u[k])})}
- ['stories','epics','history','proverbs','clash'].forEach((s,n)=>{const d=ls[n];if(d)d.items.forEach((x,i)=>{if(x.hide||(dit()&&s==='stories'&&!(x.dk&&x.dk.au)))return;add(s,x.ic,x.te,x.en,x.grp?[x.grp.en,x.grp.te]:[],`openLearnItem('${s}',${i})`,()=>!!F10.get().seen[s+':'+x.id])})});
+ ['stories','epics','history','proverbs','clash'].forEach(s=>{if(s==='clash'&&dit())return;const d=ti&&ti[s];if(d)d.forEach((x,i)=>{if(x.hide||(x.nf||[]).includes(CHILD.id)||(x.yo&&dit())||(dit()&&s==='stories'&&!x.a))return;add(s,x.ic,x.te,x.en,x.grp?[x.grp.en,x.grp.te]:[],`openLearnItem('${s}',${i})`,()=>!!F10.get().seen[s+':'+x.id])})});
  if(ed)ed.ch.forEach(c=>{const cn=(ed.classes.find(z=>z.id===c.cl)||{}).n;c.ls.forEach(l=>{add('edu','',l.t_te,l.t,[l.kw,c.n,c.n_te,cn],`openEduLesson('${l.id}')`,()=>!!(eduSt().done||{})[l.id]);A[A.length-1].cl=cn;A[A.length-1].c=c.cl;A[A.length-1].id=l.id})});
  if(gl)gl.forEach(g=>g[1].forEach(x=>add('goal',x[1],x[2],x[3],['job','ఉద్యోగం'],`YDGoal.show('${x[0]}')`,()=>false)));
  try{HM_ITEMS.forEach(x=>add('hm',x.ic,x.n[1],x.n[0],[],`openHomeMadeItem('${x.id}')`,()=>hmDone(x.id)))}catch(e){}
- if(ex&&st&&ed)IX[id]=A;return A}
+ if(ex&&st&&ed&&ti)IX[id]=A;return A}
 /* ---------- finding ---------- */
 const STOP=new Set('a an the of in on is are was do does did what why how when where who which tell me about show i want to know please story lesson book read open గురించి చెప్పు అంటే ఏమిటి ఏంటి ఎలా ఎందుకు ఒక కథ పాఠం పుస్తకం చూపించు కావాలి నాకు చదువు తెరువు'.split(' '));
 function look(A,q){q=nz(q);const w0=q.split(' ').filter(Boolean);let w=w0.filter(x=>!STOP.has(x));if(!w.length)w=w0;if(!w.length)return [];

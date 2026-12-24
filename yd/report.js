@@ -21,7 +21,7 @@ const from=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()-(D-1)*
 const SEC={stories:'Good stories',epics:'Ramayana & Mahabharata',history:'Indian history',proverbs:'Proverb stories',clash:'Rise & Rivals'};
 async function gather(){const was=CHILD,safe=p=>Promise.resolve(p).catch(()=>null),kids=(BOOT.children||[]),since=from();
  const [ex,ed,gl,...rows]=await Promise.all([safe(exIndex()),safe(eduIdx()),safe(fetch('learn/goal/index.json').then(r=>r.json()))].concat(kids.map(k=>safe(api('gameLoad',k.id)))));const st=await safe(stJ('index.json')),L={};
- for(const s in SEC){const d=await safe(lLoad(s));L[s]={};if(d)d.items.forEach(x=>L[s][x.id]=x.en)}
+ const ti=await safe(fetch('learn/titles.json?v='+encodeURIComponent(APPVER)).then(r=>r.json()));for(const s in SEC){L[s]={};((ti||{})[s]||[]).forEach(x=>L[s][x.id]=x.en)}
  const EL={};if(ed)ed.ch.forEach(c=>{const S=((ed.subj[c.cl]||[]).find(x=>x.id===c.sj)||{}).n||'';c.ls.forEach(l=>EL[l.id]=[l.t,S])});const YR=rows[kids.findIndex(k=>k.id==='yuvaan')]||{};
  const newer=(a,b)=>!a?b:!b?a:(+a.t||0)>=(+b.t||0)?a:b,loc=k=>par(localStorage.getItem(k));
  const out=kids.map((k,i)=>{const row=rows[i]||{},g={name:k.name,id:k.id,sec:[],made:[],weak:[],all:{}};

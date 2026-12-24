@@ -14,3 +14,11 @@ def make():
     return out
 if __name__=='__main__':
     o=make();json.dump(o,open(R+'learn/counts.json','w'));print(o)
+
+# learn/titles.json – only the names, for the one search (the full files are heavy)
+import json as _j,os as _o
+_y=_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'..','yd','learn')
+_t={}
+for _s in('stories','epics','history','proverbs','clash'):
+    _t[_s]=[{k:v for k,v in(('id',x['id']),('ic',x.get('ic')),('te',x.get('te')),('en',x.get('en')),('grp',x.get('grp')),('hide',1 if x.get('hide') else 0),('nf',x.get('nf')),('yo',x.get('yo')),('a',1 if (x.get('dk') or {}).get('au') else 0)) if v} for x in _j.load(open(f'{_y}/{_s}.json',encoding='utf8'))['items']]
+_j.dump(_t,open(_y+'/titles.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
