@@ -84,14 +84,14 @@ function blank(){return {d:today(),s:0,g:{},oly:0,t:0}}
 function sGet(k){try{const o=JSON.parse(localStorage.getItem(sk(k))||'null');if(o&&o.d===today())return Object.assign({g:{}},o)}catch(e){}return blank()}
 function sPutL(k,o){o.t=Date.now();try{localStorage.setItem(sk(k),JSON.stringify(o))}catch(e){}}
 function merge(a,b){if(!b||b.d!==today())return a;if(!a||a.d!==today())return Object.assign({g:{}},b);
- return {d:a.d,s:Math.max(+a.s||0,+b.s||0),g:Object.assign({},b.g||{},a.g||{}),oly:(a.oly||b.oly)?1:0,t:Math.max(a.t||0,b.t||0)}}
+ return {d:a.d,s:Math.max(+a.s||0,+b.s||0),g:Object.assign({},b.g||{},a.g||{}),oly:(a.oly||b.oly)?1:0,rq:((a.rq&&a.rq.at||0)>=(b.rq&&b.rq.at||0)?a.rq:b.rq)||null,ra:Math.max(+a.ra||0,+b.ra||0),t:Math.max(a.t||0,b.t||0)}}
 function limitSec(o){const g=Object.values(o.g||{});if(g.some(x=>x<0))return Infinity;return (ST_MAX+g.reduce((a,x)=>a+(+x||0),0))*60}
 const SYNC={};
 async function sSync(k,push){try{const d=await ld(k);let srv=null;try{srv=JSON.parse((d||{}).gearscr||'null')}catch(e){}
-  const m=merge(sGet(k),srv);sPutL(k,m);if(push||!srv||srv.s!==m.s||JSON.stringify(srv.g||{})!==JSON.stringify(m.g||{})||(srv.oly||0)!==m.oly)await sv(k,'gearscr',JSON.stringify(m));SYNC[k]=Date.now();return m}catch(e){return sGet(k)}}
+  const m=merge(sGet(k),srv);sPutL(k,m);if(push||!srv||srv.s!==m.s||JSON.stringify(srv.g||{})!==JSON.stringify(m.g||{})||(srv.oly||0)!==m.oly||(srv.rq&&srv.rq.at||0)!==(m.rq&&m.rq.at||0)||(+srv.ra||0)!==m.ra)await sv(k,'gearscr',JSON.stringify(m));SYNC[k]=Date.now();return m}catch(e){return sGet(k)}}
 window.ydScrSync=sSync;
 function exempt(){const n=getNav()||{},v=n.v||'';
- if(['hw','sched','routine','class','home','admin'].indexOf(v)>=0)return true;
+ if(['hw','sched','routine','class','home','admin','ftimer'].indexOf(v)>=0)return true;
  if(v==='talk'&&/^(check|homework|hwplan|class)/.test(String(n.mode||(typeof MODE!=='undefined'?MODE:''))))return true;
  if(v.indexOf('oly')===0&&CHILD&&sGet(CHILD.id).oly)return true;
  return false}
@@ -106,41 +106,57 @@ function css(){if($q('#ydScrCss'))return;const s=document.createElement('style')
  '#ydPin button{width:100%;margin-top:8px;min-height:48px;font-size:17px}#ydPin input{width:100%;box-sizing:border-box;font-size:22px;text-align:center;letter-spacing:6px;padding:10px;border-radius:12px;border:2px solid #B39DDB}';
  document.head.appendChild(s)}
 function chip(o,ex){css();let c=$q('#ydScrChip');const k=kidNow();if(!k){if(c)c.remove();return}
- if(!c){c=document.createElement('div');c.id='ydScrChip';c.onclick=()=>ammaSheet(false);document.body.appendChild(c)}
+ if(!c){c=document.createElement('div');c.id='ydScrChip';c.onclick=()=>ammaSheet();document.body.appendChild(c)}
  const lim=limitSec(o),left=Math.max(0,lim-o.s);c.className='';
  if(ex){c.textContent='⏸ not counting';c.className='free'}
  else if(lim===Infinity){c.textContent='⏱ open for today';c.className='free'}
- else{const m=Math.ceil(left/60);c.textContent='⏱ '+m+' min left';if(m<=5)c.className='warn'}}
+ else{const m=Math.ceil(left/60);c.textContent='⏱ '+m+' min left'+(pend(o)?' · 🙏 asked':' · ＋');if(m<=5)c.className='warn'}}
 function stopAll(){try{Voice.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}try{if(typeof Live!=='undefined'&&Live.on)Live.stop()}catch(e){}try{if(typeof PLAYING!=='undefined'&&PLAYING&&PLAYING.pause)PLAYING.pause()}catch(e){}
  try{if(typeof STV!=='undefined'&&STV){STV.tok=0;STV.paused=true}}catch(e){}try{if(typeof EXV!=='undefined'&&EXV){EXV.tok=0;EXV.auto=false}}catch(e){}try{if(typeof QG!=='undefined'&&QG&&typeof qStop==='function')qStop()}catch(e){}}
 function lockShow(){css();if($q('#ydLock'))return;stopAll();const k=kidNow();if(!k)return;
  const d=document.createElement('div');d.id='ydLock';
- d.innerHTML=`<div class="lk"><div style="font-size:64px">⏰</div><div style="font-size:24px;font-weight:900;margin-top:4px">Time's up for today.</div><div style="font-size:19px;margin-top:6px">Ask Amma to open it.</div>
- <div class="muted" style="margin-top:8px;font-size:14px">${esc(k.name.split(' ')[0])} · 30 minutes done today</div>
- <button class="primary" onclick="ydAmma()">👩 Amma – open with PIN</button>
+ const mins=Math.floor(sGet(k.id).s/60);d.innerHTML=`<div class="lk"><div style="font-size:64px">⏰</div><div style="font-size:24px;font-weight:900;margin-top:4px">Time's up for today.</div>
+ <div class="muted" style="margin-top:8px;font-size:14px">${esc(k.name.split(' ')[0])} · ${mins} minutes done today</div>
+ <button class="primary" onclick="ydAmma()">🙏 Ask Amma for more time</button>
  <button class="green" onclick="ydLockHw()">📝 Homework (does not count)</button>
  <button class="ghost" style="border:2px solid #DDE3EE" onclick="ydLockHome()">🏠 Home</button></div>`;
- document.body.appendChild(d);try{sayFree("Time's up for today. Ask Amma to open it.",'en')}catch(e){}}
+ document.body.appendChild(d);try{sayFree("Time's up for today.",'en')}catch(e){}}
 function lockHide(){const d=$q('#ydLock');if(d)d.remove()}
 window.ydLockHome=function(){lockHide();try{goHome()}catch(e){}};
 window.ydLockHw=function(){lockHide();try{openHomework()}catch(e){}};
-window.ydAmma=function(){ammaSheet(true)};
-function ammaSheet(fromLock){const k=kidNow();if(!k)return;css();let p=$q('#ydPin');if(p)p.remove();p=document.createElement('div');p.id='ydPin';
- const o=sGet(k.id),used=Math.floor(o.s/60),lim=limitSec(o);
- p.innerHTML=`<div class="lk"><div class="hd"><b style="font-size:19px">👩 Only for Amma</b><button class="ghost x" aria-label="Close" onclick="document.getElementById('ydPin').remove()">✕</button></div>
- <div class="muted" style="margin:4px 0 8px">${esc(k.name.split(' ')[0])}: ${used} min used today${lim===Infinity?' · open for the rest of today':' of '+Math.round(lim/60)}</div>
- <div id="ydPinStep"><input id="ydPinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN"><button class="primary" onclick="ydPinGo()">Open</button></div></div>`;
- document.body.appendChild(p);setTimeout(()=>{const i=$q('#ydPinIn');if(i){i.focus();i.onkeydown=e=>{if(e.key==='Enter')ydPinGo()}}},50)}
-window.ydPinGo=async function(){const i=$q('#ydPinIn');const pin=(i&&i.value||'').trim();if(!pin)return toast('Type the PIN');
- let ok=false;try{const r=await api('adminLogin','gowthami',pin);ok=!!(r&&r.ok)}catch(e){return toast('Please check the internet')}
- if(!ok){if(i)i.value='';return toast('Wrong PIN')}
- const k=kidNow();if(!k)return;const o=sGet(k.id);const st=$q('#ydPinStep');
- st.innerHTML=`<div style="font-weight:800;margin:6px 0">Give more time to ${esc(k.name.split(' ')[0])}</div>
- <button class="primary" onclick="ydGrant(15)">+15 min</button><button class="primary" onclick="ydGrant(30)">+30 min</button><button class="green" onclick="ydGrant(-1)">Rest of today</button>
- <button class="ghost" style="border:2px solid #DDE3EE" onclick="ydOlyRel()">${o.oly?'✅ Olympiad test released today':'🏆 Release Olympiad test today (does not count)'}</button>`};
-window.ydGrant=async function(m){const k=kidNow();if(!k)return;let o=sGet(k.id);o.g=o.g||{};o.g['G'+Date.now().toString(36)]=m;sPutL(k.id,o);
- const p=$q('#ydPin');if(p)p.remove();lockHide();WARN[k.id]=0;tick(true);toast(m<0?'Open for the rest of today ✓':'+'+m+' minutes ✓');await sSync(k.id,true)};
-window.ydOlyRel=async function(){const k=kidNow();if(!k)return;const o=sGet(k.id);o.oly=1;sPutL(k.id,o);const p=$q('#ydPin');if(p)p.remove();toast('Olympiad test released for today ✓');tick(true);await sSync(k.id,true)};
+window.ydAmma=function(){ammaSheet()};
+/* W16: the child asks for 10 or 15 more minutes → it opens only after Gowthami types her password (here, or on her own phone in Parents → Today) */
+const pend=o=>o&&o.rq&&(+o.rq.at||0)>(+o.ra||0)?o.rq:null;window.ydScrPend=pend;
+function ammaSheet(){const k=kidNow();if(!k)return;css();let p=$q('#ydPin');if(p)p.remove();p=document.createElement('div');p.id='ydPin';
+ const o=sGet(k.id),used=Math.floor(o.s/60),lim=limitSec(o),nm=esc(k.name.split(' ')[0]),rq=pend(o);
+ p.innerHTML=`<div class="lk"><div class="hd"><b style="font-size:19px">⏱ ${rq?nm+' asks for more time':'More time'}</b><button class="ghost x" aria-label="Close" onclick="document.getElementById('ydPin').remove()">✕</button></div>
+ <div class="muted" style="margin:4px 0 8px">${nm}: ${used} min used today${lim===Infinity?' · open for the rest of today':' of '+Math.round(lim/60)}</div>
+ <div id="ydPinStep">${rq?`<div style="background:#FFF8E1;border-radius:14px;padding:12px;font-size:20px;font-weight:900;text-align:center">🙏 +${rq.m} minutes</div><div style="margin:10px 0 4px;font-weight:800">Amma, type your password to accept</div><input id="ydPinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="Password"><button class="green" onclick="ydPinGo('time')">✅ Accept +${rq.m} min</button><button class="ghost" style="border:2px solid #DDE3EE" onclick="ydReqNo()">✕ Cancel the request</button>`
+ :`<div style="font-weight:800;margin:6px 0">How much more do you want?</div><button class="primary" onclick="ydReqMore(10)">+10 minutes</button><button class="primary" onclick="ydReqMore(15)">+15 minutes</button><div class="muted" style="margin-top:8px;font-size:14px;text-align:center">It opens only after Amma accepts.</div><button class="ghost" style="border:2px solid #DDE3EE" onclick="ydOlyAsk()">${o.oly?'✅ Olympiad test released today':'🏆 Amma: release Olympiad test today'}</button>`}</div></div>`;
+ document.body.appendChild(p);const i=$q('#ydPinIn');if(i)i.onkeydown=e=>{if(e.key==='Enter')ydPinGo('time')}}
+window.ydReqMore=function(m){const k=kidNow();if(!k)return;const o=sGet(k.id);o.rq={m:m===10?10:15,at:Date.now()};sPutL(k.id,o);SYNC[k.id]=Date.now();sSync(k.id,true);ammaSheet();try{sayFree('Please ask Amma to accept.','en')}catch(e){}};
+window.ydReqNo=function(){const k=kidNow();if(!k)return;const o=sGet(k.id);o.ra=Date.now();sPutL(k.id,o);sSync(k.id,true);const p=$q('#ydPin');if(p)p.remove()};
+window.ydOlyAsk=function(){const st=$q('#ydPinStep');if(!st)return;const k=kidNow();if(k&&sGet(k.id).oly)return toast('Already released today');st.innerHTML='<div style="margin:10px 0 4px;font-weight:800">🏆 Amma, type your password to release the Olympiad test</div><input id="ydPinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="Password"><button class="primary" onclick="ydPinGo(\'oly\')">Release</button>'};
+async function pinOk(inp){const pin=(inp&&inp.value||'').trim();if(!pin){toast('Type the password');return false}
+ let ok=false;try{const r=await api('adminLogin','gowthami',pin);ok=!!(r&&r.ok)}catch(e){toast('Please check the internet');return false}
+ if(!ok){if(inp)inp.value='';toast('Wrong password');return false}return true}
+window.ydPinGo=async function(what){if(!await pinOk($q('#ydPinIn')))return;const k=kidNow();if(!k)return;if(what==='oly')return ydOlyRel();const rq=pend(sGet(k.id));if(rq)return ydGrant(rq.m);const p=$q('#ydPin');if(p)p.remove()};
+const give=(o,m)=>{o.g=o.g||{};o.g['G'+Date.now().toString(36)]=m;o.ra=Date.now();return o};
+const ydGrant=async function(m){const k=kidNow();if(!k)return;const o=give(sGet(k.id),m);sPutL(k.id,o);
+ const p=$q('#ydPin');if(p)p.remove();lockHide();WARN[k.id]=0;tick(true);toast('+'+m+' minutes ✓');await sSync(k.id,true)};
+const ydOlyRel=async function(){const k=kidNow();if(!k)return;const o=sGet(k.id);o.oly=1;sPutL(k.id,o);const p=$q('#ydPin');if(p)p.remove();toast('Olympiad test released for today ✓');tick(true);await sSync(k.id,true)};
+/* Parents → Today: both children's minutes, and a waiting request with Accept */
+const PK=[['yuvaan','Yuvaan'],['ditya','Ditya']];
+window.ydScrCard=()=>{setTimeout(scrFill,60);return '<div class="card" id="ydScrBox"><b>⏱ Screen time today</b><div class="muted">…</div></div>'};
+async function scrFill(){const out=[];let any=0;for(const [id,n] of PK){let o=null;try{o=JSON.parse((await ld(id)||{}).gearscr||'null')}catch(e){}if(!o||o.d!==today())o=blank();const rq=pend(o),lim=limitSec(o);if(rq)any=1;
+   out.push(`<div style="margin-top:8px;border-top:1px solid #EEF1F7;padding-top:8px"><div class="row" style="justify-content:space-between"><b>${n}</b><span class="muted">${Math.floor((+o.s||0)/60)} of ${lim===Infinity?'∞':Math.round(lim/60)} min</span></div>${rq?`<div style="background:#FFF8E1;border-radius:12px;padding:10px;margin-top:6px"><b>🙏 ${n} asks for +${rq.m} minutes</b><input id="ydPa_${id}" type="password" inputmode="numeric" autocomplete="off" placeholder="Gowthami's password" style="margin-top:6px"><div class="grid2" style="margin-top:6px"><button class="green" onclick="ydParGive('${id}',1)">✅ Accept</button><button class="ghost" onclick="ydParGive('${id}',0)">✕ Not now</button></div></div>`:''}</div>`)}
+ const b=$q('#ydScrBox');if(b)b.innerHTML='<b>⏱ Screen time today</b>'+out.join('');
+ if(b&&!any)setTimeout(()=>{if($q('#ydScrBox')===b&&document.visibilityState==='visible')scrFill()},20000)}
+window.ydParGive=async function(id,yes){if(yes&&!await pinOk($q('#ydPa_'+id)))return;let o=null;try{o=JSON.parse((await ld(id)||{}).gearscr||'null')}catch(e){return toast('Please check the internet')}
+ const rq=pend(o);if(!rq){toast('No request waiting');return scrFill()}if(yes)give(o,rq.m);else o.ra=Date.now();o.t=Date.now();try{await sv(id,'gearscr',JSON.stringify(o));toast(yes?'+'+rq.m+' minutes ✓':'Not now ✓')}catch(e){toast('Not saved – please check the internet')}scrFill()};
+/* while a request waits, the child's phone looks every 10 s if Amma accepted on her own phone */
+setInterval(async()=>{const k=kidNow();if(!k||document.visibilityState!=='visible')return;const o=sGet(k.id),rq=pend(o);if(!rq)return;const n0=Object.keys(o.g||{}).length;const m=await sSync(k.id);
+ if(!pend(m)){const p=$q('#ydPin');if(p)p.remove();if(Object.keys(m.g||{}).length>n0){lockHide();WARN[k.id]=0;tick(true);toast('Amma said yes: +'+rq.m+' minutes ✓')}else toast('Amma said: not now')}},10000);
 const WARN={};let LASTKID=null,LASTT=Date.now(),LOADING=false;
 async function onKid(k){LOADING=true;try{await sSync(k)}finally{LOADING=false}tick(true)}
 function tick(noCount){const now=Date.now(),dt=Math.min(5,Math.max(0,(now-LASTT)/1000));LASTT=now;

@@ -25,13 +25,14 @@ UA = 'Mozilla/5.0 (Linux; Android 14; SM-S928B) AppleWebKit/537.36 (KHTML, like 
 PRE = r"""
 window.__stKey = async (hw) => { const ix = await stIndex(); return ix.order.concat(Object.keys(ix.s)).find(k => ix.s[k] && !ix.s[k].hide && (hw ? /^hw\d/.test(ix.s[k].c) : !/^hw\d/.test(ix.s[k].c))); };
 window.__exBook = async (withCk) => { const ix = await exIndex(); for (const id of ix.order) { const it = ix.items[id]; if (!it || it.cat === 'safety') continue; try { const C = await exCat(it.cat); const b = C.find(x => x.id === id); if (!b) continue; const L = b.lv[exPickLv(b)]; if (!L) continue; if (withCk && !(L.ck && L.ck.length)) continue; return id; } catch (e) {} } };
+window.__full = tab => { const o = F10.get(); o.n[tab] = 10; o.t = Date.now(); localStorage.setItem("ydF10_" + CHILD.id, JSON.stringify(o)); };
 window.__epic = async (pre) => { const d = await lLoad('epics'); return d.items.findIndex(x => !x.hide && x.id && x.id[0] === pre); };
 """
 
 # Olympiad has no LKG pack yet, so its flows run for Yuvaan only.
 FLOWS = [
     ('story_time', ['yuvaan', 'ditya'], ["(async()=>stPlay(await __stKey(false)))()"]),
-    ('story_wisdom_item', ['yuvaan', 'ditya'], ["stStartNew()"]),
+    ('story_wisdom_item', ['yuvaan', 'ditya'], ["(async()=>{__full('st');F10.st(await __stKey(false))})()"]),
     ('how_things_work', ['yuvaan', 'ditya'], ["(async()=>stPlay(await __stKey(true)))()"]),
     ('good_stories', ['ditya'], ["openLearnItem('stories',3)"]),
     ('good_stories', ['yuvaan'], ["openLearnItem('stories',3)", 'wait:1200', 'click:#lpBtn']),
@@ -44,7 +45,7 @@ FLOWS = [
     ('explore_book', ['yuvaan', 'ditya'], ["(async()=>exPlay(await __exBook(false)))()"]),
     ('explore_check', ['yuvaan', 'ditya'], ["(async()=>{await exPlay(await __exBook(true));const V=EXV;const ck=V.L.ck[0];V.i=ck.after;Voice.stop();V.tok=0;exCheck(ck,ck.after)})()"]),
     ('explore_quiz', ['yuvaan', 'ditya'], ["(async()=>{await exPlay(await __exBook(false));EXV.tok=0;Voice.stop();exQuiz(0)})()"]),
-    ('explore_wisdom_key', ['yuvaan', 'ditya'], ["(async()=>exKeyItem(await __exBook(false)))()"]),
+    ('explore_wisdom_key', ['yuvaan', 'ditya'], ["(async()=>{const id=await __exBook(false);__full('ex_'+(await exIndex()).items[id].cat);exOpen(id)})()"]),
     ('education_lesson', ['yuvaan'], ["openEduLesson('c4-ti1')", 'wait:1500', "click:#app button[onclick='eduSay()']"]),
     ('education_lesson', ['ditya'], ["(async()=>{await openEdu('lkg');const b=document.querySelector('#app [onclick^=\"openEduSubj\"]');b&&b.click()})()", 'wait:1200',
                                     "document.querySelector('#app [onclick^=\"openEduLesson\"]').click()", 'wait:1500', "click:#app button[onclick='eduSay()']"]),
@@ -61,7 +62,7 @@ FLOWS = [
 ]
 
 # Where app Back / phone Back must land for each flow (screen name saved in ydNav.v)
-BACK_TO = {'story_time': 'st', 'story_wisdom_item': 'st', 'how_things_work': 'st', 'good_stories': 'learnSec', 'ramayana': 'learnSec',
+BACK_TO = {'story_time': 'st', 'story_wisdom_item': 'st', 'how_things_work': 'htwL', 'good_stories': 'learnSec', 'ramayana': 'learnSec',
            'mahabharata': 'learnSec', 'indian_history': 'learnSec', 'telugu_proverbs': 'learnSec', 'words_proverb': 'htw', 'words_twister': 'htw',
            'explore_book': 'exCat', 'explore_check': 'exCat', 'explore_quiz': 'exCat', 'explore_wisdom_key': 'exCat', 'education_lesson': 'eduS', 'big_ideas_lesson': 'eduS',
            'olympiad_learn': 'olyL', 'olympiad_practice': 'olyP', 'olympiad_exam': 'oly', 'olympiad_mistakes': 'oly', 'guess_picture': 'guess',
