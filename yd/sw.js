@@ -1,5 +1,5 @@
 // YD Technologies – keeps the app shell ready; data always comes live from the back office.
-const C = 'yd-v924';
+const C = 'yd-v925';
 const D = 'yd-books';                                                              // book files stay over updates: the address holds the file's fingerprint
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'icon-192.png', 'icon-512.png', 'yd-logo.png', 'ver.js', 'home.js', 'edu.js', 'edu/chars.js', 'oly.js', 'coding.js', 'studio.js', 'level3d.js', 'access.js', 'guess.js', 'cvoice.js', 'free10.js', 'ask2.js', 'moral.js', 'emoji-new.woff2', 'awake.js', 'brush.js', 'ftimer.js', 'goal.js', 'make.js', 'hub.js', 'find.js', 'remember.js', 'report.js', 'print.js', 'voices.bin']))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C && k !== D).map(k => caches.delete(k))))); self.clients.claim(); });
@@ -8,7 +8,7 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;           // back-office calls go straight to the network
   const h = u.search.match(/^\?v=h([0-9a-f]{10})$/);
   if (h) return e.respondWith(book(e.request, u, h[1]));
-  e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => { const copy = r.clone(); caches.open(C).then(c => c.put(e.request, copy)); return r; }).catch(() => caches.match(e.request).then(r => r || (/\.(js|json)$/.test(u.pathname) ? caches.match(e.request, { ignoreSearch: true }) : r)))); // offline: 'guess.js?v=…' also finds the stored 'guess.js'
+  e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => { const copy = r.clone(); caches.open(C).then(c => c.put(e.request, copy)); return r; }).catch(() => caches.match(e.request).then(r => r || (/\.(js|json|bin)$/.test(u.pathname) ? caches.match(e.request, { ignoreSearch: true }) : r)))); // offline: 'guess.js?v=…' also finds the stored 'guess.js'
 });
 
 /* a book file: from the phone if this very file is there; else download it, check its fingerprint, keep it and drop the older one */

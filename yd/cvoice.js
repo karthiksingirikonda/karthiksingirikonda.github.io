@@ -17,7 +17,9 @@ async function use(code){code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/
  const O=window.OfflineAudioContext||window.webkitOfflineAudioContext;CV.buf=await new O(1,1,48000).decodeAudioData(d.slice(4+n).buffer);CV.v=head.v;CV.ready=true;bin=null;return code}
 CV.sync=async function(){let l='';try{l=localStorage.getItem(LS)||''}catch(e){}
  if(l)try{await use(l)}catch(e){if(e.message==='code'){store('');l=''}}
- try{const d=await api('gameLoad',KID)||{};const k=d[KEY]||'';if(k&&(k!==l||!CV.ready)){await use(k);store(k)}else if(d[KEY]===''&&l){store('');CV.ready=false}}catch(e){}};
+ try{const d=await api('gameLoad',KID)||{};const k=d[KEY]||'';CV.none=!k&&!l;if(k&&(k!==l||!CV.ready)){await use(k);store(k)}else if(d[KEY]===''&&l){store('');CV.ready=false}}catch(e){}};
+/* Fri 25/12/26: slow internet at the first moment left the voices out for the whole visit – now it tries again, and brushing waits for them */
+let EN=null;CV.ensure=function(){if(CV.ready)return Promise.resolve(true);return EN=EN||(async()=>{for(let k=0;k<5&&!CV.ready;k++){if(k)await new Promise(z=>setTimeout(z,1200*k));await CV.sync();if(CV.ready||CV.none)break}EN=null;return CV.ready})()};
 /* parents: type the code once / remove */
 CV.save=async function(){const i=$$('#cvCode');let c;try{c=await use(i&&i.value)}catch(e){return toast(e.message==='code'?'This code is not right – please check it':'Please check internet and try again')}
  try{await api('gameSave',KID,KEY,c);store(c);toast('Saved ✓ – the timers now count in your voices')}catch(e){toast('Not saved – please check internet')}cvCard()};
@@ -45,5 +47,5 @@ CV.stop=function(w){const r=CV.run;if(!r||(w&&r.w!==w))return;clearInterval(r.i)
 CV.btn=w=>CV.ready?`<button class="ghost" style="width:100%;margin-top:8px" onclick="CV.flip('${w}',this)">${off(w)?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'}</button>`:'';
 CV.flip=function(w,b){const o=!off(w);try{localStorage.setItem('ydCVoff_'+w,o?'1':'0')}catch(e){}if(o&&CV.run)CV.run.src.forEach(s=>{try{s.stop()}catch(e){}});if(b)b.textContent=o?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'};
 document.addEventListener('pointerdown',()=>{if(CV.ready)try{ctx()}catch(e){}},{passive:true});
-let tries=0;(function go(){if(typeof BOOT!=='undefined'&&BOOT)return CV.sync();if(tries++<60)setTimeout(go,1000)})();
+let tries=0;(function go(){if(typeof BOOT!=='undefined'&&BOOT)return CV.ensure();if(tries++<60)setTimeout(go,1000)})();
 })();

@@ -13,7 +13,7 @@ with sync_playwright() as p:
     for kid,lang in(('yuvaan','en'),('ditya','te')):
         c=b.new_context(viewport={'width':390,'height':844},service_workers='block',user_agent=UA,is_mobile=True,has_touch=True);H.install(c);g=c.new_page();g.on('pageerror',lambda e:E.append(str(e.stack)[:300]));g.set_default_timeout(9000)
         g.goto(url);g.wait_for_timeout(2500);A=lambda:g.inner_text('#app');W=lambda:g.evaluate('document.documentElement.scrollWidth<=391');V=lambda:g.evaluate("getNav().v")
-        g.evaluate(f"LLANG='{lang}';openChild('{kid}')");g.wait_for_timeout(300);g.evaluate("YDH.open('learn')");g.wait_for_selector('#ydToday .card',timeout=15000);ck('today',g.locator('#ydToday button').count()==4 and W());g.screenshot(path=O+f'find_learn_{kid}.png',full_page=True)
+        g.evaluate(f"LLANG='{lang}';openChild('{kid}')");g.wait_for_timeout(300);g.evaluate("YDH.open('learn')");g.wait_for_selector('#ydToday .card',timeout=15000);ck('today',g.locator('#ydToday button').count()==5 and W());g.screenshot(path=O+f'find_learn_{kid}.png',full_page=True)
         t0=g.inner_text('#ydToday')
         ck('size',True);print(kid,'items',g.evaluate("YDFind.all().then(a=>a.length)"),g.evaluate("YDFind.all().then(a=>a.reduce((o,x)=>(o[x.k]=(o[x.k]||0)+1,o),{}))"))
         for w in WORDS:
