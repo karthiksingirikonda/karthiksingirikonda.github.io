@@ -1,0 +1,570 @@
+{
+ "id": "c1-elec-r181a",
+ "ls": [
+  {
+   "id": "c1-r181al1",
+   "t": "The bucket’s wire handle – why that little tube?",
+   "t_te": "బకెట్ తీగ పిడికి ఆ చిన్న గొట్టం ఎందుకు?",
+   "kw": "bucket handle grip tube spread weight hand class 1 how things work",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our bucket has a little tube on its wire handle. Is it for show? 🪣",
+     "te": "మన బకెట్ తీగ పిడి మీద చిన్న గొట్టం ఉంది. అందానికా? 🪣",
+     "b": [
+      "🪣 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A thin wire presses on a tiny line of your hand. That hurts.",
+     "te": "సన్నటి తీగ చేతిలో ఒక సన్న గీత మీదే నొక్కుతుంది. నొప్పి పుడుతుంది.",
+     "b": [
+      "— → ✋ 😣"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the tube?",
+     "te": "మరి గొట్టం?",
+     "b": [
+      "⬭ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The tube is fat. The weight spreads over more of your hand, so it hurts less.",
+     "te": "గొట్టం లావుగా ఉంటుంది. బరువు చేతిలో ఎక్కువ చోటికి పంచుకుంటుంది, అందుకే నొప్పి తగ్గుతుంది.",
+     "b": [
+      "⬭ → ✋ 🙂"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fat grip, kind grip.* ✋",
+     "te": "ట్రిక్: *లావు పిడి, హాయి పిడి.* ✋",
+     "b": [
+      "⬭ ✋"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does the tube help?",
+     "o": [
+      "It spreads the weight on your hand",
+      "It makes the water lighter",
+      "It fills the bucket"
+     ],
+     "a": 0,
+     "re": "Think how much of your hand it touches.",
+     "q_te": "గొట్టం ఎలా సాయం చేస్తుంది?",
+     "o_te": [
+      "బరువుని చేతిలో ఎక్కువ చోటికి పంచుతుంది",
+      "నీళ్ళ బరువు తగ్గిస్తుంది",
+      "బకెట్ నింపుతుంది"
+     ],
+     "re_te": "అది చేతికి ఎంత చోట తగులుతుందో ఆలోచించు."
+    },
+    {
+     "q": "Which handle hurts more with a heavy load?",
+     "o": [
+      "A thin one",
+      "A fat one",
+      "A soft wide one"
+     ],
+     "a": 0,
+     "re": "Which one touches the least of your hand?",
+     "q_te": "బరువు ఎక్కువైతే ఏ పిడి ఎక్కువ నొప్పి?",
+     "o_te": [
+      "సన్నటిది",
+      "లావుది",
+      "మెత్తటి వెడల్పుది"
+     ],
+     "re_te": "ఏది చేతికి తక్కువ చోట తగులుతుంది?"
+    },
+    {
+     "q": "The bucket is too heavy for you. What to do?",
+     "o": [
+      "Ask a grown-up",
+      "Pull it very fast",
+      "Climb on it"
+     ],
+     "a": 0,
+     "re": "Who is stronger at home?",
+     "q_te": "బకెట్ నీకు చాలా బరువు. ఏం చేయాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళని అడగాలి",
+      "చాలా వేగంగా లాగాలి",
+      "దాని మీద ఎక్కాలి"
+     ],
+     "re_te": "ఇంట్లో ఎవరికి బలం ఎక్కువ?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Wide straps on a school bag are kinder to shoulders for the same reason. 🎒",
+     "te": "స్కూల్ బ్యాగ్ పట్టీలు వెడల్పుగా ఉంటే భుజాలకి హాయి, అదే కారణం. 🎒",
+     "b": [
+      "🎒"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181al2",
+   "t": "The bottle is upside down – why no drip?",
+   "t_te": "సీసా తలకిందులైనా నీళ్ళు ఎందుకు కారవు?",
+   "kw": "water bottle lid soft ring seal leak class 1 how things work",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My bottle fell upside down in my bag. My books are dry! 🎒",
+     "te": "బ్యాగ్‌లో నా సీసా తలకిందులైంది. అయినా పుస్తకాలు తడవలేదు! 🎒",
+     "b": [
+      "🙃 🍶"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Open the lid and look inside. Many lids have a soft ring.",
+     "te": "మూత తీసి లోపల చూడు. చాలా మూతల్లో మెత్తటి రింగు ఉంటుంది.",
+     "b": [
+      "⭕ soft ring"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What can a soft ring do?",
+     "te": "మెత్తటి రింగు ఏం చేస్తుంది?",
+     "b": [
+      "⭕ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When you shut the lid, the ring gets pressed and fills the tiny gaps. Water finds no way out.",
+     "te": "మూత బిగించినప్పుడు రింగు నొక్కుకుని చిన్న సందులని మూసేస్తుంది. నీళ్ళకి బయటికి దారి ఉండదు.",
+     "b": [
+      "no gap = no drip"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Soft fills the gap.* ⭕",
+     "te": "ట్రిక్: *మెత్తనిది సందు మూస్తుంది.* ⭕",
+     "b": [
+      "soft ⭕"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What does the soft ring do?",
+     "o": [
+      "Closes tiny gaps",
+      "Cools the water",
+      "Adds taste"
+     ],
+     "a": 0,
+     "re": "Think where water could sneak out.",
+     "q_te": "మెత్తటి రింగు ఏం చేస్తుంది?",
+     "o_te": [
+      "చిన్న సందులు మూస్తుంది",
+      "నీళ్ళు చల్లబరుస్తుంది",
+      "రుచి ఇస్తుంది"
+     ],
+     "re_te": "నీళ్ళు ఎక్కడి నుంచి కారగలవో ఆలోచించు."
+    },
+    {
+     "q": "The ring fell off. What may happen?",
+     "o": [
+      "The bottle may leak",
+      "The bottle may sing",
+      "Water may turn blue"
+     ],
+     "a": 0,
+     "re": "Now the gaps are open.",
+     "q_te": "రింగు ఊడిపోతే ఏమవ్వొచ్చు?",
+     "o_te": [
+      "సీసా కారొచ్చు",
+      "సీసా పాట పాడొచ్చు",
+      "నీళ్ళు నీలంగా మారొచ్చు"
+     ],
+     "re_te": "ఇప్పుడు సందులు తెరిచే ఉన్నాయి."
+    },
+    {
+     "q": "How should you close the lid?",
+     "o": [
+      "Fully and firmly",
+      "Just keep it on top",
+      "Half way"
+     ],
+     "a": 0,
+     "re": "The ring must be pressed.",
+     "q_te": "మూత ఎలా పెట్టాలి?",
+     "o_te": [
+      "పూర్తిగా, గట్టిగా",
+      "పైన ఊరికే పెట్టి",
+      "సగం వరకే"
+     ],
+     "re_te": "రింగు నొక్కుకోవాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Many lunch boxes and pressure cookers use rings like this too. 🍱",
+     "te": "చాలా లంచ్ బాక్సుల్లో, కుక్కర్ మూతల్లో కూడా ఇలాంటి రింగులు ఉంటాయి. 🍱",
+     "b": [
+      "🍱 ⭕"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181al3",
+   "t": "Why are some comb teeth wide and some close?",
+   "t_te": "దువ్వెనలో కొన్ని పళ్ళు దూరంగా, కొన్ని దగ్గరగా ఎందుకు?",
+   "kw": "comb wide thin teeth tangles hair class 1 how things work",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My comb has two sides. Did the maker forget to make them the same? 🤔",
+     "te": "నా దువ్వెనలో రెండు రకాల పళ్ళు. ఒకేలా చేయడం మర్చిపోయారా? 🤔",
+     "b": [
+      "| | |  ||||||"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Try the wide teeth first on messy hair.",
+     "te": "కాదు. చిక్కు పడిన జుట్టుకి ముందు దూరం పళ్ళు వాడి చూడు.",
+     "b": [
+      "| | | 1st"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "They slide through and do not pull much!",
+     "te": "తేలిగ్గా జారిపోతున్నాయి, ఎక్కువ లాగట్లేదు!",
+     "b": [
+      "😌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wide teeth open big knots. Then close teeth make the hair neat.",
+     "te": "దూరం పళ్ళు పెద్ద చిక్కులు విడదీస్తాయి. తర్వాత దగ్గర పళ్ళు జుట్టుని నీట్‌గా చేస్తాయి.",
+     "b": [
+      "|||||| 2nd"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Wide first, close next.* 💇",
+     "te": "ట్రిక్: *ముందు దూరం, తర్వాత దగ్గర.* 💇",
+     "b": [
+      "1 ➡️ 2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which teeth do you use first on knots?",
+     "o": [
+      "Wide ones",
+      "Close ones",
+      "None"
+     ],
+     "a": 0,
+     "re": "Which side pulls less?",
+     "q_te": "చిక్కులకి ముందు ఏ పళ్ళు?",
+     "o_te": [
+      "దూరంగా ఉన్నవి",
+      "దగ్గరగా ఉన్నవి",
+      "ఏవీ వద్దు"
+     ],
+     "re_te": "ఏ వైపు తక్కువ లాగుతుంది?"
+    },
+    {
+     "q": "What are close teeth good for?",
+     "o": [
+      "Making hair neat",
+      "Cutting hair",
+      "Drying hair"
+     ],
+     "a": 0,
+     "re": "Think of the second step.",
+     "q_te": "దగ్గర పళ్ళు దేనికి?",
+     "o_te": [
+      "జుట్టు నీట్‌గా చేయడానికి",
+      "జుట్టు కత్తిరించడానికి",
+      "జుట్టు ఆరబెట్టడానికి"
+     ],
+     "re_te": "రెండో పని గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why do we not start with the close teeth?",
+     "o": [
+      "They may pull the knots hard",
+      "They have a bad smell",
+      "They make hair wet"
+     ],
+     "a": 0,
+     "re": "Think what happens when a knot meets a tiny gap.",
+     "q_te": "దగ్గర పళ్ళతో ఎందుకు మొదలుపెట్టం?",
+     "o_te": [
+      "చిక్కుల్ని గట్టిగా లాగొచ్చు",
+      "వాటికి చెడు వాసన",
+      "జుట్టు తడిపేస్తాయి"
+     ],
+     "re_te": "చిన్న సందులో చిక్కు పడితే ఏమవుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "People have used combs of wood, bone and horn since very long ago. 🪮",
+     "te": "చాలా పాత కాలం నుంచే జనం చెక్క, ఎముక, కొమ్ము దువ్వెనలు వాడారు. 🪮",
+     "b": [
+      "wood comb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181al4",
+   "t": "A long stick under the clothes line – why?",
+   "t_te": "బట్టల తీగ కింద పొడవు కర్ర ఎందుకు?",
+   "kw": "clothes line prop stick sag heavy wet class 1 how things work",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our wet bedsheet is touching the ground! 🧺",
+     "te": "మన తడి దుప్పటి నేలకి తగులుతోంది! 🧺",
+     "b": [
+      "~~~ ⬇️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wet clothes are heavy. They pull the line down in the middle.",
+     "te": "తడి బట్టలు బరువు. అవి తీగని మధ్యలో కిందకి లాగుతాయి.",
+     "b": [
+      "\\__/"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can we lift it without holding it all day?",
+     "te": "రోజంతా పట్టుకోకుండా పైకి ఎత్తగలమా?",
+     "b": [
+      "⬆️ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. A forked stick stands under the line and holds up the middle.",
+     "te": "అవును. చివర చీలిన కర్రని తీగ కింద నిలబెడితే మధ్యభాగాన్ని పైకి పట్టుకుంటుంది.",
+     "b": [
+      "/\\ Y"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Sagging middle? Give it a leg.* 🦵",
+     "te": "ట్రిక్: *మధ్యలో వంగిందా? కాలు పెట్టు.* 🦵",
+     "b": [
+      "Y"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does the line bend down?",
+     "o": [
+      "Wet clothes are heavy",
+      "The Sun pushes it",
+      "The line is sleepy"
+     ],
+     "a": 0,
+     "re": "What did we hang on it?",
+     "q_te": "తీగ కిందకి ఎందుకు వంగుతుంది?",
+     "o_te": [
+      "తడి బట్టల బరువు వల్ల",
+      "ఎండ తోయడం వల్ల",
+      "తీగకి నిద్ర వచ్చి"
+     ],
+     "re_te": "దాని మీద ఏం వేశాం?"
+    },
+    {
+     "q": "Where does the stick help most?",
+     "o": [
+      "Near the middle",
+      "Far from the line",
+      "Inside the bucket"
+     ],
+     "a": 0,
+     "re": "Where does it hang lowest?",
+     "q_te": "కర్ర ఎక్కడ పెడితే బాగా సాయం?",
+     "o_te": [
+      "మధ్య దగ్గర",
+      "తీగకి దూరంగా",
+      "బకెట్ లోపల"
+     ],
+     "re_te": "ఎక్కడ ఎక్కువ కిందకి ఉంది?"
+    },
+    {
+     "q": "As the clothes dry, the line feels ...",
+     "o": [
+      "lighter",
+      "heavier",
+      "wetter"
+     ],
+     "a": 0,
+     "re": "Where did the water go?",
+     "q_te": "బట్టలు ఆరాక తీగ మీద బరువు ...",
+     "o_te": [
+      "తగ్గుతుంది",
+      "పెరుగుతుంది",
+      "ఇంకా తడుస్తుంది"
+     ],
+     "re_te": "నీళ్ళు ఎక్కడికి పోయాయి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Big bridges have tall legs under them too, to hold up the long road. 🌉",
+     "te": "పెద్ద వంతెనల కింద కూడా పొడవు రోడ్డుని మోయడానికి ఎత్తైన స్తంభాలు ఉంటాయి. 🌉",
+     "b": [
+      "🌉"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181al5",
+   "t": "The net lets air in – why not mosquitoes?",
+   "t_te": "దోమతెరలో గాలి వస్తుంది – దోమ ఎందుకు రాదు?",
+   "kw": "mosquito net tiny holes air class 1 how things work",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A mosquito net has so many holes. Will mosquitoes not come in? 🦟",
+     "te": "దోమతెరలో ఎన్నో రంధ్రాలు ఉన్నాయి. దోమలు రావా? 🦟",
+     "b": [
+      "▦ 🦟"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look close. Each hole is very, very small.",
+     "te": "దగ్గరగా చూడు. ఒక్కో రంధ్రం చాలా చిన్నది.",
+     "b": [
+      "▦ tiny"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the mosquito is too big for the hole!",
+     "te": "అయితే దోమ ఆ రంధ్రంలో పట్టదన్నమాట!",
+     "b": [
+      "🦟 > ▫️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. Air is made of bits far too small to see, so it passes. Keep the edges tucked in.",
+     "te": "అవును. గాలిలోని కణాలు కంటికి కనపడనంత చిన్నవి, అందుకే దూరిపోతాయి. తెర అంచులు పరుపు కిందకి దోపు.",
+     "b": [
+      "air ✅ 🦟 ❌"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Small in, big stay out.* 🕸️",
+     "te": "ట్రిక్: *చిన్నవి లోపలికి, పెద్దవి బయటే.* 🕸️",
+     "b": [
+      "air ✅"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why can the mosquito not get in?",
+     "o": [
+      "It is bigger than the holes",
+      "It is afraid of white",
+      "It cannot fly"
+     ],
+     "a": 0,
+     "re": "Compare the sizes.",
+     "q_te": "దోమ లోపలికి ఎందుకు రాలేదు?",
+     "o_te": [
+      "రంధ్రం కంటే పెద్దది కాబట్టి",
+      "తెలుపు అంటే భయం",
+      "అది ఎగరలేదు"
+     ],
+     "re_te": "సైజులు పోల్చి చూడు."
+    },
+    {
+     "q": "What passes through the net?",
+     "o": [
+      "Air",
+      "A ball",
+      "A cat"
+     ],
+     "a": 0,
+     "re": "Something too tiny to see.",
+     "q_te": "తెరలోంచి ఏది వెళ్తుంది?",
+     "o_te": [
+      "గాలి",
+      "బంతి",
+      "పిల్లి"
+     ],
+     "re_te": "కంటికి కనపడనంత చిన్నది."
+    },
+    {
+     "q": "The net has a big tear. What to do?",
+     "o": [
+      "Tell a grown-up to mend it",
+      "Make it bigger",
+      "Leave it open"
+     ],
+     "a": 0,
+     "re": "A big hole lets things in.",
+     "q_te": "తెర పెద్దగా చిరిగింది. ఏం చేయాలి?",
+     "o_te": [
+      "కుట్టమని పెద్దవాళ్ళకి చెప్పాలి",
+      "ఇంకా పెద్దది చేయాలి",
+      "అలాగే వదిలేయాలి"
+     ],
+     "re_te": "పెద్ద కన్నంలోంచి లోపలికి వచ్చేస్తాయి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some windows have a fine mesh too, so fresh air comes and insects stay out. 🪟",
+     "te": "కొన్ని కిటికీలకి కూడా సన్న జాలీ ఉంటుంది. గాలి వస్తుంది, పురుగులు బయటే ఉంటాయి. 🪟",
+     "b": [
+      "🪟 ▦"
+     ]
+    }
+   ]
+  }
+ ]
+}

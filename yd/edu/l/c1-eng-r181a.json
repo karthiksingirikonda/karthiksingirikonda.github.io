@@ -1,0 +1,570 @@
+{
+ "id": "c1-eng-r181a",
+ "ls": [
+  {
+   "id": "c1-r181ae1",
+   "t": "ring, king – what do n and g do together?",
+   "t_te": "ring, king – n, g కలిస్తే ఏమవుతుంది?",
+   "kw": "ng ending sound ring king sing class 1 english",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In ring I will say n, and then a big g. 💍",
+     "te": "ring లో n అని, తర్వాత గట్టిగా g అంటా. 💍",
+     "b": [
+      "r-i-n-g ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Try it softly. n and g join into one sound at the end.",
+     "te": "మెల్లగా అను. చివర n, g కలిసి ఒకే శబ్దం అవుతాయి.",
+     "b": [
+      "ng"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "ringgg… it hums in my nose!",
+     "te": "ringgg… ముక్కులో ఝుమ్మంటోంది!",
+     "b": [
+      "👃 ng"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. king, sing and long end the same way.",
+     "te": "అవును. king, sing, long కూడా అలాగే ముగుస్తాయి.",
+     "b": [
+      "king · sing · long"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *n and g hold hands and hum.* 🎵",
+     "te": "ట్రిక్: *n, g కలిస్తే ఝుమ్.* 🎵",
+     "b": [
+      "ng 🎵"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which word ends like ring?",
+     "o": [
+      "king",
+      "kin",
+      "kit"
+     ],
+     "a": 0,
+     "re": "Say each one. Which hums at the end?",
+     "q_te": "ring లాగా ముగిసే పదం ఏది?",
+     "o_te": [
+      "king",
+      "kin",
+      "kit"
+     ],
+     "re_te": "ఒక్కొక్కటి అను. చివర ఏది ఝుమ్మంటుంది?"
+    },
+    {
+     "q": "Fill it: si__",
+     "o": [
+      "ng",
+      "t",
+      "p"
+     ],
+     "a": 0,
+     "re": "A bird does this with its voice.",
+     "q_te": "నింపు: si__",
+     "o_te": [
+      "ng",
+      "t",
+      "p"
+     ],
+     "re_te": "పక్షి గొంతుతో చేసే పని."
+    },
+    {
+     "q": "Where do you feel the ng hum?",
+     "o": [
+      "In the nose",
+      "In the knee",
+      "In the toes"
+     ],
+     "a": 0,
+     "re": "Say sing and hold the end.",
+     "q_te": "ng ఝుమ్ ఎక్కడ తెలుస్తుంది?",
+     "o_te": [
+      "ముక్కులో",
+      "మోకాలిలో",
+      "కాలి వేళ్ళలో"
+     ],
+     "re_te": "sing అని చివర సాగదీయి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "ang, ing, ong and ung are all friends of this sound. 🔔",
+     "te": "ang, ing, ong, ung అన్నీ ఈ శబ్దం స్నేహితులే. 🔔",
+     "b": [
+      "ang ing ong ung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ae2",
+   "t": "bell and hill – why two l's at the end?",
+   "t_te": "bell, hill – చివర రెండు l లు ఎందుకు?",
+   "kw": "double l ending bell hill doll spelling class 1 english",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I wrote bel. It rings! 🔔",
+     "te": "నేను bel అని రాశా. 🔔",
+     "b": [
+      "bel ❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In many short words, the last l comes twice. Write bell.",
+     "te": "చాలా చిన్న పదాల్లో చివర l రెండుసార్లు వస్తుంది. bell అని రాయి.",
+     "b": [
+      "bell ✅"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Do I say l two times?",
+     "te": "l ని రెండుసార్లు పలకాలా?",
+     "b": [
+      "l l ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No, only once. hill, doll and ball are like this too.",
+     "te": "లేదు, ఒక్కసారే. hill, doll, ball కూడా ఇంతే.",
+     "b": [
+      "hill · doll · ball"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Short word, l at the end? Often two.* ✌️",
+     "te": "ట్రిక్: *చిన్న పదం చివర l? చాలాసార్లు రెండు.* ✌️",
+     "b": [
+      "ll"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which spelling is right?",
+     "o": [
+      "hill",
+      "hil",
+      "hile"
+     ],
+     "a": 0,
+     "re": "Think how you wrote bell.",
+     "q_te": "ఏ స్పెల్లింగ్ సరైనది?",
+     "o_te": [
+      "hill",
+      "hil",
+      "hile"
+     ],
+     "re_te": "bell ఎలా రాశావో గుర్తు చేసుకో."
+    },
+    {
+     "q": "In doll, how many times do we say the l sound?",
+     "o": [
+      "Once",
+      "Twice",
+      "Not at all"
+     ],
+     "a": 0,
+     "re": "Say it aloud and listen.",
+     "q_te": "doll లో l శబ్దం ఎన్నిసార్లు పలుకుతాం?",
+     "o_te": [
+      "ఒక్కసారి",
+      "రెండుసార్లు",
+      "అస్సలు పలకం"
+     ],
+     "re_te": "గట్టిగా అని విను."
+    },
+    {
+     "q": "Fill it: we__",
+     "o": [
+      "ll",
+      "l",
+      "lle"
+     ],
+     "a": 0,
+     "re": "It is a short word, like bell.",
+     "q_te": "నింపు: we__",
+     "o_te": [
+      "ll",
+      "l",
+      "lle"
+     ],
+     "re_te": "bell లాంటి చిన్న పదం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some words end with one l, like owl and girl. 🦉",
+     "te": "owl, girl లాంటి కొన్ని పదాలు ఒక్క l తోనే ముగుస్తాయి. 🦉",
+     "b": [
+      "owl · girl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ae3",
+   "t": "Why does q walk with its friend u?",
+   "t_te": "q ఎప్పుడూ u తోనే ఎందుకు వస్తుంది?",
+   "kw": "q u queen quick quiet spelling class 1 english",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I wrote qeen for the lady with a crown. 👑",
+     "te": "కిరీటం పెట్టుకున్న ఆమెని qeen అని రాశా. 👑",
+     "b": [
+      "qeen ❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "q likes to hold u by the hand. Write queen.",
+     "te": "q కి u చెయ్యి పట్టుకోవడం ఇష్టం. queen అని రాయి.",
+     "b": [
+      "queen ✅"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is it the same in other words?",
+     "te": "వేరే పదాల్లో కూడా అంతేనా?",
+     "b": [
+      "quick · quiet"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In most English words, yes. And together they sound like kw.",
+     "te": "చాలా ఇంగ్లీష్ పదాల్లో అంతే. రెండూ కలిసి kw లా పలుకుతాయి.",
+     "b": [
+      "qu = kw"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *See q, bring u.* 🤝",
+     "te": "ట్రిక్: *q కనిపిస్తే u తీసుకురా.* 🤝",
+     "b": [
+      "q + u"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which spelling is right?",
+     "o": [
+      "queen",
+      "qeen",
+      "kween"
+     ],
+     "a": 0,
+     "re": "Who must stand next to q?",
+     "q_te": "ఏ స్పెల్లింగ్ సరైనది?",
+     "o_te": [
+      "queen",
+      "qeen",
+      "kween"
+     ],
+     "re_te": "q పక్కన ఎవరు ఉండాలి?"
+    },
+    {
+     "q": "Which letter usually comes after q?",
+     "o": [
+      "u",
+      "a",
+      "z"
+     ],
+     "a": 0,
+     "re": "Think of quick.",
+     "q_te": "q తర్వాత సాధారణంగా ఏ అక్షరం వస్తుంది?",
+     "o_te": [
+      "u",
+      "a",
+      "z"
+     ],
+     "re_te": "quick గుర్తు చేసుకో."
+    },
+    {
+     "q": "qu sounds like ...",
+     "o": [
+      "kw",
+      "sh",
+      "ch"
+     ],
+     "a": 0,
+     "re": "Say queen very slowly.",
+     "q_te": "qu ఎలా పలుకుతుంది?",
+     "o_te": [
+      "kw",
+      "sh",
+      "ch"
+     ],
+     "re_te": "queen చాలా నెమ్మదిగా అను."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A few words borrowed from other places have q without u, like Qatar, a country. 🌍",
+     "te": "వేరే భాషల నుంచి వచ్చిన కొన్ని పేర్లలో u లేకుండా q ఉంటుంది, Qatar అనే దేశం లాగా. 🌍",
+     "b": [
+      "Qatar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ae4",
+   "t": "was or saw – where do your eyes start?",
+   "t_te": "was, saw – ఏ వైపు నుంచి చదవాలి?",
+   "kw": "was saw read left to right letter order class 1 english",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I read saw as was. They have the same letters! 👀",
+     "te": "saw ని was అని చదివేశా. రెండిట్లో అక్షరాలు అవే! 👀",
+     "b": [
+      "saw · was"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put your finger under the left letter and move it right.",
+     "te": "ఎడమ వైపు అక్షరం కింద వేలు పెట్టి కుడి వైపుకి జరుపు.",
+     "b": [
+      "➡️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "s first, then a, then w. It is saw!",
+     "te": "ముందు s, తర్వాత a, తర్వాత w. ఇది saw!",
+     "b": [
+      "s a w"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. saw means you looked. was tells how something used to be.",
+     "te": "అవును. saw అంటే చూశాను. was అంటే అప్పుడు ఎలా ఉందో చెప్పేది.",
+     "b": [
+      "I saw a cat. It was small."
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Finger goes left to right.* 👉",
+     "te": "ట్రిక్: *వేలు ఎడమ నుంచి కుడికి.* 👉",
+     "b": [
+      "➡️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where do we start reading an English word?",
+     "o": [
+      "At the left",
+      "At the right",
+      "In the middle"
+     ],
+     "a": 0,
+     "re": "Watch your finger in the lesson.",
+     "q_te": "ఇంగ్లీష్ పదం ఏ వైపు నుంచి చదువుతాం?",
+     "o_te": [
+      "ఎడమ నుంచి",
+      "కుడి నుంచి",
+      "మధ్య నుంచి"
+     ],
+     "re_te": "పాఠంలో వేలు ఎటు వెళ్ళిందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "I ___ a parrot yesterday.",
+     "o": [
+      "saw",
+      "was",
+      "sat"
+     ],
+     "a": 0,
+     "re": "You used your eyes.",
+     "q_te": "I ___ a parrot yesterday.",
+     "o_te": [
+      "saw",
+      "was",
+      "sat"
+     ],
+     "re_te": "నువ్వు కళ్ళతో చేసిన పని."
+    },
+    {
+     "q": "Read n-o from the left. It says ...",
+     "o": [
+      "no",
+      "on",
+      "in"
+     ],
+     "a": 0,
+     "re": "First letter first.",
+     "q_te": "n-o ఎడమ నుంచి చదివితే ...",
+     "o_te": [
+      "no",
+      "on",
+      "in"
+     ],
+     "re_te": "మొదటి అక్షరం ముందు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some languages, like Urdu, are read from right to left. ⬅️",
+     "te": "Urdu లాంటి కొన్ని భాషలని కుడి నుంచి ఎడమకి చదువుతారు. ⬅️",
+     "b": [
+      "⬅️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ae5",
+   "t": "my and baby – why does y sound different?",
+   "t_te": "my, baby – y శబ్దం ఎందుకు మారింది?",
+   "kw": "y at end says eye or ee my fly baby class 1 english",
+   "steps": [
+    {
+     "w": "g",
+     "en": "my ends in y. baby ends in y. Same sound! 👶",
+     "te": "my చివర y, baby చివర y. శబ్దం ఒకటే! 👶",
+     "b": [
+      "my · baby"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Say them. In my, y says eye.",
+     "te": "అని చూడు. my లో y 'ఐ' అంటుంది.",
+     "b": [
+      "my → ఐ"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And in baby it says ee!",
+     "te": "baby లో మాత్రం 'ఈ' అంటోంది!",
+     "b": [
+      "baby → ఈ"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. fly and cry are like my. happy and puppy are like baby.",
+     "te": "అవును. fly, cry అనేవి my లాగా. happy, puppy అనేవి baby లాగా.",
+     "b": [
+      "fly · happy"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Tiny my says eye, long baby says ee.* 👶",
+     "te": "ట్రిక్: *చిన్న my 'ఐ', పొడవు baby 'ఈ'.* 👶",
+     "b": [
+      "y = ఐ / ఈ"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "In which word does y say eye?",
+     "o": [
+      "sky",
+      "baby",
+      "puppy"
+     ],
+     "a": 0,
+     "re": "Say each one and listen to the end.",
+     "q_te": "ఏ పదంలో y 'ఐ' అంటుంది?",
+     "o_te": [
+      "sky",
+      "baby",
+      "puppy"
+     ],
+     "re_te": "ఒక్కొక్కటి అని చివర విను."
+    },
+    {
+     "q": "In which word does y say ee?",
+     "o": [
+      "happy",
+      "fly",
+      "cry"
+     ],
+     "a": 0,
+     "re": "Think of the sound at the end of baby.",
+     "q_te": "ఏ పదంలో y 'ఈ' అంటుంది?",
+     "o_te": [
+      "happy",
+      "fly",
+      "cry"
+     ],
+     "re_te": "baby చివర శబ్దం గుర్తు చేసుకో."
+    },
+    {
+     "q": "Fill it: fl_",
+     "o": [
+      "y",
+      "ee",
+      "i"
+     ],
+     "a": 0,
+     "re": "Which letter ends my?",
+     "q_te": "నింపు: fl_",
+     "o_te": [
+      "y",
+      "ee",
+      "i"
+     ],
+     "re_te": "my చివర ఏ అక్షరం ఉంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "At the start, y has one more sound, as in yes and yellow. 💛",
+     "te": "పదం మొదట్లో y కి ఇంకో శబ్దం ఉంది, yes, yellow లాగా. 💛",
+     "b": [
+      "yes · yellow"
+     ]
+    }
+   ]
+  }
+ ]
+}

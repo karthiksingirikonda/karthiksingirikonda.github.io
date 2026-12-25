@@ -1,0 +1,570 @@
+{
+ "id": "c1-comp-r181a",
+ "ls": [
+  {
+   "id": "c1-r181ac1",
+   "t": "An envelope on the phone – where is the paper?",
+   "t_te": "ఫోన్‌లో కవరు బొమ్మ – కాగితం ఏది?",
+   "kw": "envelope icon mail message class 1 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I see an envelope picture on Amma’s phone. Is a letter inside? ✉️",
+     "te": "అమ్మ ఫోన్‌లో కవరు బొమ్మ ఉంది. లోపల ఉత్తరం ఉందా? ✉️",
+     "b": [
+      "✉️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not a paper one. The picture stands for mail or messages.",
+     "te": "కాగితం ఉత్తరం కాదు. ఆ బొమ్మ మెయిల్ లేదా మెసేజ్‌లకి గుర్తు.",
+     "b": [
+      "✉️ = message"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why use an envelope then?",
+     "te": "మరి కవరు బొమ్మే ఎందుకు?",
+     "b": [
+      "✉️ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "People used to send letters in envelopes, so everyone understands it. Ask a grown-up before you open one.",
+     "te": "జనం ఉత్తరాలు కవరులో పెట్టి పంపేవాళ్ళు, అందుకే అందరికీ అర్థమవుతుంది. తెరిచే ముందు పెద్దవాళ్ళని అడుగు.",
+     "b": [
+      "📮 ➡️ 📱"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Envelope means someone wrote.* ✉️",
+     "te": "ట్రిక్: *కవరు అంటే ఎవరో రాశారు.* ✉️",
+     "b": [
+      "✉️ = 📝"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The envelope picture is for ...",
+     "o": [
+      "messages",
+      "games",
+      "photos of food"
+     ],
+     "a": 0,
+     "re": "What did an envelope carry long ago?",
+     "q_te": "కవరు బొమ్మ దేనికి?",
+     "o_te": [
+      "మెసేజ్‌లకి",
+      "ఆటలకి",
+      "భోజనం ఫోటోలకి"
+     ],
+     "re_te": "ఇంతకు ముందు కవరులో ఏం పంపేవారు?"
+    },
+    {
+     "q": "A new message from a stranger comes. What do you do?",
+     "o": [
+      "Tell a grown-up",
+      "Reply with your address",
+      "Send your photo"
+     ],
+     "a": 0,
+     "re": "Who can check if it is safe?",
+     "q_te": "తెలియని వాళ్ళ నుంచి మెసేజ్ వస్తే?",
+     "o_te": [
+      "పెద్దవాళ్ళకి చెప్పాలి",
+      "మన అడ్రస్ పంపాలి",
+      "మన ఫోటో పంపాలి"
+     ],
+     "re_te": "అది మంచిదో కాదో ఎవరు చూడగలరు?"
+    },
+    {
+     "q": "A small picture that stands for something is called an ...",
+     "o": [
+      "icon",
+      "island",
+      "insect"
+     ],
+     "a": 0,
+     "re": "Think of the little pictures on the screen.",
+     "q_te": "ఒక పనికి గుర్తుగా ఉండే చిన్న బొమ్మని ఏమంటారు?",
+     "o_te": [
+      "icon",
+      "island",
+      "insect"
+     ],
+     "re_te": "స్క్రీన్ మీది బుల్లి బొమ్మలు గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The @ sign is often seen in mail addresses. 📧",
+     "te": "మెయిల్ అడ్రస్‌లలో @ గుర్తు కనిపిస్తుంది. 📧",
+     "b": [
+      "@"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ac2",
+   "t": "The little round glass – what will it find?",
+   "t_te": "గుండ్రటి అద్దం బొమ్మ – అది ఏం వెతుకుతుంది?",
+   "kw": "search magnifying glass icon find class 1 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "There are so many photos. I cannot find the one with our dog! 🐶",
+     "te": "ఫోటోలు చాలా ఉన్నాయి. మన కుక్కపిల్ల ఫోటో దొరకట్లేదు! 🐶",
+     "b": [
+      "🖼️🖼️🖼️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look for the little round glass with a handle. 🔍",
+     "te": "పిడి ఉన్న గుండ్రటి అద్దం బొమ్మ కోసం చూడు. 🔍",
+     "b": [
+      "🔍"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What will it do?",
+     "te": "అది ఏం చేస్తుంది?",
+     "b": [
+      "🔍 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is for search. Type a word, like dog, and many apps show what matches.",
+     "te": "అది search. dog లాంటి పదం టైప్ చేస్తే చాలా యాప్‌లు దానికి సరిపోయేవి చూపిస్తాయి.",
+     "b": [
+      "🔍 dog"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Lost on screen? Hunt the glass.* 🔍",
+     "te": "ట్రిక్: *స్క్రీన్‌లో కనపడట్లేదా? అద్దం బొమ్మ వెతుకు.* 🔍",
+     "b": [
+      "🔍 = find"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The round glass with a handle means ...",
+     "o": [
+      "search",
+      "sleep",
+      "switch off"
+     ],
+     "a": 0,
+     "re": "Think what a detective does with it.",
+     "q_te": "పిడి ఉన్న గుండ్రటి అద్దం అంటే ...",
+     "o_te": [
+      "వెతకడం",
+      "నిద్ర",
+      "ఆఫ్ చేయడం"
+     ],
+     "re_te": "డిటెక్టివ్ దీన్ని పట్టుకుని ఏం చేస్తాడో ఆలోచించు."
+    },
+    {
+     "q": "After tapping it, what do you do?",
+     "o": [
+      "Type what you want",
+      "Shake the phone",
+      "Blow on it"
+     ],
+     "a": 0,
+     "re": "The computer must know the word.",
+     "q_te": "దాన్ని నొక్కాక ఏం చేయాలి?",
+     "o_te": [
+      "కావలసింది టైప్ చేయాలి",
+      "ఫోన్ ఊపాలి",
+      "దాని మీద ఊదాలి"
+     ],
+     "re_te": "నీకు ఏం కావాలో కంప్యూటర్‌కి తెలియాలి."
+    },
+    {
+     "q": "You type a wrong spelling. What may happen?",
+     "o": [
+      "It may not find it",
+      "The phone turns yellow",
+      "The dog barks"
+     ],
+     "a": 0,
+     "re": "The words must match.",
+     "q_te": "స్పెల్లింగ్ తప్పుగా టైప్ చేస్తే?",
+     "o_te": [
+      "దొరకకపోవచ్చు",
+      "ఫోన్ పసుపుగా అవుతుంది",
+      "కుక్క మొరుగుతుంది"
+     ],
+     "re_te": "పదాలు సరిపోవాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A real magnifying glass makes small things look big. 🐜",
+     "te": "నిజమైన భూతద్దం చిన్న వస్తువులని పెద్దగా చూపిస్తుంది. 🐜",
+     "b": [
+      "🔍 🐜"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ac3",
+   "t": "An arrow pointing down – what is coming?",
+   "t_te": "కిందకి చూపే బాణం – ఏం వస్తోంది?",
+   "kw": "download arrow save to phone ask grown-up class 1 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "There is an arrow pointing down under a video. Shall I tap it? ⬇️",
+     "te": "వీడియో కింద కిందకి చూపే బాణం ఉంది. నొక్కనా? ⬇️",
+     "b": [
+      "⬇️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait. It often means download: bring a copy into this device.",
+     "te": "ఆగు. అది చాలాసార్లు download: ఈ ఫోన్‌లోకి ఒక కాపీ తెచ్చుకోవడం.",
+     "b": [
+      "☁️ ⬇️ 📱"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is that bad?",
+     "te": "అది చెడ్డదా?",
+     "b": [
+      "⬇️ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not always, but it fills space and some files are not safe. So a grown-up decides.",
+     "te": "ఎప్పుడూ కాదు. కానీ చోటు నింపేస్తుంది, కొన్ని ఫైల్స్ మంచివి కావు. అందుకే పెద్దవాళ్ళు నిర్ణయించాలి.",
+     "b": [
+      "ask first ✋"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Down arrow: ask, then tap.* ✋",
+     "te": "ట్రిక్: *కింది బాణం: అడిగాకే నొక్కు.* ✋",
+     "b": [
+      "✋ ⬇️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Download means ...",
+     "o": [
+      "a copy comes into your device",
+      "the phone falls down",
+      "the sound gets lower"
+     ],
+     "a": 0,
+     "re": "Think what travels down the arrow.",
+     "q_te": "download అంటే ...",
+     "o_te": [
+      "మన ఫోన్‌లోకి కాపీ రావడం",
+      "ఫోన్ కింద పడటం",
+      "సౌండ్ తగ్గడం"
+     ],
+     "re_te": "బాణం వెంట ఏం వస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "Before downloading, you should ...",
+     "o": [
+      "ask a grown-up",
+      "tap very fast",
+      "close your eyes"
+     ],
+     "a": 0,
+     "re": "Who knows if it is safe?",
+     "q_te": "download చేసే ముందు ...",
+     "o_te": [
+      "పెద్దవాళ్ళని అడగాలి",
+      "చాలా వేగంగా నొక్కాలి",
+      "కళ్ళు మూసుకోవాలి"
+     ],
+     "re_te": "అది మంచిదో కాదో ఎవరికి తెలుస్తుంది?"
+    },
+    {
+     "q": "Too many downloads can ...",
+     "o": [
+      "fill the storage",
+      "make the phone lighter",
+      "charge the battery"
+     ],
+     "a": 0,
+     "re": "Each file needs room.",
+     "q_te": "ఎక్కువ download చేస్తే ...",
+     "o_te": [
+      "స్టోరేజ్ నిండిపోతుంది",
+      "ఫోన్ తేలికవుతుంది",
+      "బ్యాటరీ ఛార్జ్ అవుతుంది"
+     ],
+     "re_te": "ప్రతి ఫైల్‌కి చోటు కావాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The opposite is upload: sending a copy from your device, often shown by an up arrow. ⬆️",
+     "te": "దీనికి వ్యతిరేకం upload: మన ఫోన్ నుంచి కాపీ పంపడం. దానికి తరచూ పైకి బాణం ఉంటుంది. ⬆️",
+     "b": [
+      "⬆️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ac4",
+   "t": "I open the camera – why do I see my own face?",
+   "t_te": "కెమెరా తెరిస్తే నా ముఖమే ఎందుకు కనిపిస్తోంది?",
+   "kw": "front back camera switch turn icon class 1 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I want a photo of the flower, but I see my own nose! 👃",
+     "te": "పువ్వు ఫోటో తీద్దామంటే నా ముక్కే కనిపిస్తోంది! 👃",
+     "b": [
+      "🤳"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many phones have two cameras: one facing you and one on the back.",
+     "te": "చాలా ఫోన్‌లలో రెండు వైపులా కెమెరాలు ఉంటాయి: ఒకటి మన వైపు, ఒకటి వెనక వైపు.",
+     "b": [
+      "📱 front · back"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How do I change to the other one?",
+     "te": "రెండో దానికి ఎలా మారాలి?",
+     "b": [
+      "🔄 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Tap the little picture with arrows going round. It flips the camera.",
+     "te": "గుండ్రంగా తిరిగే బాణాల చిన్న బొమ్మ నొక్కు. కెమెరా మారుతుంది.",
+     "b": [
+      "🔄"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Wrong side? Tap the round arrows.* 🔄",
+     "te": "ట్రిక్: *తప్పు వైపా? గుండ్రటి బాణాలు నొక్కు.* 🔄",
+     "b": [
+      "🔄"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You see your own face. Which camera is on?",
+     "o": [
+      "The one facing you",
+      "The one on the back",
+      "No camera"
+     ],
+     "a": 0,
+     "re": "Which one can look at you?",
+     "q_te": "నీ ముఖం కనిపిస్తోంది. ఏ కెమెరా ఆన్‌లో ఉంది?",
+     "o_te": [
+      "మన వైపు ఉన్నది",
+      "వెనక వైపు ఉన్నది",
+      "ఏ కెమెరా లేదు"
+     ],
+     "re_te": "ఏది నిన్ను చూడగలదు?"
+    },
+    {
+     "q": "What changes the camera?",
+     "o": [
+      "The round arrows",
+      "The volume button only",
+      "Cleaning the screen"
+     ],
+     "a": 0,
+     "re": "Think of turning around.",
+     "q_te": "కెమెరాని మార్చేది ఏది?",
+     "o_te": [
+      "గుండ్రటి బాణాల బొమ్మ",
+      "సౌండ్ బటన్ మాత్రమే",
+      "స్క్రీన్ తుడవడం"
+     ],
+     "re_te": "వెనక్కి తిరగడం గుర్తు చేసుకో."
+    },
+    {
+     "q": "Before taking someone’s photo, you should ...",
+     "o": [
+      "ask them",
+      "hide",
+      "shout"
+     ],
+     "a": 0,
+     "re": "Is it their face?",
+     "q_te": "ఎవరి ఫోటో అయినా తీసే ముందు ...",
+     "o_te": [
+      "వాళ్ళని అడగాలి",
+      "దాక్కోవాలి",
+      "అరవాలి"
+     ],
+     "re_te": "ఆ ముఖం ఎవరిది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A photo you take of yourself is called a selfie. 🤳",
+     "te": "మన ఫోటో మనమే తీసుకుంటే దాన్ని selfie అంటారు. 🤳",
+     "b": [
+      "selfie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r181ac5",
+   "t": "A paper clip on the screen – what does it hold?",
+   "t_te": "స్క్రీన్ మీద క్లిప్ బొమ్మ – అది దేన్ని పట్టుకుంటుంది?",
+   "kw": "paper clip attach photo file message class 1 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Nanna is writing to Tatayya. I want my drawing to go with it. 🖍️",
+     "te": "నాన్న తాతయ్యకి మెసేజ్ రాస్తున్నారు. నా బొమ్మ కూడా వెళ్ళాలి. 🖍️",
+     "b": [
+      "✍️ + 🖼️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look for the paper clip picture. 📎",
+     "te": "పేపర్ క్లిప్ బొమ్మ కోసం చూడు. 📎",
+     "b": [
+      "📎"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But a clip holds papers!",
+     "te": "క్లిప్ అంటే కాగితాలు పట్టుకునేది కదా!",
+     "b": [
+      "📄📎📄"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, and here it means attach: fix a photo or file to the message. Nanna picks it and sends.",
+     "te": "అవును. ఇక్కడ దాని అర్థం attach: ఫోటో లేదా ఫైల్‌ని మెసేజ్‌కి జత చేయడం. నాన్న ఎంచుకుని పంపుతారు.",
+     "b": [
+      "📎 = attach"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Clip it to send it along.* 📎",
+     "te": "ట్రిక్: *క్లిప్ పెడితే వెంట వెళ్తుంది.* 📎",
+     "b": [
+      "📎 ➡️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The paper clip means ...",
+     "o": [
+      "attach a file",
+      "cut a file",
+      "colour a file"
+     ],
+     "a": 0,
+     "re": "What does a clip do to papers?",
+     "q_te": "పేపర్ క్లిప్ అంటే ...",
+     "o_te": [
+      "ఫైల్ జత చేయడం",
+      "ఫైల్ కత్తిరించడం",
+      "ఫైల్‌కి రంగు వేయడం"
+     ],
+     "re_te": "క్లిప్ కాగితాలని ఏం చేస్తుంది?"
+    },
+    {
+     "q": "What can you attach?",
+     "o": [
+      "A photo of your drawing",
+      "A real mango",
+      "Your shoe"
+     ],
+     "a": 0,
+     "re": "It must be inside the device.",
+     "q_te": "ఏది attach చేయొచ్చు?",
+     "o_te": [
+      "నీ బొమ్మ ఫోటో",
+      "నిజమైన మామిడిపండు",
+      "నీ బూటు"
+     ],
+     "re_te": "అది ఫోన్ లోపల ఉండేదై ఉండాలి."
+    },
+    {
+     "q": "Who should check before it is sent?",
+     "o": [
+      "A grown-up",
+      "Nobody",
+      "A toy"
+     ],
+     "a": 0,
+     "re": "Who knows the right person to send to?",
+     "q_te": "పంపే ముందు ఎవరు చూడాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళు",
+      "ఎవరూ వద్దు",
+      "బొమ్మ"
+     ],
+     "re_te": "ఎవరికి పంపాలో సరిగ్గా ఎవరికి తెలుసు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A real paper clip is just one bent wire. 📎",
+     "te": "నిజమైన పేపర్ క్లిప్ వంచిన ఒక్క తీగ మాత్రమే. 📎",
+     "b": [
+      "📎 wire"
+     ]
+    }
+   ]
+  }
+ ]
+}
