@@ -1,0 +1,610 @@
+{
+ "id": "ukg-num-r17u",
+ "ls": [
+  {
+   "id": "ukg-r17u01",
+   "t": "Whistle! – how many did the cooker give?",
+   "t_te": "విజిల్! – కుక్కర్ ఎన్ని విజిల్స్ వేసింది?",
+   "kw": "counting sounds whistles fingers listen ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Amma says, 'Tell me when there are 3 whistles.' But I can't see a whistle! 👂",
+     "te": "అమ్మ '3 విజిల్స్ అయ్యాక చెప్పు' అంది. కానీ విజిల్ కనబడదు కదా! 👂",
+     "a": [
+      "👩 3️⃣ 👂"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "You can count sounds too. Stay far from the stove and listen.",
+     "te": "శబ్దాలని కూడా లెక్కపెట్టొచ్చు. పొయ్యికి దూరంగా ఉండి విను.",
+     "a": [
+      "🚫🔥 👂"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Sheee! That is one. I put up one finger.",
+     "te": "స్స్స్! ఇది ఒకటి. ఒక వేలు ఎత్తుతా.",
+     "a": [
+      "☝️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Keep the finger up. The next whistle gets the next finger.",
+     "te": "ఆ వేలు అలాగే ఉంచు. తర్వాతి విజిల్‌కి ఇంకో వేలు.",
+     "a": [
+      "✌️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Three fingers are up. Amma, three whistles!",
+     "te": "మూడు వేళ్ళు లేచాయి. అమ్మా, మూడు విజిల్స్!",
+     "a": [
+      "3️⃣ 📣"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One sound, one finger!*",
+     "te": "ట్రిక్: *ఒక శబ్దం, ఒక వేలు!*",
+     "b": [
+      "👂 → ☝️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How can we remember how many sounds we heard?",
+     "o": [
+      "put up a finger each time",
+      "shut our ears",
+      "clap all the time"
+     ],
+     "a": 0,
+     "re": "How can you save each one, so you don't forget?",
+     "q_te": "ఎన్ని శబ్దాలు విన్నామో ఎలా గుర్తు పెట్టుకోవాలి?",
+     "o_te": [
+      "ప్రతిసారీ ఒక వేలు ఎత్తాలి",
+      "చెవులు మూసుకోవాలి",
+      "చప్పట్లు కొడుతూనే ఉండాలి"
+     ],
+     "re_te": "మర్చిపోకుండా ఒక్కొక్కటి ఎలా దాచుకోవాలో ఆలోచించు."
+    },
+    {
+     "q": "You hear: tap, tap. Then tap, tap. How many taps?",
+     "o": [
+      "4",
+      "2",
+      "5"
+     ],
+     "a": 0,
+     "re": "Say each tap softly with a finger.",
+     "q_te": "విన్నావు: టక్, టక్. తర్వాత టక్, టక్. ఎన్ని?",
+     "o_te": [
+      "4",
+      "2",
+      "5"
+     ],
+     "re_te": "ప్రతి టక్‌కి ఒక వేలు పెట్టి చూడు."
+    },
+    {
+     "q": "Where do we stand while we count whistles?",
+     "o": [
+      "away from the stove",
+      "touching the cooker",
+      "on top of a stool near it"
+     ],
+     "a": 0,
+     "re": "Hot things are only for grown-ups.",
+     "q_te": "విజిల్స్ లెక్కపెట్టేటప్పుడు ఎక్కడ ఉండాలి?",
+     "o_te": [
+      "పొయ్యికి దూరంగా",
+      "కుక్కర్‌ని ముట్టుకుని",
+      "దాని పక్కన స్టూల్ ఎక్కి"
+     ],
+     "re_te": "వేడి వస్తువులు పెద్దవాళ్ళకే."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Close your eyes and count claps that a grown-up makes. 👏",
+     "te": "కళ్ళు మూసుకుని పెద్దవాళ్ళు కొట్టే చప్పట్లు లెక్కపెట్టు. 👏",
+     "b": [
+      "👏 → ☝️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u02",
+   "t": "Five rupees! – can I get the balloon?",
+   "t_te": "ఐదు రూపాయలు! – బెలూన్ వస్తుందా?",
+   "kw": "enough money rupees balloon price more less shop ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I have 5 rupees. The balloon costs 3 rupees. 🎈",
+     "te": "నా దగ్గర 5 రూపాయలు ఉన్నాయి. బెలూన్ 3 రూపాయలు. 🎈",
+     "a": [
+      "🖐️ 🎈"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Show 5 fingers. That is your money.",
+     "te": "5 వేళ్ళు చూపించు. అదే నీ డబ్బు.",
+     "a": [
+      "🖐️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now fold 3 fingers for the balloon.",
+     "te": "ఇప్పుడు బెలూన్ కోసం 3 వేళ్ళు ముడువు.",
+     "a": [
+      "✌️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I folded all 3! And 2 fingers are still up.",
+     "te": "3 వేళ్ళూ ముడవగలిగా! ఇంకా 2 వేళ్ళు మిగిలాయి.",
+     "a": [
+      "✌️ 🙂"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 5 rupees is *enough*. I get 2 rupees back!",
+     "te": "అంటే 5 రూపాయలు *సరిపోతాయి*. 2 రూపాయలు తిరిగి వస్తాయి!",
+     "a": [
+      "🎈 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fold the price. Could you fold it all? Enough!*",
+     "te": "ట్రిక్: *ధర ఎంతో అన్ని వేళ్ళు ముడువు. అన్నీ ముడవగలిగావా? సరిపోతుంది!*",
+     "b": [
+      "🖐️ → ✌️ → 🎈"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You have 5 rupees. The balloon is 3. Is it enough?",
+     "o": [
+      "yes, and some is left",
+      "no, not at all",
+      "only on Sunday"
+     ],
+     "a": 0,
+     "re": "Fold fingers and look.",
+     "q_te": "నీ దగ్గర 5 రూపాయలు. బెలూన్ 3. సరిపోతాయా?",
+     "o_te": [
+      "అవును, కొంత మిగులుతుంది",
+      "లేదు, అస్సలు సరిపోవు",
+      "ఆదివారం మాత్రమే"
+     ],
+     "re_te": "వేళ్ళు ముడిచి చూడు."
+    },
+    {
+     "q": "You have 2 rupees. The toy is 6. Is it enough?",
+     "o": [
+      "no, we need more",
+      "yes, and some is left",
+      "yes, just right"
+     ],
+     "a": 0,
+     "re": "Which number is bigger, yours or the toy's?",
+     "q_te": "నీ దగ్గర 2 రూపాయలు. బొమ్మ 6. సరిపోతాయా?",
+     "o_te": [
+      "లేదు, ఇంకా కావాలి",
+      "అవును, కొంత మిగులుతుంది",
+      "అవును, సరిగ్గా సరిపోతాయి"
+     ],
+     "re_te": "నీ అంకె పెద్దదా, బొమ్మ అంకె పెద్దదా?"
+    },
+    {
+     "q": "What do we check before buying?",
+     "o": [
+      "if our money is enough",
+      "if the shop is blue",
+      "if it is raining"
+     ],
+     "a": 0,
+     "re": "Think about your coins and the price.",
+     "q_te": "కొనే ముందు ఏం చూస్తాం?",
+     "o_te": [
+      "మన డబ్బు సరిపోతుందా అని",
+      "షాపు నీలంగా ఉందా అని",
+      "వాన పడుతోందా అని"
+     ],
+     "re_te": "నీ నాణేలు, వస్తువు ధర గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Ask a grown-up to let you pay at the shop and count what comes back. 👩",
+     "te": "షాపులో నువ్వే డబ్బు ఇస్తానని పెద్దవాళ్ళని అడుగు. తిరిగి ఎంత వచ్చిందో లెక్కపెట్టు. 👩",
+     "b": [
+      "👩 🧒 🛒"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u03",
+   "t": "The dice says 3! – which box do I count first?",
+   "t_te": "పాచికలో 3! – ఏ గడి నుంచి లెక్కపెట్టాలి?",
+   "kw": "board game dice move boxes count start ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My coin is on a box. The dice says 3. 🎲",
+     "te": "నా కాయిన్ ఒక గడిలో ఉంది. పాచికలో 3 పడింది. 🎲",
+     "a": [
+      "🎲 3️⃣"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I say 'one' on my own box. Then two, three.",
+     "te": "నేను ఉన్న గడినే 'ఒకటి' అంటాను. తర్వాత రెండు, మూడు.",
+     "a": [
+      "👇 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait! You have not moved yet at 'one'.",
+     "te": "ఆగు! 'ఒకటి' అన్నప్పుడు నువ్వు ఇంకా కదలలేదు.",
+     "a": [
+      "✋"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Jump to the *next* box, and then say 'one'.",
+     "te": "*పక్క* గడికి జరిగాకే 'ఒకటి' అను.",
+     "a": [
+      "⬜ ➡️ 1️⃣"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "One, two, three! Now I moved 3 boxes.",
+     "te": "ఒకటి, రెండు, మూడు! ఇప్పుడు 3 గళ్ళు జరిగా.",
+     "a": [
+      "1️⃣ 2️⃣ 3️⃣ ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Move first, then say the number!*",
+     "te": "ట్రిక్: *ముందు జరుపు, తర్వాత అంకె చెప్పు!*",
+     "b": [
+      "➡️ → 🗣️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "When do you say 'one'?",
+     "o": [
+      "after moving to the next box",
+      "before moving at all",
+      "after the game ends"
+     ],
+     "a": 0,
+     "re": "Count only your jumps.",
+     "q_te": "'ఒకటి' ఎప్పుడు అనాలి?",
+     "o_te": [
+      "పక్క గడికి జరిగాక",
+      "అసలు జరగక ముందే",
+      "ఆట అయిపోయాక"
+     ],
+     "re_te": "నీ కదలికలనే లెక్కపెట్టు."
+    },
+    {
+     "q": "Boxes are 1, 2, 3, 4, 5, 6. Your coin is on 2. The dice says 3. Where do you land?",
+     "o": [
+      "5",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "re": "Put a finger on 2 and take the jumps one by one.",
+     "q_te": "గళ్ళు 1, 2, 3, 4, 5, 6. నీ కాయిన్ 2 మీద ఉంది. 3 పడింది. ఎక్కడికి చేరతావు?",
+     "o_te": [
+      "5",
+      "4",
+      "3"
+     ],
+     "re_te": "2 మీద వేలు పెట్టి ఒక్కో గడి జరుపు."
+    },
+    {
+     "q": "How many boxes do you move for a 1?",
+     "o": [
+      "one",
+      "none",
+      "two"
+     ],
+     "a": 0,
+     "re": "Look at the number on the dice.",
+     "q_te": "1 పడితే ఎన్ని గళ్ళు జరపాలి?",
+     "o_te": [
+      "ఒకటి",
+      "ఏదీ లేదు",
+      "రెండు"
+     ],
+     "re_te": "పాచిక మీద అంకె చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Draw boxes on paper and play with a grown-up. 🎲",
+     "te": "కాగితం మీద గళ్ళు గీసి పెద్దవాళ్ళతో ఆడు. 🎲",
+     "b": [
+      "⬜⬜⬜ 🎲"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u04",
+   "t": "The hens won't stand still! – how do I count them?",
+   "t_te": "కోళ్ళు ఒక చోట నిలవవు! – ఎలా లెక్కపెట్టాలి?",
+   "kw": "counting moving things hens door one by one ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The hens run here and there. I keep losing count! 🐔",
+     "te": "కోళ్ళు అటూ ఇటూ పరుగెడుతున్నాయి. లెక్క తప్పుతోంది! 🐔",
+     "a": [
+      "🐔 💨 🐔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait till evening. They go into their home by one small door.",
+     "te": "సాయంత్రం దాకా ఆగు. అవి ఒక చిన్న తలుపులోంచి గూటిలోకి వెళ్తాయి.",
+     "a": [
+      "🌇 🚪"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Stand back and watch the door. One hen goes in, one finger goes up.",
+     "te": "దూరంగా నిలబడి తలుపు చూడు. ఒక కోడి లోపలికి వెళ్తే, ఒక వేలు ఎత్తు.",
+     "a": [
+      "🐔 → 🚪 ☝️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "One, two, three, four! All are in.",
+     "te": "ఒకటి, రెండు, మూడు, నాలుగు! అన్నీ లోపలికి వెళ్ళాయి.",
+     "a": [
+      "🐔🐔🐔🐔"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No hen got counted two times!",
+     "te": "ఏ కోడినీ రెండుసార్లు లెక్కపెట్టలేదు!",
+     "a": [
+      "4️⃣ ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One door, one by one!*",
+     "te": "ట్రిక్: *ఒకే తలుపు, ఒక్కొక్కటిగా!*",
+     "b": [
+      "🐔 → 🚪 → ☝️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why was it hard to count at first?",
+     "o": [
+      "the hens kept moving",
+      "hens have no numbers",
+      "it was too quiet"
+     ],
+     "a": 0,
+     "re": "What were the hens doing?",
+     "q_te": "మొదట లెక్కపెట్టడం ఎందుకు కష్టమైంది?",
+     "o_te": [
+      "కోళ్ళు కదులుతూనే ఉన్నాయి",
+      "కోళ్ళకి అంకెలు ఉండవు",
+      "చాలా నిశ్శబ్దంగా ఉంది"
+     ],
+     "re_te": "కోళ్ళు ఏం చేస్తున్నాయో గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Where is it easy to count them?",
+     "o": [
+      "at the small door",
+      "while they all run",
+      "with eyes shut"
+     ],
+     "a": 0,
+     "re": "Where do they pass one at a time?",
+     "q_te": "ఎక్కడ లెక్కపెట్టడం సులువు?",
+     "o_te": [
+      "చిన్న తలుపు దగ్గర",
+      "అన్నీ పరుగెడుతున్నప్పుడు",
+      "కళ్ళు మూసుకుని"
+     ],
+     "re_te": "అవి ఒక్కొక్కటిగా ఎక్కడ దాటుతాయి?"
+    },
+    {
+     "q": "When do we put up a finger?",
+     "o": [
+      "when one hen goes in",
+      "when a hen says cluck",
+      "every time we blink"
+     ],
+     "a": 0,
+     "re": "Match your finger to each bird.",
+     "q_te": "వేలు ఎప్పుడు ఎత్తాలి?",
+     "o_te": [
+      "ఒక కోడి లోపలికి వెళ్ళినప్పుడు",
+      "కోడి కొక్కొక్కో అన్నప్పుడు",
+      "కళ్ళు ఆర్పిన ప్రతిసారీ"
+     ],
+     "re_te": "ప్రతి పక్షికి వేలు జత చెయ్యి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Count friends the same way as they come in through the class door. 🚪",
+     "te": "క్లాస్ తలుపులోంచి లోపలికి వచ్చే ఫ్రెండ్స్‌ని కూడా ఇలాగే లెక్కపెట్టు. 🚪",
+     "b": [
+      "🧒 → 🚪"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u05",
+   "t": "Find page 7! – turn ahead or turn back?",
+   "t_te": "7వ పేజీ ఎక్కడ? – ముందుకా, వెనక్కా?",
+   "kw": "page number book find forward back bigger smaller ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The picture of the lion is on page 7. 🦁",
+     "te": "సింహం బొమ్మ 7వ పేజీలో ఉంది. 🦁",
+     "a": [
+      "📖 7️⃣"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Open the book. Look at the small number at the bottom.",
+     "te": "పుస్తకం తెరువు. కింద ఉన్న చిన్న అంకె చూడు.",
+     "a": [
+      "📖 👀"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I see 4. Where is 7?",
+     "te": "4 కనిపిస్తోంది. 7 ఎక్కడ?",
+     "a": [
+      "4️⃣ ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "7 comes *after* 4. So turn ahead: 5, 6, 7!",
+     "te": "4 *తర్వాత* 7 వస్తుంది. కాబట్టి ముందుకు తిప్పు: 5, 6, 7!",
+     "a": [
+      "➡️ 5️⃣ 6️⃣ 7️⃣"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "If you see 9, you went too far. Turn back.",
+     "te": "9 కనిపిస్తే చాలా ముందుకి వెళ్ళావు. వెనక్కి తిప్పు.",
+     "a": [
+      "9️⃣ ⬅️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Small number? Go ahead. Big number? Go back!*",
+     "te": "ట్రిక్: *అంకె చిన్నదా? ముందుకు. అంకె పెద్దదా? వెనక్కి!*",
+     "b": [
+      "4 ➡️ 7 ⬅️ 9"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You want page 7. You see page 4. What now?",
+     "o": [
+      "turn ahead",
+      "turn back",
+      "shut the book"
+     ],
+     "a": 0,
+     "re": "Say the numbers from 4. Is 7 coming?",
+     "q_te": "నీకు 7వ పేజీ కావాలి. 4వ పేజీ కనిపిస్తోంది. ఏం చేయాలి?",
+     "o_te": [
+      "ముందుకు తిప్పాలి",
+      "వెనక్కి తిప్పాలి",
+      "పుస్తకం మూసేయాలి"
+     ],
+     "re_te": "4 నుంచి అంకెలు చెప్పు. 7 ఎటు వస్తుంది?"
+    },
+    {
+     "q": "You want page 7. You see page 9. What now?",
+     "o": [
+      "turn back",
+      "turn ahead",
+      "stop right here"
+     ],
+     "a": 0,
+     "re": "Is 9 before or after your page?",
+     "q_te": "నీకు 7వ పేజీ కావాలి. 9వ పేజీ కనిపిస్తోంది. ఏం చేయాలి?",
+     "o_te": [
+      "వెనక్కి తిప్పాలి",
+      "ముందుకు తిప్పాలి",
+      "ఇక్కడే ఆగాలి"
+     ],
+     "re_te": "9 నీ పేజీకి ముందా, తర్వాతా?"
+    },
+    {
+     "q": "Where is the page number here?",
+     "o": [
+      "at the bottom",
+      "inside the lion",
+      "under the bed"
+     ],
+     "a": 0,
+     "re": "Look at the edges of the page.",
+     "q_te": "ఇక్కడ పేజీ అంకె ఎక్కడ ఉంది?",
+     "o_te": [
+      "కింద",
+      "సింహం లోపల",
+      "మంచం కింద"
+     ],
+     "re_te": "పేజీ అంచుల దగ్గర చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some books put the number at the top. Go and check yours! 📚",
+     "te": "కొన్ని పుస్తకాల్లో అంకె పైన ఉంటుంది. నీ పుస్తకాలు చూడు! 📚",
+     "b": [
+      "📚 👀"
+     ]
+    }
+   ]
+  }
+ ]
+}

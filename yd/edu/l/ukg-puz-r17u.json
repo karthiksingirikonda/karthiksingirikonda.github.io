@@ -1,0 +1,610 @@
+{
+ "id": "ukg-puz-r17u",
+ "ls": [
+  {
+   "id": "ukg-r17u16",
+   "t": "Three friends, three fruits! – who has the mango?",
+   "t_te": "ముగ్గురు ఫ్రెండ్స్, మూడు పళ్ళు! – మామిడి ఎవరిది?",
+   "kw": "who has which fruit clues elimination puzzle ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anu, Babu and Ravi each have one fruit: banana, apple, mango. 🍌🍎🥭",
+     "te": "అను, బాబు, రవి దగ్గర తలా ఒక పండు: అరటి, ఆపిల్, మామిడి. 🍌🍎🥭",
+     "a": [
+      "👧 👦 👦"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Clue one: Anu has the banana.",
+     "te": "మొదటి క్లూ: అను దగ్గర అరటి ఉంది.",
+     "a": [
+      "👧 🍌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Clue two: Babu says, 'My fruit is red.'",
+     "te": "రెండో క్లూ: బాబు 'నా పండు ఎర్రది' అంటున్నాడు.",
+     "a": [
+      "👦 🔴"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So Babu has the apple. Banana and apple are gone!",
+     "te": "అంటే బాబుది ఆపిల్. అరటి, ఆపిల్ అయిపోయాయి!",
+     "a": [
+      "👦 🍎"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Only the mango is left. Ravi has it!",
+     "te": "మిగిలింది మామిడి ఒక్కటే. అది రవిది!",
+     "a": [
+      "👦 🥭 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Cross out what is taken!*",
+     "te": "ట్రిక్: *తీసేసుకున్న వాటిని కొట్టేయ్!*",
+     "b": [
+      "❌ ❌ → ✅"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Sita and Gopi have a ball and a doll. Sita has the ball. What has Gopi?",
+     "o": [
+      "the doll",
+      "the ball",
+      "nothing"
+     ],
+     "a": 0,
+     "re": "Take away what Sita holds.",
+     "q_te": "సీత, గోపి దగ్గర ఒక బంతి, ఒక బొమ్మ ఉన్నాయి. సీత దగ్గర బంతి. గోపి దగ్గర ఏముంది?",
+     "o_te": [
+      "బొమ్మ",
+      "బంతి",
+      "ఏమీ లేదు"
+     ],
+     "re_te": "సీత పట్టుకున్నది పక్కన పెట్టు."
+    },
+    {
+     "q": "Cups: red, blue, green. It is not red and not blue. Which is it?",
+     "o": [
+      "green",
+      "red",
+      "blue"
+     ],
+     "a": 0,
+     "re": "Fold one finger for each 'not'.",
+     "q_te": "కప్పులు: ఎరుపు, నీలం, ఆకుపచ్చ. అది ఎరుపు కాదు, నీలం కాదు. ఏది?",
+     "o_te": [
+      "ఆకుపచ్చ",
+      "ఎరుపు",
+      "నీలం"
+     ],
+     "re_te": "'కాదు' అన్నవాటిని కొట్టేసి చూడు."
+    },
+    {
+     "q": "What do we do with a fruit that is already taken?",
+     "o": [
+      "cross it out",
+      "give it to everyone",
+      "count it twice"
+     ],
+     "a": 0,
+     "re": "Each friend has a different one.",
+     "q_te": "ఎవరికో వెళ్ళిపోయిన పండుని ఏం చేయాలి?",
+     "o_te": [
+      "కొట్టేయాలి",
+      "అందరికీ ఇవ్వాలి",
+      "రెండుసార్లు లెక్కపెట్టాలి"
+     ],
+     "re_te": "ఒక్కొక్కరిది వేరే పండు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Make your own puzzle with three toys and ask Amma. 🧸",
+     "te": "మూడు బొమ్మలతో నీ పజిల్ చేసి అమ్మని అడుగు. 🧸",
+     "b": [
+      "🧸 🚗 ⚽"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u17",
+   "t": "Two roads to the park! – which is shorter?",
+   "t_te": "పార్క్‌కి రెండు దారులు! – ఏది దగ్గర?",
+   "kw": "short long path count squares compare puzzle ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "On my paper, two roads go to the park. 🛝",
+     "te": "నా కాగితం మీద పార్క్‌కి రెండు దారులు ఉన్నాయి. 🛝",
+     "a": [
+      "🏠 ↗️↘️ 🛝"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Both look nice. Which one is shorter?",
+     "te": "రెండూ బాగున్నాయి. ఏది దగ్గర?",
+     "a": [
+      "❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each road is made of same-size boxes. Count them.",
+     "te": "రెండు దారుల్లో ఒకే సైజు గళ్ళు ఉన్నాయి. లెక్కపెట్టు.",
+     "a": [
+      "⬜⬜⬜"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The red road has 4 boxes. The blue road has 6.",
+     "te": "ఎర్ర దారిలో 4 గళ్ళు. నీలం దారిలో 6.",
+     "a": [
+      "🟥4️⃣ 🟦6️⃣"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "4 is less than 6. The red road is shorter!",
+     "te": "6 కంటే 4 తక్కువ. ఎర్ర దారే దగ్గర!",
+     "a": [
+      "🟥 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fewer same-size boxes, shorter road!*",
+     "te": "ట్రిక్: *గళ్ళు తక్కువైతే దారి దగ్గర!*",
+     "b": [
+      "⬜ < ⬜⬜"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "One road has 5 boxes, one has 3. Which is shorter?",
+     "o": [
+      "the 3-box road",
+      "the 5-box road",
+      "they are equal"
+     ],
+     "a": 0,
+     "re": "Which one needs fewer steps?",
+     "q_te": "ఒక దారిలో 5 గళ్ళు, ఇంకోదానిలో 3. ఏది దగ్గర?",
+     "o_te": [
+      "3 గళ్ళ దారి",
+      "5 గళ్ళ దారి",
+      "రెండూ సమానం"
+     ],
+     "re_te": "ఏ దారిలో తక్కువ అడుగులు పడతాయి?"
+    },
+    {
+     "q": "To compare two roads, the boxes must be...",
+     "o": [
+      "the same size",
+      "different sizes",
+      "painted with stars"
+     ],
+     "a": 0,
+     "re": "Think of a fair game.",
+     "q_te": "రెండు దారులు పోల్చాలంటే గళ్ళు...",
+     "o_te": [
+      "ఒకే సైజు ఉండాలి",
+      "వేరు వేరు సైజుల్లో ఉండాలి",
+      "నక్షత్రాలతో ఉండాలి"
+     ],
+     "re_te": "న్యాయంగా పోల్చడం గురించి ఆలోచించు."
+    },
+    {
+     "q": "Both roads have 4 boxes. What can we say?",
+     "o": [
+      "both are equally long",
+      "the first is shorter",
+      "the second is shorter"
+     ],
+     "a": 0,
+     "re": "Look at the two numbers.",
+     "q_te": "రెండు దారుల్లోనూ 4 గళ్ళే. అంటే?",
+     "o_te": [
+      "రెండూ సమాన దూరం",
+      "మొదటిది దగ్గర",
+      "రెండోది దగ్గర"
+     ],
+     "re_te": "రెండు అంకెలు చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Draw two paths for a toy car and count the boxes. 🚗",
+     "te": "బొమ్మ కారుకి రెండు దారులు గీసి గళ్ళు లెక్కపెట్టు. 🚗",
+     "b": [
+      "🚗 ⬜⬜"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u18",
+   "t": "Three keys! – which one opens the box?",
+   "t_te": "మూడు తాళంచెవులు! – డబ్బా తెరిచేది ఏది?",
+   "kw": "two clues colour and dots key lock match puzzle ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A paper lock has a red colour and 2 dots. 🔒",
+     "te": "కాగితం తాళం ఎరుపు రంగులో ఉంది, దాని మీద 2 చుక్కలు. 🔒",
+     "a": [
+      "🔒 🔴 ••"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I pick the first red key. It has 3 dots. It does not match!",
+     "te": "మొదటి ఎర్ర తాళంచెవి తీశా. దానికి 3 చుక్కలు. సరిపోలేదు!",
+     "a": [
+      "🔴 ••• ❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "One thing alike is not enough. Check *both* clues.",
+     "te": "ఒక్కటి కలిస్తే చాలదు. *రెండు* గుర్తులూ చూడు.",
+     "a": [
+      "✌️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "First keep the red keys. Then count their dots.",
+     "te": "ముందు ఎర్రవి పక్కకు తీ. తర్వాత చుక్కలు లెక్కపెట్టు.",
+     "a": [
+      "🔴 → ••"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The red key with 2 dots is the one!",
+     "te": "2 చుక్కలున్న ఎర్ర తాళంచెవే సరైనది!",
+     "a": [
+      "🔑 🔴 •• ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Two clues, check two times!*",
+     "te": "ట్రిక్: *రెండు గుర్తులు, రెండుసార్లు సరిచూడు!*",
+     "b": [
+      "🎨 ✅ + • ✅"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The lock is blue with 1 dot. Which key?",
+     "o": [
+      "blue with 1 dot",
+      "blue with 2 dots",
+      "red with 1 dot"
+     ],
+     "a": 0,
+     "re": "Check the colour, then count.",
+     "q_te": "తాళం నీలం, 1 చుక్క. ఏ తాళంచెవి?",
+     "o_te": [
+      "నీలం, 1 చుక్క",
+      "నీలం, 2 చుక్కలు",
+      "ఎరుపు, 1 చుక్క"
+     ],
+     "re_te": "రంగు చూసి, తర్వాత లెక్కపెట్టు."
+    },
+    {
+     "q": "Find a big, round thing.",
+     "o": [
+      "a car wheel",
+      "a button",
+      "a door"
+     ],
+     "a": 0,
+     "re": "Say yes or no to 'big', then to 'round'.",
+     "q_te": "పెద్దగా, గుండ్రంగా ఉన్నది కనుక్కో.",
+     "o_te": [
+      "కారు చక్రం",
+      "గుండీ",
+      "తలుపు"
+     ],
+     "re_te": "ముందు 'పెద్దదా', తర్వాత 'గుండ్రమా' అని అడుగు."
+    },
+    {
+     "q": "A key has the right colour but wrong dots. Is it the one?",
+     "o": [
+      "no",
+      "yes",
+      "yes, on Monday"
+     ],
+     "a": 0,
+     "re": "How many clues must match?",
+     "q_te": "రంగు సరిపోయింది, చుక్కలు సరిపోలేదు. అదేనా?",
+     "o_te": [
+      "కాదు",
+      "అవును",
+      "అవును, సోమవారం"
+     ],
+     "re_te": "ఎన్ని గుర్తులు కలవాలి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Draw paper keys with colours and dots. Ask a friend to match them. 🔑",
+     "te": "రంగులు, చుక్కలతో కాగితం తాళంచెవులు గీయి. ఫ్రెండ్‌ని జత చేయమను. 🔑",
+     "b": [
+      "🔑 🔒"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u19",
+   "t": "Turn two cards! – where was the mango?",
+   "t_te": "రెండు కార్డులు తిప్పు! – మామిడి ఎక్కడ?",
+   "kw": "memory game pairs cards remember place puzzle ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "4 cards are face down: 2 mangoes and 2 balls hide there. 🃏",
+     "te": "4 కార్డులు బోర్లా ఉన్నాయి: 2 మామిడి, 2 బంతి బొమ్మలు దాక్కున్నాయి. 🃏",
+     "a": [
+      "🂠 🂠 🂠 🂠"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Turn two cards. Do they match?",
+     "te": "రెండు కార్డులు తిప్పు. ఒకేలా ఉన్నాయా?",
+     "a": [
+      "🥭 ⚽"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No. A mango and a ball.",
+     "te": "లేదు. ఒకటి మామిడి, ఒకటి బంతి.",
+     "a": [
+      "❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Turn them back. But *remember the place*: mango at the left end.",
+     "te": "మళ్ళీ బోర్లా పెట్టు. కానీ *చోటు గుర్తుంచుకో*: మామిడి ఎడమ చివర.",
+     "a": [
+      "🥭 📍"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Next I find a mango. I know where its pair is!",
+     "te": "తర్వాత ఇంకో మామిడి వస్తే, దాని జోడీ ఎక్కడో నాకు తెలుసు!",
+     "a": [
+      "🥭🥭 🎉"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *See it, say its place!*",
+     "te": "ట్రిక్: *చూడగానే చోటు పైకి చెప్పు!*",
+     "b": [
+      "👀 → 🗣️📍"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The two cards do not match. What next?",
+     "o": [
+      "turn them back and remember",
+      "keep both open",
+      "mix all the cards"
+     ],
+     "a": 0,
+     "re": "The game goes on, so keep the places the same.",
+     "q_te": "రెండు కార్డులు ఒకేలా లేవు. ఇప్పుడు?",
+     "o_te": [
+      "బోర్లా పెట్టి గుర్తుంచుకోవాలి",
+      "రెండూ తెరిచే ఉంచాలి",
+      "కార్డులన్నీ కలిపేయాలి"
+     ],
+     "re_te": "ఆట ఇంకా ఉంది. కార్డుల చోట్లు మారకూడదు."
+    },
+    {
+     "q": "What helps you win?",
+     "o": [
+      "remembering places",
+      "turning fast",
+      "blowing on cards"
+     ],
+     "a": 0,
+     "re": "What did you keep in your head?",
+     "q_te": "గెలవడానికి ఏది సాయం చేస్తుంది?",
+     "o_te": [
+      "చోట్లు గుర్తుంచుకోవడం",
+      "గబగబా తిప్పడం",
+      "కార్డుల మీద ఊదడం"
+     ],
+     "re_te": "నువ్వు బుర్రలో ఏం దాచుకున్నావు?"
+    },
+    {
+     "q": "You see a ball. You saw a ball before. What do you do?",
+     "o": [
+      "turn that old ball card",
+      "turn any card",
+      "stop the game"
+     ],
+     "a": 0,
+     "re": "Make a pair.",
+     "q_te": "బంతి కనబడింది. ముందు కూడా ఒక బంతి చూశావు. ఏం చేస్తావు?",
+     "o_te": [
+      "ఆ పాత బంతి కార్డు తిప్పుతా",
+      "ఏదో ఒక కార్డు తిప్పుతా",
+      "ఆట ఆపేస్తా"
+     ],
+     "re_te": "జోడీ కట్టాలంటే ఏం కావాలి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Start with 4 cards. When that is easy, try 6! 🧠",
+     "te": "4 కార్డులతో మొదలుపెట్టు. అది సులువైతే 6తో ఆడు! 🧠",
+     "b": [
+      "🂠🂠🂠🂠🂠🂠"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u20",
+   "t": "Cross the river! – only on round stones",
+   "t_te": "వాగు దాటు! – గుండ్రటి రాళ్ళ మీదే",
+   "kw": "follow rule path paper puzzle round stones finger ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "On my paper there is a river with shapes. They are stones. 🌊",
+     "te": "నా కాగితం మీద వాగు, అందులో ఆకారాలు ఉన్నాయి. అవే రాళ్ళు. 🌊",
+     "a": [
+      "🌊 ⚪ 🟥"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "One rule: your finger may touch *only round* stones.",
+     "te": "ఒకటే రూల్: నీ వేలు *గుండ్రటి* రాళ్ళనే ముట్టుకోవాలి.",
+     "a": [
+      "☝️ ⚪"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A square is very near. Can I touch it?",
+     "te": "చతురస్రం దగ్గరలోనే ఉంది. దాన్ని ముట్టుకోనా?",
+     "a": [
+      "🟥 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. It is near, but it is not round.",
+     "te": "వద్దు. దగ్గరే ఉంది, కానీ గుండ్రంగా లేదు.",
+     "a": [
+      "🟥 ❌"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Circle, circle, circle. My finger reached the other side!",
+     "te": "వృత్తం, వృత్తం, వృత్తం. నా వేలు అవతలికి చేరింది!",
+     "a": [
+      "⚪⚪⚪ 🏁"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Say the rule, then move!*",
+     "te": "ట్రిక్: *రూల్ చెప్పు, తర్వాత కదులు!*",
+     "b": [
+      "🗣️⚪ → ☝️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The rule is: only round. Which may your finger touch?",
+     "o": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "a": 0,
+     "re": "Which shape has no corners?",
+     "q_te": "రూల్: గుండ్రటివే. వేలు దేన్ని ముట్టుకోవచ్చు?",
+     "o_te": [
+      "వృత్తం",
+      "చతురస్రం",
+      "త్రిభుజం"
+     ],
+     "re_te": "మూలలు లేని ఆకారం ఏది?"
+    },
+    {
+     "q": "A square stone is very near. What do you do?",
+     "o": [
+      "leave it",
+      "touch it",
+      "touch it two times"
+     ],
+     "a": 0,
+     "re": "Say the rule first.",
+     "q_te": "చతురస్రం రాయి చాలా దగ్గరగా ఉంది. ఏం చేస్తావు?",
+     "o_te": [
+      "వదిలేస్తా",
+      "ముట్టుకుంటా",
+      "రెండుసార్లు ముట్టుకుంటా"
+     ],
+     "re_te": "ముందు రూల్ చెప్పుకో."
+    },
+    {
+     "q": "What do you do before every move?",
+     "o": [
+      "look and check the rule",
+      "shut both eyes",
+      "go very fast"
+     ],
+     "a": 0,
+     "re": "Think how you chose a stone.",
+     "q_te": "ప్రతిసారీ కదిలే ముందు ఏం చేయాలి?",
+     "o_te": [
+      "చూసి రూల్‌తో సరిపోల్చాలి",
+      "రెండు కళ్ళూ మూసుకోవాలి",
+      "చాలా వేగంగా వెళ్ళాలి"
+     ],
+     "re_te": "రాయిని ఎలా ఎంచుకున్నావో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Draw your own river and change the rule to 'only triangles'. ✏️",
+     "te": "నీ వాగు నువ్వే గీసి 'త్రిభుజాలే' అని రూల్ మార్చు. ✏️",
+     "b": [
+      "✏️ 🔺🔺"
+     ]
+    }
+   ]
+  }
+ ]
+}

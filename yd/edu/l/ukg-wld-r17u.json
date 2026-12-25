@@ -1,0 +1,618 @@
+{
+ "id": "ukg-wld-r17u",
+ "ls": [
+  {
+   "id": "ukg-r17u11",
+   "t": "Bump! – why is there a hump on the road?",
+   "t_te": "ధడేల్! – రోడ్డు మీద ఆ ఎత్తు ఎందుకు?",
+   "kw": "speed breaker hump road school slow vehicles ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our auto went slow, then up, then down. Bump! 🛺",
+     "te": "మన ఆటో నెమ్మదిగా వెళ్ళి, పైకి ఎక్కి, కిందికి దిగింది. ధడేల్! 🛺",
+     "a": [
+      "🛺 ⤴️ ⤵️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That hump is a *speed breaker*.",
+     "te": "ఆ ఎత్తునే *స్పీడ్ బ్రేకర్* అంటారు.",
+     "a": [
+      "🛣️ ⛰️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why did they put it near my school?",
+     "te": "నా స్కూల్ దగ్గర ఎందుకు పెట్టారు?",
+     "a": [
+      "🏫 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It makes every driver *slow down*, so people can stay safe.",
+     "te": "అది ప్రతి డ్రైవర్‌నీ *నెమ్మదిగా* వెళ్ళేలా చేస్తుంది. అప్పుడు జనం భద్రంగా ఉంటారు.",
+     "a": [
+      "🚗 🐢"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A slow car can stop sooner!",
+     "te": "నెమ్మదిగా వెళ్ళే కారు త్వరగా ఆగగలదు!",
+     "a": [
+      "🛑 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Hump means: slow down!*",
+     "te": "ట్రిక్: *ఎత్తు కనబడితే: నెమ్మది!*",
+     "b": [
+      "⛰️ → 🐢"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is a speed breaker for?",
+     "o": [
+      "to make vehicles slow",
+      "to make a slide",
+      "to hold rain water"
+     ],
+     "a": 0,
+     "re": "Think what the auto did before it.",
+     "q_te": "స్పీడ్ బ్రేకర్ ఎందుకు?",
+     "o_te": [
+      "వాహనాలు నెమ్మదించడానికి",
+      "జారుడుబండ కోసం",
+      "వాన నీళ్ళు ఆపడానికి"
+     ],
+     "re_te": "దాని దగ్గర ఆటో ఏం చేసిందో గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Where is it very useful?",
+     "o": [
+      "near a school",
+      "on a roof",
+      "inside a room"
+     ],
+     "a": 0,
+     "re": "Where do many children cross the road?",
+     "q_te": "అది ఎక్కడ బాగా ఉపయోగం?",
+     "o_te": [
+      "స్కూల్ దగ్గర",
+      "ఇంటి పైకప్పు మీద",
+      "గది లోపల"
+     ],
+     "re_te": "చాలా మంది పిల్లలు రోడ్డు ఎక్కడ దాటుతారు?"
+    },
+    {
+     "q": "Can we stop looking because there is a hump?",
+     "o": [
+      "no, still look both sides",
+      "yes, cars vanish there",
+      "yes, run across"
+     ],
+     "a": 0,
+     "re": "A slow car can move and hit, too.",
+     "q_te": "ఎత్తు ఉంది కదా అని చూడటం మానొచ్చా?",
+     "o_te": [
+      "లేదు, రెండు వైపులా చూడాలి",
+      "అవును, అక్కడ కార్లు మాయమవుతాయి",
+      "అవును, పరిగెత్తి దాటాలి"
+     ],
+     "re_te": "నెమ్మదిగా వచ్చే కారు కూడా తగలగలదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The road is never a place to play. Cross with a grown-up. 👨‍👧",
+     "te": "రోడ్డు ఆడుకునే చోటు కాదు. పెద్దవాళ్ళ చేయి పట్టుకుని దాటు. 👨‍👧",
+     "b": [
+      "👨‍👧 🚸"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u12",
+   "t": "Ding ding! – what is the school bell saying?",
+   "t_te": "గణ గణ! – స్కూల్ గంట ఏం చెబుతోంది?",
+   "kw": "school bell time break lunch home signal ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Ding ding ding! Everyone runs out. 🔔",
+     "te": "గణ గణ గణ! అందరూ బయటికి పరిగెడుతున్నారు. 🔔",
+     "a": [
+      "🔔 🧒🧒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A bell is a *message* for the whole school at once.",
+     "te": "గంట అనేది బడి అంతటికీ ఒకేసారి చెప్పే *కబురు*.",
+     "a": [
+      "🔔 📢"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "In the morning it says: school starts!",
+     "te": "పొద్దున అది చెబుతుంది: బడి మొదలైంది!",
+     "a": [
+      "🌅 🏫"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Later it says: lunch time. At last: home time!",
+     "te": "తర్వాత చెబుతుంది: భోజనం. చివర్లో: ఇంటికి!",
+     "a": [
+      "🍱 🏠"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Nobody has to go and tell every class!",
+     "te": "ప్రతి క్లాస్‌కీ వెళ్ళి చెప్పక్కర్లేదు!",
+     "a": [
+      "🙂 👍"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One bell, many ears!*",
+     "te": "ట్రిక్: *ఒక గంట, ఎన్నో చెవులు!*",
+     "b": [
+      "🔔 → 👂👂👂"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does a school ring a bell?",
+     "o": [
+      "to tell all children the time for something",
+      "to wake the fish",
+      "to make the floor clean"
+     ],
+     "a": 0,
+     "re": "Think what changes after it rings.",
+     "q_te": "బడిలో గంట ఎందుకు కొడతారు?",
+     "o_te": [
+      "ఏ పనికి టైమ్ అయిందో అందరికీ చెప్పడానికి",
+      "చేపల్ని లేపడానికి",
+      "నేల శుభ్రం చేయడానికి"
+     ],
+     "re_te": "అది మోగాక ఏం మారుతుందో ఆలోచించు."
+    },
+    {
+     "q": "The last bell of the day says...",
+     "o": [
+      "time to go home",
+      "time to come in",
+      "time to sleep in class"
+     ],
+     "a": 0,
+     "re": "What do you do after the last class?",
+     "q_te": "రోజు చివరి గంట చెబుతుంది...",
+     "o_te": [
+      "ఇంటికి వెళ్ళే టైమ్",
+      "లోపలికి వచ్చే టైమ్",
+      "క్లాసులో నిద్రపోయే టైమ్"
+     ],
+     "re_te": "చివరి క్లాస్ అయ్యాక నువ్వేం చేస్తావు?"
+    },
+    {
+     "q": "The home bell rings. What is the safe thing?",
+     "o": [
+      "walk out in a line",
+      "push and run",
+      "hide under the desk"
+     ],
+     "a": 0,
+     "re": "Many children use one door.",
+     "q_te": "ఇంటి గంట మోగింది. భద్రమైన పని ఏది?",
+     "o_te": [
+      "వరుసలో నడిచి వెళ్ళాలి",
+      "తోసుకుంటూ పరిగెత్తాలి",
+      "బల్ల కింద దాక్కోవాలి"
+     ],
+     "re_te": "ఒకే తలుపు నుంచి చాలా మంది వెళ్తారు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A phone alarm and a doorbell are also sounds that give a message. 📱",
+     "te": "ఫోన్ అలారం, కాలింగ్ బెల్ కూడా కబురు చెప్పే శబ్దాలే. 📱",
+     "b": [
+      "📱 🔔"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u13",
+   "t": "Which door? – the pictures on the toilets",
+   "t_te": "ఏ తలుపు? – టాయిలెట్ తలుపు మీద బొమ్మలు",
+   "kw": "toilet washroom door picture sign boy girl read ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "We are at a railway station. I need the toilet! 🚻",
+     "te": "మనం రైల్వే స్టేషన్‌లో ఉన్నాం. నాకు టాయిలెట్‌కి వెళ్ళాలి! 🚻",
+     "a": [
+      "🚉 🚻"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at the doors. Each has a small *picture*.",
+     "te": "తలుపులు చూడు. ప్రతి దాని మీద ఒక చిన్న *బొమ్మ* ఉంది.",
+     "a": [
+      "🚪🚹 🚪🚺"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "One picture is for gents, one is for ladies.",
+     "te": "ఒక బొమ్మ జెంట్స్‌కి, ఇంకోటి లేడీస్‌కి.",
+     "a": [
+      "🚹 🚺"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A wheelchair picture means: easy for a wheelchair to go in.",
+     "te": "చక్రాల కుర్చీ బొమ్మ అంటే: వీల్‌చైర్ సులువుగా లోపలికి వెళ్ళొచ్చు.",
+     "a": [
+      "♿"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I can read pictures before I can read words!",
+     "te": "పదాలు చదవకముందే నేను బొమ్మలు చదవగలను!",
+     "a": [
+      "👀 ✨"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Look at the picture, then push the door!*",
+     "te": "ట్రిక్: *ముందు బొమ్మ చూడు, తర్వాత తలుపు తెరువు!*",
+     "b": [
+      "👀 → 🚪"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How do we know which toilet door to use?",
+     "o": [
+      "by the picture on it",
+      "by knocking on the floor",
+      "by the colour of our bag"
+     ],
+     "a": 0,
+     "re": "Look before you push.",
+     "q_te": "ఏ టాయిలెట్ తలుపు వాడాలో ఎలా తెలుస్తుంది?",
+     "o_te": [
+      "దాని మీదున్న బొమ్మ చూసి",
+      "నేల మీద కొట్టి",
+      "మన బ్యాగ్ రంగు చూసి"
+     ],
+     "re_te": "తలుపు తోసే ముందు దాన్ని చూడు."
+    },
+    {
+     "q": "What does the ♿ picture show?",
+     "o": [
+      "a wheelchair can use it",
+      "a bus stops here",
+      "food is sold here"
+     ],
+     "a": 0,
+     "re": "What is the person in the picture sitting on?",
+     "q_te": "♿ బొమ్మ దేన్ని చూపిస్తుంది?",
+     "o_te": [
+      "వీల్‌చైర్ వాళ్ళు వాడొచ్చు",
+      "ఇక్కడ బస్ ఆగుతుంది",
+      "ఇక్కడ తిండి అమ్ముతారు"
+     ],
+     "re_te": "బొమ్మలోని మనిషి దేని మీద కూర్చున్నాడు?"
+    },
+    {
+     "q": "In a busy station, who takes you there?",
+     "o": [
+      "my grown-up",
+      "a stranger",
+      "I go all alone"
+     ],
+     "a": 0,
+     "re": "Stay with the one who brought you.",
+     "q_te": "రద్దీగా ఉన్న స్టేషన్‌లో నిన్ను అక్కడికి ఎవరు తీసుకెళ్తారు?",
+     "o_te": [
+      "మా పెద్దవాళ్ళు",
+      "తెలియని వాళ్ళు",
+      "నేను ఒక్కడినే వెళ్తా"
+     ],
+     "re_te": "నిన్ను తీసుకొచ్చిన వాళ్ళతోనే ఉండు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Wash your hands with soap after the toilet, every time. 🧼",
+     "te": "టాయిలెట్‌కి వెళ్ళొచ్చాక ప్రతిసారీ సబ్బుతో చేతులు కడుక్కో. 🧼",
+     "b": [
+      "🚻 → 🧼"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u14",
+   "t": "A long white stick! – how can I help?",
+   "t_te": "పొడవాటి తెల్ల కర్ర! – నేను ఎలా సాయం చేయాలి?",
+   "kw": "white cane blind cannot see help ask first kindness ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "That uncle taps the road with a white stick as he walks. Why? 🦯",
+     "te": "ఆ అంకుల్ తెల్ల కర్రతో రోడ్డుని తడుతూ నడుస్తున్నారు. ఎందుకు? 🦯",
+     "a": [
+      "🚶 🦯"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "He may not be able to see well. The stick *feels* the way for him.",
+     "te": "ఆయనకి సరిగ్గా కనబడకపోవచ్చు. ఆ కర్ర ఆయనకి దారిని *తడిమి* చెబుతుంది.",
+     "a": [
+      "🦯 👣"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "It finds steps, stones and holes!",
+     "te": "మెట్లు, రాళ్ళు, గుంటలు కర్రకి తెలిసిపోతాయి!",
+     "a": [
+      "🪨 🕳️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Do not pull him or the stick. First *ask*, 'Do you want help?'",
+     "te": "ఆయన్ని గానీ, కర్రని గానీ లాగకు. ముందు 'సాయం కావాలా?' అని *అడుగు*.",
+     "a": [
+      "🗣️ ❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I will tell my grown-up, and we will ask together.",
+     "te": "మా పెద్దవాళ్ళకి చెప్పి, ఇద్దరం కలిసి అడుగుతాం.",
+     "a": [
+      "👩‍👦 🤝"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Ask first, then help!*",
+     "te": "ట్రిక్: *ముందు అడుగు, తర్వాత సాయం!*",
+     "b": [
+      "🗣️ → 🤝"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What does the white stick do?",
+     "o": [
+      "it helps to feel the way",
+      "it catches fish",
+      "it paints the road"
+     ],
+     "a": 0,
+     "re": "Think why he taps the ground.",
+     "q_te": "తెల్ల కర్ర ఏం చేస్తుంది?",
+     "o_te": [
+      "దారి తెలుసుకోవడానికి సాయం చేస్తుంది",
+      "చేపలు పడుతుంది",
+      "రోడ్డుకి రంగు వేస్తుంది"
+     ],
+     "re_te": "ఆయన నేలని ఎందుకు తడుతున్నారో ఆలోచించు."
+    },
+    {
+     "q": "What do we do first?",
+     "o": [
+      "ask if help is wanted",
+      "pull his hand",
+      "take the stick"
+     ],
+     "a": 0,
+     "re": "He should choose.",
+     "q_te": "మొదట ఏం చేయాలి?",
+     "o_te": [
+      "సాయం కావాలా అని అడగాలి",
+      "చేయి పట్టి లాగాలి",
+      "కర్ర తీసుకోవాలి"
+     ],
+     "re_te": "ఏం కావాలో ఆయనే చెప్పాలి."
+    },
+    {
+     "q": "He is coming your way. What is kind?",
+     "o": [
+      "leave the path clear",
+      "stand still in front quietly",
+      "put a bag on the path"
+     ],
+     "a": 0,
+     "re": "Can he see you standing there?",
+     "q_te": "ఆయన నీ వైపే వస్తున్నారు. ఏది మంచి పని?",
+     "o_te": [
+      "దారి ఖాళీగా ఉంచాలి",
+      "చప్పుడు చేయకుండా ఎదురుగా నిలబడాలి",
+      "దారిలో బ్యాగ్ పెట్టాలి"
+     ],
+     "re_te": "నువ్వు అక్కడ ఉన్నది ఆయనకి కనబడుతుందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Do not leave toys or cycles on the footpath. Someone may trip. 🚲",
+     "te": "ఫుట్‌పాత్ మీద బొమ్మలు, సైకిళ్ళు వదలకు. ఎవరైనా తట్టుకుని పడొచ్చు. 🚲",
+     "b": [
+      "🚲 ❌ 🚶"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u15",
+   "t": "Whose bottle is this? – I found it!",
+   "t_te": "ఈ బాటిల్ ఎవరిది? – నాకు దొరికింది!",
+   "kw": "found lost not mine give to teacher honest ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I found a blue water bottle on the bench. 🔵",
+     "te": "బెంచీ మీద ఒక నీలం వాటర్ బాటిల్ దొరికింది. 🔵",
+     "a": [
+      "🪑 🔵"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Is it yours?",
+     "te": "అది నీదేనా?",
+     "a": [
+      "❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No. Mine is in my bag.",
+     "te": "కాదు. నాది నా బ్యాగ్‌లో ఉంది.",
+     "a": [
+      "🎒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Do not open it, taste it or smell it. Stay calm and *tell a grown-up*.",
+     "te": "దాన్ని తెరవకు, రుచి చూడకు, వాసన చూడకు. కంగారు పడకుండా *పెద్దవాళ్ళకి చెప్పు*.",
+     "a": [
+      "🚫👃 🗣️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then someone is looking for it. Give it to your *teacher*.",
+     "te": "అయితే ఎవరో దాని కోసం వెతుకుతుంటారు. దాన్ని మీ *టీచర్*‌కి ఇవ్వు.",
+     "a": [
+      "🔵 → 👩‍🏫"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The teacher asks the class. Its owner is so happy!",
+     "te": "టీచర్ క్లాసులో అడుగుతారు. బాటిల్ వాళ్ళకి దొరికి సంతోషపడతారు!",
+     "a": [
+      "🙋 😊"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Not mine? Hand it in!*",
+     "te": "ట్రిక్: *నాది కాదా? టీచర్‌కి ఇచ్చేయ్!*",
+     "b": [
+      "❌ 🙋 → 👩‍🏫"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You find a bottle that is not yours. What do you do?",
+     "o": [
+      "give it to the teacher",
+      "take it home",
+      "hide it"
+     ],
+     "a": 0,
+     "re": "Who can find the owner?",
+     "q_te": "నీది కాని బాటిల్ దొరికింది. ఏం చేస్తావు?",
+     "o_te": [
+      "టీచర్‌కి ఇస్తా",
+      "ఇంటికి తీసుకెళ్తా",
+      "దాచేస్తా"
+     ],
+     "re_te": "అది ఎవరిదో ఎవరు కనుక్కోగలరు?"
+    },
+    {
+     "q": "Should you open the bottle and smell it?",
+     "o": [
+      "no, tell a grown-up",
+      "yes, to find out",
+      "yes, and taste it too"
+     ],
+     "a": 0,
+     "re": "We do not know what is inside.",
+     "q_te": "ఆ బాటిల్ తెరిచి వాసన చూడొచ్చా?",
+     "o_te": [
+      "వద్దు, పెద్దవాళ్ళకి చెప్పాలి",
+      "చూడొచ్చు, ఏముందో తెలుస్తుంది",
+      "చూడొచ్చు, రుచి కూడా"
+     ],
+     "re_te": "లోపల ఏముందో మనకి తెలియదు."
+    },
+    {
+     "q": "You lost your box. Where do you ask?",
+     "o": [
+      "my teacher",
+      "a cat",
+      "the fan"
+     ],
+     "a": 0,
+     "re": "Where do found things go?",
+     "q_te": "నీ బాక్స్ పోయింది. ఎవరిని అడుగుతావు?",
+     "o_te": [
+      "మా టీచర్‌ని",
+      "పిల్లిని",
+      "ఫ్యాన్‌ని"
+     ],
+     "re_te": "దొరికిన వస్తువులు ఎవరి దగ్గరికి వెళ్తాయి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Writing your name on your things helps them come back to you. 🏷️",
+     "te": "నీ వస్తువుల మీద పేరు రాస్తే అవి తిరిగి నీ దగ్గరికి వస్తాయి. 🏷️",
+     "b": [
+      "🏷️ 🎒"
+     ]
+    }
+   ]
+  }
+ ]
+}

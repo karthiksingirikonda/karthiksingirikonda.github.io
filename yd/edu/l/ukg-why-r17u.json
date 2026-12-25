@@ -1,0 +1,610 @@
+{
+ "id": "ukg-why-r17u",
+ "ls": [
+  {
+   "id": "ukg-r17u06",
+   "t": "The fan is on! – why do my papers fly?",
+   "t_te": "ఫ్యాన్ వేశారు! – నా కాగితాలు ఎందుకు ఎగిరాయి?",
+   "kw": "fan moving air wind papers fly why ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Nanna put the fan on. My drawings flew away! 😮",
+     "te": "నాన్న ఫ్యాన్ వేశారు. నా బొమ్మల కాగితాలు ఎగిరిపోయాయి! 😮",
+     "a": [
+      "🌀 📄"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The fan did not touch them. Who pushed?",
+     "te": "ఫ్యాన్ వాటిని ముట్టుకోలేదు. మరి ఎవరు తోశారు?",
+     "a": [
+      "❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Air* did. We can not see air, but it is all around.",
+     "te": "*గాలి* తోసింది. గాలి కనబడదు, కానీ అంతటా ఉంటుంది.",
+     "a": [
+      "🌬️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The fan makes the air move. Moving air pushes light things.",
+     "te": "ఫ్యాన్ గాలిని కదిలిస్తుంది. కదిలే గాలి తేలిక వస్తువులని తోస్తుంది.",
+     "a": [
+      "🌀 → 🌬️ → 📄"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I put my book on top. Now they stay!",
+     "te": "అందుకే పైన పుస్తకం పెట్టా. ఇప్పుడు ఎగరడం లేదు!",
+     "a": [
+      "📘 📄 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Light paper? Give it a heavy friend!*",
+     "te": "ట్రిక్: *తేలిక కాగితం మీద బరువైనది పెట్టు!*",
+     "b": [
+      "📘 ⬇️ 📄"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What pushed the papers?",
+     "o": [
+      "moving air",
+      "the light",
+      "the wall"
+     ],
+     "a": 0,
+     "re": "Feel what touches your face near a fan.",
+     "q_te": "కాగితాలని ఏది తోసింది?",
+     "o_te": [
+      "కదిలే గాలి",
+      "వెలుతురు",
+      "గోడ"
+     ],
+     "re_te": "ఫ్యాన్ దగ్గర నీ మొహానికి ఏం తగులుతుందో చూడు."
+    },
+    {
+     "q": "Which flies away more easily?",
+     "o": [
+      "a sheet of paper",
+      "a big school bag",
+      "a steel bucket"
+     ],
+     "a": 0,
+     "re": "Which one can you lift with a puff?",
+     "q_te": "ఏది తేలికగా ఎగిరిపోతుంది?",
+     "o_te": [
+      "ఒక కాగితం",
+      "పెద్ద స్కూల్ బ్యాగ్",
+      "స్టీల్ బకెట్"
+     ],
+     "re_te": "ఊదితే కదిలేది ఏది?"
+    },
+    {
+     "q": "What keeps the drawings in place?",
+     "o": [
+      "put a book on them",
+      "put the fan faster",
+      "blow on them"
+     ],
+     "a": 0,
+     "re": "Something has to hold them down.",
+     "q_te": "బొమ్మలు ఎగరకుండా ఏం చేయాలి?",
+     "o_te": [
+      "పైన పుస్తకం పెట్టాలి",
+      "ఫ్యాన్ స్పీడ్ పెంచాలి",
+      "వాటి మీద ఊదాలి"
+     ],
+     "re_te": "వాటిని ఏదో ఒకటి అదిమి పట్టాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Blow on a sheet of paper and watch it move. Never put anything into a fan. 🌬️",
+     "te": "ఒక కాగితం మీద ఊది చూడు. ఫ్యాన్‌లో ఏదీ పెట్టకూడదు. 🌬️",
+     "b": [
+      "🌬️ 📄"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u07",
+   "t": "Snap! – why did my pencil tip break?",
+   "t_te": "టక్! – నా పెన్సిల్ ముల్లు ఎందుకు విరిగింది?",
+   "kw": "pencil tip breaks press hard thin why ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I was colouring the sky. Snap! My pencil tip broke. 😟",
+     "te": "ఆకాశానికి రంగు వేస్తున్నా. టక్! పెన్సిల్ ముల్లు విరిగింది. 😟",
+     "a": [
+      "✏️ 💥"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "How hard were you pressing?",
+     "te": "ఎంత గట్టిగా నొక్కావు?",
+     "a": [
+      "❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Very hard, to make it dark!",
+     "te": "చాలా గట్టిగా, ముదురుగా రావాలని!",
+     "a": [
+      "💪 ✏️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The tip is very *thin*. A thin thing breaks when you push too much.",
+     "te": "ముల్లు చాలా *సన్నగా* ఉంటుంది. సన్నని దాన్ని ఎక్కువగా నొక్కితే విరుగుతుంది.",
+     "a": [
+      "📍 ⬇️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Now I press gently and colour again and again. It gets dark, and no snap!",
+     "te": "ఇప్పుడు మెల్లగా నొక్కి మళ్ళీ మళ్ళీ రుద్దుతా. ముదురుగా వచ్చింది, విరగలేదు!",
+     "a": [
+      "✏️ 🔁 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Gentle hand, again and again!*",
+     "te": "ట్రిక్: *మెల్లగా, మళ్ళీ మళ్ళీ!*",
+     "b": [
+      "✋ → 🔁"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why did the tip break?",
+     "o": [
+      "I pressed too hard",
+      "the paper was white",
+      "the sky was blue"
+     ],
+     "a": 0,
+     "re": "Think what your hand was doing.",
+     "q_te": "ముల్లు ఎందుకు విరిగింది?",
+     "o_te": [
+      "చాలా గట్టిగా నొక్కాను",
+      "కాగితం తెల్లగా ఉంది",
+      "ఆకాశం నీలంగా ఉంది"
+     ],
+     "re_te": "నీ చేయి ఏం చేస్తోందో ఆలోచించు."
+    },
+    {
+     "q": "Which breaks more easily?",
+     "o": [
+      "a thin dry stick",
+      "a thick log",
+      "a big stone"
+     ],
+     "a": 0,
+     "re": "Which one could your own hands bend?",
+     "q_te": "ఏది తేలికగా విరుగుతుంది?",
+     "o_te": [
+      "సన్నని ఎండు పుల్ల",
+      "లావు దుంగ",
+      "పెద్ద బండ"
+     ],
+     "re_te": "నీ చేతులతో వంచగలిగేది ఏది?"
+    },
+    {
+     "q": "How can you make a dark colour safely?",
+     "o": [
+      "colour gently many times",
+      "push with both hands",
+      "hit the paper"
+     ],
+     "a": 0,
+     "re": "Be kind to the thin tip.",
+     "q_te": "ముల్లు విరగకుండా ముదురు రంగు ఎలా తేవాలి?",
+     "o_te": [
+      "మెల్లగా చాలాసార్లు రుద్దాలి",
+      "రెండు చేతులతో నొక్కాలి",
+      "కాగితాన్ని కొట్టాలి"
+     ],
+     "re_te": "సన్నని ముల్లుకి ఎక్కువ బలం వద్దు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Ask a grown-up to sharpen it. Never run with a sharp pencil. ✏️",
+     "te": "పెన్సిల్ చెక్కమని పెద్దవాళ్ళని అడుగు. మొనదేలిన పెన్సిల్‌తో పరిగెత్తకు. ✏️",
+     "b": [
+      "👩 ✏️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u08",
+   "t": "Slap, slap! – why do my chappals talk?",
+   "t_te": "టప్ టప్! – నా చెప్పులు ఎందుకు చప్పుడు చేస్తాయి?",
+   "kw": "chappal slipper sound slap heel walking why ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I walk and my chappals go slap, slap! 🩴",
+     "te": "నేను నడుస్తుంటే చెప్పులు టప్ టప్ అంటున్నాయి! 🩴",
+     "a": [
+      "🩴 🔊"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Walk slowly. Watch the back of the chappal.",
+     "te": "నెమ్మదిగా నడువు. చెప్పు వెనక భాగం చూడు.",
+     "a": [
+      "👀 🩴"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "My toes hold it. The back hangs down, away from my heel!",
+     "te": "ముందు భాగం వేళ్ళు పట్టుకున్నాయి. వెనక భాగం మడమకి దూరంగా వేలాడుతోంది!",
+     "a": [
+      "🦶 ⬇️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then it swings up and *hits* your heel. A hit makes a sound.",
+     "te": "తర్వాత అది పైకి వచ్చి మడమకి *తగులుతుంది*. తగిలితే చప్పుడు వస్తుంది.",
+     "a": [
+      "⬆️ 💥 🔊"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "My school shoes hold all round my foot. So no slap!",
+     "te": "స్కూల్ షూ కాలు చుట్టూ పట్టుకుంటుంది. అందుకే టప్ టప్ లేదు!",
+     "a": [
+      "👟 🤫"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Loose back, loud slap!*",
+     "te": "ట్రిక్: *వెనక వదులుగా ఉంటే టప్ టప్!*",
+     "b": [
+      "🩴 → 🔊"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What makes the slap sound?",
+     "o": [
+      "the chappal hitting something",
+      "the colour of the chappal",
+      "the toes singing"
+     ],
+     "a": 0,
+     "re": "Think of a clap: what do the hands do?",
+     "q_te": "టప్ అనే చప్పుడు దేని వల్ల వస్తుంది?",
+     "o_te": [
+      "చెప్పు దేనికైనా తగలడం వల్ల",
+      "చెప్పు రంగు వల్ల",
+      "కాలి వేళ్ళు పాడటం వల్ల"
+     ],
+     "re_te": "చప్పట్లలో చేతులు ఏం చేస్తాయో ఆలోచించు."
+    },
+    {
+     "q": "Which part of the chappal is free to swing?",
+     "o": [
+      "the back part",
+      "the part under the toes",
+      "the strap between the toes"
+     ],
+     "a": 0,
+     "re": "Which part has nothing holding it?",
+     "q_te": "చెప్పులో ఏ భాగం ఊగగలదు?",
+     "o_te": [
+      "వెనక భాగం",
+      "వేళ్ళ కింద భాగం",
+      "వేళ్ళ మధ్య పట్టీ"
+     ],
+     "re_te": "దేన్ని ఏదీ పట్టుకోలేదు?"
+    },
+    {
+     "q": "Why are shoes quieter than chappals here?",
+     "o": [
+      "they stay close to the heel",
+      "they are a darker colour",
+      "they have a name"
+     ],
+     "a": 0,
+     "re": "See whether they swing when you walk.",
+     "q_te": "ఇక్కడ షూ ఎందుకు తక్కువ చప్పుడు చేస్తాయి?",
+     "o_te": [
+      "అవి మడమని వదలకుండా ఉంటాయి",
+      "వాటి రంగు ముదురు",
+      "వాటికి పేరు ఉంది"
+     ],
+     "re_te": "నడిచేటప్పుడు అవి ఊగుతాయేమో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Do not run in loose chappals. They can trip you. 🚶",
+     "te": "వదులు చెప్పులతో పరిగెత్తకు. తట్టుకుని పడొచ్చు. 🚶",
+     "b": [
+      "🩴 🚶"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u09",
+   "t": "All crumpled! – why is my dress full of lines?",
+   "t_te": "నలిగిపోయింది! – నా డ్రెస్ మీద గీతలు ఎందుకు వచ్చాయి?",
+   "kw": "clothes crumpled creases fold sitting iron why ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My dress was smooth. After the long bus ride, it has lines! 😮",
+     "te": "నా డ్రెస్ నున్నగా ఉండేది. బస్సులో చాలాసేపు కూర్చున్నాక గీతలు పడ్డాయి! 😮",
+     "a": [
+      "👗 🚌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Where are the lines?",
+     "te": "గీతలు ఎక్కడ ఉన్నాయి?",
+     "a": [
+      "👀"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Where the cloth was folded under me.",
+     "te": "నా కింద బట్ట మడత పడిన చోట.",
+     "a": [
+      "🪑 👗"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Cloth that stays *folded and pressed* for long keeps the shape. That line is a *crease*.",
+     "te": "బట్ట చాలాసేపు *మడతపడి నలిగితే* ఆ ఆకారం అలాగే ఉంటుంది. ఆ గీతనే *మడత గీత* అంటారు.",
+     "a": [
+      "👗 ⬇️ 〰️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A grown-up's hot iron can make it smooth again.",
+     "te": "పెద్దవాళ్ళు ఇస్త్రీ చేస్తే మళ్ళీ నున్నగా అవుతుంది.",
+     "a": [
+      "👩 ✨"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fold it, press it, a line stays!*",
+     "te": "ట్రిక్: *మడిచి నొక్కితే గీత ఉండిపోతుంది!*",
+     "b": [
+      "📄 → 〰️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where did the lines come?",
+     "o": [
+      "where the cloth was folded",
+      "on the bus window",
+      "only on the buttons"
+     ],
+     "a": 0,
+     "re": "Think how you sat.",
+     "q_te": "గీతలు ఎక్కడ పడ్డాయి?",
+     "o_te": [
+      "బట్ట మడత పడిన చోట",
+      "బస్సు కిటికీ మీద",
+      "గుండీల మీద మాత్రమే"
+     ],
+     "re_te": "నువ్వు ఎలా కూర్చున్నావో ఆలోచించు."
+    },
+    {
+     "q": "Fold a paper, press it, open it. What do you see?",
+     "o": [
+      "a line",
+      "a hole",
+      "a new colour"
+     ],
+     "a": 0,
+     "re": "Try it and look closely.",
+     "q_te": "కాగితం మడిచి, నొక్కి, తెరిస్తే ఏం కనబడుతుంది?",
+     "o_te": [
+      "ఒక గీత",
+      "ఒక రంధ్రం",
+      "కొత్త రంగు"
+     ],
+     "re_te": "చేసి బాగా చూడు."
+    },
+    {
+     "q": "Who should use the iron?",
+     "o": [
+      "a grown-up",
+      "a small child",
+      "a pet"
+     ],
+     "a": 0,
+     "re": "It gets very hot.",
+     "q_te": "ఇస్త్రీ పెట్టె ఎవరు వాడాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళు",
+      "చిన్న పిల్లలు",
+      "పెంపుడు కుక్క"
+     ],
+     "re_te": "అది బాగా వేడెక్కుతుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Fold your clean clothes neatly, or hang them up. Never touch an iron. 👕",
+     "te": "ఉతికిన బట్టలు నీటుగా మడిచి పెట్టు లేదా తగిలించు. ఇస్త్రీ పెట్టె ముట్టుకోకు. 👕",
+     "b": [
+      "👕 🧺"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukg-r17u10",
+   "t": "Ouch, hot! – why is the floor so warm at noon?",
+   "t_te": "అబ్బ, కాలుతోంది! – మధ్యాహ్నం నేల ఎందుకు వేడిగా ఉంటుంది?",
+   "kw": "hot floor terrace sun noon bare feet chappals why ukg",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In the morning the yard floor was cool. At noon it is hot! 🥵",
+     "te": "పొద్దున వాకిలి నేల చల్లగా ఉంది. మధ్యాహ్నం కాలుతోంది! 🥵",
+     "a": [
+      "🌅 🌞"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Nobody lit a fire there. Who made it hot?",
+     "te": "అక్కడ ఎవరూ మంట పెట్టలేదు. మరి ఎవరు వేడి చేశారు?",
+     "a": [
+      "❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The *Sun*. Its light falls on the floor for hours.",
+     "te": "*ఎండ*. గంటల తరబడి ఎండ నేల మీద పడుతుంది.",
+     "a": [
+      "☀️ ⬇️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The floor soaks up the warmth, little by little.",
+     "te": "నేల ఆ వేడిని కొంచెం కొంచెంగా పీల్చుకుంటుంది.",
+     "a": [
+      "☀️ → 🟫"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The floor in the shade is cooler. I will wear chappals!",
+     "te": "నీడలో నేల అంత వేడిగా ఉండదు. నేను చెప్పులు వేసుకుంటా!",
+     "a": [
+      "🌳 🩴"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Sunny floor, chappals on!*",
+     "te": "ట్రిక్: *ఎండ నేల మీద చెప్పులు!*",
+     "b": [
+      "☀️ → 🩴"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What made the floor hot?",
+     "o": [
+      "the Sun",
+      "the moon",
+      "a tree"
+     ],
+     "a": 0,
+     "re": "Look up at noon, but not straight at it.",
+     "q_te": "నేలని ఏది వేడి చేసింది?",
+     "o_te": [
+      "ఎండ",
+      "చందమామ",
+      "చెట్టు"
+     ],
+     "re_te": "పైన ఏముందో ఆలోచించు. దానివైపు చూడకు."
+    },
+    {
+     "q": "Which floor is cooler at noon?",
+     "o": [
+      "the one in the shade",
+      "the one in bright sunshine",
+      "both are just the same"
+     ],
+     "a": 0,
+     "re": "Where does the sunlight not fall?",
+     "q_te": "మధ్యాహ్నం ఏ నేల చల్లగా ఉంటుంది?",
+     "o_te": [
+      "నీడలో ఉన్నది",
+      "ఎండలో ఉన్నది",
+      "రెండూ ఒకేలా"
+     ],
+     "re_te": "ఎండ ఎక్కడ పడదు?"
+    },
+    {
+     "q": "What is safe on a hot floor?",
+     "o": [
+      "wear chappals",
+      "stand barefoot and wait",
+      "sit down on it"
+     ],
+     "a": 0,
+     "re": "Keep your skin away from it.",
+     "q_te": "కాలే నేల మీద భద్రమైన పని ఏది?",
+     "o_te": [
+      "చెప్పులు వేసుకోవడం",
+      "ఉత్త కాళ్ళతో నిలబడటం",
+      "దాని మీద కూర్చోవడం"
+     ],
+     "re_te": "ఒంటికి వేడి తగలకూడదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Touch a shady wall and then ask a grown-up why it feels different. 🌳",
+     "te": "నీడలో ఉన్న గోడ ముట్టుకుని చూడు. ఎందుకు చల్లగా ఉందో పెద్దవాళ్ళతో మాట్లాడు. 🌳",
+     "b": [
+      "🌳 ✋"
+     ]
+    }
+   ]
+  }
+ ]
+}
