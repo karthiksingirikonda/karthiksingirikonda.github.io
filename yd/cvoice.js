@@ -44,8 +44,9 @@ CV.start=function(w,t0,show,max){CV.stop();if(!CV.ready&&!CV.none&&typeof BOOT!=
   if(r.next<=s)r.next=s+1;                                           // came back from the background: carry on with the right number
   if(CV.ready&&(!max||r.next<=max)&&(w==='test'||!off(w))&&r.next*1000-el<260){const nn=r.next,k=CV.num(nn),vi=CV.who(nn),wait=(nn*1000-el)/1000;r.next++;if(k===60&&nn>240){if(w==='timer'&&!quiet())try{const u=new SpeechSynthesisUtterance((nn/60)+' minutes over');u.lang='en-IN';u.rate=1.15;r.own=Date.now()+1900;speechSynthesis.speak(u)}catch(e){}}else if(!quiet())try{const c=ctx();r.src=r.src.slice(-2);r.src.push(play(k,c.currentTime+wait,vi))}catch(e){}}},40);return r};
 CV.stop=function(w){const r=CV.run;if(!r||(w&&r.w!==w))return;clearInterval(r.i);r.src.forEach(s=>{try{s.stop()}catch(e){}});CV.run=null};
-CV.btn=w=>CV.ready?`<button class="ghost" style="width:100%;margin-top:8px" onclick="CV.flip('${w}',this)">${off(w)?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'}</button>`:'';
-CV.flip=function(w,b){const o=!off(w);try{localStorage.setItem('ydCVoff_'+w,o?'1':'0')}catch(e){}if(o&&CV.run)CV.run.src.forEach(s=>{try{s.stop()}catch(e){}});if(b)b.textContent=o?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'};
+const lab=o=>typeof CHILD!=='undefined'&&CHILD&&CHILD.id==='ditya'?(o?'🔇 లెక్కపెట్టే గొంతు ఆగింది – మళ్ళీ రావాలంటే నొక్కు':'🔊 లెక్కపెట్టే గొంతు వస్తోంది – ఆపాలంటే నొక్కు'):(o?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off');
+CV.btn=w=>CV.ready?`<button class="ghost" style="width:100%;margin-top:8px" onclick="CV.flip('${w}',this)">${lab(off(w))}</button>`:'';
+CV.flip=function(w,b){const o=!off(w);try{localStorage.setItem('ydCVoff_'+w,o?'1':'0')}catch(e){}if(o&&CV.run)CV.run.src.forEach(s=>{try{s.stop()}catch(e){}});if(b)b.textContent=lab(o)};
 /* internet is back, or YD is opened again → bring the voices if they are still missing */
 const again=()=>{if(!CV.ready&&!CV.none&&typeof BOOT!=='undefined'&&BOOT)CV.ensure()};window.addEventListener('online',again);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')again()});
 document.addEventListener('pointerdown',()=>{if(CV.ready)try{ctx()}catch(e){}},{passive:true});

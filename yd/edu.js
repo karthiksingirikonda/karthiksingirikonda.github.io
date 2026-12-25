@@ -124,7 +124,7 @@ async function eduSpeak(text,who,lang){const E=EDV;if(!E)return;const tok=++E.to
 
 /* ===== Check me: 3 tap questions, wrong → simpler words → try again ===== */
 function eduQ(){const q=EDV.l.check[EDV.chk.i],te=LLANG==='te'&&q.q_te;return{q:te?q.q_te:q.q,o:te&&q.o_te?q.o_te:q.o,re:te&&q.re_te?q.re_te:q.re,a:q.a,te}}
-function eduOrder(){const n=EDV.l.check[EDV.chk.i].o.length,seed=(EDV.l.id+EDV.chk.i).split('').reduce((a,c)=>a+c.charCodeAt(0),0);const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=(seed*(i+3))%(i+1);[o[i],o[j]]=[o[j],o[i]]}return o}
+function eduOrder(){const C=EDV.chk,n=EDV.l.check[C.i].o.length;if(!C.od||C.odi!==C.i||C.od.length!==n){const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}C.od=o;C.odi=C.i}return C.od}
 function eduChkHTML(){const C=EDV.chk,n=EDV.l.check.length;
  if(C.i>=n)return `<div class="eduBoard" style="cursor:default"><div class="r">🎉</div><div class="r">${eT('Lesson done!','పాఠం పూర్తి!')}</div><div class="r sm">⭐⭐⭐</div></div>
   <div class="eduNav"><button class="ghost" onclick="eduGo('steps')">🔁 ${eT('See again','మళ్ళీ చూడు')}</button><button class="primary" onclick="eduNext()">${eT('Next lesson','తర్వాతి పాఠం')} ›</button></div>`;

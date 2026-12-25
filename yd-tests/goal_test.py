@@ -26,7 +26,7 @@ with sync_playwright() as p:
                 if lang=='te' and i=='doctor':g.evaluate('YDGoal.list()');g.wait_for_timeout(60)
             if lang=='en':
                 g.evaluate("YDGoal.show('doctor')");g.wait_for_timeout(300);g.evaluate("YDGoal.mine()");g.wait_for_timeout(100);ck('mine','My goal' in A() and "This week" in A())
-                g.evaluate("YDGoal.done()");ck('step','1 steps done' in A() and 'Well done' in A())
+                g.evaluate("YDGoal.done()");ck('step','1 step done' in A() and 'Well done' in A())
                 g.evaluate("YDGoal.check()")
                 for k in range(5):
                     g.wait_for_selector('#gq0');g.evaluate("(()=>{const q=YDGoal.G.q[%d][1][0][0];[...document.querySelectorAll('[id^=gq]')].find(b=>b.textContent===(LLANG==='te'?YDGoal.G.q[%d][1][0][0]:YDGoal.G.q[%d][1][0][1])).click()})()"%(k,k,k));g.wait_for_timeout(1650)

@@ -27,7 +27,7 @@ const NAMES=['Ravi','Sita','Anil','Meena','Kiran','Lata','Arjun','Priya'],WP=[
  l=>{const n=rnd(3,6),c=rnd(11,29)*(l+1);const t=Math.ceil(n*c/100+.01)*100;return [`One pen costs ₹${c}. ${one(NAMES)} buys ${n} pens and gives ₹${t}. How much money comes back?`,'₹'+(t-n*c)]},
  l=>{const h=rnd(6,9),m=one([10,15,20,25,40]),d=one([35,45,50,55]);const e=h*60+m+d;return [`Class starts at ${h}:${String(m).padStart(2,'0')} AM and lasts ${d} minutes. When does it end?`,Math.floor(e/60)+':'+String(e%60).padStart(2,'0')+' AM']},
  l=>{const d=one([2,3,4,5]),q=rnd(4,12)*(l+1);return [`There are ${d*q} children in a hall. One out of every ${d} wears a cap. How many wear a cap?`,q+' children']},
- l=>{const a=rnd(2,6),b=one([250,500,750]);return [`A bottle holds ${b} ml. How much water do ${a} bottles hold? Write it in litres and millilitres.`,Math.floor(a*b/1000)+' l '+(a*b%1000)+' ml']},
+ l=>{const a=rnd(2,6),b=one([250,500,750]);return [`A bottle holds ${b} ml. How much water do ${a} bottles hold? Write it in litres and millilitres.`,[Math.floor(a*b/1000)?Math.floor(a*b/1000)+' l':'',a*b%1000?(a*b%1000)+' ml':''].filter(Boolean).join(' ')]},
  l=>{const r=rnd(12,25),c=rnd(11,24);return [`A school hall has ${r} rows with ${c} chairs in each row. How many chairs are there?`,N(r*c)+' chairs']},
  l=>{const a=rnd(24,60),b=rnd(8,20);return [`${one(NAMES)} read ${a} pages on Saturday and ${b} pages fewer on Sunday. How many pages is that in all?`,(2*a-b)+' pages']}];
 const OPP='big small|hot cold|day night|fast slow|happy sad|open shut|full empty|early late|heavy light|long short|clean dirty|strong weak|high low|near far|old new|rich poor|wet dry|thick thin|buy sell|begin end|win lose|push pull|sharp blunt|deep shallow|brave afraid'.split('|').map(x=>x.split(' '));
