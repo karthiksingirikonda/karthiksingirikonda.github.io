@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178bhist",
+ "ls": [
+  {
+   "id": "c8-r178bhist1",
+   "t": "An MP who is not a minister – can they bring a new law?",
+   "t_te": "మంత్రి కాని ఎంపీ కొత్త చట్టం ప్రతిపాదించగలరా?",
+   "kw": "private member bill parliament MP minister law making civics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I thought only ministers can propose laws. Is that true? 🏛️",
+     "te": "మంత్రులే చట్టాలు ప్రతిపాదిస్తారని అనుకున్నాను. నిజమేనా? 🏛️",
+     "b": [
+      "only ministers?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Any MP who is not a minister can also bring a bill. It is called a *private member's bill* (ప్రైవేట్ సభ్యుని బిల్లు).",
+     "te": "కాదు. మంత్రి కాని ఎంపీ కూడా బిల్లు తేవొచ్చు. దాన్ని *private member's bill* (ప్రైవేట్ సభ్యుని బిల్లు) అంటారు.",
+     "a": [
+      "MP, not minister"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "'Private' means a company's bill?",
+     "te": "'ప్రైవేట్' అంటే కంపెనీ బిల్లా?",
+     "b": [
+      "private?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Here 'private member' only means a member who is not in the Council of Ministers.",
+     "te": "కాదు. ఇక్కడ 'private member' అంటే మంత్రిమండలిలో లేని సభ్యుడు అని మాత్రమే.",
+     "a": [
+      "not in ministry"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It must pass both Houses and get the President's *assent* (ఆమోదం), like other bills. Only 14 have become law so far, the last in 1970.",
+     "te": "మిగతా బిల్లుల్లాగే ఇది రెండు సభల్లో పాస్ అయ్యి, రాష్ట్రపతి *ఆమోదం* (assent) పొందాలి. ఇప్పటివరకు 14 మాత్రమే చట్టాలయ్యాయి, చివరిది 1970లో.",
+     "a": [
+      "only 14 · last 1970"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Private member = MP without a ministry.*",
+     "te": "ట్రిక్: *ప్రైవేట్ సభ్యుడు = మంత్రి పదవి లేని ఎంపీ.*",
+     "b": [
+      "MP − minister"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who brings a private member's bill?",
+     "o": [
+      "An MP who is not a minister",
+      "A company owner",
+      "The President"
+     ],
+     "a": 0,
+     "re": "'Private' here is about a post the person does not hold.",
+     "q_te": "private member's bill ఎవరు తెస్తారు?",
+     "o_te": [
+      "మంత్రి కాని ఎంపీ",
+      "కంపెనీ యజమాని",
+      "రాష్ట్రపతి"
+     ],
+     "re_te": "ఇక్కడ 'private' అనేది ఆ వ్యక్తికి లేని పదవి గురించి."
+    },
+    {
+     "q": "For it to become law, what is needed?",
+     "o": [
+      "Both Houses pass it, then assent",
+      "Only the MP signs it",
+      "A minister reads it aloud"
+     ],
+     "a": 0,
+     "re": "It follows the same road as other bills.",
+     "q_te": "అది చట్టం కావాలంటే?",
+     "o_te": [
+      "రెండు సభల ఆమోదం, తర్వాత రాష్ట్రపతి సమ్మతి",
+      "ఎంపీ సంతకం చాలు",
+      "ఒక మంత్రి చదివి వినిపించాలి"
+     ],
+     "re_te": "మిగతా బిల్లుల దారే దీనిదీ."
+    },
+    {
+     "q": "How often have such bills become law?",
+     "o": [
+      "Very rarely",
+      "Every week",
+      "Always"
+     ],
+     "a": 0,
+     "re": "Recall the small number and the old year.",
+     "q_te": "ఇలాంటి బిల్లులు ఎంత తరచుగా చట్టాలయ్యాయి?",
+     "o_te": [
+      "చాలా అరుదుగా",
+      "ప్రతి వారం",
+      "ఎప్పుడూ"
+     ],
+     "re_te": "చెప్పిన చిన్న సంఖ్య, పాత సంవత్సరం గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: even a bill that does not pass can make the government think about a problem.",
+     "te": "పుస్తకం దాటి: బిల్లు పాస్ కాకపోయినా ఒక సమస్యపై ప్రభుత్వం ఆలోచించేలా చేయొచ్చు.",
+     "b": [
+      "starts talk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bhist2",
+   "t": "Arrested, yet at home before the trial ends – how?",
+   "t_te": "అరెస్ట్ అయ్యాడు, కానీ విచారణ ముగియకముందే ఇంట్లో – ఎలా?",
+   "kw": "bail arrest court trial surety rights civics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A man was arrested last week. Today he is at home. Has he won the case? ⚖️",
+     "te": "ఒకాయనను పోయిన వారం అరెస్ట్ చేశారు. ఈ రోజు ఇంట్లో ఉన్నాడు. కేసు గెలిచాడా? ⚖️",
+     "b": [
+      "case over?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not at all. He may be out on *bail* (బెయిల్): freedom for now, with a promise to come to court.",
+     "te": "అస్సలు కాదు. ఆయన *బెయిల్* (bail) మీద ఉండొచ్చు: కోర్టుకు వస్తానన్న మాట మీద ఇప్పటికి విడుదల.",
+     "a": [
+      "bail ≠ not guilty"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why let him go at all?",
+     "te": "అసలు ఎందుకు వదులుతారు?",
+     "b": [
+      "why?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Until a court finds a person guilty, the law treats them as innocent. A trial can take long.",
+     "te": "కోర్టు దోషి అని తేల్చేవరకు చట్టం ఆ వ్యక్తిని నిర్దోషిగానే చూస్తుంది. విచారణకు చాలా కాలం పట్టొచ్చు.",
+     "a": [
+      "innocent until proven"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Often a bond or a *surety* (a person who stands guarantee) is needed. In some smaller cases the police themselves can give bail. In serious cases a court may refuse it.",
+     "te": "చాలాసార్లు బాండ్ లేదా *పూచీదారు* (surety: హామీగా నిలబడే వ్యక్తి) కావాలి. కొన్ని చిన్న కేసుల్లో పోలీసులే బెయిల్ ఇవ్వొచ్చు. తీవ్రమైన కేసుల్లో కోర్టు ఇవ్వకపోవచ్చు.",
+     "a": [
+      "surety · may be refused"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Bail is a pause at home, not the end of the case.*",
+     "te": "ట్రిక్: *బెయిల్ అంటే ఇంట్లో విరామం, కేసు ముగింపు కాదు.*",
+     "b": [
+      "⏸️ not 🏁"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A person on bail must?",
+     "o": [
+      "Come to court when called",
+      "Never speak again",
+      "Judge the case himself"
+     ],
+     "a": 0,
+     "re": "Remember the promise given.",
+     "q_te": "బెయిల్ మీద ఉన్న వ్యక్తి ఏం చేయాలి?",
+     "o_te": [
+      "పిలిచినప్పుడు కోర్టుకు రావాలి",
+      "ఇక ఎప్పుడూ మాట్లాడకూడదు",
+      "తన కేసు తానే తీర్పు చెప్పాలి"
+     ],
+     "re_te": "ఇచ్చిన మాట గుర్తు చేసుకో."
+    },
+    {
+     "q": "Getting bail means?",
+     "o": [
+      "You may wait outside for now",
+      "You did nothing wrong",
+      "The case is closed"
+     ],
+     "a": 0,
+     "re": "The trial is still going on.",
+     "q_te": "బెయిల్ దొరికిందంటే అర్థం?",
+     "o_te": [
+      "ప్రస్తుతానికి బయట ఉండొచ్చు",
+      "నువ్వు ఏ తప్పూ చేయలేదు",
+      "కేసు మూసేశాం"
+     ],
+     "re_te": "విచారణ ఇంకా నడుస్తోంది."
+    },
+    {
+     "q": "Who is a surety?",
+     "o": [
+      "One who stands guarantee",
+      "One who writes the news",
+      "One who sells stamps"
+     ],
+     "a": 0,
+     "re": "Think of someone saying 'I vouch for him'.",
+     "q_te": "పూచీదారు (surety) ఎవరు?",
+     "o_te": [
+      "హామీగా నిలబడే వ్యక్తి",
+      "వార్తలు రాసే వ్యక్తి",
+      "స్టాంపులు అమ్మే వ్యక్తి"
+     ],
+     "re_te": "'ఆయనకు నేను పూచీ' అనే మనిషిని ఊహించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: for some small offences, called bailable offences, bail is a right.",
+     "te": "పుస్తకం దాటి: కొన్ని చిన్న నేరాల్లో (bailable offences) బెయిల్ పొందడం హక్కు.",
+     "b": [
+      "bailable = a right"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bhist3",
+   "t": "A big factory is planned – do villagers get a say?",
+   "t_te": "పెద్ద ఫ్యాక్టరీ కడతామంటున్నారు – ఊరివాళ్ళ మాట వింటారా?",
+   "kw": "public hearing environment clearance project villagers voice civics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A big factory may come near our village. Can people only watch? 🏭",
+     "te": "మా ఊరి దగ్గర పెద్ద ఫ్యాక్టరీ రావొచ్చు. జనం చూస్తూ ఊరుకోవాల్సిందేనా? 🏭",
+     "b": [
+      "only watch?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For many large projects, rules need a *public hearing* (ప్రజాభిప్రాయ సేకరణ) before the government gives clearance.",
+     "te": "చాలా పెద్ద ప్రాజెక్టులకు ప్రభుత్వం అనుమతి ఇచ్చేముందు *ప్రజాభిప్రాయ సేకరణ* (public hearing) జరపాలని నియమం.",
+     "a": [
+      "hearing before clearance"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What happens there?",
+     "te": "అక్కడ ఏం జరుగుతుంది?",
+     "b": [
+      "inside?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The plan and its likely effects on water, air and land are shared. People ask questions and raise worries. It is recorded.",
+     "te": "ప్రాజెక్ట్ వివరాలు, నీరు, గాలి, నేల మీద పడే ప్రభావం చెబుతారు. జనం ప్రశ్నలు అడుగుతారు, భయాలు చెబుతారు. అంతా రికార్డు చేస్తారు.",
+     "a": [
+      "ask · worry · record"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is not a simple yes or no vote. The authority must consider what was said while deciding.",
+     "te": "ఇది అవును-కాదు ఓటింగ్ కాదు. నిర్ణయం తీసుకునే అధికారులు చెప్పిన విషయాలను పరిగణించాలి.",
+     "a": [
+      "not a vote"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Hear first, decide later.*",
+     "te": "ట్రిక్: *ముందు విను, తర్వాత నిర్ణయించు.*",
+     "b": [
+      "👂 then ✅"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A public hearing is held?",
+     "o": [
+      "Before the clearance is given",
+      "Ten years after opening",
+      "Only after it closes"
+     ],
+     "a": 0,
+     "re": "Words can change a plan only at one stage.",
+     "q_te": "ప్రజాభిప్రాయ సేకరణ ఎప్పుడు జరుగుతుంది?",
+     "o_te": [
+      "అనుమతి ఇచ్చేముందు",
+      "తెరిచిన పదేళ్ళ తర్వాత",
+      "మూసేశాకే"
+     ],
+     "re_te": "మాట ప్లాన్‌ను మార్చగలిగేది ఒక దశలోనే."
+    },
+    {
+     "q": "What can villagers do at the hearing?",
+     "o": [
+      "Ask questions and share worries",
+      "Print money",
+      "Change the Constitution"
+     ],
+     "a": 0,
+     "re": "Look at the word 'hearing'.",
+     "q_te": "ఆ సభలో ఊరివాళ్ళు ఏం చేయొచ్చు?",
+     "o_te": [
+      "ప్రశ్నలు అడగొచ్చు, భయాలు చెప్పొచ్చు",
+      "డబ్బు ముద్రించొచ్చు",
+      "రాజ్యాంగం మార్చొచ్చు"
+     ],
+     "re_te": "'hearing' అంటే వినడం అని గుర్తుంచుకో."
+    },
+    {
+     "q": "Which is a fair point to raise?",
+     "o": [
+      "Will our well water stay clean?",
+      "Which film is best?",
+      "Who won the last match?"
+     ],
+     "a": 0,
+     "re": "It should be about the effect of the project.",
+     "q_te": "అడగదగిన సరైన విషయం ఏది?",
+     "o_te": [
+      "మా బావి నీళ్ళు శుభ్రంగా ఉంటాయా?",
+      "ఏ సినిమా బాగుంది?",
+      "పోయిన మ్యాచ్ ఎవరు గెలిచారు?"
+     ],
+     "re_te": "ప్రాజెక్టు ప్రభావం గురించి అయి ఉండాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: speaking politely with facts, such as where water comes from, makes a point stronger.",
+     "te": "పుస్తకం దాటి: నీళ్ళు ఎక్కడి నుంచి వస్తాయి వంటి వాస్తవాలతో మర్యాదగా చెబితే మాటకు బలం వస్తుంది.",
+     "b": [
+      "facts help"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bhist4",
+   "t": "A 12-year-old wants to work in a factory – why is it not allowed?",
+   "t_te": "12 ఏళ్ళ పిల్లాడు ఫ్యాక్టరీలో పని చేస్తానంటున్నాడు – ఎందుకు కుదరదు?",
+   "kw": "child labour law below 14 education right to school civics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A boy of 12 says he wants to earn. Why can a factory not hire him? 🏫",
+     "te": "12 ఏళ్ళ అబ్బాయి సంపాదిస్తానంటున్నాడు. ఫ్యాక్టరీ ఎందుకు పెట్టుకోకూడదు? 🏫",
+     "b": [
+      "he agrees, still no?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Indian law bans *child labour* (బాల కార్మికత్వం): children below 14 cannot be employed for work, even if they agree.",
+     "te": "భారత చట్టం *బాల కార్మికత్వాన్ని* (child labour) నిషేధిస్తుంది: 14 ఏళ్ళ లోపు పిల్లలను, వాళ్ళు ఒప్పుకున్నా, పనిలో పెట్టుకోకూడదు.",
+     "a": [
+      "below 14: no job"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then he cannot even help at home?",
+     "te": "అంటే ఇంట్లో సాయం కూడా చేయకూడదా?",
+     "b": [
+      "home help?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Helping at home is fine. The law has two limited exceptions: safe help in the family's own work after school or in holidays, and work as a child artist, such as acting. School must not suffer.",
+     "te": "ఇంటి పనిలో సాయం తప్పు కాదు. చట్టంలో రెండు పరిమిత మినహాయింపులు ఉన్నాయి: బడి తర్వాత లేదా సెలవుల్లో కుటుంబం సొంత పనిలో సురక్షిత సాయం, నటన లాంటి బాల కళాకారుల పని. చదువు దెబ్బతినకూడదు.",
+     "a": [
+      "safe family help"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Ages 6 to 14 also have a right to free and compulsory school. If a child is made to work, tell a teacher or trusted grown-up.",
+     "te": "6 నుంచి 14 ఏళ్ళ పిల్లలకు ఉచిత, నిర్బంధ విద్య హక్కు కూడా ఉంది. ఎవరైనా పిల్లలతో పని చేయిస్తే టీచర్‌కు లేదా నమ్మకమైన పెద్దవాళ్ళకు చెప్పు.",
+     "a": [
+      "right to school"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Under 14: school bag, not work tools.*",
+     "te": "ట్రిక్: *14 లోపు: పనిముట్లు కాదు, బడి సంచి.*",
+     "b": [
+      "🎒 ✔ 🔧 ✘"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Below which age is employing a child banned?",
+     "o": [
+      "14 years",
+      "8 years",
+      "25 years"
+     ],
+     "a": 0,
+     "re": "Think of the trick about the school bag.",
+     "q_te": "ఏ వయసు లోపు పిల్లలను పనిలో పెట్టుకోవడం నిషేధం?",
+     "o_te": [
+      "14 ఏళ్ళు",
+      "8 ఏళ్ళు",
+      "25 ఏళ్ళు"
+     ],
+     "re_te": "బడి సంచి ట్రిక్ గుర్తు చేసుకో."
+    },
+    {
+     "q": "The child agrees to work in a factory. Then?",
+     "o": [
+      "It is still not allowed",
+      "It becomes legal",
+      "Only Sundays are legal"
+     ],
+     "a": 0,
+     "re": "Ask whom the law is protecting, and from what.",
+     "q_te": "పిల్లాడే ఫ్యాక్టరీ పనికి ఒప్పుకుంటే?",
+     "o_te": [
+      "అయినా అనుమతి లేదు",
+      "అప్పుడు చట్టబద్ధం",
+      "ఆదివారాలు మాత్రం చట్టబద్ధం"
+     ],
+     "re_te": "చట్టం ఎవరిని, దేని నుంచి కాపాడుతోందో ఆలోచించు."
+    },
+    {
+     "q": "Which may be allowed for a 12-year-old, with limits?",
+     "o": [
+      "Acting in a film, with school protected",
+      "A daily job in a factory",
+      "Working in a mine"
+     ],
+     "a": 0,
+     "re": "Recall the two exceptions.",
+     "q_te": "12 ఏళ్ళ పిల్లలకు పరిమితులతో ఏది అనుమతించవచ్చు?",
+     "o_te": [
+      "చదువు దెబ్బతినకుండా సినిమాలో నటించడం",
+      "ఫ్యాక్టరీలో రోజూ ఉద్యోగం",
+      "గనిలో పని"
+     ],
+     "re_te": "రెండు మినహాయింపులు గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: children aged 14 to 18 are also kept out of dangerous work.",
+     "te": "పుస్తకం దాటి: 14 నుంచి 18 ఏళ్ళ వాళ్ళను కూడా ప్రమాదకరమైన పనుల్లో పెట్టుకోకూడదు.",
+     "b": [
+      "14–18: no hazards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bhist5",
+   "t": "Who should pay for a letter – the sender or the receiver?",
+   "t_te": "ఉత్తరానికి డబ్బు ఎవరు కట్టాలి – పంపేవారా, అందుకునేవారా?",
+   "kw": "postage stamp Penny Black 1840 post history prepaid letter class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A letter comes to your door. Would you pay money to get it? ✉️",
+     "te": "ఇంటికి ఒక ఉత్తరం వచ్చింది. దాన్ని తీసుకోవడానికి నువ్వు డబ్బు ఇస్తావా? ✉️",
+     "b": [
+      "pay to receive?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Long ago in Britain, the person receiving a letter usually paid. The price depended on distance and pages.",
+     "te": "పూర్వం బ్రిటన్‌లో సాధారణంగా ఉత్తరం అందుకునేవారే డబ్బు కట్టేవారు. దూరం, పేజీల్ని బట్టి ధర ఉండేది.",
+     "a": [
+      "receiver paid"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What if they refused to pay?",
+     "te": "వాళ్ళు కట్టనంటే?",
+     "b": [
+      "refuse?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then the post had carried it for nothing. In 1840 Britain began the *postage stamp* (తపాలా బిళ్ళ): the sender pays first.",
+     "te": "అప్పుడు తపాలా వాళ్ళ శ్రమ వృథా. 1840లో బ్రిటన్ *తపాలా బిళ్ళ* (postage stamp) తెచ్చింది: పంపేవారే ముందు కట్టాలి.",
+     "a": [
+      "1840: sender pays"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The first one is called the Penny Black. A low, equal price inside the country let many more people write.",
+     "te": "ఆ మొదటి స్టాంప్ పేరు Penny Black. దేశంలో ఎక్కడికైనా ఒకే తక్కువ ధర కావడంతో చాలామంది ఉత్తరాలు రాయగలిగారు.",
+     "a": [
+      "cheap and equal"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Stamp on top means paid before.*",
+     "te": "ట్రిక్: *పైన స్టాంప్ అంటే ముందే కట్టినట్టు.*",
+     "b": [
+      "🏷️ = paid"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Before stamps in Britain, who usually paid?",
+     "o": [
+      "The receiver",
+      "The school",
+      "The horse owner"
+     ],
+     "a": 0,
+     "re": "Think of the person opening the door.",
+     "q_te": "స్టాంపులకు ముందు బ్రిటన్‌లో సాధారణంగా ఎవరు కట్టేవారు?",
+     "o_te": [
+      "అందుకునేవారు",
+      "బడి",
+      "గుర్రం యజమాని"
+     ],
+     "re_te": "తలుపు తీసే మనిషిని ఊహించు."
+    },
+    {
+     "q": "With a stamp, when is the postage paid?",
+     "o": [
+      "Before the letter travels",
+      "After the reply comes",
+      "When the receiver opens it"
+     ],
+     "a": 0,
+     "re": "Think of the moment the stamp is stuck on.",
+     "q_te": "స్టాంప్ ఉంటే తపాలా రుసుము ఎప్పుడు కట్టినట్టు?",
+     "o_te": [
+      "ఉత్తరం బయలుదేరక ముందే",
+      "జవాబు వచ్చాక",
+      "అందుకున్నవారు తెరిచినప్పుడు"
+     ],
+     "re_te": "స్టాంప్ ఎప్పుడు అంటిస్తారో ఆలోచించు."
+    },
+    {
+     "q": "Why did more people start writing?",
+     "o": [
+      "Posting became cheap",
+      "Paper became illegal",
+      "Roads were closed"
+     ],
+     "a": 0,
+     "re": "Think of the new price.",
+     "q_te": "ఎక్కువమంది ఉత్తరాలు రాయడం ఎందుకు మొదలైంది?",
+     "o_te": [
+      "పంపడం చవక అయింది",
+      "కాగితం నిషేధించారు",
+      "రోడ్లు మూసేశారు"
+     ],
+     "re_te": "కొత్త ధర గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: stamps for use across India were issued in 1854.",
+     "te": "పుస్తకం దాటి: భారతదేశమంతటా వాడే స్టాంపులు 1854లో వచ్చాయి.",
+     "b": [
+      "India 1854"
+     ]
+    }
+   ]
+  }
+ ]
+}

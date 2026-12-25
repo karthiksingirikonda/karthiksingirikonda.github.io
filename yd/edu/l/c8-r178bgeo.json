@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178bgeo",
+ "ls": [
+  {
+   "id": "c8-r178bgeo1",
+   "t": "More water on the field – so why is there a white crust?",
+   "t_te": "పొలానికి ఎక్కువ నీళ్ళు పెట్టాం – మరి తెల్లటి పొర ఎందుకు?",
+   "kw": "soil salinity waterlogging over irrigation white crust geography class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A farmer watered his field again and again. Now the soil has a white crust! ⬜",
+     "te": "ఒక రైతు పొలానికి మళ్ళీ మళ్ళీ నీళ్ళు పెట్టాడు. ఇప్పుడు నేల మీద తెల్లటి పొర! ⬜",
+     "b": [
+      "white crust"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is mostly *salt*. Soil and irrigation water carry a little dissolved salt.",
+     "te": "అది ఎక్కువగా *ఉప్పు*. నేలలో, సాగునీటిలో కొంచెం ఉప్పు కరిగి ఉంటుంది.",
+     "a": [
+      "water carries salt"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How did it come to the top?",
+     "te": "అది పైకి ఎలా వచ్చింది?",
+     "b": [
+      "on top?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Too much water with poor drainage fills the soil: *waterlogging* (నీరు నిలవడం). The salty water rises, dries in the sun and leaves salt behind.",
+     "te": "ఎక్కువ నీళ్ళు పెట్టి, బయటకు పోయే దారి లేకపోతే నేల నిండిపోతుంది: *waterlogging*. ఉప్పు నీళ్ళు పైకి వచ్చి, ఎండకు ఆవిరై, ఉప్పు మిగిలిపోతుంది.",
+     "a": [
+      "water goes, salt stays"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "This is *salinity* (లవణీయత). Crops grow poorly. Give only the needed water and make drains.",
+     "te": "దీన్ని *లవణీయత* (salinity) అంటారు. పంటలు సరిగ్గా పెరగవు. కావలసినంతే నీరు పెట్టి, కాలువలు తీయాలి.",
+     "a": [
+      "less water + drains"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Water flies away, salt stays.*",
+     "te": "ట్రిక్: *నీరు ఎగిరిపోతుంది, ఉప్పు ఉండిపోతుంది.*",
+     "b": [
+      "💧↑ 🧂stays"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The white crust is mostly?",
+     "o": [
+      "Salt",
+      "Snow",
+      "Sugar"
+     ],
+     "a": 0,
+     "re": "It was hiding dissolved in the water.",
+     "q_te": "ఆ తెల్ల పొర ఎక్కువగా ఏమిటి?",
+     "o_te": [
+      "ఉప్పు",
+      "మంచు",
+      "చక్కెర"
+     ],
+     "re_te": "అది నీటిలో కరిగి దాక్కుని ఉంది."
+    },
+    {
+     "q": "What leaves it behind?",
+     "o": [
+      "Water drying up",
+      "Seeds sprouting",
+      "Wind bringing sea waves"
+     ],
+     "a": 0,
+     "re": "Think of a drop of salty water in the sun.",
+     "q_te": "దాన్ని అక్కడ మిగిల్చేది ఏమిటి?",
+     "o_te": [
+      "నీరు ఆవిరవడం",
+      "విత్తనాలు మొలవడం",
+      "గాలి సముద్ర అలల్ని తేవడం"
+     ],
+     "re_te": "ఎండలో ఉప్పు నీటి చుక్కను ఊహించు."
+    },
+    {
+     "q": "Which helps prevent it?",
+     "o": [
+      "Good drainage and careful watering",
+      "Flooding the field daily",
+      "Adding more salt"
+     ],
+     "a": 0,
+     "re": "The extra water needs a way out.",
+     "q_te": "దీన్ని నివారించడానికి ఏది సాయం?",
+     "o_te": [
+      "మంచి కాలువలు, జాగ్రత్తగా నీరు పెట్టడం",
+      "రోజూ పొలం ముంచడం",
+      "ఇంకా ఉప్పు వేయడం"
+     ],
+     "re_te": "ఎక్కువైన నీటికి బయటకు దారి కావాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: drip irrigation gives water near the roots, so less of it is wasted.",
+     "te": "పుస్తకం దాటి: బిందు సేద్యం వేర్ల దగ్గరే నీరిస్తుంది, వృథా తక్కువ.",
+     "b": [
+      "drip saves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bgeo2",
+   "t": "The borewell gave water for years – why is it dry now?",
+   "t_te": "బోరుబావి ఏళ్ళుగా నీళ్ళిచ్చింది – ఇప్పుడెందుకు ఎండిపోయింది?",
+   "kw": "groundwater water table borewell recharge depletion geography class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our lane has many borewells. The oldest one has stopped. Is it broken? 🚰",
+     "te": "మా వీధిలో చాలా బోర్లు ఉన్నాయి. పాతది ఆగిపోయింది. పాడైందా? 🚰",
+     "b": [
+      "broken?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Maybe not. Water under the ground is *groundwater* (భూగర్భ జలం). Its upper level is the *water table* (భూజల మట్టం).",
+     "te": "కాకపోవచ్చు. నేల కింది నీరు *భూగర్భ జలం* (groundwater). దాని పై మట్టం *భూజల మట్టం* (water table).",
+     "a": [
+      "water table"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Rain fills it again, right?",
+     "te": "వాన దాన్ని మళ్ళీ నింపుతుంది కదా?",
+     "b": [
+      "rain refills?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, that is *recharge* (పునరుద్ధరణ). But if we pump out more than rain puts back, the level keeps falling.",
+     "te": "అవును, దాన్నే *recharge* (తిరిగి నిండటం) అంటారు. కానీ వాన నింపేదానికంటే ఎక్కువ తోడితే మట్టం పడిపోతూనే ఉంటుంది.",
+     "a": [
+      "out > in: falls"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Example: pumped 50 lakh litres a year, put back 40 lakh. Shortage: 10 lakh litres every year.",
+     "te": "లెక్క: ఏడాదికి 50 లక్షల లీటర్లు తోడారు, 40 లక్షలే తిరిగి చేరాయి. ప్రతి ఏడాది లోటు 10 లక్షల లీటర్లు.",
+     "a": [
+      "50 − 40 = 10"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Think of it as a bank: spend less than you put in.*",
+     "te": "ట్రిక్: *దీన్ని బ్యాంక్ ఖాతా అనుకో: వేసినదాని కంటే ఎక్కువ తీయకు.*",
+     "b": [
+      "🏦 in ≥ out"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The upper level of groundwater is the?",
+     "o": [
+      "Water table",
+      "Water tank",
+      "Sea level"
+     ],
+     "a": 0,
+     "re": "It is under your feet, not at the coast.",
+     "q_te": "భూగర్భ జలం పై మట్టాన్ని ఏమంటారు?",
+     "o_te": [
+      "భూజల మట్టం",
+      "నీళ్ళ ట్యాంక్",
+      "సముద్ర మట్టం"
+     ],
+     "re_te": "అది సముద్రతీరంలో కాదు, నీ కాళ్ళ కింద."
+    },
+    {
+     "q": "It falls when?",
+     "o": [
+      "More is pumped than refilled",
+      "It rains more than we use",
+      "Borewells are closed"
+     ],
+     "a": 0,
+     "re": "Compare what goes out and what comes in.",
+     "q_te": "అది ఎప్పుడు పడిపోతుంది?",
+     "o_te": [
+      "నిండేదానికంటే ఎక్కువ తోడితే",
+      "వాడేదానికంటే ఎక్కువ వాన పడితే",
+      "బోర్లు మూసేస్తే"
+     ],
+     "re_te": "బయటకు పోయేది, లోపలికి వచ్చేది పోల్చు."
+    },
+    {
+     "q": "A village pumps 70 lakh litres and 55 lakh go back. Yearly shortage?",
+     "o": [
+      "15 lakh litres",
+      "125 lakh litres",
+      "55 lakh litres"
+     ],
+     "a": 0,
+     "re": "Find the difference between the two.",
+     "q_te": "ఒక ఊరు 70 లక్షల లీటర్లు తోడితే 55 లక్షలు తిరిగి చేరాయి. ఏడాది లోటు?",
+     "o_te": [
+      "15 లక్షల లీటర్లు",
+      "125 లక్షల లీటర్లు",
+      "55 లక్షల లీటర్లు"
+     ],
+     "re_te": "రెండింటి మధ్య తేడా కనుక్కో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a recharge pit that collects roof or road rain helps water go back down.",
+     "te": "పుస్తకం దాటి: పైకప్పు, రోడ్డు వాన నీటిని పట్టే ఇంకుడు గుంత నీరు తిరిగి భూమిలోకి చేరడానికి సాయపడుతుంది.",
+     "b": [
+      "ఇంకుడు గుంత"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bgeo3",
+   "t": "Same rain as before – why does the new colony flood?",
+   "t_te": "వాన మునుపటిలాగే – కొత్త కాలనీ ఎందుకు మునుగుతోంది?",
+   "kw": "urban flood concrete runoff soak drains rain geography class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Where there were fields, there are now roads and houses. The lanes flood! Did rain grow? 🌧️",
+     "te": "పొలాలున్న చోట ఇప్పుడు రోడ్లు, ఇళ్ళు. వీధులు మునుగుతున్నాయి! వాన పెరిగిందా? 🌧️",
+     "b": [
+      "more rain?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not always. Soil soaks up a part of the rain. Concrete and tar soak up almost nothing.",
+     "te": "ఎప్పుడూ అదే కారణం కాదు. మట్టి కొంత వాననీటిని పీల్చుకుంటుంది. కాంక్రీటు, తారు దాదాపు పీల్చవు.",
+     "a": [
+      "soil soaks, concrete not"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So where does the water go?",
+     "te": "మరి నీళ్ళు ఎక్కడికి పోతాయి?",
+     "b": [
+      "where?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It runs off on top. This is *runoff* (పారే నీరు). Small or blocked drains cannot carry it all.",
+     "te": "అవి పైనే పారతాయి. దీన్నే *runoff* అంటారు. చిన్న లేదా మూసుకుపోయిన డ్రైన్లు అంతా తీసుకెళ్ళలేవు.",
+     "a": [
+      "runoff → drains"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Example: 20 mm rain on 1 square metre is 20 litres. On 500 square metres it is 10,000 litres!",
+     "te": "లెక్క: 1 చదరపు మీటరుపై 20 mm వాన = 20 లీటర్లు. 500 చదరపు మీటర్లపై 10,000 లీటర్లు!",
+     "a": [
+      "20 × 500 = 10,000 L"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Hard ground sends water running.*",
+     "te": "ట్రిక్: *గట్టి నేల నీటిని పరుగెత్తిస్తుంది.*",
+     "b": [
+      "🧱 → 🏃💧"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which soaks up the most rain?",
+     "o": [
+      "Open soil",
+      "Tar road",
+      "Concrete floor"
+     ],
+     "a": 0,
+     "re": "Which has tiny spaces for water to enter?",
+     "q_te": "ఏది ఎక్కువ వాననీటిని పీల్చుకుంటుంది?",
+     "o_te": [
+      "ఖాళీ మట్టి నేల",
+      "తారు రోడ్డు",
+      "కాంక్రీటు నేల"
+     ],
+     "re_te": "నీరు దూరే చిన్న ఖాళీలు దేనిలో ఉన్నాయి?"
+    },
+    {
+     "q": "Water flowing over the surface is called?",
+     "o": [
+      "Runoff",
+      "Recharge",
+      "Dew"
+     ],
+     "a": 0,
+     "re": "One of the others means going back underground.",
+     "q_te": "నేల పైన పారే నీటిని ఏమంటారు?",
+     "o_te": [
+      "రన్‌ఆఫ్",
+      "రీఛార్జ్",
+      "మంచు బిందువు"
+     ],
+     "re_te": "మిగతా వాటిలో ఒకటి భూమిలోకి తిరిగి చేరడం."
+    },
+    {
+     "q": "10 mm of rain falls on 300 square metres. How many litres?",
+     "o": [
+      "3,000",
+      "310",
+      "30,000"
+     ],
+     "a": 0,
+     "re": "One mm on one square metre is one litre. Multiply.",
+     "q_te": "300 చదరపు మీటర్లపై 10 mm వాన పడింది. ఎన్ని లీటర్లు?",
+     "o_te": [
+      "3,000",
+      "310",
+      "30,000"
+     ],
+     "re_te": "1 చదరపు మీటరుపై 1 mm అంటే 1 లీటరు. గుణించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: some pavements have gaps or porous blocks that let water sink in.",
+     "te": "పుస్తకం దాటి: కొన్ని ఫుట్‌పాత్‌ల్లో నీరు ఇంకేలా సందులున్న బ్లాకులు వాడతారు.",
+     "b": [
+      "porous blocks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bgeo4",
+   "t": "600 million tonnes of ore – how long will it last?",
+   "t_te": "60 కోట్ల టన్నుల ఖనిజం – ఎన్నేళ్ళు వస్తుంది?",
+   "kw": "mineral reserve exhaustible non-renewable years calculation recycling geography class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A mine area has 600 million tonnes of ore. That sounds endless! ⛏️",
+     "te": "ఒక గనిలో 60 కోట్ల టన్నుల ఖనిజం ఉంది. ఎప్పటికీ అయిపోదనిపిస్తోంది! ⛏️",
+     "b": [
+      "endless?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Minerals are *non-renewable* (తిరిగి తయారుకానివి): nature takes a very long time to make them. So divide stock by yearly use.",
+     "te": "ఖనిజాలు *non-renewable* (త్వరగా తిరిగి తయారుకానివి): ప్రకృతికి వాటిని చేయడానికి చాలా కాలం పడుతుంది. కాబట్టి నిల్వను ఏడాది వాడకంతో భాగించు.",
+     "a": [
+      "stock ÷ yearly use"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "We dig 20 million tonnes a year.",
+     "te": "ఏడాదికి 2 కోట్ల టన్నులు తవ్వుతున్నాం.",
+     "b": [
+      "20 a year"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "600 ÷ 20 = 30 years. If we dig 30 million a year, it lasts only 20 years.",
+     "te": "600 ÷ 20 = 30 ఏళ్ళు (మిలియన్ టన్నుల్లో). ఏడాదికి 30 మిలియన్ తవ్వితే 20 ఏళ్ళే.",
+     "a": [
+      "600/20=30 · 600/30=20"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is an estimate. New finds can add stock, and *recycling* (మళ్ళీ వాడటం) metal can make it last longer.",
+     "te": "ఇది అంచనా మాత్రమే. కొత్త నిల్వలు దొరికితే పెరుగుతుంది, లోహాన్ని *recycle* (మళ్ళీ వాడటం) చేస్తే ఎక్కువ కాలం వస్తుంది.",
+     "a": [
+      "estimate, can change"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Faster digging, shorter life.*",
+     "te": "ట్రిక్: *వేగంగా తవ్వితే త్వరగా అయిపోతుంది.*",
+     "b": [
+      "use ⬆️ years ⬇️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Stock 400 million tonnes, use 16 million a year. Years?",
+     "o": [
+      "25",
+      "384",
+      "6400"
+     ],
+     "a": 0,
+     "re": "Ask how many yearly shares fit into the stock.",
+     "q_te": "నిల్వ 400 మిలియన్ టన్నులు, ఏడాది వాడకం 16 మిలియన్. ఎన్నేళ్ళు?",
+     "o_te": [
+      "25",
+      "384",
+      "6400"
+     ],
+     "re_te": "నిల్వలో ఏడాది వాటాలు ఎన్ని పడతాయో చూడు."
+    },
+    {
+     "q": "Why are minerals called non-renewable?",
+     "o": [
+      "They take very long to form",
+      "They are always wet",
+      "They grow each season"
+     ],
+     "a": 0,
+     "re": "Compare with how fast a crop comes back.",
+     "q_te": "ఖనిజాలను non-renewable అని ఎందుకంటారు?",
+     "o_te": [
+      "తయారవడానికి చాలా కాలం పడుతుంది",
+      "ఎప్పుడూ తడిగా ఉంటాయి",
+      "ప్రతి సీజన్‌లో పెరుగుతాయి"
+     ],
+     "re_te": "పంట ఎంత త్వరగా తిరిగి వస్తుందో పోల్చు."
+    },
+    {
+     "q": "Which makes the stock last longer?",
+     "o": [
+      "Recycling old metal",
+      "Digging twice as fast",
+      "Throwing away tins"
+     ],
+     "a": 0,
+     "re": "We want to take less out of the ground.",
+     "q_te": "నిల్వ ఎక్కువ కాలం రావాలంటే?",
+     "o_te": [
+      "పాత లోహాన్ని మళ్ళీ వాడటం",
+      "రెట్టింపు వేగంగా తవ్వడం",
+      "డబ్బాలు పారేయడం"
+     ],
+     "re_te": "భూమి నుంచి తక్కువ తీయాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: old steel can be melted and used again many times.",
+     "te": "పుస్తకం దాటి: పాత ఉక్కును కరిగించి ఎన్నోసార్లు మళ్ళీ వాడొచ్చు.",
+     "b": [
+      "steel again"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bgeo5",
+   "t": "Why are many dairies and vegetable farms close to cities?",
+   "t_te": "చాలా పాల డెయిరీలు, కూరగాయల తోటలు నగరాల దగ్గరే ఎందుకు?",
+   "kw": "perishable milk vegetables market distance transport location geography class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Sacks of rice come from far away. But much of our leafy veg grows just outside town. Why? 🥬",
+     "te": "బియ్యం బస్తాలు చాలా దూరం నుంచి వస్తాయి. కానీ ఆకుకూరలు చాలావరకు ఊరి బయటే పండుతాయి. ఎందుకు? 🥬",
+     "b": [
+      "rice far, greens near"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Leaves wilt and milk turns sour fast. Such things are *perishable* (త్వరగా పాడయ్యేవి).",
+     "te": "ఆకులు వాడిపోతాయి, పాలు త్వరగా విరిగిపోతాయి. ఇలాంటివి *perishable* (త్వరగా పాడయ్యేవి).",
+     "a": [
+      "perishable"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And rice?",
+     "te": "మరి బియ్యం?",
+     "b": [
+      "rice?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Dry rice stays good for months, so it can travel far. Near a city, fresh goods reach many buyers quickly.",
+     "te": "ఎండు బియ్యం నెలల తరబడి బాగుంటాయి, దూరం ప్రయాణించగలవు. నగరం దగ్గరైతే తాజా సరుకు త్వరగా చాలామందికి చేరుతుంది.",
+     "a": [
+      "dry travels far"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Cold tankers and cold stores now let fresh food come from farther too.",
+     "te": "ఇప్పుడు చల్లటి ట్యాంకర్లు, కోల్డ్ స్టోరేజీల వల్ల తాజా ఆహారం మరింత దూరం నుంచీ వస్తోంది.",
+     "a": [
+      "cold helps"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Spoils fast, stays close.*",
+     "te": "ట్రిక్: *త్వరగా పాడయ్యేది దగ్గర్లోనే.*",
+     "b": [
+      "⏱️ → 📍"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is most perishable?",
+     "o": [
+      "Fresh milk",
+      "Dry rice",
+      "Iron rods"
+     ],
+     "a": 0,
+     "re": "Which one would not last till evening in summer?",
+     "q_te": "వీటిలో త్వరగా పాడయ్యేది?",
+     "o_te": [
+      "తాజా పాలు",
+      "ఎండు బియ్యం",
+      "ఇనుప కడ్డీలు"
+     ],
+     "re_te": "వేసవిలో సాయంత్రం దాకా నిలవనిది ఏది?"
+    },
+    {
+     "q": "Why grow greens near a city?",
+     "o": [
+      "They reach buyers while fresh",
+      "City soil is always gold",
+      "Greens need traffic noise"
+     ],
+     "a": 0,
+     "re": "Think of time on the road.",
+     "q_te": "ఆకుకూరలు నగరం దగ్గర ఎందుకు పండిస్తారు?",
+     "o_te": [
+      "తాజాగా ఉండగానే కొనేవారికి చేరతాయి",
+      "నగరం మట్టి బంగారం",
+      "ఆకుకూరలకు ట్రాఫిక్ శబ్దం కావాలి"
+     ],
+     "re_te": "దారిలో పట్టే సమయం ఆలోచించు."
+    },
+    {
+     "q": "What lets milk travel farther?",
+     "o": [
+      "Keeping it cold",
+      "Keeping it in the sun",
+      "Leaving the lid open"
+     ],
+     "a": 0,
+     "re": "What slows spoiling at home?",
+     "q_te": "పాలు ఎక్కువ దూరం వెళ్ళడానికి ఏది సాయం?",
+     "o_te": [
+      "చల్లగా ఉంచడం",
+      "ఎండలో ఉంచడం",
+      "మూత తీసి ఉంచడం"
+     ],
+     "re_te": "ఇంట్లో పాడవకుండా ఏం చేస్తాం?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: growing vegetables, fruits and flowers is called horticulture.",
+     "te": "పుస్తకం దాటి: కూరగాయలు, పండ్లు, పూలు పండించడాన్ని horticulture (ఉద్యానవనం) అంటారు.",
+     "b": [
+      "horticulture"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178bbio",
+ "ls": [
+  {
+   "id": "c8-r178bbio1",
+   "t": "A trap with no food in it – why do moths fly in?",
+   "t_te": "ఆహారమే లేని ఉచ్చు – పురుగులు ఎందుకు వస్తాయి?",
+   "kw": "pheromone trap moth pest smell crop protection biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I saw a plastic funnel with a bag on a stick in a cotton field. No food in it! Yet moths were inside. 🦋",
+     "te": "పత్తి చేనులో కర్రకు ఒక ప్లాస్టిక్ గరాటు, సంచి చూశాను. అందులో తిండి లేదు! అయినా లోపల పురుగులు. 🦋",
+     "b": [
+      "no food!"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is a *pheromone trap* (లింగాకర్షక బుట్ట). A *pheromone* (ఫెరోమోన్) is a smell signal that an animal gives out for others of its own kind.",
+     "te": "అది *లింగాకర్షక బుట్ట* (pheromone trap). *ఫెరోమోన్* (pheromone) అంటే ఒక జీవి తన జాతి వాటి కోసం వదిలే వాసన సంకేతం.",
+     "a": [
+      "pheromone = smell signal"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Whose smell is in the trap?",
+     "te": "బుట్టలో ఎవరి వాసన ఉంటుంది?",
+     "b": [
+      "whose?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A small *lure* holds a copy of the female moth's smell. Male moths of that pest follow it and get caught. So fewer pairs can mate.",
+     "te": "చిన్న *ఎర*లో (lure) ఆడ పురుగు వాసన లాంటి పదార్థం ఉంటుంది. ఆ తెగులు మగ పురుగులు దాని వెంట వచ్చి చిక్కుతాయి. జతకట్టే అవకాశం తగ్గుతుంది.",
+     "a": [
+      "female smell → males"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The farmer also counts them. A sudden rise warns that the pest has arrived. Never touch a trap in a field.",
+     "te": "రైతు వాటిని లెక్కపెడతాడు కూడా. ఒక్కసారిగా పెరిగితే తెగులు వచ్చిందని హెచ్చరిక. పొలంలోని బుట్టను ముట్టుకోకూడదు.",
+     "a": [
+      "count = warning"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *The nose is fooled, the crop is warned.*",
+     "te": "ట్రిక్: *వాసన పురుగును మోసం చేస్తుంది, రైతును హెచ్చరిస్తుంది.*",
+     "b": [
+      "👃 → 🪤"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What pulls the moths into this trap?",
+     "o": [
+      "A smell signal",
+      "Sweet food",
+      "A loud sound"
+     ],
+     "a": 0,
+     "re": "Remember what the bag did not have, and what the lure holds.",
+     "q_te": "పురుగుల్ని బుట్టలోకి లాగేది ఏమిటి?",
+     "o_te": [
+      "ఒక వాసన సంకేతం",
+      "తీపి తిండి",
+      "పెద్ద శబ్దం"
+     ],
+     "re_te": "సంచిలో ఏం లేదో, ఎరలో ఏముందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why does a farmer count the trapped moths?",
+     "o": [
+      "To know when the pest is rising",
+      "To sell them as seeds",
+      "To measure the rain"
+     ],
+     "a": 0,
+     "re": "Think what a sudden big number would tell.",
+     "q_te": "చిక్కిన పురుగుల్ని రైతు ఎందుకు లెక్కపెడతాడు?",
+     "o_te": [
+      "తెగులు ఎప్పుడు పెరుగుతోందో తెలుసుకోవడానికి",
+      "విత్తనాలుగా అమ్మడానికి",
+      "వాన కొలవడానికి"
+     ],
+     "re_te": "ఒక్కసారిగా పెద్ద సంఖ్య వస్తే ఏం తెలుస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "One kind of lure mostly attracts?",
+     "o": [
+      "One particular kind of pest",
+      "Every insect in the field",
+      "Only birds"
+     ],
+     "a": 0,
+     "re": "The signal is meant for one's own kind.",
+     "q_te": "ఒక రకం ఎర ఎక్కువగా ఎవరిని ఆకర్షిస్తుంది?",
+     "o_te": [
+      "ఒక ప్రత్యేక రకం తెగులు పురుగును",
+      "పొలంలోని ప్రతి పురుగును",
+      "పక్షుల్ని మాత్రమే"
+     ],
+     "re_te": "ఆ సంకేతం ఎవరి కోసమో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: ants also leave smell trails that other ants follow.",
+     "te": "పుస్తకం దాటి: చీమలు కూడా వాసన దారి వదులుతాయి, మిగతా చీమలు దాన్ని అనుసరిస్తాయి.",
+     "b": [
+      "ant trail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bbio2",
+   "t": "A termite eats wood – but can it digest it alone?",
+   "t_te": "చెదపురుగు కర్ర తింటుంది – కానీ ఒక్కటే అరిగించుకోగలదా?",
+   "kw": "termite gut microbes cellulose digestion helpers biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Termites ate the old door frame. Wood! How do they digest it? 🐜",
+     "te": "చెదపురుగులు పాత తలుపు చట్రాన్ని తినేశాయి. కర్ర! దాన్ని ఎలా అరిగించుకుంటాయి? 🐜",
+     "b": [
+      "eating wood?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wood has a lot of *cellulose* (సెల్యులోజ్), a tough material in plant cell walls. We cannot digest it.",
+     "te": "కర్రలో *సెల్యులోజ్* (cellulose) చాలా ఉంటుంది. అది మొక్కల కణకవచంలోని గట్టి పదార్థం. మనం దాన్ని అరిగించుకోలేం.",
+     "a": [
+      "cellulose = tough"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then the termite has super jaws?",
+     "te": "అంటే చెదపురుగుకు గట్టి దవడలు ఉన్నాయా?",
+     "b": [
+      "only jaws?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Jaws only cut it small. In the gut of many termites live tiny *microbes* (సూక్ష్మజీవులు) that break cellulose down.",
+     "te": "దవడలు ముక్కలు మాత్రమే చేస్తాయి. చాలా చెదపురుగుల పేగుల్లో ఉండే *సూక్ష్మజీవులు* (microbes) సెల్యులోజ్‌ను విడగొడతాయి.",
+     "a": [
+      "gut microbes digest"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The microbes get a home and food. The termite gets food it can use. Tell a grown-up if you see termite mud lines at home.",
+     "te": "సూక్ష్మజీవులకు ఇల్లు, తిండి దొరుకుతాయి. చెదపురుగుకు ఒంటబట్టే ఆహారం దొరుకుతుంది. ఇంట్లో చెద మట్టి గీతలు కనిపిస్తే పెద్దవాళ్ళకు చెప్పు.",
+     "a": [
+      "both gain"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Jaws cut, microbes digest.*",
+     "te": "ట్రిక్: *దవడలు కొరుకుతాయి, సూక్ష్మజీవులు అరిగిస్తాయి.*",
+     "b": [
+      "✂️ jaws · 🦠 digest"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The tough material in wood is?",
+     "o": [
+      "Cellulose",
+      "Calcium",
+      "Protein"
+     ],
+     "a": 0,
+     "re": "It is the stuff of plant cell walls.",
+     "q_te": "కర్రలో ఉండే గట్టి పదార్థం?",
+     "o_te": [
+      "సెల్యులోజ్",
+      "కాల్షియం",
+      "ప్రోటీన్"
+     ],
+     "re_te": "అది మొక్కల కణకవచంలో ఉంటుంది."
+    },
+    {
+     "q": "Who helps many termites digest wood?",
+     "o": [
+      "Microbes in the gut",
+      "Ants in the nest",
+      "Sunlight on the wood"
+     ],
+     "a": 0,
+     "re": "The helpers are too small to see and live inside.",
+     "q_te": "చెదపురుగులు కర్రను అరిగించుకోవడానికి ఎవరు సాయం చేస్తారు?",
+     "o_te": [
+      "పేగుల్లోని సూక్ష్మజీవులు",
+      "గూట్లోని చీమలు",
+      "కర్ర మీద పడే ఎండ"
+     ],
+     "re_te": "సాయం చేసేవి కంటికి కనిపించవు, లోపలే ఉంటాయి."
+    },
+    {
+     "q": "What do the termite's mouth parts do?",
+     "o": [
+      "Cut wood into bits",
+      "Make chlorophyll",
+      "Pump air"
+     ],
+     "a": 0,
+     "re": "Think what your own teeth do first.",
+     "q_te": "చెదపురుగు నోటి భాగాలు ఏం చేస్తాయి?",
+     "o_te": [
+      "కర్రను చిన్న ముక్కలు చేస్తాయి",
+      "పత్రహరితం తయారుచేస్తాయి",
+      "గాలిని పంపుతాయి"
+     ],
+     "re_te": "నీ పళ్ళు ముందుగా ఏం చేస్తాయో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a cow also depends on microbes in its stomach to digest grass.",
+     "te": "పుస్తకం దాటి: ఆవు కూడా గడ్డి అరిగించుకోవడానికి పొట్టలోని సూక్ష్మజీవుల మీదే ఆధారపడుతుంది.",
+     "b": [
+      "cow + microbes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bbio3",
+   "t": "Green fodder packed in a pit – why does it not rot for months?",
+   "t_te": "గుంతలో కప్పిన పచ్చి మేత – నెలలైనా ఎందుకు కుళ్ళదు?",
+   "kw": "silage fodder fermentation microbes acid air sealed storage cattle biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Uncle chopped green maize plants, pressed them into a pit and sealed it. Will it not rot? 🌽",
+     "te": "మామయ్య పచ్చి మొక్కజొన్న మొక్కల్ని ముక్కలు చేసి, గుంతలో నొక్కి, మూసేశారు. కుళ్ళిపోదా? 🌽",
+     "b": [
+      "rot?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "This stored feed is called *silage* (సైలేజ్, పాతర గడ్డి). Pressing and sealing push out and keep out the air.",
+     "te": "ఇలా దాచే మేతను *సైలేజ్* (silage, పాతర గడ్డి) అంటారు. నొక్కి మూయడం వల్ల గాలి బయటకు పోతుంది, లోపలికి రాదు.",
+     "a": [
+      "no air"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Are there no microbes inside?",
+     "te": "లోపల సూక్ష్మజీవులు ఉండవా?",
+     "b": [
+      "microbes?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "There are. Some bacteria work without air. They turn plant sugar into *acid*. This is *fermentation* (కిణ్వనం).",
+     "te": "ఉంటాయి. కొన్ని బ్యాక్టీరియా గాలి లేకుండా పనిచేస్తాయి. అవి మొక్కలోని చక్కెరను *ఆమ్లం* (acid)గా మారుస్తాయి. దీన్నే *కిణ్వనం* (fermentation) అంటారు.",
+     "a": [
+      "sugar → acid"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The acid stops most rotting microbes. So cattle get green feed in dry months. A torn cover lets air in and it spoils.",
+     "te": "ఆ ఆమ్లం కుళ్ళించే సూక్ష్మజీవుల్ని చాలావరకు ఆపుతుంది. అందుకే ఎండా కాలంలోనూ పశువులకు పచ్చి మేత. కప్పు చిరిగితే గాలి దూరి పాడవుతుంది.",
+     "a": [
+      "acid protects"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Shut out air, let good microbes make acid.*",
+     "te": "ట్రిక్: *గాలిని ఆపు, మంచి సూక్ష్మజీవులు ఆమ్లం చేస్తాయి.*",
+     "b": [
+      "🚫air → acid"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is the pit pressed and sealed?",
+     "o": [
+      "To keep air out",
+      "To let rain in",
+      "To warm it with sunlight"
+     ],
+     "a": 0,
+     "re": "Think what the helpful bacteria work without.",
+     "q_te": "గుంతను ఎందుకు నొక్కి మూస్తారు?",
+     "o_te": [
+      "గాలి లేకుండా చేయడానికి",
+      "వాన నీరు రావడానికి",
+      "ఎండతో వేడి చేయడానికి"
+     ],
+     "re_te": "సాయం చేసే బ్యాక్టీరియాకు ఏది అక్కర్లేదో ఆలోచించు."
+    },
+    {
+     "q": "What protects the fodder from rotting?",
+     "o": [
+      "Acid made by bacteria",
+      "Sand mixed in it",
+      "Daily watering"
+     ],
+     "a": 0,
+     "re": "Ask what the plant sugar turned into.",
+     "q_te": "మేత కుళ్ళకుండా కాపాడేది ఏది?",
+     "o_te": [
+      "బ్యాక్టీరియా చేసే ఆమ్లం",
+      "కలిపిన ఇసుక",
+      "రోజూ నీళ్ళు చల్లడం"
+     ],
+     "re_te": "మొక్కలోని చక్కెర ఏమైందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "The cover tears. What is likely?",
+     "o": [
+      "The fodder spoils",
+      "The fodder starts growing",
+      "Nothing changes at all"
+     ],
+     "a": 0,
+     "re": "Something that was shut out can now get in.",
+     "q_te": "కప్పు చిరిగింది. ఏం జరగొచ్చు?",
+     "o_te": [
+      "మేత పాడవుతుంది",
+      "మేత మళ్ళీ పెరుగుతుంది",
+      "ఏ మార్పూ ఉండదు"
+     ],
+     "re_te": "బయట ఆపినది ఇప్పుడు లోపలికి రాగలదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: curd also turns sour because bacteria make acid.",
+     "te": "పుస్తకం దాటి: పెరుగు పుల్లగా అవ్వడం కూడా బ్యాక్టీరియా చేసే ఆమ్లం వల్లే.",
+     "b": [
+      "curd too"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bbio4",
+   "t": "A spray kills the weeds – how is the wheat still standing?",
+   "t_te": "మందు చల్లితే కలుపు చస్తుంది – గోధుమ పంట ఎలా నిలబడింది?",
+   "kw": "weedicide selective 2,4-D weeds broad leaf crop protection biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A wheat field was sprayed. Later the broad-leaved weeds drooped, but the wheat stood fine! 🌾",
+     "te": "గోధుమ పొలంలో మందు చల్లారు. తర్వాత వెడల్పు ఆకుల కలుపు వాడిపోయింది, గోధుమ బాగానే ఉంది! 🌾",
+     "b": [
+      "wheat safe?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It was a *selective weedicide* (ఎంపిక చేసి చంపే కలుపు మందు). *2,4-D* is one example.",
+     "te": "అది *selective weedicide* (కొన్ని రకాలనే చంపే కలుపు మందు). *2,4-D* ఒక ఉదాహరణ.",
+     "a": [
+      "selective"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How does it choose? It has no eyes.",
+     "te": "దానికి కళ్ళు లేవు. ఎలా ఎంచుకుంటుంది?",
+     "b": [
+      "how?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Plants differ. 2,4-D upsets the growth of many broad-leaved plants. Grasses such as wheat cope with it much better.",
+     "te": "మొక్కలు వేరువేరు. 2,4-D చాలా వెడల్పు ఆకుల మొక్కల పెరుగుదలను దెబ్బతీస్తుంది. గోధుమ లాంటి గడ్డి జాతి మొక్కలు దాన్ని బాగా తట్టుకుంటాయి.",
+     "a": [
+      "broad leaf hit, grass copes"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So grass-like weeds can survive it. Only trained grown-ups should spray, covering nose, mouth and hands. Children stay away.",
+     "te": "అందుకే గడ్డి లాంటి కలుపు బతికిపోవచ్చు. శిక్షణ ఉన్న పెద్దవాళ్ళే, ముక్కు, నోరు, చేతులు కప్పుకుని చల్లాలి. పిల్లలు దూరంగా ఉండాలి.",
+     "a": [
+      "adults only"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Selective means some plants, not all.*",
+     "te": "ట్రిక్: *సెలెక్టివ్ అంటే కొన్ని మొక్కలే, అన్నీ కాదు.*",
+     "b": [
+      "🌿✘ 🌾✔"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A selective weedicide?",
+     "o": [
+      "Harms some kinds of plants more than others",
+      "Harms all plants equally",
+      "Makes every plant grow faster"
+     ],
+     "a": 0,
+     "re": "Think about the meaning of 'select'.",
+     "q_te": "selective weedicide అంటే?",
+     "o_te": [
+      "కొన్ని రకాల మొక్కల్నే ఎక్కువగా దెబ్బతీస్తుంది",
+      "అన్ని మొక్కల్ని ఒకేలా దెబ్బతీస్తుంది",
+      "ప్రతి మొక్కనూ వేగంగా పెంచుతుంది"
+     ],
+     "re_te": "'select' అంటే ఏమిటో ఆలోచించు."
+    },
+    {
+     "q": "Which weed may survive 2,4-D in wheat?",
+     "o": [
+      "A grass-like weed",
+      "A broad-leaved weed",
+      "No weed can survive"
+     ],
+     "a": 0,
+     "re": "Which weed is most like the crop itself?",
+     "q_te": "గోధుమలో 2,4-D చల్లినా ఏ కలుపు బతకొచ్చు?",
+     "o_te": [
+      "గడ్డి లాంటి కలుపు",
+      "వెడల్పు ఆకుల కలుపు",
+      "ఏ కలుపూ బతకదు"
+     ],
+     "re_te": "పంటలాగే ఉండే కలుపు ఏదో ఆలోచించు."
+    },
+    {
+     "q": "Who should spray it?",
+     "o": [
+      "A trained grown-up with protection",
+      "A child after school",
+      "Anyone with bare hands"
+     ],
+     "a": 0,
+     "re": "It is a chemical that can harm.",
+     "q_te": "దాన్ని ఎవరు చల్లాలి?",
+     "o_te": [
+      "రక్షణ వేసుకున్న, శిక్షణ ఉన్న పెద్దవారు",
+      "బడి నుంచి వచ్చిన పిల్లవాడు",
+      "ఉత్త చేతులతో ఎవరైనా"
+     ],
+     "re_te": "అది హాని చేయగల రసాయనం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: pulling weeds before they make seeds stops many new weeds next season.",
+     "te": "పుస్తకం దాటి: విత్తనాలు రాకముందే కలుపు పీకితే తర్వాతి పంటకాలంలో కొత్త కలుపు తగ్గుతుంది.",
+     "b": [
+      "pull early"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bbio5",
+   "t": "A mosquito baby lives in water – how does it breathe?",
+   "t_te": "దోమ పిల్ల నీటిలో ఉంటుంది – ఊపిరి ఎలా పీలుస్తుంది?",
+   "kw": "mosquito larva breathing tube stored water life cycle biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In an old bucket, tiny things were wriggling up and down. What were they? 🪣",
+     "te": "పాత బకెట్‌లో చిన్నవి మెలికలు తిరుగుతూ పైకీ కిందికీ పోతున్నాయి. అవేంటి? 🪣",
+     "b": [
+      "wrigglers"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many such wrigglers are mosquito *larvae* (లార్వాలు), the young stage that comes out of the eggs.",
+     "te": "ఇలాంటి వాటిలో చాలా దోమ *లార్వాలు* (larvae). గుడ్ల నుంచి వచ్చే పిల్ల దశ అది.",
+     "a": [
+      "egg → larva"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Are they fish-like, breathing with gills?",
+     "te": "చేపల్లా మొప్పలతో ఊపిరి పీలుస్తాయా?",
+     "b": [
+      "gills?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. They come to the surface for air. Many have a tiny breathing tube at the tail end.",
+     "te": "కాదు. గాలి కోసం నీటి పైకి వస్తాయి. చాలా వాటికి తోక చివర చిన్న శ్వాస గొట్టం ఉంటుంది.",
+     "a": [
+      "air from surface"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Life goes egg, larva, *pupa* (ప్యూపా), adult. So ask a grown-up to empty and scrub water tubs every week.",
+     "te": "జీవితం: గుడ్డు, లార్వా, *ప్యూపా* (pupa), పెద్ద దోమ. అందుకే నీటి తొట్టెలను ప్రతి వారం ఖాళీ చేసి రుద్దమని పెద్దవాళ్ళకు చెప్పు.",
+     "a": [
+      "empty weekly"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *No still water, no mosquito nursery.*",
+     "te": "ట్రిక్: *నిలవ నీరు లేకపోతే దోమలకు పుట్టిల్లు లేదు.*",
+     "b": [
+      "🚫💧 → 🚫🦟"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The young stage that hatches from a mosquito egg is the?",
+     "o": [
+      "Larva",
+      "Seed",
+      "Tadpole"
+     ],
+     "a": 0,
+     "re": "One of the other words belongs to frogs.",
+     "q_te": "దోమ గుడ్డు నుంచి వచ్చే పిల్ల దశ?",
+     "o_te": [
+      "లార్వా",
+      "విత్తనం",
+      "తోకకప్ప"
+     ],
+     "re_te": "మిగతా మాటల్లో ఒకటి కప్పలకు సంబంధించింది."
+    },
+    {
+     "q": "Where does the larva get its air?",
+     "o": [
+      "From above the water surface",
+      "From the mud below",
+      "From food it eats"
+     ],
+     "a": 0,
+     "re": "Watch which way the wrigglers keep going.",
+     "q_te": "లార్వాకు గాలి ఎక్కడి నుంచి వస్తుంది?",
+     "o_te": [
+      "నీటి పైనున్న గాలి నుంచి",
+      "అడుగున ఉన్న బురద నుంచి",
+      "తినే ఆహారం నుంచి"
+     ],
+     "re_te": "అవి మాటిమాటికీ ఎటు వెళ్తున్నాయో గమనించు."
+    },
+    {
+     "q": "A good weekly habit at home?",
+     "o": [
+      "Empty and scrub water tubs",
+      "Fill more open pots",
+      "Keep old tyres outside"
+     ],
+     "a": 0,
+     "re": "Which one takes away the nursery?",
+     "q_te": "ఇంట్లో ప్రతి వారం చేయాల్సిన మంచి పని?",
+     "o_te": [
+      "నీటి తొట్టెలు ఖాళీ చేసి రుద్దడం",
+      "ఇంకా మూతలేని కుండలు నింపడం",
+      "పాత టైర్లు బయట ఉంచడం"
+     ],
+     "re_te": "ఏది దోమల పుట్టిల్లును తీసేస్తుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: some small fish eat mosquito larvae, so they help control them in ponds.",
+     "te": "పుస్తకం దాటి: కొన్ని చిన్న చేపలు దోమ లార్వాలను తింటాయి, చెరువుల్లో వాటిని తగ్గించడానికి సాయపడతాయి.",
+     "b": [
+      "fish eat larvae"
+     ]
+    }
+   ]
+  }
+ ]
+}

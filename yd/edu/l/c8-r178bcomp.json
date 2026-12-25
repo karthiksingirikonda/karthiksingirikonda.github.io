@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178bcomp",
+ "ls": [
+  {
+   "id": "c8-r178bcomp1",
+   "t": "30 slides, one new title colour – must you change 30 times?",
+   "t_te": "30 స్లైడ్లు, టైటిల్‌కు కొత్త రంగు – 30 సార్లు మార్చాలా?",
+   "kw": "slide master theme presentation change all titles computer class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My presentation has 30 slides. Now I want every title blue. Thirty clicks? 😩",
+     "te": "నా ప్రెజెంటేషన్‌లో 30 స్లైడ్లు. ఇప్పుడు అన్ని టైటిళ్ళూ నీలం కావాలి. ముప్పై సార్లు చేయాలా? 😩",
+     "b": [
+      "30 times?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Open the *slide master* (స్లైడ్ మాస్టర్; some apps call it theme view). It is the parent design of the slides.",
+     "te": "అక్కర్లేదు. *slide master* తెరువు (కొన్ని యాప్‌లలో theme view అంటారు). అది స్లైడ్లకు మూల డిజైన్.",
+     "a": [
+      "master = parent"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And then?",
+     "te": "తర్వాత?",
+     "b": [
+      "then?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Change the title colour there once. Every slide that follows that design changes by itself.",
+     "te": "అక్కడ టైటిల్ రంగు ఒక్కసారి మార్చు. ఆ డిజైన్‌ను అనుసరించే ప్రతి స్లైడ్ దానంతట అదే మారుతుంది.",
+     "a": [
+      "change once"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Common mistake: a title you coloured by hand may keep its own colour. Reset that slide's layout.",
+     "te": "తరచూ జరిగే తప్పు: చేత్తో రంగు వేసిన టైటిల్ పాత రంగులోనే ఉండొచ్చు. ఆ స్లైడ్ layout‌ను reset చెయ్.",
+     "a": [
+      "hand colour stays"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Change the parent, the children follow.*",
+     "te": "ట్రిక్: *మూల డిజైన్ మార్చు, స్లైడ్లు వెంటే మారతాయి.*",
+     "b": [
+      "1 → 30"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where do you change all titles at once?",
+     "o": [
+      "In the slide master",
+      "In the last slide",
+      "In the file name"
+     ],
+     "a": 0,
+     "re": "Look for the parent design.",
+     "q_te": "అన్ని టైటిళ్ళూ ఒకేసారి ఎక్కడ మారుస్తావు?",
+     "o_te": [
+      "స్లైడ్ మాస్టర్‌లో",
+      "చివరి స్లైడ్‌లో",
+      "ఫైల్ పేరులో"
+     ],
+     "re_te": "మూల డిజైన్ ఎక్కడుందో చూడు."
+    },
+    {
+     "q": "A logo should appear on every slide. Best place?",
+     "o": [
+      "On the master",
+      "Pasted 30 times",
+      "In the speaker notes"
+     ],
+     "a": 0,
+     "re": "Pick the way that needs one action.",
+     "q_te": "ప్రతి స్లైడ్‌లో లోగో రావాలి. ఎక్కడ పెట్టాలి?",
+     "o_te": [
+      "మాస్టర్ మీద",
+      "30 సార్లు పేస్ట్ చేసి",
+      "స్పీకర్ నోట్స్‌లో"
+     ],
+     "re_te": "ఒక్క పనితో అయ్యే దారి ఎంచుకో."
+    },
+    {
+     "q": "One title did not change. Likely reason?",
+     "o": [
+      "It was coloured by hand",
+      "The screen is small",
+      "The mouse is new"
+     ],
+     "a": 0,
+     "re": "Something on that slide overrides the parent.",
+     "q_te": "ఒక టైటిల్ మారలేదు. కారణం ఏమై ఉంటుంది?",
+     "o_te": [
+      "దానికి చేత్తో రంగు వేశారు",
+      "స్క్రీన్ చిన్నది",
+      "మౌస్ కొత్తది"
+     ],
+     "re_te": "ఆ స్లైడ్‌లో ఏదో మూల డిజైన్ కంటే పైన పనిచేస్తోంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: websites use a similar idea: one style sheet sets the look of many pages.",
+     "te": "పుస్తకం దాటి: వెబ్‌సైట్లలోనూ ఇలాగే: ఒక్క style sheet ఎన్నో పేజీల రూపాన్ని నిర్ణయిస్తుంది.",
+     "b": [
+      "style sheet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bcomp2",
+   "t": "Can a document write its own contents page?",
+   "t_te": "డాక్యుమెంట్ తన విషయసూచికను తానే రాసుకోగలదా?",
+   "kw": "table of contents heading styles document automatic page numbers computer class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My project has 12 pages. I typed the contents page by hand, then the page numbers moved! 📄",
+     "te": "నా ప్రాజెక్ట్ 12 పేజీలు. విషయసూచిక చేత్తో టైప్ చేశాను, తర్వాత పేజీ నంబర్లు మారిపోయాయి! 📄",
+     "b": [
+      "numbers moved"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Mark each chapter title with a *heading style* (హెడింగ్ స్టైల్), not just big bold letters.",
+     "te": "ప్రతి అధ్యాయం పేరుకు *heading style* పెట్టు. పెద్ద బోల్డ్ అక్షరాలు చేస్తే సరిపోదు.",
+     "a": [
+      "use Heading style"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "They look the same. What is the difference?",
+     "te": "చూడటానికి ఒకేలా ఉన్నాయి. తేడా ఏంటి?",
+     "b": [
+      "same look?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A heading style tells the computer, 'this is a title'. Then *Insert table of contents* collects all titles and page numbers.",
+     "te": "heading style 'ఇది శీర్షిక' అని కంప్యూటర్‌కు చెబుతుంది. అప్పుడు *Insert table of contents* అన్ని శీర్షికలు, పేజీ నంబర్లు ఏరుకుంటుంది.",
+     "a": [
+      "headings → contents"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Added more text? Press *Update* on the contents. It does not always refresh by itself.",
+     "te": "ఇంకా విషయం చేర్చావా? విషయసూచిక మీద *Update* నొక్కు. అది ఎప్పుడూ తనంతట మారదు.",
+     "a": [
+      "press Update"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Tag the titles, let the computer list them.*",
+     "te": "ట్రిక్: *శీర్షికలకు గుర్తు పెట్టు, జాబితా కంప్యూటర్ చేస్తుంది.*",
+     "b": [
+      "H1 → list"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What should a chapter title get?",
+     "o": [
+      "A heading style",
+      "Many spaces",
+      "A red underline"
+     ],
+     "a": 0,
+     "re": "The computer must know it is a title.",
+     "q_te": "అధ్యాయం పేరుకు ఏం పెట్టాలి?",
+     "o_te": [
+      "హెడింగ్ స్టైల్",
+      "చాలా స్పేస్‌లు",
+      "ఎర్ర గీత"
+     ],
+     "re_te": "అది శీర్షిక అని కంప్యూటర్‌కు తెలియాలి."
+    },
+    {
+     "q": "Pages moved after editing. Next step?",
+     "o": [
+      "Update the contents",
+      "Retype every number",
+      "Delete the headings"
+     ],
+     "a": 0,
+     "re": "One button can redo the list.",
+     "q_te": "ఎడిట్ చేశాక పేజీలు మారాయి. తర్వాతి పని?",
+     "o_te": [
+      "విషయసూచికను అప్‌డేట్ చేయడం",
+      "ప్రతి నంబర్ మళ్ళీ టైప్ చేయడం",
+      "హెడింగ్‌లు తీసేయడం"
+     ],
+     "re_te": "ఒక్క బటన్ జాబితాను మళ్ళీ చేయగలదు."
+    },
+    {
+     "q": "Why are big bold letters alone not enough?",
+     "o": [
+      "They only change the look",
+      "They cannot be printed",
+      "They delete the page"
+     ],
+     "a": 0,
+     "re": "Looks and meaning are two different things.",
+     "q_te": "పెద్ద బోల్డ్ అక్షరాలే ఎందుకు సరిపోవు?",
+     "o_te": [
+      "అవి రూపాన్ని మాత్రమే మారుస్తాయి",
+      "అవి ప్రింట్ కావు",
+      "అవి పేజీని తీసేస్తాయి"
+     ],
+     "re_te": "రూపం వేరు, అర్థం వేరు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: heading styles also help screen readers jump between sections.",
+     "te": "పుస్తకం దాటి: చూపు లేనివారి screen reader‌లు కూడా హెడింగ్‌ల వల్ల భాగాల మధ్య సులువుగా వెళ్ళగలవు.",
+     "b": [
+      "helps readers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bcomp3",
+   "t": "A logo on a bus stays sharp – how, when a photo gets blocky?",
+   "t_te": "ఫోటో పెద్దది చేస్తే గడులు – కానీ లోగో బస్సంత చేసినా స్పష్టం, ఎలా?",
+   "kw": "vector graphics raster pixels logo scaling sharp computer class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My small drawing turns blocky when stretched. A shop logo stays sharp even huge. Why? 🔍",
+     "te": "నా చిన్న బొమ్మను సాగదీస్తే గడులు గడులుగా అవుతుంది. లోగో ఎంత పెద్దదైనా స్పష్టంగా ఉంటుంది. ఎందుకు? 🔍",
+     "b": [
+      "blocky vs sharp"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A photo is a *raster* (రాస్టర్) picture: a fixed grid of coloured dots called pixels.",
+     "te": "ఫోటో *raster* బొమ్మ: పిక్సెల్స్ అనే రంగు చుక్కల స్థిరమైన గడి.",
+     "a": [
+      "raster = dots"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the logo?",
+     "te": "మరి లోగో?",
+     "b": [
+      "logo?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is often a *vector* (వెక్టర్) picture: saved as shapes, like 'circle, centre here, radius 5'. The computer draws it again at any size.",
+     "te": "లోగో సాధారణంగా *vector* బొమ్మ: 'వృత్తం, కేంద్రం ఇక్కడ, వ్యాసార్థం 5' లాంటి ఆకారాలుగా దాస్తారు. ఏ సైజుకైనా కంప్యూటర్ మళ్ళీ గీస్తుంది.",
+     "a": [
+      "vector = shape rules"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So use vector for logos and diagrams. A real photo of a face is better as raster.",
+     "te": "కాబట్టి లోగోలు, రేఖాచిత్రాలకు vector. ముఖం ఫోటో లాంటి వాటికి raster మేలు.",
+     "a": [
+      "logo V · photo R"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Raster remembers dots, vector remembers the recipe.*",
+     "te": "ట్రిక్: *రాస్టర్ చుక్కల్ని గుర్తుంచుకుంటుంది, వెక్టర్ గీసే పద్ధతిని.*",
+     "b": [
+      "dots vs recipe"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A vector picture stores?",
+     "o": [
+      "Shapes and their sizes",
+      "Only coloured dots",
+      "A sound of the picture"
+     ],
+     "a": 0,
+     "re": "Think of instructions for drawing.",
+     "q_te": "వెక్టర్ బొమ్మ దేన్ని దాస్తుంది?",
+     "o_te": [
+      "ఆకారాలు, వాటి కొలతలు",
+      "రంగు చుక్కలు మాత్రమే",
+      "బొమ్మ శబ్దం"
+     ],
+     "re_te": "గీయడానికి ఇచ్చే సూచనల్ని ఊహించు."
+    },
+    {
+     "q": "Best for a school badge printed small and huge?",
+     "o": [
+      "Vector",
+      "Raster",
+      "Screenshot"
+     ],
+     "a": 0,
+     "re": "It must be redrawn cleanly each time.",
+     "q_te": "బడి బ్యాడ్జ్ చిన్నగా, భారీగా ప్రింట్ చేయాలంటే?",
+     "o_te": [
+      "వెక్టర్",
+      "రాస్టర్",
+      "స్క్రీన్‌షాట్"
+     ],
+     "re_te": "ప్రతిసారీ శుభ్రంగా మళ్ళీ గీయగలగాలి."
+    },
+    {
+     "q": "Which is usually better kept as a raster picture?",
+     "o": [
+      "A photo of a face",
+      "A simple school logo",
+      "A circle drawn for a diagram"
+     ],
+     "a": 0,
+     "re": "Which one has countless tiny shades and no neat shapes?",
+     "q_te": "సాధారణంగా ఏది raster బొమ్మగా ఉంచడం మేలు?",
+     "o_te": [
+      "ముఖం ఫోటో",
+      "సాదా బడి లోగో",
+      "రేఖాచిత్రంలోని వృత్తం"
+     ],
+     "re_te": "లెక్కలేనన్ని రంగు తేడాలు ఉండి, స్పష్టమైన ఆకారాలు లేనిది ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: letters in most fonts are also stored as shapes, so big text stays smooth.",
+     "te": "పుస్తకం దాటి: చాలా ఫాంట్లలో అక్షరాలు కూడా ఆకారాలుగానే ఉంటాయి, అందుకే పెద్దవి చేసినా నున్నగా ఉంటాయి.",
+     "b": [
+      "fonts too"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bcomp4",
+   "t": "Someone types 200 in the age box – can the sheet say no?",
+   "t_te": "వయసు గడిలో ఎవరో 200 టైప్ చేశారు – షీట్ వద్దనగలదా?",
+   "kw": "data validation spreadsheet rule wrong entry drop list computer class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our class list has ages. One cell says 200, another says 'twelv'. 😅",
+     "te": "మా క్లాస్ జాబితాలో వయసులు ఉన్నాయి. ఒక గడిలో 200, ఇంకోదానిలో 'twelv'. 😅",
+     "b": [
+      "bad entries"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Use *data validation* (డేటా వాలిడేషన్): a rule that says what a cell may accept.",
+     "te": "*data validation* వాడు: ఒక గడి ఏం తీసుకోవచ్చో చెప్పే నియమం.",
+     "a": [
+      "a rule on the cell"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What rule for age?",
+     "te": "వయసుకు ఏ నియమం?",
+     "b": [
+      "rule?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Whole number from 10 to 18. Now 200 or 'twelv' is stopped or warned, as you choose.",
+     "te": "10 నుంచి 18 మధ్య పూర్ణ సంఖ్య. ఇప్పుడు 200 లేదా 'twelv' రాస్తే, నువ్వు ఎంచుకున్నట్టు ఆపుతుంది లేదా హెచ్చరిస్తుంది.",
+     "a": [
+      "10 to 18, whole"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It cannot know the truth: 13 typed for a 14-year-old still passes. Check important data too.",
+     "te": "అది నిజం తెలుసుకోలేదు: 14 ఏళ్ళవాడికి 13 అని రాస్తే ఒప్పుకుంటుంది. ముఖ్యమైన డేటా సరిచూడాలి.",
+     "a": [
+      "valid ≠ correct"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *A rule at the door keeps junk out.*",
+     "te": "ట్రిక్: *గుమ్మంలోనే నియమం పెడితే చెత్త లోపలికి రాదు.*",
+     "b": [
+      "🚪✔"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Data validation does what?",
+     "o": [
+      "Limits what a cell accepts",
+      "Adds up a column",
+      "Prints the sheet"
+     ],
+     "a": 0,
+     "re": "Think of a gatekeeper.",
+     "q_te": "data validation ఏం చేస్తుంది?",
+     "o_te": [
+      "గడి ఏం తీసుకోవాలో పరిమితం చేస్తుంది",
+      "నిలువు వరుసను కూడుతుంది",
+      "షీట్ ప్రింట్ చేస్తుంది"
+     ],
+     "re_te": "గేటు దగ్గర కాపలాదారును ఊహించు."
+    },
+    {
+     "q": "Rule: whole number 1 to 100. Which is accepted?",
+     "o": [
+      "57",
+      "150",
+      "7.5"
+     ],
+     "a": 0,
+     "re": "Test both: inside the range and no fraction.",
+     "q_te": "నియమం: 1 నుంచి 100 పూర్ణ సంఖ్య. ఏది ఒప్పుకుంటుంది?",
+     "o_te": [
+      "57",
+      "150",
+      "7.5"
+     ],
+     "re_te": "రెండూ చూడు: హద్దుల్లో ఉందా, భిన్నం లేదా."
+    },
+    {
+     "q": "An entry passes the rule. Is it surely true?",
+     "o": [
+      "No, it can still be wrong",
+      "Yes, always",
+      "Only on Mondays"
+     ],
+     "a": 0,
+     "re": "A rule checks the type and range only.",
+     "q_te": "నియమం దాటిన విలువ కచ్చితంగా నిజమేనా?",
+     "o_te": [
+      "కాదు, తప్పు కావొచ్చు",
+      "అవును, ఎప్పుడూ",
+      "సోమవారాల్లో మాత్రమే"
+     ],
+     "re_te": "నియమం రకం, హద్దు మాత్రమే చూస్తుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a drop-down list is a kind of validation that lets people pick instead of typing.",
+     "te": "పుస్తకం దాటి: టైప్ చేయకుండా ఎంచుకునే drop-down list కూడా ఒక రకం validation.",
+     "b": [
+      "pick, not type"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178bcomp5",
+   "t": "40 invitations, 40 names – must you type each letter?",
+   "t_te": "40 ఆహ్వానాలు, 40 పేర్లు – ప్రతి ఉత్తరం టైప్ చేయాలా?",
+   "kw": "mail merge template name list fields invitations computer class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Annual day! 40 invitations, each with a different name. Type 40 letters? ✍️",
+     "te": "యాన్యువల్ డే! 40 ఆహ్వానాలు, ఒక్కోదానిపై వేరే పేరు. 40 ఉత్తరాలు టైప్ చేయాలా? ✍️",
+     "b": [
+      "40 letters?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Write *one* letter and keep a *list* (జాబితా) of names in a table.",
+     "te": "అక్కర్లేదు. ఉత్తరం *ఒక్కటే* రాయి, పేర్లను పట్టికలో *జాబితా*గా పెట్టు.",
+     "a": [
+      "1 letter + 1 list"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How does the name get in?",
+     "te": "పేరు లోపలికి ఎలా వస్తుంది?",
+     "b": [
+      "how?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put a blank slot like «Name», called a *merge field*. *Mail merge* fills it from each row and makes 40 copies.",
+     "te": "«Name» లాంటి ఖాళీ స్థానం పెట్టు, దాన్ని *merge field* అంటారు. *Mail merge* ప్రతి వరుస నుంచి దాన్ని నింపి 40 కాపీలు చేస్తుంది.",
+     "a": [
+      "«Name» ← row"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Preview a few before printing. With 40 copies for 25 classes, that is 1000 letters from one design.",
+     "te": "ప్రింట్‌కు ముందు కొన్ని preview చూడు. 40 చొప్పున 25 తరగతులకైతే ఒక్క డిజైన్‌తో 1000 ఉత్తరాలు.",
+     "a": [
+      "preview first"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One letter, one list, many copies.*",
+     "te": "ట్రిక్: *ఒక ఉత్తరం, ఒక జాబితా, ఎన్నో కాపీలు.*",
+     "b": [
+      "📄+📋 → 📨"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Mail merge joins a letter with?",
+     "o": [
+      "A list of details",
+      "A music file",
+      "A wallpaper"
+     ],
+     "a": 0,
+     "re": "Think where the names are kept.",
+     "q_te": "Mail merge ఉత్తరాన్ని దేనితో కలుపుతుంది?",
+     "o_te": [
+      "వివరాల జాబితా",
+      "పాటల ఫైల్",
+      "వాల్‌పేపర్"
+     ],
+     "re_te": "పేర్లు ఎక్కడ ఉన్నాయో ఆలోచించు."
+    },
+    {
+     "q": "«Name» in the letter is a?",
+     "o": [
+      "Merge field",
+      "Spelling error",
+      "Page number"
+     ],
+     "a": 0,
+     "re": "It is a slot waiting to be filled.",
+     "q_te": "ఉత్తరంలోని «Name» ఏమిటి?",
+     "o_te": [
+      "merge field",
+      "స్పెల్లింగ్ తప్పు",
+      "పేజీ నంబర్"
+     ],
+     "re_te": "అది నింపడానికి ఉంచిన ఖాళీ."
+    },
+    {
+     "q": "One name is misspelt in the list. Fix it where?",
+     "o": [
+      "In the list, then merge again",
+      "On all 40 copies",
+      "In the letter's title"
+     ],
+     "a": 0,
+     "re": "Fix the source, not the results.",
+     "q_te": "జాబితాలో ఒక పేరు తప్పుగా ఉంది. ఎక్కడ సరిచేయాలి?",
+     "o_te": [
+      "జాబితాలో, తర్వాత మళ్ళీ merge",
+      "40 కాపీలన్నిటిపై",
+      "ఉత్తరం శీర్షికలో"
+     ],
+     "re_te": "ఫలితాన్ని కాదు, మూలాన్ని సరిచేయి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: the same idea prints report cards and certificates.",
+     "te": "పుస్తకం దాటి: ఇదే పద్ధతితో ప్రోగ్రెస్ కార్డులు, సర్టిఫికెట్లు కూడా ప్రింట్ చేస్తారు.",
+     "b": [
+      "certificates too"
+     ]
+    }
+   ]
+  }
+ ]
+}
