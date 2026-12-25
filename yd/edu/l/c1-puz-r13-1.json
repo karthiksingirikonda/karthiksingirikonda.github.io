@@ -1,0 +1,570 @@
+{
+ "id": "c1-puz-r13-1",
+ "ls": [
+  {
+   "id": "c1-r131p1",
+   "t": "I am 6, my sister is 4 – when I'm 10, how old is she?",
+   "t_te": "నాకు 6, చెల్లికి 4 – నాకు 10 వచ్చినప్పుడు చెల్లికి ఎన్ని?",
+   "kw": "age puzzle difference stays same logic class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I am 6 and my sister is 4. When I am 10, she will still be 4! 👧",
+     "te": "నాకు 6, చెల్లికి 4. నాకు 10 వచ్చినా చెల్లికి 4 ఏళ్ళే! 👧",
+     "b": [
+      "6 · 4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Sisters grow too! Every birthday adds 1 to each of you.",
+     "te": "చెల్లి కూడా పెరుగుతుంది! ప్రతి ఏడాది ఇద్దరికీ 1 కలుస్తుంది.",
+     "b": [
+      "+1 🎂 +1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "From 6 to 10 is 4 years. So she also gets 4 more: 4 + 4 = 8.",
+     "te": "6 నుంచి 10 కి 4 ఏళ్ళు. చెల్లికి కూడా 4 కలపాలి: 4 + 4 = 8.",
+     "b": [
+      "4 + 4 = 8"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the gap is still 2: 10 and 8! 😲",
+     "te": "తేడా మాత్రం ఇంకా 2 నే: 10, 8! 😲",
+     "b": [
+      "10 − 8 = 2"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *both grow, the gap stays.* 📏",
+     "te": "ట్రిక్: *ఇద్దరూ పెరుగుతారు, తేడా అలాగే ఉంటుంది.* 📏",
+     "b": [
+      "↕ 2 = 2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Ravi is 5, his brother is 3. When Ravi is 7, his brother is?",
+     "o": [
+      "5",
+      "3",
+      "7"
+     ],
+     "a": 0,
+     "re": "How many years passed for Ravi?",
+     "q_te": "రవికి 5, తమ్ముడికి 3. రవికి 7 వచ్చినప్పుడు తమ్ముడికి?",
+     "o_te": [
+      "5",
+      "3",
+      "7"
+     ],
+     "re_te": "రవికి ఎన్ని ఏళ్ళు గడిచాయి?"
+    },
+    {
+     "q": "Anu is 2 years older than Babu. After 10 years, how much older is she?",
+     "o": [
+      "2 years",
+      "12 years",
+      "10 years"
+     ],
+     "a": 0,
+     "re": "What does each birthday do to both of them?",
+     "q_te": "అను బాబు కంటే 2 ఏళ్ళు పెద్ద. 10 ఏళ్ళ తర్వాత ఎంత పెద్ద?",
+     "o_te": [
+      "2 ఏళ్ళు",
+      "12 ఏళ్ళు",
+      "10 ఏళ్ళు"
+     ],
+     "re_te": "ప్రతి పుట్టినరోజుకు ఇద్దరికీ ఏమవుతుంది?"
+    },
+    {
+     "q": "Can a younger sister ever become older than you?",
+     "o": [
+      "No, never",
+      "Yes, if she eats more",
+      "Yes, on her birthday"
+     ],
+     "a": 0,
+     "re": "Think about the gap.",
+     "q_te": "చెల్లి ఎప్పుడైనా నీకంటే పెద్దది అవుతుందా?",
+     "o_te": [
+      "ఎప్పటికీ కాదు",
+      "అవుతుంది, ఎక్కువ తింటే",
+      "అవుతుంది, తన పుట్టినరోజున"
+     ],
+     "re_te": "తేడా గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Height is different: a younger child can grow taller than an older one! 📏",
+     "te": "ఎత్తు వేరు సంగతి: చిన్నవాళ్ళు పెద్దవాళ్ళ కంటే పొడవు కావచ్చు! 📏",
+     "b": [
+      "🎂 ≠ 📏"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131p2",
+   "t": "3 sisters, each has 1 brother – how many children?",
+   "t_te": "3 అక్కచెల్లెళ్ళు, ప్రతి ఒక్కరికీ 1 సోదరుడు – మొత్తం పిల్లలు ఎంతమంది?",
+   "kw": "sisters one brother shared family puzzle logic class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "3 sisters, and each has 1 brother. So 3 brothers. 6 children! 👧",
+     "te": "3 అక్కచెల్లెళ్ళు, ఒక్కొక్కరికి 1 సోదరుడు. అంటే 3 సోదరులు. మొత్తం 6! 👧",
+     "b": [
+      "3 + 3 = 6 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Draw them. Put 3 girls in a row. Now add one boy at home.",
+     "te": "బొమ్మ గీయి. 3 అమ్మాయిలను వరుసగా పెట్టు. ఇంట్లో ఒక అబ్బాయిని చేర్చు.",
+     "b": [
+      "👧👧👧 👦"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Ask each girl: do you have a brother? All say yes. It is the same boy!",
+     "te": "ప్రతి అమ్మాయినీ అడుగు: నీకు సోదరుడు ఉన్నాడా? అందరూ ఔను అంటారు. ఆ అబ్బాయి ఒక్కడే!",
+     "b": [
+      "👧→👦←👧"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 3 + 1 = 4 children. One brother is shared! 😄",
+     "te": "అంటే 3 + 1 = 4 పిల్లలు. ఒక్క సోదరుడే అందరికీ! 😄",
+     "b": [
+      "3 + 1 = 4"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *draw it before you add it.* ✏️",
+     "te": "ట్రిక్: *కూడే ముందు గీసి చూడు.* ✏️",
+     "b": [
+      "✏️ → ➕"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "2 sisters, each has 1 brother. How many children?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "a": 0,
+     "re": "Draw them before you count.",
+     "q_te": "2 అక్కచెల్లెళ్ళు, ఒక్కొక్కరికి 1 సోదరుడు. పిల్లలు ఎంతమంది?",
+     "o_te": [
+      "3",
+      "4",
+      "2"
+     ],
+     "re_te": "లెక్కపెట్టే ముందు బొమ్మ గీయి."
+    },
+    {
+     "q": "5 sisters have just 1 brother. How many children?",
+     "o": [
+      "6",
+      "10",
+      "5"
+     ],
+     "a": 0,
+     "re": "Draw the girls in a row, then think about the boy.",
+     "q_te": "5 అక్కచెల్లెళ్ళకు ఒక్కడే సోదరుడు. పిల్లలు ఎంతమంది?",
+     "o_te": [
+      "6",
+      "10",
+      "5"
+     ],
+     "re_te": "అమ్మాయిలను వరుసగా గీసి, తర్వాత అబ్బాయి గురించి ఆలోచించు."
+    },
+    {
+     "q": "In a home with 1 boy and 3 girls, how many sisters does the boy have?",
+     "o": [
+      "3",
+      "1",
+      "4"
+     ],
+     "a": 0,
+     "re": "Who are the sisters here?",
+     "q_te": "1 అబ్బాయి, 3 అమ్మాయిలు ఉన్న ఇంట్లో అబ్బాయికి ఎంతమంది అక్కచెల్లెళ్ళు?",
+     "o_te": [
+      "3",
+      "1",
+      "4"
+     ],
+     "re_te": "ఇక్కడ అక్కచెల్లెళ్ళు ఎవరు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Here each girl has 2 sisters, not 3, because she cannot be her own sister! 🙃",
+     "te": "ఇక్కడ ప్రతి అమ్మాయికీ ఉన్న అక్కచెల్లెళ్ళు 2 మందే, 3 కాదు. తనకు తానే అక్క గానీ చెల్లి గానీ కాలేదు కదా! 🙃",
+     "b": [
+      "👧 → 👧👧"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131p3",
+   "t": "Floor 1 to floor 3 – how many staircases?",
+   "t_te": "1వ అంతస్తు నుంచి 3వ అంతస్తుకు – ఎన్ని మెట్ల వరుసలు?",
+   "kw": "floors stairs count gaps not floors logic puzzle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I go from floor 1 to floor 3. So I climb 3 staircases! 🏢",
+     "te": "నేను 1వ అంతస్తు నుంచి 3వ అంతస్తుకు వెళ్తున్నా. అంటే 3 మెట్ల వరుసలు ఎక్కాలి! 🏢",
+     "b": [
+      "1 → 3 = 3 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A staircase joins one floor to the next. Count the climbs, not the floors.",
+     "te": "ఒక్కో మెట్ల వరుస ఒక అంతస్తును పై అంతస్తుతో కలుపుతుంది. అంతస్తులు కాదు, ఎక్కినవి లెక్కపెట్టు.",
+     "b": [
+      "🪜"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "1 to 2 is one. 2 to 3 is two. That is all!",
+     "te": "1 నుంచి 2 కి ఒకటి. 2 నుంచి 3 కి రెండు. అంతే!",
+     "b": [
+      "1→2→3 : 2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 2 staircases. 3 − 1 = 2. ✅",
+     "te": "అంటే 2 మెట్ల వరుసలు. 3 − 1 = 2. ✅",
+     "b": [
+      "3 − 1 = 2"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *count the arrows, not the numbers.* ➡️",
+     "te": "ట్రిక్: *అంకెలు కాదు, బాణాలు లెక్కపెట్టు.* ➡️",
+     "b": [
+      "1 ➡ 2 ➡ 3"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "From floor 1 to floor 5: how many staircases?",
+     "o": [
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "re": "Draw an arrow for each climb.",
+     "q_te": "1వ అంతస్తు నుంచి 5వ అంతస్తుకు ఎన్ని మెట్ల వరుసలు?",
+     "o_te": [
+      "4",
+      "5",
+      "6"
+     ],
+     "re_te": "ఎక్కిన ప్రతిసారీ ఒక బాణం గీయి."
+    },
+    {
+     "q": "From floor 2 to floor 4: how many staircases?",
+     "o": [
+      "2",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "re": "Start at 2 and say each climb.",
+     "q_te": "2వ అంతస్తు నుంచి 4వ అంతస్తుకు ఎన్ని?",
+     "o_te": [
+      "2",
+      "4",
+      "3"
+     ],
+     "re_te": "2 దగ్గర మొదలుపెట్టి ఎక్కినవి చెప్పు."
+    },
+    {
+     "q": "You climbed 3 staircases from floor 1. Where are you?",
+     "o": [
+      "floor 4",
+      "floor 3",
+      "floor 2"
+     ],
+     "a": 0,
+     "re": "Move up one floor for each.",
+     "q_te": "1వ అంతస్తు నుంచి 3 మెట్ల వరుసలు ఎక్కావు. ఎక్కడ ఉన్నావు?",
+     "o_te": [
+      "4వ అంతస్తు",
+      "3వ అంతస్తు",
+      "2వ అంతస్తు"
+     ],
+     "re_te": "ఒక్కో వరుసకు ఒక అంతస్తు పైకి వెళ్ళు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "In many buildings the bottom is called the *ground floor*, and the 1st floor is one up. 🏠",
+     "te": "చాలా భవనాల్లో కింది దాన్ని *గ్రౌండ్ ఫ్లోర్* అంటారు. దాని పైన ఉన్నది 1వ అంతస్తు. 🏠",
+     "b": [
+      "G → 1 → 2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131p4",
+   "t": "Fold once, poke once – how many holes?",
+   "t_te": "ఒకసారి మడిచి, ఒకసారి పొడిస్తే – ఎన్ని రంధ్రాలు?",
+   "kw": "folded paper hole layers symmetry puzzle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I fold a paper once. A grown-up pokes one hole with a pencil tip. So one hole! 📄",
+     "te": "కాగితాన్ని ఒకసారి మడిచా. పెద్దవాళ్ళు పెన్సిల్ మొనతో ఒక రంధ్రం చేశారు. అంటే రంధ్రం ఒక్కటే! 📄",
+     "b": [
+      "📄 → 📑"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A folded paper has 2 layers, one on top of the other.",
+     "te": "మడిచిన కాగితంలో 2 పొరలు ఉంటాయి, ఒకదాని మీద ఒకటి.",
+     "b": [
+      "📑 = 2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The poke goes through both layers. So each layer gets a hole.",
+     "te": "పొడిచినది రెండు పొరల్లోంచీ వెళ్తుంది. అంటే ప్రతి పొరకూ ఒక రంధ్రం.",
+     "b": [
+      "✏️ → ○ ○"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Open it: 2 holes! They sit like a mirror on both sides of the fold. 😲",
+     "te": "విప్పితే 2 రంధ్రాలు! మడతకు అటూ ఇటూ అద్దంలో లాగా ఉంటాయి. 😲",
+     "b": [
+      "○ | ○"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *count the layers to count the holes.* 📑",
+     "te": "ట్రిక్: *పొరలు లెక్కపెడితే రంధ్రాలు తెలుస్తాయి.* 📑",
+     "b": [
+      "📑 → ○○"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Fold once and poke once. Holes when opened?",
+     "o": [
+      "2",
+      "1",
+      "3"
+     ],
+     "a": 0,
+     "re": "How many layers were there?",
+     "q_te": "ఒకసారి మడిచి ఒకసారి పొడిస్తే, విప్పాక ఎన్ని?",
+     "o_te": [
+      "2",
+      "1",
+      "3"
+     ],
+     "re_te": "ఎన్ని పొరలు ఉన్నాయి?"
+    },
+    {
+     "q": "Fold twice to make 4 layers, poke once. Holes?",
+     "o": [
+      "4",
+      "2",
+      "1"
+     ],
+     "a": 0,
+     "re": "Think what happened with 2 layers.",
+     "q_te": "రెండుసార్లు మడిచి 4 పొరలు చేసి, ఒకసారి పొడిస్తే?",
+     "o_te": [
+      "4",
+      "2",
+      "1"
+     ],
+     "re_te": "2 పొరలున్నప్పుడు ఏమైందో ఆలోచించు."
+    },
+    {
+     "q": "You open the paper and see 2 holes. Where are they?",
+     "o": [
+      "one on each side of the fold",
+      "both outside the paper",
+      "one on top of the other"
+     ],
+     "a": 0,
+     "re": "Picture a butterfly's two wings.",
+     "q_te": "విప్పితే 2 రంధ్రాలు కనిపించాయి. అవి ఎక్కడ ఉంటాయి?",
+     "o_te": [
+      "మడతకు ఒక్కో వైపు ఒకటి",
+      "రెండూ కాగితం బయట",
+      "ఒకదాని మీద ఒకటి"
+     ],
+     "re_te": "సీతాకోకచిలుక రెండు రెక్కలను ఊహించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Try it safely: a grown-up makes the hole with a pencil, you guess first and then open. ✋",
+     "te": "జాగ్రత్తగా ప్రయత్నించు: పెద్దవాళ్ళు పెన్సిల్‌తో రంధ్రం చేస్తారు, నువ్వు ముందు ఊహించి తర్వాత విప్పు. ✋",
+     "b": [
+      "🧑 ✏️ · 🧒 🤔"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131p5",
+   "t": "Two coins make 3 rupees – one is not a 1-rupee coin!",
+   "t_te": "రెండు నాణేలు, మొత్తం 3 రూపాయలు – ఒకటి 1 రూపాయి నాణెం కాదు!",
+   "kw": "two coins three rupees one is not trick listening logic puzzle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Two coins make 3 rupees. One of them is not a 1-rupee coin. Impossible! 🪙",
+     "te": "రెండు నాణేలు కలిపి 3 రూపాయలు. వాటిలో ఒకటి 1 రూపాయి నాణెం కాదు. అసాధ్యం! 🪙",
+     "b": [
+      "🪙 + 🪙 = ₹3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Two coins that make 3 are a 2-rupee coin and a 1-rupee coin.",
+     "te": "3 రూపాయలు అయ్యే రెండు నాణేలు: 2 రూపాయలది, 1 రూపాయిది.",
+     "b": [
+      "₹2 + ₹1 = ₹3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Read again: *one of them* is not a 1-rupee coin. That one is the 2-rupee coin.",
+     "te": "మళ్ళీ చదువు: *ఒకటి* 1 రూపాయి నాణెం కాదు. ఆ ఒకటి 2 రూపాయల నాణెం.",
+     "b": [
+      "₹2 ≠ ₹1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the other one can be a 1-rupee coin! Nobody said it cannot. 😄",
+     "te": "రెండోది 1 రూపాయి నాణెం కావచ్చు! కాదని ఎవరూ చెప్పలేదు. 😄",
+     "b": [
+      "₹2 ✅ ₹1 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *one is not… so ask about the other one.* 🔍",
+     "te": "ట్రిక్: *ఒకటి కాదంటే, రెండోది ఏంటో చూడు.* 🔍",
+     "b": [
+      "🪙❌ → 🪙 ❓"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which two coins make 3 rupees?",
+     "o": [
+      "2 and 1",
+      "2 and 2",
+      "5 and 1"
+     ],
+     "a": 0,
+     "re": "Add each pair.",
+     "q_te": "ఏ రెండు నాణేలు కలిపితే 3 రూపాయలు?",
+     "o_te": [
+      "2, 1",
+      "2, 2",
+      "5, 1"
+     ],
+     "re_te": "ప్రతి జతనూ కూడు."
+    },
+    {
+     "q": "Two coins make 7 rupees. One is not a 2-rupee coin. Which coins?",
+     "o": [
+      "5 and 2",
+      "5 and 1",
+      "2 and 2"
+     ],
+     "a": 0,
+     "re": "Add first. The other coin may be anything.",
+     "q_te": "రెండు నాణేలు కలిపి 7 రూపాయలు. ఒకటి 2 రూపాయల నాణెం కాదు. ఆ నాణేలు ఏవి?",
+     "o_te": [
+      "5, 2",
+      "5, 1",
+      "2, 2"
+     ],
+     "re_te": "ముందు కూడు. రెండో నాణెం ఏదైనా కావచ్చు."
+    },
+    {
+     "q": "In such riddles, what helps most?",
+     "o": [
+      "hearing every word carefully",
+      "answering very fast",
+      "guessing with eyes shut"
+     ],
+     "a": 0,
+     "re": "What did we do the second time?",
+     "q_te": "ఇలాంటి చిక్కు ప్రశ్నల్లో ఏది బాగా సాయం చేస్తుంది?",
+     "o_te": [
+      "ప్రతి మాటా శ్రద్ధగా వినడం",
+      "చాలా తొందరగా చెప్పడం",
+      "కళ్ళు మూసుకుని ఊహించడం"
+     ],
+     "re_te": "రెండోసారి మనం ఏం చేశాం?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Riddle makers hide the answer in small words like *one of them*. Listen for them! 👂",
+     "te": "చిక్కు ప్రశ్నల్లో జవాబు *వాటిలో ఒకటి* లాంటి చిన్న మాటల్లో దాక్కుంటుంది. జాగ్రత్తగా విను! 👂",
+     "b": [
+      "👂 🔍"
+     ]
+    }
+   ]
+  }
+ ]
+}

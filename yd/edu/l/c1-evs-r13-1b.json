@@ -1,0 +1,594 @@
+{
+ "id": "c1-evs-r13-1b",
+ "ls": [
+  {
+   "id": "c1-r131v6",
+   "t": "A bat flies – so is it a bird?",
+   "t_te": "గబ్బిలం ఎగురుతుంది – అంటే అది పక్షేనా?",
+   "kw": "bat mammal not bird feathers milk animals evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A bat has wings and it flies. So it is a bird! 🦇",
+     "te": "గబ్బిలానికి రెక్కలున్నాయి, ఎగురుతుంది. అంటే పక్షే! 🦇",
+     "b": [
+      "🦇 = 🐦 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look closer. A bird has feathers. A bat has soft fur and thin skin wings.",
+     "te": "దగ్గరగా చూడు. పక్షికి ఈకలు ఉంటాయి. గబ్బిలానికి మెత్తని బొచ్చు, పల్చని చర్మం రెక్కలు ఉంటాయి.",
+     "b": [
+      "🐦 🪶 · 🦇 🚫🪶"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A bird lays eggs. A bat gives birth to a baby, and the baby drinks milk.",
+     "te": "పక్షి గుడ్లు పెడుతుంది. గబ్బిలం పిల్లను కంటుంది, ఆ పిల్ల పాలు తాగుతుంది.",
+     "b": [
+      "🐦 🥚 · 🦇 👶 🥛"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So a bat is not a bird. It is a mammal, like a cow or me! 🐄",
+     "te": "అంటే గబ్బిలం పక్షి కాదు. ఆవు లాగా, నా లాగా అదొక క్షీరదం (mammal)! 🐄",
+     "b": [
+      "🦇 🐄 🧒"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *no feathers, not a bird.* 🪶",
+     "te": "ట్రిక్: *ఈకలు లేకపోతే పక్షి కాదు.* 🪶",
+     "b": [
+      "🚫🪶 → 🚫🐦"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What do all birds have?",
+     "o": [
+      "feathers",
+      "fur",
+      "horns"
+     ],
+     "a": 0,
+     "re": "Look closely at what covers a crow.",
+     "q_te": "పక్షులన్నిటికీ ఏం ఉంటాయి?",
+     "o_te": [
+      "ఈకలు",
+      "బొచ్చు",
+      "కొమ్ములు"
+     ],
+     "re_te": "కాకి ఒంటి మీద ఏముంటుందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "What does a baby bat drink?",
+     "o": [
+      "its mother's milk",
+      "only rain water",
+      "flower oil"
+     ],
+     "a": 0,
+     "re": "Is a bat a bird or a mammal?",
+     "q_te": "గబ్బిలం పిల్ల ఏం తాగుతుంది?",
+     "o_te": [
+      "తల్లి పాలు",
+      "వాన నీళ్ళు మాత్రమే",
+      "పువ్వుల నూనె"
+     ],
+     "re_te": "గబ్బిలం పక్షా, క్షీరదమా?"
+    },
+    {
+     "q": "Which of these is a bird?",
+     "o": [
+      "a parrot",
+      "a bat",
+      "a butterfly"
+     ],
+     "a": 0,
+     "re": "Flying is not the test. What covers its body?",
+     "q_te": "వీటిలో ఏది పక్షి?",
+     "o_te": [
+      "చిలక",
+      "గబ్బిలం",
+      "సీతాకోకచిలుక"
+     ],
+     "re_te": "ఎగరడం పరీక్ష కాదు. ఒంటి మీద ఏముందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Bats often rest hanging upside down. From there they can drop and fly off easily. 🙃",
+     "te": "గబ్బిలాలు తరచూ తలకిందులుగా వేలాడుతూ విశ్రాంతి తీసుకుంటాయి. అక్కడి నుంచి వదలగానే తేలిగ్గా ఎగిరిపోతాయి. 🙃",
+     "b": [
+      "🙃 → 🦇"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v7",
+   "t": "Is a spider an insect? – count the legs!",
+   "t_te": "సాలీడు కీటకమేనా? – కాళ్ళు లెక్కపెట్టు!",
+   "kw": "spider insect legs six eight ant animals evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A spider is small and it crawls. So it is an insect, like an ant! 🕷️",
+     "te": "సాలీడు చిన్నగా ఉంటుంది, పాకుతుంది. అంటే చీమ లాగే కీటకం! 🕷️",
+     "b": [
+      "🕷️ = 🐜 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count the legs. An ant has 6. Every insect has 6 legs.",
+     "te": "కాళ్ళు లెక్కపెట్టు. చీమకు 6. ప్రతి కీటకానికీ 6 కాళ్ళు.",
+     "b": [
+      "🐜 → 6"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now the spider: 4 on this side and 4 on that side. That is 8!",
+     "te": "ఇప్పుడు సాలీడు: ఇటు 4, అటు 4. మొత్తం 8!",
+     "b": [
+      "🕷️ → 4 + 4 = 8"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So a spider is not an insect. It has its own family! 🕸️",
+     "te": "అయితే సాలీడు కీటకం కాదు. దాని కుటుంబం వేరే! 🕸️",
+     "b": [
+      "🕷️ ≠ 🐜"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *count the legs: insects have six, a spider has eight.* 🔢",
+     "te": "ట్రిక్: *కాళ్ళు లెక్కపెట్టు: కీటకానికి ఆరు, సాలీడుకు ఎనిమిది.* 🔢",
+     "b": [
+      "6 → 🐜 · 8 → 🕷️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many legs does an insect have?",
+     "o": [
+      "6",
+      "8",
+      "4"
+     ],
+     "a": 0,
+     "re": "Think of the ant we counted.",
+     "q_te": "కీటకానికి ఎన్ని కాళ్ళు?",
+     "o_te": [
+      "6",
+      "8",
+      "4"
+     ],
+     "re_te": "మనం లెక్కపెట్టిన చీమను గుర్తు చేసుకో."
+    },
+    {
+     "q": "A tiny creature has 8 legs. Is it an insect?",
+     "o": [
+      "No",
+      "Yes",
+      "Only at night"
+     ],
+     "a": 0,
+     "re": "Match its legs with an ant.",
+     "q_te": "ఒక చిన్న ప్రాణికి 8 కాళ్ళు ఉన్నాయి. అది కీటకమా?",
+     "o_te": [
+      "కాదు",
+      "అవును",
+      "రాత్రి మాత్రమే"
+     ],
+     "re_te": "దాని కాళ్ళను చీమ కాళ్ళతో పోల్చు."
+    },
+    {
+     "q": "Which one is an insect?",
+     "o": [
+      "a housefly",
+      "a spider",
+      "a crab"
+     ],
+     "a": 0,
+     "re": "Look for the one with three legs on each side.",
+     "q_te": "వీటిలో ఏది కీటకం?",
+     "o_te": [
+      "ఈగ",
+      "సాలీడు",
+      "పీత"
+     ],
+     "re_te": "ఒక్కో వైపు మూడు కాళ్ళున్న దాన్ని వెతుకు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Many insects have wings, but no spider has wings. 🪰",
+     "te": "చాలా కీటకాలకు రెక్కలు ఉంటాయి, కానీ ఏ సాలీడుకూ రెక్కలు ఉండవు. 🪰",
+     "b": [
+      "🪰 🪽 · 🕷️ 🚫🪽"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v8",
+   "t": "My tooth is shaking – why do milk teeth fall?",
+   "t_te": "నా పన్ను కదులుతోంది – పాల పళ్ళు ఎందుకు ఊడతాయి?",
+   "kw": "milk teeth fall new permanent teeth jaw grows body evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My tooth is shaking! Is something wrong with me? 🦷",
+     "te": "నా పన్ను కదులుతోంది! నాకేమైనా అయిందా? 🦷",
+     "b": [
+      "🦷 〰️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Nothing is wrong. Your first set is called *milk teeth*. There are 20.",
+     "te": "ఏమీ కాలేదు. మొదట వచ్చేవి *పాల పళ్ళు*. అవి 20.",
+     "b": [
+      "🦷 × 20"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Your jaw grows bigger, and bigger teeth get ready under the gums.",
+     "te": "నీ దవడ పెద్దదవుతుంది. చిగుళ్ళ కింద పెద్ద పళ్ళు సిద్ధమవుతాయి.",
+     "b": [
+      "👄 ⬆️ 🦷"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The new tooth pushes up. The old root slowly melts away, so the tooth shakes and falls.",
+     "te": "కొత్త పన్ను పైకి వస్తుంటే పాత పన్ను వేరు మెల్లగా కరిగిపోతుంది. అందుకే అది కదిలి ఊడుతుంది.",
+     "b": [
+      "🦷 ⬆️ → 〰️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I will let it fall by itself, and look after the new one! 🪥",
+     "te": "అయితే దాన్ని దానంతట అదే ఊడనిస్తా, కొత్త పన్నును బాగా చూసుకుంటా! 🪥",
+     "b": [
+      "🪥 ✨"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *milk teeth make room, big teeth move in.* 🦷",
+     "te": "ట్రిక్: *పాల పళ్ళు చోటిస్తాయి, పెద్ద పళ్ళు వస్తాయి.* 🦷",
+     "b": [
+      "🦷 → 🦷✨"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many milk teeth are there?",
+     "o": [
+      "20",
+      "6",
+      "100"
+     ],
+     "a": 0,
+     "re": "Think how many can fit in a small mouth.",
+     "q_te": "పాల పళ్ళు ఎన్ని?",
+     "o_te": [
+      "20",
+      "6",
+      "100"
+     ],
+     "re_te": "చిన్న నోట్లో ఎన్ని పడతాయో ఆలోచించు."
+    },
+    {
+     "q": "Why does a milk tooth become loose?",
+     "o": [
+      "a new tooth is coming under it",
+      "it is bored",
+      "water made it soft"
+     ],
+     "a": 0,
+     "re": "What is waiting under the gums?",
+     "q_te": "పాల పన్ను ఎందుకు వదులవుతుంది?",
+     "o_te": [
+      "కింద కొత్త పన్ను వస్తోంది",
+      "దానికి బోర్ కొట్టింది",
+      "నీళ్ళు తగిలి మెత్తబడింది"
+     ],
+     "re_te": "చిగుళ్ళ కింద ఏం ఎదురుచూస్తోంది?"
+    },
+    {
+     "q": "If a big tooth gets spoiled, will another one grow by itself?",
+     "o": [
+      "Usually no, so take care of it",
+      "Yes, every week",
+      "Yes, after each meal"
+     ],
+     "a": 0,
+     "re": "Which set comes last, milk teeth or big teeth?",
+     "q_te": "పెద్ద పన్ను పాడైతే ఇంకోటి దానంతట అదే వస్తుందా?",
+     "o_te": [
+      "సాధారణంగా రాదు, అందుకే జాగ్రత్తగా చూసుకోవాలి",
+      "వస్తుంది, ప్రతి వారం",
+      "వస్తుంది, తిన్న ప్రతిసారీ"
+     ],
+     "re_te": "చివర్లో వచ్చేవి పాల పళ్ళా, పెద్ద పళ్ళా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Grown-ups can have up to 32 teeth, which is 12 more than your milk set! 😁",
+     "te": "పెద్దవాళ్ళకు 32 దాకా పళ్ళు ఉంటాయి. అంటే పాల పళ్ళ కంటే 12 ఎక్కువ! 😁",
+     "b": [
+      "20 + 12 = 32"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v9",
+   "t": "So many leaves fall – where do they all go?",
+   "t_te": "ఇన్ని ఆకులు రాలుతాయి – అవన్నీ ఎక్కడికి పోతాయి?",
+   "kw": "dry leaves rot soil earthworm compost nature evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Leaves fall under the tree every year. Why is there no mountain of leaves? 🍂",
+     "te": "ప్రతి ఏడాదీ చెట్టు కింద ఆకులు రాలుతాయి. మరి ఆకుల కొండ ఎందుకు తయారవదు? 🍂",
+     "b": [
+      "🍂🍂 → ⛰️ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Some blow away. Many stay and get damp.",
+     "te": "కొన్ని గాలికి కొట్టుకుపోతాయి. చాలా ఆకులు అక్కడే ఉండి తడుస్తాయి.",
+     "b": [
+      "🌬️ 🍂 💧"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Earthworms, insects and tiny living things eat them bit by bit.",
+     "te": "వానపాములు, పురుగులు, కంటికి కనిపించని చిన్న జీవులు వాటిని కొంచెం కొంచెంగా తింటాయి.",
+     "b": [
+      "🪱 🐜 🦠 → 🍂"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Slowly the leaves turn into dark, rich soil that helps plants grow.",
+     "te": "నెమ్మదిగా ఆకులు నల్లని సారవంతమైన మట్టిగా మారతాయి. అది మొక్కలు పెరగడానికి సాయం చేస్తుంది.",
+     "b": [
+      "🍂 → 🟤 → 🌱"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So old leaves become food for new plants! 🌱",
+     "te": "అంటే పాత ఆకులు కొత్త మొక్కలకు ఆహారం అవుతాయి! 🌱",
+     "b": [
+      "♻️ 🌳"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *leaf to soil to leaf.* ♻️",
+     "te": "ట్రిక్: *ఆకు నుంచి మట్టి, మట్టి నుంచి ఆకు.* ♻️",
+     "b": [
+      "🍂 → 🟤 → 🍃"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who helps fallen leaves turn into soil?",
+     "o": [
+      "earthworms and tiny living things",
+      "parked cars",
+      "street lamps"
+     ],
+     "a": 0,
+     "re": "Who lives in damp soil?",
+     "q_te": "రాలిన ఆకులు మట్టిగా మారడానికి ఎవరు సాయం చేస్తారు?",
+     "o_te": [
+      "వానపాములు, చిన్న జీవులు",
+      "ఆగి ఉన్న కార్లు",
+      "వీధి దీపాలు"
+     ],
+     "re_te": "తడి మట్టిలో ఎవరు ఉంటారు?"
+    },
+    {
+     "q": "Which will turn into soil?",
+     "o": [
+      "a banana peel",
+      "a plastic spoon",
+      "a glass marble"
+     ],
+     "a": 0,
+     "re": "Which one came from a plant?",
+     "q_te": "ఏది మట్టిలో కలిసిపోతుంది?",
+     "o_te": [
+      "అరటి తొక్క",
+      "ప్లాస్టిక్ చెంచా",
+      "గాజు గోళీ"
+     ],
+     "re_te": "ఏది మొక్క నుంచి వచ్చింది?"
+    },
+    {
+     "q": "How is new soil from leaves useful?",
+     "o": [
+      "it helps plants grow",
+      "it makes rain stop",
+      "it turns into stones at once"
+     ],
+     "a": 0,
+     "re": "What did we find out at the end?",
+     "q_te": "ఆకుల నుంచి వచ్చిన మట్టి ఎలా పనికొస్తుంది?",
+     "o_te": [
+      "మొక్కలు పెరగడానికి సాయం చేస్తుంది",
+      "వానను ఆపేస్తుంది",
+      "వెంటనే రాళ్ళుగా మారుతుంది"
+     ],
+     "re_te": "చివర్లో మనం ఏం తెలుసుకున్నాం?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "People pile up kitchen peels and dry leaves to make *compost* for plants. 🪴",
+     "te": "వంటింటి తొక్కలు, ఎండుటాకులు కుప్పగా వేసి మొక్కలకు *కంపోస్ట్* ఎరువు చేస్తారు. 🪴",
+     "b": [
+      "🍌 + 🍂 → 🪴"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v10",
+   "t": "An ostrich cannot fly – is it still a bird?",
+   "t_te": "నిప్పుకోడి ఎగరలేదు – అయినా అది పక్షేనా?",
+   "kw": "ostrich cannot fly bird feathers eggs animals evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "An ostrich cannot fly. So it is not a bird! 🤔",
+     "te": "నిప్పుకోడి ఎగరలేదు. అంటే అది పక్షి కాదు! 🤔",
+     "b": [
+      "🚫✈️ → 🐦 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at its body. It has feathers and two wings.",
+     "te": "దాని ఒళ్ళు చూడు. ఈకలు ఉన్నాయి, రెండు రెక్కలు ఉన్నాయి.",
+     "b": [
+      "🪶 🪽"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It lays eggs too, very big ones!",
+     "te": "అది గుడ్లు కూడా పెడుతుంది, చాలా పెద్ద గుడ్లు!",
+     "b": [
+      "🥚"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is too heavy to fly. But it can run very fast.",
+     "te": "అది ఎగరలేనంత బరువుగా ఉంటుంది. కానీ చాలా వేగంగా పరిగెత్తగలదు.",
+     "b": [
+      "🏃💨"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So an ostrich is a bird, even without flying! 🐦",
+     "te": "అంటే ఎగరకపోయినా నిప్పుకోడి పక్షే! 🐦",
+     "b": [
+      "🪶 🥚 → 🐦 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *ask about feathers, not flying.* 🪶",
+     "te": "ట్రిక్: *ఎగురుతుందా అని కాదు, ఈకలు ఉన్నాయా అని చూడు.* 🪶",
+     "b": [
+      "🪶 → 🐦"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which bird cannot fly?",
+     "o": [
+      "an ostrich",
+      "a crow",
+      "a parrot"
+     ],
+     "a": 0,
+     "re": "Think which one is very big and heavy.",
+     "q_te": "ఏ పక్షి ఎగరలేదు?",
+     "o_te": [
+      "నిప్పుకోడి",
+      "కాకి",
+      "చిలక"
+     ],
+     "re_te": "ఏది చాలా పెద్దగా, బరువుగా ఉంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Why do we call an ostrich a bird?",
+     "o": [
+      "it has feathers and lays eggs",
+      "it has four legs",
+      "it lives in water"
+     ],
+     "a": 0,
+     "re": "Think what we saw on its body.",
+     "q_te": "నిప్పుకోడిని పక్షి అని ఎందుకు అంటాం?",
+     "o_te": [
+      "ఈకలు ఉన్నాయి, గుడ్లు పెడుతుంది",
+      "దానికి నాలుగు కాళ్ళు ఉన్నాయి",
+      "అది నీళ్ళలో ఉంటుంది"
+     ],
+     "re_te": "దాని ఒంటి మీద ఏం చూశామో ఆలోచించు."
+    },
+    {
+     "q": "How does an ostrich move fast?",
+     "o": [
+      "it runs",
+      "it flies",
+      "it swims"
+     ],
+     "a": 0,
+     "re": "Which part of its body is long and strong?",
+     "q_te": "నిప్పుకోడి వేగంగా ఎలా వెళ్తుంది?",
+     "o_te": [
+      "పరిగెత్తుతుంది",
+      "ఎగురుతుంది",
+      "ఈదుతుంది"
+     ],
+     "re_te": "దాని శరీరంలో ఏది పొడవుగా, బలంగా ఉంటుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A penguin is also a bird that cannot fly. It uses its wings to swim. 🐧",
+     "te": "పెంగ్విన్ కూడా ఎగరలేని పక్షే. అది రెక్కలతో ఈదుతుంది. 🐧",
+     "b": [
+      "🐧 🏊"
+     ]
+    }
+   ]
+  }
+ ]
+}

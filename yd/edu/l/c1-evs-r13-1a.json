@@ -1,0 +1,578 @@
+{
+ "id": "c1-evs-r13-1a",
+ "ls": [
+  {
+   "id": "c1-r131v1",
+   "t": "I can see the truck – can the driver see me?",
+   "t_te": "నాకు లారీ కనిపిస్తోంది – డ్రైవర్‌కు నేను కనిపిస్తానా?",
+   "kw": "road safety big vehicle driver blind spot behind evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The truck is so big! I can see it, so the driver can see me. 🚚",
+     "te": "లారీ ఎంత పెద్దదో! నాకు కనిపిస్తోంది కాబట్టి డ్రైవర్‌కు కూడా నేను కనిపిస్తా. 🚚",
+     "b": [
+      "👀 → 🚚"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The driver sits high up, inside. Some places around the truck are hidden from the driver.",
+     "te": "డ్రైవర్ లోపల ఎత్తులో కూర్చుంటారు. లారీ చుట్టూ కొన్ని చోట్లు డ్రైవర్‌కు కనిపించవు.",
+     "b": [
+      "🚚 🙈"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A small child just behind it, or very close in front, may not be seen at all.",
+     "te": "లారీ వెనకే గానీ, ముందు మరీ దగ్గరగా గానీ ఉన్న చిన్న పిల్లలు అసలు కనిపించకపోవచ్చు.",
+     "b": [
+      "🧒 🚚 🧒"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I will stay far from big vehicles, and hold a grown-up's hand. 🤝",
+     "te": "అయితే పెద్ద బండ్లకు దూరంగా ఉంటా, పెద్దవాళ్ళ చెయ్యి పట్టుకుంటా. 🤝",
+     "b": [
+      "🧒🤝🧑 ↔ 🚚"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *I see it does not mean it sees me.* 👀",
+     "te": "ట్రిక్: *నాకు లారీ కనిపిస్తే, డ్రైవర్‌కు నేను కనిపించినట్టు కాదు.* 👀",
+     "b": [
+      "👀 ≠ 👀"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where is it unsafe to stand?",
+     "o": [
+      "just behind a truck",
+      "on the footpath",
+      "inside your gate"
+     ],
+     "a": 0,
+     "re": "Which place may be hidden from a driver?",
+     "q_te": "ఎక్కడ నిలబడటం ప్రమాదం?",
+     "o_te": [
+      "లారీ వెనకే",
+      "ఫుట్‌పాత్ మీద",
+      "మీ గేటు లోపల"
+     ],
+     "re_te": "ఏ చోటు డ్రైవర్‌కు కనిపించకపోవచ్చు?"
+    },
+    {
+     "q": "Your ball rolls under a parked bus. What do you do?",
+     "o": [
+      "ask a grown-up to help",
+      "crawl under quickly",
+      "push the bus"
+     ],
+     "a": 0,
+     "re": "Can the driver know you are down there?",
+     "q_te": "ఆగి ఉన్న బస్సు కిందకి బంతి వెళ్ళింది. ఏం చేస్తావు?",
+     "o_te": [
+      "పెద్దవాళ్ళను సాయం అడుగుతా",
+      "గబగబా కిందకి దూరతా",
+      "బస్సును తోస్తా"
+     ],
+     "re_te": "నువ్వు కింద ఉన్నావని డ్రైవర్‌కు తెలుస్తుందా?"
+    },
+    {
+     "q": "Can a driver see every place around a truck?",
+     "o": [
+      "No, some places are hidden",
+      "Yes, every single place",
+      "Only at lunch time"
+     ],
+     "a": 0,
+     "re": "Think how high the driver sits.",
+     "q_te": "లారీ చుట్టూ ఉన్న ప్రతి చోటూ డ్రైవర్‌కు కనిపిస్తుందా?",
+     "o_te": [
+      "లేదు, కొన్ని చోట్లు కనిపించవు",
+      "అవును, ప్రతి చోటూ",
+      "భోజనం టైమ్‌లో మాత్రమే"
+     ],
+     "re_te": "డ్రైవర్ ఎంత ఎత్తులో కూర్చుంటారో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Big vehicles have side mirrors to help, but mirrors cannot show everything. 🪞",
+     "te": "పెద్ద బండ్లకు పక్కన అద్దాలు ఉంటాయి, కానీ అద్దాల్లో అన్నీ కనిపించవు. 🪞",
+     "b": [
+      "🚚 + 🪞"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v2",
+   "t": "Evening walk – which shirt can a driver see?",
+   "t_te": "సాయంత్రం నడక – ఏ చొక్కా డ్రైవర్‌కు బాగా కనిపిస్తుంది?",
+   "kw": "evening road safety bright light colour clothes seen at dusk evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I love my black shirt. I will wear it for our evening walk! 👕",
+     "te": "నా నల్ల చొక్కా అంటే నాకు ఇష్టం. సాయంత్రం నడకకు అదే వేసుకుంటా! 👕",
+     "b": [
+      "👕 🌆"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In the evening the light is low. Dark clothes mix into the dark around you.",
+     "te": "సాయంత్రం వెలుతురు తక్కువ. ముదురు రంగు బట్టలు చీకటిలో కలిసిపోతాయి.",
+     "b": [
+      "⚫ + 🌆 → ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "White and bright yellow send back more light. So they are easier to spot.",
+     "te": "తెలుపు, మెరిసే పసుపు రంగులు ఎక్కువ వెలుతురును వెనక్కి పంపుతాయి. అందుకే తేలిగ్గా కనిపిస్తాయి.",
+     "b": [
+      "🟡 ⚪ → 👀"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then for the evening walk I will pick my yellow shirt! 💛",
+     "te": "అయితే సాయంత్రం నడకకు పసుపు చొక్కా వేసుకుంటా! 💛",
+     "b": [
+      "💛 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *low light, light colour.* 🌆⚪",
+     "te": "ట్రిక్: *వెలుతురు తక్కువైతే లేత రంగు.* 🌆⚪",
+     "b": [
+      "🌆 → ⚪"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is easiest to see in the evening?",
+     "o": [
+      "a white shirt",
+      "a black shirt",
+      "a dark brown shirt"
+     ],
+     "a": 0,
+     "re": "Which colour sends back more light?",
+     "q_te": "సాయంత్రం ఏది తేలిగ్గా కనిపిస్తుంది?",
+     "o_te": [
+      "తెల్ల చొక్కా",
+      "నల్ల చొక్కా",
+      "ముదురు గోధుమ రంగు చొక్కా"
+     ],
+     "re_te": "ఏ రంగు ఎక్కువ వెలుతురును వెనక్కి పంపుతుంది?"
+    },
+    {
+     "q": "Why are dark clothes hard to see at dusk?",
+     "o": [
+      "they mix into the dark",
+      "they are too heavy",
+      "they make noise"
+     ],
+     "a": 0,
+     "re": "Think how the road looks when the sun has gone.",
+     "q_te": "మసక చీకటిలో ముదురు బట్టలు ఎందుకు కనిపించవు?",
+     "o_te": [
+      "చీకటిలో కలిసిపోతాయి",
+      "చాలా బరువుగా ఉంటాయి",
+      "చప్పుడు చేస్తాయి"
+     ],
+     "re_te": "సూర్యుడు వెళ్ళిపోయాక రోడ్డు ఎలా ఉంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Even in a bright shirt, how should you cross?",
+     "o": [
+      "with a grown-up, looking carefully",
+      "running with eyes shut",
+      "from behind a parked van"
+     ],
+     "a": 0,
+     "re": "Is a shirt alone enough on a road?",
+     "q_te": "లేత రంగు చొక్కా ఉన్నా రోడ్డు ఎలా దాటాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళతో, జాగ్రత్తగా చూస్తూ",
+      "కళ్ళు మూసుకుని పరిగెత్తుతూ",
+      "ఆగి ఉన్న వ్యాన్ వెనక నుంచి"
+     ],
+     "re_te": "రోడ్డు మీద చొక్కా ఒక్కటే సరిపోతుందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some school bags have shiny strips that glow when a vehicle light falls on them. ✨",
+     "te": "కొన్ని స్కూల్ బ్యాగులకు మెరిసే పట్టీలు ఉంటాయి. బండి లైట్ పడగానే అవి తళుక్కుమంటాయి. ✨",
+     "b": [
+      "🎒 + 🔦 → ✨"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v3",
+   "t": "'Amma sent me to take you' – what do you ask?",
+   "t_te": "'అమ్మ నిన్ను తీసుకురమ్మంది' – నువ్వేం అడగాలి?",
+   "kw": "family secret word stranger safety pick up from school evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Someone at the gate says, 'Your Amma sent me. Come!' Amma's name is right too. 🚪",
+     "te": "గేటు దగ్గర ఒకరు, 'మీ అమ్మ పంపింది, రా!' అన్నారు. అమ్మ పేరు కూడా సరిగ్గా చెప్పారు. 🚪",
+     "b": [
+      "🧑 🗣️ 🧒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Knowing a name is not enough. Many people can hear a name.",
+     "te": "పేరు తెలిస్తే సరిపోదు. పేరు ఎవరైనా వినొచ్చు.",
+     "b": [
+      "🏷️ ≠ ✅"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Make a *secret word* at home. Only your family knows it. Ask, 'What is our secret word?' No word, no going!",
+     "te": "ఇంట్లో ఒక *రహస్య పదం* పెట్టుకోండి. అది మన ఇంట్లోవాళ్ళకే తెలుసు. 'మా రహస్య పదం ఏంటి?' అని అడుగు. పదం చెప్పకపోతే వెళ్ళేది లేదు!",
+     "b": [
+      "🤫 🔑"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I will say no, run to my teacher and tell at once. At home I will tell Amma and Nanna too. 🏃",
+     "te": "నేను రాను అని చెప్పి, టీచర్ దగ్గరికి పరిగెత్తి వెంటనే చెప్తా. ఇంటికి వెళ్ళాక అమ్మకు, నాన్నకు కూడా చెప్తా. 🏃",
+     "b": [
+      "✋ → 👩‍🏫 → 👩 👨"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *No, run, tell!* ✋🏃🗣️",
+     "te": "ట్రిక్: *వద్దను, పరిగెత్తు, చెప్పు!* ✋🏃🗣️",
+     "b": [
+      "✋ → 🏃 → 🗣️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who should know the family secret word?",
+     "o": [
+      "only your family",
+      "the whole street",
+      "anyone who asks"
+     ],
+     "a": 0,
+     "re": "What happens to a secret if all hear it?",
+     "q_te": "ఇంటి రహస్య పదం ఎవరికి తెలియాలి?",
+     "o_te": [
+      "మన ఇంట్లోవాళ్ళకే",
+      "వీధి మొత్తానికి",
+      "అడిగిన ప్రతి ఒక్కరికీ"
+     ],
+     "re_te": "అందరూ వింటే రహస్యం ఏమవుతుంది?"
+    },
+    {
+     "q": "A person knows your name but not the word. What now?",
+     "o": [
+      "say no and tell your teacher",
+      "go along happily",
+      "tell them the word"
+     ],
+     "a": 0,
+     "re": "Think of our three-step trick.",
+     "q_te": "ఒకరికి నీ పేరు తెలుసు, కానీ పదం తెలియదు. ఇప్పుడేం చేయాలి?",
+     "o_te": [
+      "రాను అని టీచర్‌కు చెప్పాలి",
+      "సంతోషంగా వెళ్ళాలి",
+      "వాళ్ళకు పదం చెప్పేయాలి"
+     ],
+     "re_te": "మన మూడు అడుగుల ట్రిక్ గుర్తు చేసుకో."
+    },
+    {
+     "q": "They offer a chocolate to come along. What do you do?",
+     "o": [
+      "refuse and move away",
+      "take it and follow",
+      "hide it in your bag and go"
+     ],
+     "a": 0,
+     "re": "A sweet does not change the rule.",
+     "q_te": "రమ్మని చాక్లెట్ ఇస్తామన్నారు. ఏం చేస్తావు?",
+     "o_te": [
+      "వద్దని దూరంగా వెళ్తా",
+      "తీసుకుని వెంట వెళ్తా",
+      "బ్యాగ్‌లో దాచుకుని వెళ్తా"
+     ],
+     "re_te": "తీపి చూపినా రూల్ మారదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Even if someone says the word, tell your teacher before you go. 👩‍🏫",
+     "te": "ఎవరైనా రహస్య పదం చెప్పినా, వెళ్ళే ముందు టీచర్‌కు చెప్పు. 👩‍🏫",
+     "b": [
+      "🔑 → 👩‍🏫"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v4",
+   "t": "Why can't a moving car stop at once?",
+   "t_te": "వెళ్తున్న కారు వెంటనే ఎందుకు ఆగలేదు?",
+   "kw": "car stopping distance brake road crossing safety evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The driver has a brake. So the car can stop right where I am! 🚗",
+     "te": "డ్రైవర్ దగ్గర బ్రేక్ ఉంది కదా. నేనున్న చోటే కారు ఆగిపోతుంది! 🚗",
+     "b": [
+      "🚗 🛑 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Try it in an open place: run fast and then stop. Do your feet take one or two more steps?",
+     "te": "ఖాళీ స్థలంలో ప్రయత్నించు: వేగంగా పరిగెత్తి ఆగు. కాళ్ళు ఇంకో ఒకటి రెండు అడుగులు వేస్తాయా?",
+     "b": [
+      "🏃 → 👣👣 🛑"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A car is much heavier and faster. It rolls on for a while even after the brake.",
+     "te": "కారు చాలా బరువు, చాలా వేగం. బ్రేక్ వేసినా కొంత దూరం వెళ్ళాకే ఆగుతుంది.",
+     "b": [
+      "🚗 🛑 → → ⏹️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The driver also needs a moment to notice you.",
+     "te": "పైగా డ్రైవర్ నిన్ను గమనించడానికి కూడా కొంచెం సమయం పడుతుంది.",
+     "b": [
+      "👀 → 🦶 → 🛑"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I will never dash onto the road, even after a ball. ⚽",
+     "te": "అయితే బంతి వెనక కూడా రోడ్డు మీదకి పరిగెత్తను. ⚽",
+     "b": [
+      "⚽ 🚫🏃"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Brake is not magic.* 🛑",
+     "te": "ట్రిక్: *బ్రేక్ మ్యాజిక్ కాదు.* 🛑",
+     "b": [
+      "🛑 → → ⏹️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What happens after a driver presses the brake?",
+     "o": [
+      "the car goes a bit more, then stops",
+      "the car stops that very instant",
+      "the car flies up"
+     ],
+     "a": 0,
+     "re": "Remember your own feet after running.",
+     "q_te": "డ్రైవర్ బ్రేక్ వేశాక ఏమవుతుంది?",
+     "o_te": [
+      "కారు ఇంకొంత వెళ్ళి ఆగుతుంది",
+      "ఆ క్షణంలోనే ఆగిపోతుంది",
+      "కారు పైకి ఎగురుతుంది"
+     ],
+     "re_te": "పరిగెత్తాక నీ కాళ్ళు ఏం చేశాయో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Which car needs more road to stop?",
+     "o": [
+      "a fast one",
+      "a slow one",
+      "a parked one"
+     ],
+     "a": 0,
+     "re": "Think of stopping when you walk and when you run.",
+     "q_te": "ఏ కారు ఆగడానికి ఎక్కువ దూరం కావాలి?",
+     "o_te": [
+      "వేగంగా వెళ్ళేది",
+      "నెమ్మదిగా వెళ్ళేది",
+      "ఆగి ఉన్నది"
+     ],
+     "re_te": "నడుస్తూ ఆగడం, పరిగెడుతూ ఆగడం పోల్చి చూడు."
+    },
+    {
+     "q": "Your ball rolls onto the road. What first?",
+     "o": [
+      "stop and call a grown-up",
+      "run after it",
+      "shout at the cars"
+     ],
+     "a": 0,
+     "re": "A ball can be bought again.",
+     "q_te": "బంతి రోడ్డు మీదకి వెళ్ళింది. ముందు ఏం చేయాలి?",
+     "o_te": [
+      "ఆగి, పెద్దవాళ్ళను పిలవాలి",
+      "దాని వెనక పరిగెత్తాలి",
+      "కార్ల మీద అరవాలి"
+     ],
+     "re_te": "బంతి మళ్ళీ కొనుక్కోవచ్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "On a wet road, a car needs even more distance to stop. 🌧️",
+     "te": "తడి రోడ్డు మీద కారు ఆగడానికి ఇంకా ఎక్కువ దూరం కావాలి. 🌧️",
+     "b": [
+      "🌧️ 🚗 → → → ⏹️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131v5",
+   "t": "No footpath – which side of the road do we walk on?",
+   "t_te": "ఫుట్‌పాత్ లేకపోతే – రోడ్డుకు ఏ పక్కన నడవాలి?",
+   "kw": "no footpath walk right side facing traffic road safety evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "There is no footpath here. Cars keep left, so I will walk on the left too! 🚶",
+     "te": "ఇక్కడ ఫుట్‌పాత్ లేదు. కార్లు ఎడమ పక్కన వెళ్తాయి కదా, నేనూ ఎడమ పక్కనే నడుస్తా! 🚶",
+     "b": [
+      "🚶 ⬅️ ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "On the left, the vehicles near you come from behind. You cannot see them.",
+     "te": "ఎడమ పక్కన నడిస్తే నీ దగ్గరి బండ్లు వెనక నుంచి వస్తాయి. అవి నీకు కనిపించవు.",
+     "b": [
+      "🚗 → 🚶 🙈"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "On the *right* side, they come from the front. Now you can see them.",
+     "te": "*కుడి* పక్కన నడిస్తే అవి ఎదురుగా వస్తాయి. అప్పుడు నీకు కనిపిస్తాయి.",
+     "b": [
+      "🚶 👀 ← 🚗"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So with no footpath, I walk on the right edge, holding a grown-up's hand. 🤝",
+     "te": "అంటే ఫుట్‌పాత్ లేకపోతే కుడి అంచున, పెద్దవాళ్ళ చెయ్యి పట్టుకుని నడుస్తా. 🤝",
+     "b": [
+      "➡️ 🧒🤝🧑"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *see what is coming.* 👀",
+     "te": "ట్రిక్: *వచ్చే బండి కనిపించాలి.* 👀",
+     "b": [
+      "👀 ← 🚗"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "No footpath. Where do you walk in India?",
+     "o": [
+      "at the right edge of the road",
+      "at the left edge of the road",
+      "in the middle of the road"
+     ],
+     "a": 0,
+     "re": "From which side can you see what is coming?",
+     "q_te": "ఫుట్‌పాత్ లేదు. మన దేశంలో ఎక్కడ నడవాలి?",
+     "o_te": [
+      "రోడ్డు కుడి అంచున",
+      "రోడ్డు ఎడమ అంచున",
+      "రోడ్డు మధ్యలో"
+     ],
+     "re_te": "ఏ పక్కన నడిస్తే వచ్చే బండ్లు కనిపిస్తాయి?"
+    },
+    {
+     "q": "Why is it good to see the vehicles coming?",
+     "o": [
+      "you can step aside in time",
+      "they will stop to play",
+      "the road becomes wider"
+     ],
+     "a": 0,
+     "re": "What can your feet do when your eyes warn you?",
+     "q_te": "వచ్చే బండ్లు కనిపించడం ఎందుకు మంచిది?",
+     "o_te": [
+      "సమయానికి పక్కకు తప్పుకోవచ్చు",
+      "అవి ఆడుకోవడానికి ఆగుతాయి",
+      "రోడ్డు వెడల్పు అవుతుంది"
+     ],
+     "re_te": "కళ్ళు హెచ్చరిస్తే కాళ్ళు ఏం చేయగలవు?"
+    },
+    {
+     "q": "There is a footpath. Where do you walk?",
+     "o": [
+      "on the footpath",
+      "on the road beside it",
+      "in the middle of the road"
+     ],
+     "a": 0,
+     "re": "Which place is made for people on foot?",
+     "q_te": "ఫుట్‌పాత్ ఉంది. ఎక్కడ నడవాలి?",
+     "o_te": [
+      "ఫుట్‌పాత్ మీద",
+      "దాని పక్కన రోడ్డు మీద",
+      "రోడ్డు మధ్యలో"
+     ],
+     "re_te": "నడిచేవాళ్ళ కోసం కట్టింది ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Walk one behind the other on a narrow road, not side by side. 🚶🚶",
+     "te": "ఇరుకు రోడ్డు మీద పక్కపక్కన కాకుండా ఒకరి వెనక ఒకరు నడవాలి. 🚶🚶",
+     "b": [
+      "🚶 🚶"
+     ]
+    }
+   ]
+  }
+ ]
+}

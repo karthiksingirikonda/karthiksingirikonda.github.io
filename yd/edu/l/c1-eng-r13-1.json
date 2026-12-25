@@ -1,0 +1,602 @@
+{
+ "id": "c1-eng-r13-1",
+ "ls": [
+  {
+   "id": "c1-r131g1",
+   "t": "There is or there are? – look at what comes next",
+   "t_te": "There is ఆ, there are ఆ? – తర్వాత ఏముందో చూడు",
+   "kw": "there is there are one many english grammar class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I said, 'There is three mangoes.' Is it right? 🥭",
+     "te": "నేను 'There is three mangoes' అన్నాను. ఇది సరైందేనా? 🥭",
+     "b": [
+      "There is 🥭🥭🥭 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at what comes after. One thing takes *There is*. There is a mango.",
+     "te": "తర్వాత ఏముందో చూడు. ఒక్కటైతే *There is*. There is a mango.",
+     "b": [
+      "🥭 → There is"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Two or more take *There are*. There are three mangoes.",
+     "te": "రెండు లేదా ఎక్కువైతే *There are*. There are three mangoes.",
+     "b": [
+      "🥭🥭🥭 → There are"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So: There are three mangoes. There is one plate! 🍽️",
+     "te": "అయితే: There are three mangoes. There is one plate! 🍽️",
+     "b": [
+      "✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *count first, then speak.* 🔢",
+     "te": "ట్రిక్: *ముందు లెక్కపెట్టు, తర్వాత చెప్పు.* 🔢",
+     "b": [
+      "1 → is · 2+ → are"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "There ___ a cat on the wall.",
+     "o": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": 0,
+     "re": "How many cats?",
+     "q_te": "There ___ a cat on the wall.",
+     "o_te": [
+      "is",
+      "are",
+      "am"
+     ],
+     "re_te": "ఎన్ని పిల్లులు?"
+    },
+    {
+     "q": "There ___ two birds.",
+     "o": [
+      "are",
+      "is",
+      "am"
+     ],
+     "a": 0,
+     "re": "Count the birds.",
+     "q_te": "There ___ two birds.",
+     "o_te": [
+      "are",
+      "is",
+      "am"
+     ],
+     "re_te": "పక్షులను లెక్కపెట్టు."
+    },
+    {
+     "q": "Which is right?",
+     "o": [
+      "There are five stars.",
+      "There is five stars.",
+      "There am five stars."
+     ],
+     "a": 0,
+     "re": "Count first, then speak.",
+     "q_te": "ఏది సరైనది?",
+     "o_te": [
+      "There are five stars.",
+      "There is five stars.",
+      "There am five stars."
+     ],
+     "re_te": "ముందు లెక్కపెట్టు, తర్వాత చెప్పు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "To ask, swap the two words: *Is there* a pen? *Are there* any pens? ❓",
+     "te": "అడగాలంటే రెండు మాటలను తారుమారు చెయ్: *Is there* a pen? *Are there* any pens? ❓",
+     "b": [
+      "There is → Is there ?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131g2",
+   "t": "Do you or does you? – who gets does",
+   "t_te": "Do you ఆ, does you ఆ? – does ఎవరికి",
+   "kw": "do does question english grammar class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I asked, 'Does you like milk?' It sounds funny. Why? 🥛",
+     "te": "నేను 'Does you like milk?' అని అడిగా. ఏదో తేడాగా ఉంది. ఎందుకు? 🥛",
+     "b": [
+      "Does you ❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*I, you, we, they* go with *do*. Do you like milk?",
+     "te": "*I, you, we, they* తో *do* వస్తుంది. Do you like milk?",
+     "b": [
+      "you → do"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*He, she, it* and one name go with *does*. Does Ravi like milk?",
+     "te": "*He, she, it*, ఒక్కరి పేరుతో *does* వస్తుంది. Does Ravi like milk?",
+     "b": [
+      "he · she · it → does"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "After *does*, the action word has no s. Say *like*, not likes.",
+     "te": "*does* వచ్చాక పని మాటకు s ఉండదు. likes కాదు, *like*.",
+     "b": [
+      "does … like ✅"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So: Do you like milk? Does she like milk? 😄",
+     "te": "అయితే: Do you like milk? Does she like milk? 😄",
+     "b": [
+      "✅ ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *does takes the s, so like drops it.* ✂️",
+     "te": "ట్రిక్: *does లో s ఉంది కదా, like కి మళ్ళీ s వద్దు.* ✂️",
+     "b": [
+      "does + like"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "___ you have a pet?",
+     "o": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "a": 0,
+     "re": "Which word goes with you?",
+     "q_te": "___ you have a pet?",
+     "o_te": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "re_te": "you తో ఏ మాట వస్తుంది?"
+    },
+    {
+     "q": "___ Sita sing?",
+     "o": [
+      "Does",
+      "Do",
+      "Are"
+     ],
+     "a": 0,
+     "re": "Sita is one person, she.",
+     "q_te": "___ Sita sing?",
+     "o_te": [
+      "Does",
+      "Do",
+      "Are"
+     ],
+     "re_te": "Sita ఒక్కరే, she."
+    },
+    {
+     "q": "Which is right?",
+     "o": [
+      "Does he play?",
+      "Does he plays?",
+      "Do he play?"
+     ],
+     "a": 0,
+     "re": "Check the first word and the last word.",
+     "q_te": "ఏది సరైనది?",
+     "o_te": [
+      "Does he play?",
+      "Does he plays?",
+      "Do he play?"
+     ],
+     "re_te": "మొదటి మాట, చివరి మాట రెండూ చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "To say no, add *not*: I *don't* know. She *doesn't* know. 🙅",
+     "te": "కాదు అనాలంటే *not* కలుపు: I *don't* know. She *doesn't* know. 🙅",
+     "b": [
+      "do → don't · does → doesn't"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131g3",
+   "t": "I or me? – the friend test",
+   "t_te": "I ఆ, me ఆ? – ఫ్రెండ్‌ను పక్కన పెట్టి చూడు",
+   "kw": "I me pronoun and my friend english grammar class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Is it 'Ravi and me are playing' or 'Ravi and I are playing'? ⚽",
+     "te": "'Ravi and me are playing' ఆ, 'Ravi and I are playing' ఆ? ⚽",
+     "b": [
+      "me ❓ I"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Hide Ravi for a moment. Would you say *me am playing*? No! You say *I am playing*.",
+     "te": "Ravi ని కాసేపు తీసెయ్. *me am playing* అంటామా? అనం! *I am playing* అంటాం.",
+     "b": [
+      "🙈 Ravi → I am ✅"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So it is *Ravi and I are playing*.",
+     "te": "కాబట్టి *Ravi and I are playing*.",
+     "b": [
+      "Ravi and I ✅"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now try: Amma gave Ravi and ___ a ball. Hide Ravi: Amma gave *me* a ball.",
+     "te": "ఇంకోటి: Amma gave Ravi and ___ a ball. Ravi ని తీసెయ్: Amma gave *me* a ball.",
+     "b": [
+      "gave me ✅"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So sometimes I, sometimes me. The test tells me! 🕵️",
+     "te": "అంటే ఒక్కోసారి I, ఒక్కోసారి me. ఈ టెస్ట్ చెప్తుంది! 🕵️",
+     "b": [
+      "🕵️ I / me"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *hide the friend, then listen.* 🙈",
+     "te": "ట్రిక్: *ఫ్రెండ్‌ను దాచి, విని చూడు.* 🙈",
+     "b": [
+      "🙈 → 👂"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Meena and ___ are sisters.",
+     "o": [
+      "I",
+      "me",
+      "my"
+     ],
+     "a": 0,
+     "re": "Hide Meena and try the sentence.",
+     "q_te": "Meena and ___ are sisters.",
+     "o_te": [
+      "I",
+      "me",
+      "my"
+     ],
+     "re_te": "Meena ని దాచి వాక్యం అని చూడు."
+    },
+    {
+     "q": "Please help ___.",
+     "o": [
+      "me",
+      "I",
+      "my"
+     ],
+     "a": 0,
+     "re": "Say it aloud. Which sounds right after help?",
+     "q_te": "Please help ___.",
+     "o_te": [
+      "me",
+      "I",
+      "my"
+     ],
+     "re_te": "పైకి అని చూడు. help తర్వాత ఏది సరిగ్గా ఉంది?"
+    },
+    {
+     "q": "Which is right?",
+     "o": [
+      "Tata took Anu and me to the park.",
+      "Tata took Anu and I to the park.",
+      "Tata took I and Anu to the park."
+     ],
+     "a": 0,
+     "re": "Hide Anu: Tata took ___ to the park.",
+     "q_te": "ఏది సరైనది?",
+     "o_te": [
+      "Tata took Anu and me to the park.",
+      "Tata took Anu and I to the park.",
+      "Tata took I and Anu to the park."
+     ],
+     "re_te": "Anu ని దాచు: Tata took ___ to the park."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "In English it is polite to name the other person first: *Ravi and I*. 🤝",
+     "te": "ఇంగ్లీష్‌లో ముందు ఎదుటివాళ్ళ పేరు చెప్పడం మర్యాద: *Ravi and I*. 🤝",
+     "b": [
+      "Ravi 1️⃣ I 2️⃣"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131g4",
+   "t": "My, our, their – whose is it?",
+   "t_te": "My, our, their – ఇది ఎవరిది?",
+   "kw": "my our their your possessive whose english grammar class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "This ball belongs to all of us. Is it my ball? 🏐",
+     "te": "ఈ బంతి మా అందరిదీ. దీన్ని my ball అనాలా? 🏐",
+     "b": [
+      "🏐 🧒🧒🧒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*My* means it is just mine. *Your* means it is the listener's.",
+     "te": "*My* అంటే నాది మాత్రమే. *Your* అంటే వింటున్న వాళ్ళది.",
+     "b": [
+      "🙋 my · 👉 your"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Our* means mine and others with me. So it is *our ball*.",
+     "te": "*Our* అంటే నాతో కలిపి మా అందరిది. కాబట్టి *our ball*.",
+     "b": [
+      "🧒🧒🧒 our"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Their* means it belongs to those people over there.",
+     "te": "*Their* అంటే అక్కడున్న వాళ్ళది.",
+     "b": [
+      "👉 👥 their"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Our ball, their bat, your turn, my cap! 🧢",
+     "te": "అయితే: our ball (మా అందరిదీ), their bat (వాళ్ళది), your turn (నీది), my cap (నాది)! 🧢",
+     "b": [
+      "✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *point, then pick the word.* 👉",
+     "te": "ట్రిక్: *వేలు చూపించి మాట ఎంచుకో.* 👉",
+     "b": [
+      "👉 → my · your · our · their"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "We have a dog. It is ___ dog.",
+     "o": [
+      "our",
+      "their",
+      "your"
+     ],
+     "a": 0,
+     "re": "'We' includes the speaker.",
+     "q_te": "We have a dog. It is ___ dog.",
+     "o_te": [
+      "our",
+      "their",
+      "your"
+     ],
+     "re_te": "'We' లో మాట్లాడేవాళ్ళు కూడా ఉన్నారు."
+    },
+    {
+     "q": "The boys have kites. These are ___ kites.",
+     "o": [
+      "their",
+      "my",
+      "our"
+     ],
+     "a": 0,
+     "re": "You are talking about other people.",
+     "q_te": "The boys have kites. These are ___ kites.",
+     "o_te": [
+      "their",
+      "my",
+      "our"
+     ],
+     "re_te": "నువ్వు వేరేవాళ్ళ గురించి చెప్తున్నావు."
+    },
+    {
+     "q": "I have a bag. This is ___ bag.",
+     "o": [
+      "my",
+      "their",
+      "your"
+     ],
+     "a": 0,
+     "re": "Who is the owner here?",
+     "q_te": "I have a bag. This is ___ bag.",
+     "o_te": [
+      "my",
+      "their",
+      "your"
+     ],
+     "re_te": "ఇక్కడ ఎవరిది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*Their*, *there* sound alike. *Their* toy is over *there*. 👂",
+     "te": "*Their*, *there* ఒకేలా వినిపిస్తాయి. *Their* toy is over *there*. 👂",
+     "b": [
+      "their 🧸 · there 📍"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r131g5",
+   "t": "Some or any? – yes, no and asking",
+   "t_te": "Some ఆ, any ఆ? – అవును, కాదు, ప్రశ్న",
+   "kw": "some any question negative english grammar class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I said, 'I don't have some pencils.' Something is odd! ✏️",
+     "te": "నేను 'I don't have some pencils' అన్నాను. ఏదో తేడా ఉంది! ✏️",
+     "b": [
+      "some ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When you say you *have* them, use *some*. I have some pencils.",
+     "te": "*ఉన్నాయి* అని చెప్పేటప్పుడు *some*. I have some pencils.",
+     "b": [
+      "✅ → some"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With *not*, use *any*. I don't have any pencils.",
+     "te": "*not* వస్తే *any*. I don't have any pencils.",
+     "b": [
+      "❌ → any"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In most questions, use *any* too. Do you have any pencils?",
+     "te": "చాలా ప్రశ్నల్లో కూడా *any*. Do you have any pencils?",
+     "b": [
+      "❓ → any"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So: some for yes, any for no and asking! 👍",
+     "te": "అంటే: అవును అంటే some; కాదు అన్నా, అడిగినా any! 👍",
+     "b": [
+      "✅ some · ❌❓ any"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *yes-some, no-any.* 👍👎",
+     "te": "ట్రిక్: *ఉంటే some, లేకపోతే any.* 👍👎",
+     "b": [
+      "👍 some · 👎 any"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "I have ___ crayons.",
+     "o": [
+      "some",
+      "any",
+      "an"
+     ],
+     "a": 0,
+     "re": "Is it a yes, a no or a question?",
+     "q_te": "I have ___ crayons.",
+     "o_te": [
+      "some",
+      "any",
+      "an"
+     ],
+     "re_te": "ఇది అవునా, కాదా, ప్రశ్నా?"
+    },
+    {
+     "q": "We don't have ___ milk.",
+     "o": [
+      "any",
+      "some",
+      "a"
+     ],
+     "a": 0,
+     "re": "Spot the little word not.",
+     "q_te": "We don't have ___ milk.",
+     "o_te": [
+      "any",
+      "some",
+      "a"
+     ],
+     "re_te": "not అనే చిన్న మాటను చూడు."
+    },
+    {
+     "q": "Do you have ___ questions?",
+     "o": [
+      "any",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "re": "This is asking. Questions is more than one.",
+     "q_te": "Do you have ___ questions?",
+     "o_te": [
+      "any",
+      "a",
+      "an"
+     ],
+     "re_te": "ఇది ప్రశ్న. questions అంటే చాలా."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "When you offer something, *some* is kind: Would you like *some* water? 💧",
+     "te": "ఏమైనా ఇస్తూ అడిగేటప్పుడు *some* అంటారు: Would you like *some* water? 💧",
+     "b": [
+      "💧 some ?"
+     ]
+    }
+   ]
+  }
+ ]
+}
