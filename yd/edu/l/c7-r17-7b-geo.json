@@ -1,0 +1,610 @@
+{
+ "id": "c7-r17-7b-geo",
+ "ls": [
+  {
+   "id": "c7-r17-7b11",
+   "t": "Why does winter sun come so far in through a south window?",
+   "t_te": "చలికాలంలో దక్షిణ కిటికీలోంచి ఎండ ఎందుకు లోపలిదాకా వస్తుంది?",
+   "kw": "winter sun low south window shadow season angle geography class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, in December the sunshine reaches *far inside* our south window. In May it hardly does! 🪟",
+     "te": "అన్నా, డిసెంబర్‌లో ఎండ దక్షిణ కిటికీ నుంచి *చాలా లోపలికి* వస్తోంది. మే నెలలో అంతగా రాదు! 🪟",
+     "a": [
+      "Dec far · May little"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The noon Sun is not at the same height all year. In winter we see it *lower* in the *southern* sky.",
+     "te": "మధ్యాహ్నం సూర్యుడు ఏడాదంతా ఒకే ఎత్తులో ఉండడు. చలికాలంలో *దక్షిణ* ఆకాశంలో *తక్కువ ఎత్తులో* కనిపిస్తాడు.",
+     "b": [
+      "winter: low, south"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How low is low? 📐",
+     "te": "ఎంత తక్కువ? 📐",
+     "a": [
+      "how many degrees?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Near Hyderabad at noon: about *50°* above the ground in late December, but over *80°* in late June.",
+     "te": "హైదరాబాద్ దగ్గర మధ్యాహ్నం: డిసెంబర్ చివర నేలకు సుమారు *50°* పైన, జూన్ చివర *80°* కంటే ఎక్కువ.",
+     "b": [
+      "Dec ≈ 50° · June > 80°"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Low light slants in deep. High light falls almost straight down, so the *sunshade* above the window blocks it.",
+     "te": "తక్కువ ఎత్తు నుంచి కిరణాలు ఏటవాలుగా లోపలికి దూరతాయి. ఎత్తు నుంచి దాదాపు నిటారుగా పడతాయి, కిటికీపై *చజ్జా* వాటిని ఆపేస్తుంది.",
+     "b": [
+      "low → deep · high → blocked"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Low Sun, long reach!*",
+     "te": "ట్రిక్: *సూర్యుడు కిందికి, ఎండ లోపలికి!*",
+     "b": [
+      "low Sun → deep light"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "In our winter, where is the noon Sun?",
+     "o": [
+      "lower, towards the south",
+      "higher, towards the north",
+      "under the ground"
+     ],
+     "a": 0,
+     "re": "Picture how light must travel to reach so far into a room.",
+     "q_te": "మన చలికాలంలో మధ్యాహ్నం సూర్యుడు ఎక్కడ?",
+     "o_te": [
+      "తక్కువ ఎత్తులో, దక్షిణం వైపు",
+      "ఎక్కువ ఎత్తులో, ఉత్తరం వైపు",
+      "నేల కింద"
+     ],
+     "re_te": "గదిలో అంత దూరం చేరాలంటే కిరణాలు ఎలా రావాలో ఊహించు."
+    },
+    {
+     "q": "Why does the sunshade stop the June sun better?",
+     "o": [
+      "the Sun is high then",
+      "the shade grows in June",
+      "June light is cold"
+     ],
+     "a": 0,
+     "re": "Picture light coming almost straight down.",
+     "q_te": "జూన్ ఎండను చజ్జా ఎందుకు బాగా ఆపుతుంది?",
+     "o_te": [
+      "అప్పుడు సూర్యుడు ఎత్తుగా ఉంటాడు",
+      "జూన్‌లో చజ్జా పెరుగుతుంది",
+      "జూన్ వెలుగు చల్లనిది"
+     ],
+     "re_te": "కిరణాలు దాదాపు నిటారుగా పడటం ఊహించు."
+    },
+    {
+     "q": "When is your noon shadow longer?",
+     "o": [
+      "in December",
+      "in June",
+      "it never changes"
+     ],
+     "a": 0,
+     "re": "A low lamp or a high lamp: which stretches shadows?",
+     "q_te": "మధ్యాహ్నం నీ నీడ ఎప్పుడు పొడవుగా ఉంటుంది?",
+     "o_te": [
+      "డిసెంబర్‌లో",
+      "జూన్‌లో",
+      "ఎప్పుడూ మారదు"
+     ],
+     "re_te": "కిందున్న దీపమా, పైనున్న దీపమా: ఏది నీడను సాగదీస్తుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Never look at the Sun to check its height. Watch the shadows instead.",
+     "te": "ఎత్తు చూడాలని సూర్యుడి వైపు ఎప్పుడూ చూడకు. నీడలను గమనించు.",
+     "b": [
+      "watch shadows, not the Sun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b12",
+   "t": "Why do shops crowd where two roads meet?",
+   "t_te": "రెండు రోడ్లు కలిసే చోటే దుకాణాలు ఎందుకు గుమికూడతాయి?",
+   "kw": "junction roads meet shops town growth location settlement geography class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, at the four-road corner there are *so many* shops. Just down the road, only fields! 🏪",
+     "te": "అన్నా, నాలుగు రోడ్ల కూడలిలో *ఎన్నో* దుకాణాలు. కొంచెం ముందుకెళ్తే పొలాలే! 🏪",
+     "a": [
+      "crossroads = shops"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A shop needs people passing by. Where roads meet, people from *many directions* pass the same spot.",
+     "te": "దుకాణానికి అటుగా వెళ్ళే జనం కావాలి. రోడ్లు కలిసే చోట *అనేక దిక్కుల* జనం ఒకే చోటు దాటుతారు.",
+     "b": [
+      "many roads → many people"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can we count it? 🔢",
+     "te": "లెక్కేసి చూద్దామా? 🔢",
+     "a": [
+      "count"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Say each of 4 roads brings 50 people an hour. A shop at the crossing can meet *200*. On one stretch of road, far fewer.",
+     "te": "4 రోడ్లలో ఒక్కొక్కటి గంటకు 50 మందిని తెస్తుందనుకో. కూడలి దుకాణానికి *200* మంది కనిపిస్తారు. ఒకే రోడ్డు పక్కనైతే చాలా తక్కువ.",
+     "b": [
+      "4 × 50 = 200"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Buses stop there, so tea stalls come, then a bank, then houses. Many towns *grew* this way from one crossing.",
+     "te": "అక్కడ బస్సులు ఆగుతాయి, టీ బండ్లు వస్తాయి, తర్వాత బ్యాంకు, ఇళ్ళు. చాలా పట్టణాలు ఇలా ఒక కూడలి నుంచే *పెరిగాయి*.",
+     "b": [
+      "stop → shops → town"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Where paths meet, markets sit!*",
+     "te": "ట్రిక్: *దారులు కలిసే చోట దుకాణాలు!*",
+     "b": [
+      "roads meet → market"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is a crossing good for a shop?",
+     "o": [
+      "more people pass it",
+      "the road is softer there",
+      "it rains less there"
+     ],
+     "a": 0,
+     "re": "Think what a shop needs most.",
+     "q_te": "కూడలి దుకాణానికి ఎందుకు మంచిది?",
+     "o_te": [
+      "ఎక్కువ మంది అటుగా వెళ్తారు",
+      "అక్కడ రోడ్డు మెత్తగా ఉంటుంది",
+      "అక్కడ వాన తక్కువ"
+     ],
+     "re_te": "దుకాణానికి అన్నిటికంటే ఏం కావాలో ఆలోచించు."
+    },
+    {
+     "q": "3 roads each bring 40 people an hour. How many pass the junction?",
+     "o": [
+      "120",
+      "40",
+      "43"
+     ],
+     "a": 0,
+     "re": "Every road adds its own people.",
+     "q_te": "3 రోడ్లు ఒక్కొక్కటి గంటకు 40 మందిని తెస్తాయి. కూడలిని ఎంతమంది దాటుతారు?",
+     "o_te": [
+      "120",
+      "40",
+      "43"
+     ],
+     "re_te": "ప్రతి రోడ్డూ తన జనాన్ని కలుపుతుంది."
+    },
+    {
+     "q": "What often brings shops and houses after a bus stop appears?",
+     "o": [
+      "the steady flow of people",
+      "the colour of the bus",
+      "the height of the signboard"
+     ],
+     "a": 0,
+     "re": "Ask what a stop gathers in one place.",
+     "q_te": "బస్టాపు వచ్చాక దుకాణాలు, ఇళ్ళు ఎందుకు వస్తాయి?",
+     "o_te": [
+      "నిత్యం వచ్చే జనం వల్ల",
+      "బస్సు రంగు వల్ల",
+      "బోర్డు ఎత్తు వల్ల"
+     ],
+     "re_te": "స్టాపు ఒకే చోట దేన్ని పోగుచేస్తుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A new bypass road can carry traffic away, and the old corner may grow quiet.",
+     "te": "కొత్త బైపాస్ రోడ్డు వస్తే వాహనాలు అటు వెళ్ళి, పాత కూడలి బోసిపోవచ్చు.",
+     "b": [
+      "bypass → quieter corner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b13",
+   "t": "Why draw drinking water from above the town, not below?",
+   "t_te": "తాగునీటిని ఊరికి ఎగువ నుంచే ఎందుకు తీసుకుంటారు?",
+   "kw": "river upstream downstream drinking water intake drain pollution town geography class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, our town takes water from the river *before* it enters town. Why not after? 🚰",
+     "te": "అన్నా, మన ఊరు నది ఊళ్ళోకి రాకముందే నీళ్ళు తీసుకుంటోంది. ఊరు దాటాక ఎందుకు కాదు? 🚰",
+     "a": [
+      "before town, why?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A river flows one way. The side it comes from is *upstream* (ఎగువ). The side it goes to is *downstream* (దిగువ).",
+     "te": "నది ఒకే దిక్కుకు పారుతుంది. అది వచ్చే వైపు *ఎగువ* (upstream), వెళ్ళే వైపు *దిగువ* (downstream).",
+     "b": [
+      "up → town → down"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So what does the town add on the way? 🤔",
+     "te": "మధ్యలో ఊరు నీటిలో ఏం కలుపుతుంది? 🤔",
+     "a": [
+      "town adds?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Drains may bring dirty water and rubbish. These travel *downstream*. Above the town, the water has met less of it.",
+     "te": "మురుగు కాలువలు మురికినీరు, చెత్త తేవచ్చు. అవి *దిగువకే* వెళ్తాయి. ఎగువ నీటిలో అవి తక్కువ కలిసి ఉంటాయి.",
+     "b": [
+      "dirt goes down"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Even upstream water is *not ready to drink*: it is cleaned first. And the town should clean its drains, for the next village downstream.",
+     "te": "ఎగువ నీళ్ళైనా *నేరుగా తాగకూడదు*: ముందు శుద్ధి చేస్తారు. దిగువ ఊరి కోసం మన మురుగునూ శుభ్రం చేసి వదలాలి.",
+     "b": [
+      "clean in · clean out"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Take from above, release it clean below!*",
+     "te": "ట్రిక్: *ఎగువన తీసుకో, దిగువకు శుభ్రంగా వదులు!*",
+     "b": [
+      "intake up · drain down"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which side is upstream?",
+     "o": [
+      "where the river comes from",
+      "where the river goes to",
+      "the deepest part"
+     ],
+     "a": 0,
+     "re": "Think of walking against the flow.",
+     "q_te": "ఎగువ అంటే ఏ వైపు?",
+     "o_te": [
+      "నది వచ్చే వైపు",
+      "నది వెళ్ళే వైపు",
+      "లోతైన భాగం"
+     ],
+     "re_te": "ప్రవాహానికి ఎదురు నడవడం ఊహించు."
+    },
+    {
+     "q": "A town's drain joins the river. Who gets that water next?",
+     "o": [
+      "the village downstream",
+      "the village upstream",
+      "the clouds first"
+     ],
+     "a": 0,
+     "re": "Water does not climb back.",
+     "q_te": "ఊరి మురుగు నదిలో కలుస్తుంది. ఆ నీరు తర్వాత ఎవరికి?",
+     "o_te": [
+      "దిగువ ఊరికి",
+      "ఎగువ ఊరికి",
+      "ముందుగా మేఘాలకు"
+     ],
+     "re_te": "నీళ్ళు వెనక్కి ఎక్కవు."
+    },
+    {
+     "q": "Is river water from above the town ready to drink?",
+     "o": [
+      "no, clean it first",
+      "yes, always",
+      "yes, if it looks clear"
+     ],
+     "a": 0,
+     "re": "Can your eyes see germs?",
+     "q_te": "ఎగువ నది నీళ్ళు నేరుగా తాగొచ్చా?",
+     "o_te": [
+      "లేదు, ముందు శుద్ధి చేయాలి",
+      "ఎప్పుడైనా తాగొచ్చు",
+      "తేటగా ఉంటే తాగొచ్చు"
+     ],
+     "re_te": "క్రిములు కంటికి కనిపిస్తాయా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A river links villages: what one throws in, another receives.",
+     "te": "నది ఊళ్ళను కలుపుతుంది: ఒకరు వేసింది ఇంకొకరికి చేరుతుంది.",
+     "b": [
+      "one river · shared"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b14",
+   "t": "An old flood mark on a wall – why should a builder care?",
+   "t_te": "గోడపై పాత వరద గీత – ఇల్లు కట్టేవారికి ఎందుకు?",
+   "kw": "flood mark flood plain river build house plinth height geography class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, there's a line on that old wall with a year beside it. Who drew so high? 📏",
+     "te": "అన్నా, ఆ పాత గోడపై ఒక గీత, పక్కన సంవత్సరం ఉంది. అంత ఎత్తున ఎవరు గీశారు? 📏",
+     "a": [
+      "line + year"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It may be a *flood mark*: how high the river water once rose.",
+     "te": "అది *వరద గుర్తు* కావచ్చు: ఒకప్పుడు నది నీళ్ళు ఎంత ఎత్తుకు వచ్చాయో చెబుతుంది.",
+     "b": [
+      "water once reached here"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "That was long ago. The river is small today! 🏞️",
+     "te": "అది ఎప్పుడో కదా. ఇప్పుడు నది చిన్నగానే ఉంది! 🏞️",
+     "a": [
+      "small today"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A river can swell again in heavy rain. The flat land it covers then is its *flood plain* (వరద మైదానం).",
+     "te": "భారీ వానలకు నది మళ్ళీ ఉప్పొంగవచ్చు. అప్పుడు అది కప్పేసే చదును నేలే *వరద మైదానం* (flood plain).",
+     "b": [
+      "flood plain"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Suppose the mark is 2 m above the ground. A floor raised only 1 m would still be *1 m under water*. Better build higher up, away from the river.",
+     "te": "గీత నేల నుంచి 2 m ఎత్తులో ఉందనుకో. 1 m మాత్రమే ఎత్తు పెంచిన ఇల్లు ఇంకా *1 m మునుగుతుంది*. నదికి దూరంగా, ఎత్తైన చోట కట్టడం మేలు.",
+     "b": [
+      "2 − 1 = 1 m under"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Quiet river today is no promise!*",
+     "te": "ట్రిక్: *ఈరోజు నది శాంతంగా ఉన్నా నమ్మకు!*",
+     "b": [
+      "old mark → future risk"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What does a flood mark record?",
+     "o": [
+      "how high water once rose",
+      "how old the wall's paint is",
+      "how deep the well is"
+     ],
+     "a": 0,
+     "re": "Think what a river in spate leaves behind.",
+     "q_te": "వరద గుర్తు ఏం చెబుతుంది?",
+     "o_te": [
+      "ఒకప్పుడు నీళ్ళు ఎంత ఎత్తుకు వచ్చాయో",
+      "గోడ రంగు ఎంత పాతదో",
+      "బావి ఎంత లోతో"
+     ],
+     "re_te": "ఉప్పొంగిన నది వెళ్ళాక ఏం మిగులుతుందో ఆలోచించు."
+    },
+    {
+     "q": "Mark 3 m, floor raised 1 m. How deep is water on the floor in such a flood?",
+     "o": [
+      "2 m",
+      "4 m",
+      "1 m"
+     ],
+     "a": 0,
+     "re": "Take the floor's rise away from the water's height.",
+     "q_te": "గీత 3 m, ఇంటి ఎత్తు 1 m. అలాంటి వరదలో ఇంట్లో నీరు ఎంత?",
+     "o_te": [
+      "2 m",
+      "4 m",
+      "1 m"
+     ],
+     "re_te": "నీటి ఎత్తు నుంచి ఇంటి ఎత్తు తీసేయి."
+    },
+    {
+     "q": "What is a flood plain?",
+     "o": [
+      "flat land the river can cover",
+      "a flat hill top",
+      "a dry desert road"
+     ],
+     "a": 0,
+     "re": "The name has the event in it.",
+     "q_te": "వరద మైదానం అంటే?",
+     "o_te": [
+      "నది కప్పేయగల చదును నేల",
+      "కొండపై చదును",
+      "ఎడారి రోడ్డు"
+     ],
+     "re_te": "పేరులోనే ఆ సంఘటన ఉంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "During a flood never walk or play in moving water. Go to a high place with grown-ups.",
+     "te": "వరదప్పుడు పారే నీటిలో నడవకు, ఆడకు. పెద్దవాళ్ళతో ఎత్తైన చోటికి వెళ్ళు.",
+     "b": [
+      "flood → go high"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b15",
+   "t": "A dry river bed – dig a little and water appears. From where?",
+   "t_te": "ఎండిన నది ఇసుకలో కాస్త తవ్వితే నీళ్ళు – ఎక్కడి నుంచి?",
+   "kw": "dry river bed sand water underground pores seasonal river groundwater geography class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the river is bone dry. Yet a man dug a small pit in the sand and *water* came! 🏜️",
+     "te": "అన్నా, నది పూర్తిగా ఎండిపోయింది. అయినా ఒకాయన ఇసుకలో చిన్న గుంత తవ్వితే *నీళ్ళు* వచ్చాయి! 🏜️",
+     "a": [
+      "dry top · water below"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Sand is not solid. Between the grains there are tiny *gaps*, and gaps can hold water.",
+     "te": "ఇసుక ఒకే గట్టి ముద్ద కాదు. రేణువుల మధ్య చిన్న *ఖాళీలు* ఉంటాయి, వాటిలో నీళ్ళు నిలుస్తాయి.",
+     "b": [
+      "gaps hold water"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then why is the top dry? ☀️",
+     "te": "మరి పైన ఎందుకు పొడిగా ఉంది? ☀️",
+     "a": [
+      "top dry?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Water sinks down, and the Sun dries the top. Lower down the sand stays *wet*, and the pit fills from the sides.",
+     "te": "నీళ్ళు కిందికి దిగుతాయి, పైభాగాన్ని ఎండ ఆరబెడుతుంది. లోపల ఇసుక *తడిగానే* ఉంటుంది, గుంతలోకి పక్కల నుంచి నీరు చేరుతుంది.",
+     "b": [
+      "sides → pit fills"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "This is why river sand matters. If too much is taken away, there is less room to *store* water, and nearby wells can suffer.",
+     "te": "అందుకే నది ఇసుక ముఖ్యం. ఎక్కువగా తవ్వేస్తే నీళ్ళు *నిల్వ* ఉండే చోటు తగ్గుతుంది, దగ్గరి బావులకు నష్టం.",
+     "b": [
+      "less sand → less water"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Dry on top, wet inside!*",
+     "te": "ట్రిక్: *పైన పొడి, లోపల తడి!*",
+     "b": [
+      "sand = hidden store"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where is the water held in sand?",
+     "o": [
+      "in gaps between grains",
+      "inside each grain's seed",
+      "in the air above"
+     ],
+     "a": 0,
+     "re": "Picture a jar full of marbles.",
+     "q_te": "ఇసుకలో నీళ్ళు ఎక్కడ ఉంటాయి?",
+     "o_te": [
+      "రేణువుల మధ్య ఖాళీల్లో",
+      "రేణువుల లోపలి గింజల్లో",
+      "పైన గాలిలో"
+     ],
+     "re_te": "గోళీలు నింపిన సీసాను ఊహించు."
+    },
+    {
+     "q": "Why can the surface be dry while below is wet?",
+     "o": [
+      "the Sun dries the top first",
+      "water floats upward",
+      "sand below is painted"
+     ],
+     "a": 0,
+     "re": "Which layer meets the heat?",
+     "q_te": "పైన పొడిగా, కింద తడిగా ఎందుకు?",
+     "o_te": [
+      "ఎండ ముందు పైభాగాన్ని ఆరబెడుతుంది",
+      "నీళ్ళు పైకి తేలతాయి",
+      "కింది ఇసుకకు రంగు వేశారు"
+     ],
+     "re_te": "వేడి ఏ పొరకు తగులుతుంది?"
+    },
+    {
+     "q": "Taking away too much river sand can",
+     "o": [
+      "reduce the water stored",
+      "bring more rain",
+      "make the river salty"
+     ],
+     "a": 0,
+     "re": "Think about losing the gaps.",
+     "q_te": "నది ఇసుక అతిగా తీస్తే",
+     "o_te": [
+      "నిల్వ నీరు తగ్గవచ్చు",
+      "వాన ఎక్కువవుతుంది",
+      "నది ఉప్పగా మారుతుంది"
+     ],
+     "re_te": "ఖాళీలు పోతే ఏమవుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Do not dig or play in a river bed alone: sand can slip and water can come suddenly.",
+     "te": "నది గర్భంలో ఒంటరిగా తవ్వకు, ఆడకు: ఇసుక జారవచ్చు, నీరు హఠాత్తుగా రావచ్చు.",
+     "b": [
+      "river bed → with grown-ups"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "id": "c7-r17-7b-bio",
+ "ls": [
+  {
+   "id": "c7-r17-7b01",
+   "t": "More saplings in one bed – why not more vegetables?",
+   "t_te": "ఒకే మడిలో ఎక్కువ నారు – కూరలు ఎక్కువ ఎందుకు రావు?",
+   "kw": "crowding seedlings spacing competition light water minerals gap sowing biology class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I planted *double* the saplings in my bed. Now I will get double the brinjals! 🍆",
+     "te": "అన్నా, మడిలో *రెట్టింపు* నారు నాటాను. ఇక వంకాయలూ రెట్టింపే! 🍆",
+     "a": [
+      "2× plants = 2× crop?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not surely. All of them share the *same* light, water and soil minerals.",
+     "te": "ఖచ్చితం కాదు. అవన్నీ *అదే* వెలుగు, నీరు, నేలలోని ఖనిజాలను పంచుకోవాలి.",
+     "b": [
+      "same bed · same supply"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is that like a fight for food? 🤔",
+     "te": "అంటే ఆహారం కోసం పోటీనా? 🤔",
+     "a": [
+      "a fight?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, it is called *competition* (పోటీ). Crowded plants shade each other and their roots mix, so each may stay thin and weak.",
+     "te": "అవును, దీన్ని *పోటీ* (competition) అంటారు. ఇరుకుగా ఉంటే ఒకదానికొకటి నీడ పడుతుంది, వేళ్ళు కలిసిపోతాయి, ప్రతి మొక్కా సన్నగా, బలహీనంగా ఉండవచ్చు.",
+     "b": [
+      "crowd → weak"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So farmers leave a *gap*. Pull out some weak ones, a step called *thinning*, and the rest get room.",
+     "te": "అందుకే రైతులు *ఎడం* వదులుతారు. కొన్ని బలహీన మొక్కలు పీకేయడాన్ని *పలచన చేయడం* (thinning) అంటారు, మిగతావాటికి చోటు దొరుకుతుంది.",
+     "b": [
+      "gap → room to grow"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Room to grow, more to show!*",
+     "te": "ట్రిక్: *చోటు ఉంటేనే కాపు!*",
+     "b": [
+      "space → growth"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why can crowded plants stay weak?",
+     "o": [
+      "they share the same light and water",
+      "they get bored",
+      "their seeds were too clean"
+     ],
+     "a": 0,
+     "re": "Think how many mouths one bed has to feed.",
+     "q_te": "ఇరుకుగా ఉన్న మొక్కలు ఎందుకు బలహీనమవుతాయి?",
+     "o_te": [
+      "అదే వెలుగు, నీటిని పంచుకుంటాయి",
+      "వాటికి విసుగు పుడుతుంది",
+      "విత్తనాలు మరీ శుభ్రంగా ఉన్నాయి"
+     ],
+     "re_te": "ఒక్క మడి ఎన్ని మొక్కలను పోషించాలో ఆలోచించు."
+    },
+    {
+     "q": "What is pulling out some extra seedlings called?",
+     "o": [
+      "thinning",
+      "grafting",
+      "pollination"
+     ],
+     "a": 0,
+     "re": "The word tells what the row looks like afterwards.",
+     "q_te": "ఎక్కువైన మొలకలు కొన్ని పీకేయడాన్ని ఏమంటారు?",
+     "o_te": [
+      "పలచన చేయడం",
+      "అంటు కట్టడం",
+      "పరాగ సంపర్కం"
+     ],
+     "re_te": "ఆ తర్వాత వరుస ఎలా కనిపిస్తుందో ఆ మాటే చెబుతుంది."
+    },
+    {
+     "q": "Two plants grow very close. Where do they compete under the ground?",
+     "o": [
+      "their roots",
+      "their flowers",
+      "their fruits"
+     ],
+     "a": 0,
+     "re": "Which part of a plant is down in the soil?",
+     "q_te": "రెండు మొక్కలు చాలా దగ్గరగా ఉన్నాయి. నేల లోపల ఏవి పోటీ పడతాయి?",
+     "o_te": [
+      "వేళ్ళు",
+      "పువ్వులు",
+      "కాయలు"
+     ],
+     "re_te": "మొక్కలో ఏ భాగం మట్టిలో ఉంటుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Weeds compete with crops in the same way, so farmers remove them.",
+     "te": "కలుపు మొక్కలూ పంటతో ఇలాగే పోటీ పడతాయి, అందుకే రైతులు తీసేస్తారు.",
+     "b": [
+      "weeds → competitors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b02",
+   "t": "One mango tree, two kinds of mango – how?",
+   "t_te": "ఒకే మామిడి చెట్టు, రెండు రకాల కాయలు – ఎలా?",
+   "kw": "grafting mango scion stock two varieties branch joined gardener biology class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, uncle's tree gives a *round* mango on one branch and a *long* one on another! 🥭",
+     "te": "అన్నా, మామయ్య చెట్టుకు ఒక కొమ్మకు *గుండ్రటి* మామిడి, ఇంకో కొమ్మకు *పొడవు* మామిడి కాస్తున్నాయి! 🥭",
+     "a": [
+      "1 tree · 2 mangoes"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A gardener did *grafting* (అంటు కట్టడం): he joined a twig of another mango variety onto this tree.",
+     "te": "తోటమాలి *అంటు కట్టాడు* (grafting): వేరే రకం మామిడి చిగురుకొమ్మను ఈ చెట్టుకు జోడించాడు.",
+     "b": [
+      "twig + tree"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Will the twig just stick on like that? 🪢",
+     "te": "ఆ కొమ్మ అలా అతుక్కుపోతుందా? 🪢",
+     "a": [
+      "how joins?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The two cut parts are tied tightly. Their living layers grow together, and water starts flowing from the old tree into the new twig.",
+     "te": "రెండు కోసిన భాగాలను గట్టిగా కట్టేస్తారు. వాటిలోని సజీవ పొరలు కలిసి పెరుగుతాయి, పాత చెట్టు నుంచి కొత్త కొమ్మకు నీళ్ళు వెళ్ళడం మొదలవుతుంది.",
+     "b": [
+      "tie → grow together"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "But the twig keeps *its own nature*. So its branch gives its own kind of mango. The bottom tree is called the *stock*, the twig the *scion*.",
+     "te": "కానీ ఆ కొమ్మ *తన గుణం* వదలదు. అందుకే దాని మీద దాని రకం కాయే కాస్తుంది. కింది చెట్టును *stock*, జోడించిన కొమ్మను *scion* అంటారు.",
+     "b": [
+      "stock + scion"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *The root feeds, the twig decides the fruit!*",
+     "te": "ట్రిక్: *వేరు నీళ్ళిస్తుంది, కొమ్మ కాయ రకం తేలుస్తుంది!*",
+     "b": [
+      "scion → fruit kind"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is joining a twig of one plant to another called?",
+     "o": [
+      "grafting",
+      "pollination",
+      "sprouting"
+     ],
+     "a": 0,
+     "re": "It is a gardener's joining job, not something bees or seeds do.",
+     "q_te": "ఒక మొక్క కొమ్మను ఇంకో మొక్కకు జోడించడాన్ని ఏమంటారు?",
+     "o_te": [
+      "అంటు కట్టడం",
+      "పరాగ సంపర్కం",
+      "మొలకెత్తడం"
+     ],
+     "re_te": "ఇది తేనెటీగలో విత్తనమో చేసేది కాదు, తోటమాలి జోడించే పని."
+    },
+    {
+     "q": "Which mango grows on the joined branch?",
+     "o": [
+      "the kind the twig came from",
+      "the kind of the bottom tree",
+      "a half-and-half mango"
+     ],
+     "a": 0,
+     "re": "Think whose nature that branch keeps.",
+     "q_te": "జోడించిన కొమ్మకు ఏ మామిడి కాస్తుంది?",
+     "o_te": [
+      "కొమ్మ తెచ్చిన రకం",
+      "కింది చెట్టు రకం",
+      "సగం సగం కలిసిన రకం"
+     ],
+     "re_te": "ఆ కొమ్మ ఎవరి గుణం నిలుపుకుంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Why are the two parts tied tightly?",
+     "o": [
+      "so their living layers can join",
+      "so the tree cannot grow",
+      "so the mango turns sweet"
+     ],
+     "a": 0,
+     "re": "Picture what must happen at the cut before water can cross.",
+     "q_te": "రెండు భాగాలను గట్టిగా ఎందుకు కడతారు?",
+     "o_te": [
+      "సజీవ పొరలు కలవాలని",
+      "చెట్టు పెరగకూడదని",
+      "కాయ తీపెక్కాలని"
+     ],
+     "re_te": "నీళ్ళు దాటాలంటే కోత దగ్గర ముందు ఏం జరగాలో ఊహించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A seed from such a mango may grow into a different tree, so growers graft to get the same fruit again.",
+     "te": "ఆ మామిడి టెంక నాటితే వేరేలాంటి చెట్టు రావచ్చు. అదే రకం కావాలంటే రైతులు అంటు కడతారు.",
+     "b": [
+      "seed may differ · graft repeats"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b03",
+   "t": "A hollow old tree is still green – how is it alive?",
+   "t_te": "తొర్ర పడిన ముసలి చెట్టు ఇంకా పచ్చగా ఉంది – ఎలా బతికింది?",
+   "kw": "hollow tree trunk alive sapwood heartwood bark water transport biology class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, that old tree has a big *hole* right through its middle. Yet it has fresh leaves! 🌳",
+     "te": "అన్నా, ఆ ముసలి చెట్టు మధ్యలో పెద్ద *తొర్ర* ఉంది. అయినా కొత్త ఆకులు వేసింది! 🌳",
+     "a": [
+      "hollow · but green"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In a trunk, not all the wood does the same work.",
+     "te": "చెట్టు బోదెలో కలప అంతా ఒకే పని చేయదు.",
+     "b": [
+      "trunk has layers"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Isn't the centre like the tree's heart? 🤔",
+     "te": "మధ్య భాగం చెట్టుకు గుండె లాంటిది కాదా? 🤔",
+     "a": [
+      "centre = heart?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. The old wood in the centre, called *heartwood*, is dead. It mostly gives strength. Water climbs through the newer *outer wood* (sapwood).",
+     "te": "కాదు. మధ్యలో ఉండే పాత కలప (*heartwood*) నిర్జీవమైనది. అది ముఖ్యంగా బలం ఇస్తుంది. నీళ్ళు బయటి వైపున్న కొత్త కలప (*sapwood*) గుండా పైకి వెళ్తాయి.",
+     "b": [
+      "outer wood → water up"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Food from the leaves travels down just inside the *bark*. So if the outer ring is safe, a hollow tree can live for years.",
+     "te": "ఆకుల నుంచి ఆహారం *బెరడు* లోపలి పొర గుండా కిందికి వస్తుంది. బయటి వలయం బాగుంటే తొర్ర చెట్టు ఏళ్ళ తరబడి బతకవచ్చు.",
+     "b": [
+      "outer ring safe → alive"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *A tree's busy life is near its bark!*",
+     "te": "ట్రిక్: *చెట్టు పనంతా బెరడు దగ్గరే!*",
+     "b": [
+      "bark side = busy side"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where does water mainly climb in a big trunk?",
+     "o": [
+      "in the outer wood",
+      "in the dead centre",
+      "on top of the bark"
+     ],
+     "a": 0,
+     "re": "Think which layer is newer.",
+     "q_te": "పెద్ద బోదెలో నీళ్ళు ముఖ్యంగా ఎక్కడ పైకి వెళ్తాయి?",
+     "o_te": [
+      "బయటి వైపు కలపలో",
+      "నిర్జీవమైన మధ్యభాగంలో",
+      "బెరడు పైన"
+     ],
+     "re_te": "ఏ పొర కొత్తదో ఆలోచించు."
+    },
+    {
+     "q": "What does the old centre wood mainly give?",
+     "o": [
+      "strength",
+      "food",
+      "seeds"
+     ],
+     "a": 0,
+     "re": "Imagine a pillar: what is its job?",
+     "q_te": "మధ్యలో ఉన్న పాత కలప ముఖ్యంగా ఏమిస్తుంది?",
+     "o_te": [
+      "బలం",
+      "ఆహారం",
+      "విత్తనాలు"
+     ],
+     "re_te": "ఒక స్తంభాన్ని ఊహించు: దాని పని ఏంటి?"
+    },
+    {
+     "q": "Which harms a tree more?",
+     "o": [
+      "cutting a ring of bark all around",
+      "a hole in the dead centre",
+      "an old bird nest"
+     ],
+     "a": 0,
+     "re": "Ask which one blocks the food's road.",
+     "q_te": "చెట్టుకు ఏది ఎక్కువ హాని?",
+     "o_te": [
+      "చుట్టూ బెరడు వలయంగా తీసేయడం",
+      "నిర్జీవ మధ్యభాగంలో తొర్ర",
+      "పాత పక్షి గూడు"
+     ],
+     "re_te": "ఆహారం వెళ్ళే దారిని ఏది ఆపుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A hollow tree may still fall in a storm. Tell a grown-up and do not play under it.",
+     "te": "తొర్ర చెట్టు గాలివానలో పడిపోవచ్చు. పెద్దవాళ్ళకు చెప్పు, దాని కింద ఆడకు.",
+     "b": [
+      "hollow → be careful"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b04",
+   "t": "Why move a sapling in the evening, not at noon?",
+   "t_te": "నారు మొక్కను మధ్యాహ్నం కాదు, సాయంత్రమే ఎందుకు నాటాలి?",
+   "kw": "transplant sapling evening noon roots water loss wilting biology class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I want to shift my tomato sapling now, at *noon*. ☀️",
+     "te": "అన్నా, నా టమాటా నారు మొక్కను ఇప్పుడే, *మధ్యాహ్నం* వేరే చోటికి మారుస్తా. ☀️",
+     "a": [
+      "move at noon?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait till *evening*. When you pull it out, many fine *root hairs* break. They are what drink water.",
+     "te": "*సాయంత్రం* దాకా ఆగు. పీకినప్పుడు చాలా సన్నని *వేరు నూగులు* (root hairs) తెగిపోతాయి. నీళ్ళు పీల్చేవి అవే.",
+     "b": [
+      "root hairs break"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So it drinks less. But why does the time matter? ⏰",
+     "te": "అంటే నీళ్ళు తక్కువ తాగుతుంది. మరి సమయంతో ఏంటి? ⏰",
+     "a": [
+      "why evening?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "At noon the sun and heat make leaves *lose* water fast. Little coming in, lots going out: the plant droops.",
+     "te": "మధ్యాహ్నం ఎండకు, వేడికి ఆకుల నుంచి నీళ్ళు వేగంగా *ఆవిరవుతాయి*. లోపలికి తక్కువ, బయటికి ఎక్కువ: మొక్క వాడిపోతుంది.",
+     "b": [
+      "in < out → droop"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In the cool evening it loses little, and it gets the whole night to settle. Lift it with a ball of soil, then water it.",
+     "te": "చల్లటి సాయంత్రం నీళ్ళు తక్కువ పోతాయి, కుదురుకోవడానికి రాత్రంతా ఉంటుంది. మట్టిముద్దతో సహా తీసి, నాటాక నీళ్ళు పోయి.",
+     "b": [
+      "evening + soil ball + water"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *New home? Move in the evening, soil and all!*",
+     "te": "ట్రిక్: *కొత్త చోటా? సాయంత్రం, మట్టితో సహా!*",
+     "b": [
+      "evening + soil"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What gets damaged when a sapling is pulled out?",
+     "o": [
+      "fine root hairs",
+      "the flowers' smell",
+      "the sunlight"
+     ],
+     "a": 0,
+     "re": "Think of the part that was holding the soil.",
+     "q_te": "నారు పీకినప్పుడు ఏది దెబ్బతింటుంది?",
+     "o_te": [
+      "సన్నని వేరు నూగులు",
+      "పువ్వుల వాసన",
+      "ఎండ"
+     ],
+     "re_te": "మట్టిని పట్టుకుని ఉన్న భాగాన్ని ఆలోచించు."
+    },
+    {
+     "q": "Why does a noon-shifted plant droop?",
+     "o": [
+      "it loses more water than it takes in",
+      "it gets too much sleep",
+      "its leaves become roots"
+     ],
+     "a": 0,
+     "re": "Compare what comes in with what goes out.",
+     "q_te": "మధ్యాహ్నం మార్చిన మొక్క ఎందుకు వాడుతుంది?",
+     "o_te": [
+      "తీసుకునే దానికంటే ఎక్కువ నీరు పోతుంది",
+      "దానికి నిద్ర ఎక్కువవుతుంది",
+      "ఆకులు వేళ్ళుగా మారతాయి"
+     ],
+     "re_te": "లోపలికి వచ్చేది, బయటికి పోయేది పోల్చు."
+    },
+    {
+     "q": "What else helps the sapling?",
+     "o": [
+      "keeping a ball of soil around its roots",
+      "washing the roots clean",
+      "leaving it in the sun first"
+     ],
+     "a": 0,
+     "re": "Ask which choice disturbs the roots least.",
+     "q_te": "నారుకు ఇంకేం సాయపడుతుంది?",
+     "o_te": [
+      "వేళ్ళ చుట్టూ మట్టిముద్ద ఉంచడం",
+      "వేళ్ళను శుభ్రంగా కడగడం",
+      "ముందు ఎండలో పెట్టడం"
+     ],
+     "re_te": "వేళ్ళను అతి తక్కువ కదిపేది ఏదో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Nurseries often grow saplings in small bags, so the roots move with their soil.",
+     "te": "నర్సరీలలో నారు తరచూ చిన్న సంచుల్లో పెంచుతారు, అప్పుడు వేళ్ళు మట్టితోనే కదులుతాయి.",
+     "b": [
+      "bag → roots stay safe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b05",
+   "t": "One rotten mango – why do the others spoil too?",
+   "t_te": "ఒక్క కుళ్ళిన మామిడి – మిగతావీ ఎందుకు పాడవుతాయి?",
+   "kw": "rotten fruit basket mould spores ripening gas spoil storage biology class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, only *one* mango was rotting on Monday. Now its neighbours are soft and spotty too! 🥭",
+     "te": "అన్నా, సోమవారం *ఒక్క* మామిడే కుళ్ళుతోంది. ఇప్పుడు పక్కవి కూడా మెత్తబడి మచ్చలు వచ్చాయి! 🥭",
+     "a": [
+      "1 bad → many bad"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The bad one carries *mould* (బూజు). Mould grows into whatever it touches and also throws out tiny *spores*.",
+     "te": "కుళ్ళిన కాయ మీద *బూజు* ఉంటుంది. బూజు తాకినదానిలోకి పాకుతుంది, సూక్ష్మమైన *సిద్ధబీజాలను* (spores) కూడా వదులుతుంది.",
+     "b": [
+      "mould → touch + spores"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is that the only reason? 🤔",
+     "te": "కారణం అదొక్కటేనా? 🤔",
+     "a": [
+      "only mould?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Spoiling fruit also gives off a *ripening gas*, ethylene. It pushes the nearby fruits to ripen and soften faster.",
+     "te": "కాదు. పాడవుతున్న పండు *పండబెట్టే వాయువు* (ethylene) కూడా వదులుతుంది. అది పక్క పండ్లు త్వరగా పండి మెత్తబడేలా చేస్తుంది.",
+     "b": [
+      "ethylene → faster ripening"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Soft fruit is easier for mould to enter. So take the bad one out early and keep fruit *dry and airy*.",
+     "te": "మెత్తబడిన పండులోకి బూజు సులువుగా దూరుతుంది. అందుకే పాడైనదాన్ని తొందరగా తీసేయి, పండ్లను *పొడిగా, గాలి తగిలేలా* ఉంచు.",
+     "b": [
+      "remove · dry · airy"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Spot it, take it out!*",
+     "te": "ట్రిక్: *కనిపించిందా, తీసేయ్!*",
+     "b": [
+      "1 out → rest safer"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How does mould reach the other mangoes?",
+     "o": [
+      "by touch and tiny spores",
+      "by walking on legs",
+      "through the basket's colour"
+     ],
+     "a": 0,
+     "re": "Think how something with no legs can travel.",
+     "q_te": "బూజు మిగతా కాయలకు ఎలా చేరుతుంది?",
+     "o_te": [
+      "తాకడం, సూక్ష్మ బీజాల ద్వారా",
+      "కాళ్ళతో నడిచి",
+      "బుట్ట రంగు ద్వారా"
+     ],
+     "re_te": "కాళ్ళు లేనిది ఎలా ప్రయాణిస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "What does the ripening gas do to nearby fruit?",
+     "o": [
+      "makes it soften sooner",
+      "turns it back to raw",
+      "makes it heavier"
+     ],
+     "a": 0,
+     "re": "The gas is named after what it speeds up.",
+     "q_te": "పండబెట్టే వాయువు పక్క పండ్లను ఏం చేస్తుంది?",
+     "o_te": [
+      "త్వరగా మెత్తబడేలా చేస్తుంది",
+      "మళ్ళీ పచ్చికాయగా మారుస్తుంది",
+      "బరువు పెంచుతుంది"
+     ],
+     "re_te": "ఆ వాయువు పేరులోనే అది దేన్ని వేగం చేస్తుందో ఉంది."
+    },
+    {
+     "q": "What is the best thing to do?",
+     "o": [
+      "remove the bad one and keep the rest airy",
+      "cover all with a wet cloth",
+      "pack them tighter"
+     ],
+     "a": 0,
+     "re": "Mould loves damp, crowded places.",
+     "q_te": "ఏం చేయడం మంచిది?",
+     "o_te": [
+      "పాడైనది తీసేసి మిగతా వాటికి గాలి తగలనివ్వాలి",
+      "అన్నిటిపై తడిగుడ్డ కప్పాలి",
+      "ఇంకా ఇరుగ్గా సర్దాలి"
+     ],
+     "re_te": "బూజుకు తడి, ఇరుకు చోట్లంటే ఇష్టం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Do not eat a mouldy part or taste it to check. Show it to a grown-up.",
+     "te": "బూజు పట్టిన భాగాన్ని తినకు, రుచి చూడకు. పెద్దవాళ్ళకు చూపించు.",
+     "b": [
+      "mouldy → show a grown-up"
+     ]
+    }
+   ]
+  }
+ ]
+}

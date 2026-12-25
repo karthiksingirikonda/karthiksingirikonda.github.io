@@ -1,0 +1,610 @@
+{
+ "id": "c7-r17-7b-comp",
+ "ls": [
+  {
+   "id": "c7-r17-7b16",
+   "t": "Why send a PDF instead of the file you typed?",
+   "t_te": "టైప్ చేసిన ఫైల్ కాకుండా PDF ఎందుకు పంపుతారు?",
+   "kw": "pdf document format same look on every device layout fonts computer class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, my neat invitation looked *jumbled* on uncle's phone! 😟",
+     "te": "అన్నా, నేను చక్కగా చేసిన ఆహ్వానం మామయ్య ఫోన్‌లో *చెల్లాచెదురుగా* కనిపించింది! 😟",
+     "a": [
+      "neat → jumbled"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "An editable file is re-arranged by whichever app opens it. A missing *font* or a small screen can shift lines.",
+     "te": "మార్చగలిగే ఫైల్‌ను తెరిచే యాప్ మళ్ళీ సర్దుతుంది. ఒక *ఫాంట్* లేకపోయినా, తెర చిన్నదైనా గీతలు అటూఇటూ అవుతాయి.",
+     "b": [
+      "app re-arranges"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So how do I freeze the look? 🧊",
+     "te": "మరి రూపం కదలకుండా ఎలా? 🧊",
+     "a": [
+      "freeze it?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Save or export it as a *PDF*. A PDF keeps each page's layout, so it looks the same on almost any device.",
+     "te": "దాన్ని *PDF* గా save లేదా export చెయ్యి. PDF ప్రతి పేజీ అమరికను నిలుపుతుంది, దాదాపు ఏ పరికరంలోనైనా ఒకేలా కనిపిస్తుంది.",
+     "b": [
+      "PDF = same look"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Keep your typed file too. It is easy to *edit*; the PDF is for *reading and printing*.",
+     "te": "టైప్ చేసిన ఫైలూ ఉంచుకో. మార్పులు దానిలో సులువు; PDF *చదవడానికి, ప్రింట్‌కు*.",
+     "b": [
+      "edit file · send PDF"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Edit in the file, send as PDF!*",
+     "te": "ట్రిక్: *మార్పులు ఫైల్‌లో, పంపేది PDF!*",
+     "b": [
+      "edit → export → send"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why did the invitation get jumbled?",
+     "o": [
+      "the other app arranged it again",
+      "the phone was angry",
+      "the words were too kind"
+     ],
+     "a": 0,
+     "re": "Think about who lays out an editable file.",
+     "q_te": "ఆహ్వానం ఎందుకు చెదిరింది?",
+     "o_te": [
+      "అవతలి యాప్ మళ్ళీ సర్దింది",
+      "ఫోన్‌కు కోపం వచ్చింది",
+      "మాటలు మరీ మంచివి"
+     ],
+     "re_te": "మార్చగలిగే ఫైల్‌ను ఎవరు అమరుస్తారో ఆలోచించు."
+    },
+    {
+     "q": "What does a PDF mainly keep?",
+     "o": [
+      "the page layout",
+      "the phone's battery",
+      "your password"
+     ],
+     "a": 0,
+     "re": "Recall what went wrong at uncle's end.",
+     "q_te": "PDF ముఖ్యంగా దేన్ని నిలుపుతుంది?",
+     "o_te": [
+      "పేజీ అమరికను",
+      "ఫోన్ బ్యాటరీని",
+      "నీ పాస్‌వర్డ్‌ను"
+     ],
+     "re_te": "మామయ్య దగ్గర ఏం తేడా వచ్చిందో గుర్తుచేసుకో."
+    },
+    {
+     "q": "You want to change the date next week. What is easiest?",
+     "o": [
+      "edit the typed file and export again",
+      "repaint the screen",
+      "type on the printed paper"
+     ],
+     "a": 0,
+     "re": "Which copy was made for changing?",
+     "q_te": "వచ్చే వారం తేదీ మార్చాలి. సులువైన దారి?",
+     "o_te": [
+      "టైప్ చేసిన ఫైల్ మార్చి మళ్ళీ export చెయ్యడం",
+      "తెరకు రంగు వేయడం",
+      "ప్రింట్ కాగితంపై టైప్ చేయడం"
+     ],
+     "re_te": "మార్పుల కోసం ఉన్న కాపీ ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A PDF can still be edited with special tools, so it is not a lock.",
+     "te": "ప్రత్యేక పరికరాలతో PDF నూ మార్చవచ్చు. అది తాళం కాదు.",
+     "b": [
+      "PDF ≠ lock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b17",
+   "t": "The printed table lost two columns – where did they go?",
+   "t_te": "ప్రింట్‌లో పట్టికలో రెండు నిలువు వరుసలు మాయం – ఎటు పోయాయి?",
+   "kw": "print landscape portrait wide table columns fit to page preview computer class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, my table has 8 columns, but the printed page shows only *6*! 🖨️",
+     "te": "అన్నా, నా పట్టికలో 8 నిలువు వరుసలు. ప్రింట్ పేజీలో *6* మాత్రమే! 🖨️",
+     "a": [
+      "8 made · 6 shown"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The other 2 went to the *next page*. The paper is not wide enough: 8 − 6 = 2.",
+     "te": "మిగతా 2 *తర్వాతి పేజీకి* వెళ్ళాయి. కాగితం వెడల్పు సరిపోలేదు: 8 − 6 = 2.",
+     "b": [
+      "8 − 6 = 2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can the paper become wider? 📄",
+     "te": "కాగితం వెడల్పు పెంచగలమా? 📄",
+     "a": [
+      "wider?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Turn it! *Portrait* is tall. *Landscape* is the same sheet lying sideways, so it is wider.",
+     "te": "తిప్పేయ్! *Portrait* అంటే నిలువు. *Landscape* అంటే అదే కాగితం అడ్డంగా, అంటే వెడల్పు ఎక్కువ.",
+     "b": [
+      "portrait ▯ · landscape ▭"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Still cut off? Choose *Fit to page*, which shrinks the table. Always look at *Print Preview* first.",
+     "te": "ఇంకా తెగిందా? *Fit to page* ఎంచుకో, పట్టిక చిన్నదవుతుంది. ముందు ఎప్పుడూ *Print Preview* చూడు.",
+     "b": [
+      "preview first"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Wide table? Turn the page sideways!*",
+     "te": "ట్రిక్: *పట్టిక వెడల్పా? పేజీ అడ్డంగా తిప్పు!*",
+     "b": [
+      "wide → landscape"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which setting suits a wide table?",
+     "o": [
+      "Landscape",
+      "Portrait",
+      "Bold"
+     ],
+     "a": 0,
+     "re": "Think which way gives more width.",
+     "q_te": "వెడల్పు పట్టికకు ఏ అమరిక సరిపోతుంది?",
+     "o_te": [
+      "Landscape",
+      "Portrait",
+      "Bold"
+     ],
+     "re_te": "ఏ వైపు పెడితే వెడల్పు ఎక్కువో ఆలోచించు."
+    },
+    {
+     "q": "10 columns, page 1 shows 7. How many are elsewhere?",
+     "o": [
+      "3",
+      "8",
+      "5"
+     ],
+     "a": 0,
+     "re": "Subtract what you can see.",
+     "q_te": "10 వరుసలు, మొదటి పేజీలో 7. మిగతా చోట ఎన్ని?",
+     "o_te": [
+      "3",
+      "8",
+      "5"
+     ],
+     "re_te": "కనిపించేవాటిని తీసేయి."
+    },
+    {
+     "q": "How can you catch the problem without wasting paper?",
+     "o": [
+      "look at Print Preview",
+      "print ten copies",
+      "switch off the printer"
+     ],
+     "a": 0,
+     "re": "Is there a way to see the pages on screen?",
+     "q_te": "కాగితం వృథా కాకుండా ఎలా తెలుసుకుంటావు?",
+     "o_te": [
+      "Print Preview చూసి",
+      "పది కాపీలు ప్రింట్ చేసి",
+      "ప్రింటర్ ఆపి"
+     ],
+     "re_te": "పేజీలను తెరపైనే చూసే దారి ఉందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Fit to page can make letters tiny. If they are hard to read, use two pages.",
+     "te": "Fit to page తో అక్షరాలు మరీ చిన్నవి కావచ్చు. చదవలేకపోతే రెండు పేజీలే మేలు.",
+     "b": [
+      "tiny text → 2 pages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b18",
+   "t": "Page 2 of a long list has no headings – how to fix it?",
+   "t_te": "పొడవు పట్టిక రెండో పేజీలో శీర్షికలు లేవు – ఎలా?",
+   "kw": "repeat header row every printed page print titles table spreadsheet computer class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, on page 2 I see only numbers. Is that *marks* or *roll number*? 🤷",
+     "te": "అన్నా, రెండో పేజీలో అంకెలే ఉన్నాయి. అవి *మార్కులా*, *రోల్ నంబర్లా*? 🤷",
+     "a": [
+      "which column?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The heading row was typed once, so it printed once, on page 1.",
+     "te": "శీర్షికల వరుసను ఒక్కసారే టైప్ చేశావు, అందుకే మొదటి పేజీలో ఒక్కసారే ప్రింట్ అయింది.",
+     "b": [
+      "typed once → printed once"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Shall I type the headings again on every page? 😮‍💨",
+     "te": "ప్రతి పేజీలో శీర్షికలు మళ్ళీ టైప్ చేయనా? 😮‍💨",
+     "a": [
+      "type again?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No! One added row would push them out of place. Turn on *Repeat header row* in a table, or *Print Titles* in a spreadsheet.",
+     "te": "వద్దు! ఒక్క వరుస చేర్చినా అవి చోటు తప్పుతాయి. పట్టికలో *Repeat header row*, స్ప్రెడ్‌షీట్‌లో *Print Titles* పెట్టు.",
+     "b": [
+      "Repeat header row · Print Titles"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now the computer copies the headings to the top of *every printed page*, even when the list grows.",
+     "te": "ఇప్పుడు పట్టిక ఎంత పెరిగినా కంప్యూటర్ *ప్రతి ప్రింట్ పేజీ* పైన శీర్షికలు పెడుతుంది.",
+     "b": [
+      "every page ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Tell it once, it repeats for you!*",
+     "te": "ట్రిక్: *ఒక్కసారి చెప్పు, అదే పునరావృతం చేస్తుంది!*",
+     "b": [
+      "set once → every page"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What makes headings appear on each printed page?",
+     "o": [
+      "the repeat header setting",
+      "a bigger font",
+      "saving the file twice"
+     ],
+     "a": 0,
+     "re": "Think what you switched on so the computer does the copying.",
+     "q_te": "ప్రతి ప్రింట్ పేజీలో శీర్షికలు ఎలా వస్తాయి?",
+     "o_te": [
+      "repeat header అమరికతో",
+      "పెద్ద ఫాంట్‌తో",
+      "ఫైల్ రెండుసార్లు సేవ్ చేసి"
+     ],
+     "re_te": "కంప్యూటర్ కాపీ చేయడానికి మనం ఏం ఆన్ చేశామో గుర్తుచేసుకో."
+    },
+    {
+     "q": "Why is typing headings by hand on each page a bad idea?",
+     "o": [
+      "they move when rows are added",
+      "the keyboard forgets them",
+      "printers refuse words"
+     ],
+     "a": 0,
+     "re": "Picture the list growing longer.",
+     "q_te": "ప్రతి పేజీలో చేత్తో టైప్ చేయడం ఎందుకు మంచిది కాదు?",
+     "o_te": [
+      "వరుసలు చేర్చితే అవి కదిలిపోతాయి",
+      "కీబోర్డు మర్చిపోతుంది",
+      "ప్రింటర్ మాటలు ఒప్పుకోదు"
+     ],
+     "re_te": "పట్టిక పెరిగితే ఏమవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "A list prints on 3 pages with repeat turned on. Headings appear how many times?",
+     "o": [
+      "3",
+      "1",
+      "0"
+     ],
+     "a": 0,
+     "re": "Count one for each sheet.",
+     "q_te": "repeat పెట్టిన పట్టిక 3 పేజీల్లో వచ్చింది. శీర్షికలు ఎన్నిసార్లు?",
+     "o_te": [
+      "3",
+      "1",
+      "0"
+     ],
+     "re_te": "ప్రతి కాగితానికి ఒకటి లెక్కించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "On a screen, *Freeze* keeps headings visible while you scroll. Printing needs its own setting.",
+     "te": "తెరపై scroll చేసేటప్పుడు *Freeze* శీర్షికలను నిలుపుతుంది. ప్రింట్‌కు వేరే అమరిక కావాలి.",
+     "b": [
+      "screen: freeze · paper: repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b19",
+   "t": "'Delete for everyone' – is the message really gone?",
+   "t_te": "'Delete for everyone' – సందేశం నిజంగా పోయినట్టేనా?",
+   "kw": "delete for everyone message chat screenshot forward think before send computer digital safety class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I sent a silly photo to a group, then tapped *Delete for everyone*. Safe now! 😅",
+     "te": "అన్నా, గ్రూప్‌లో ఒక పిచ్చి ఫోటో పంపి, *Delete for everyone* నొక్కాను. ఇక భయం లేదు! 😅",
+     "a": [
+      "deleted… safe?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It asks the chat app to remove it from that chat. But someone may have *already seen* it.",
+     "te": "అది ఆ చాట్‌లోంచి తీసేయమని యాప్‌ను అడుగుతుంది. కానీ ఎవరో *అప్పటికే చూసి* ఉండవచ్చు.",
+     "b": [
+      "seen already?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Seeing is one thing. It's still gone from their phones, right? 📱",
+     "te": "చూడటం వేరు. వాళ్ళ ఫోన్లలోంచి పోయింది కదా? 📱",
+     "a": [
+      "all gone?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not always. A *screenshot*, a saved copy or a forwarded one stays. An offline or old-version phone may not remove it either.",
+     "te": "ఎప్పుడూ కాదు. *స్క్రీన్‌షాట్*, save చేసిన కాపీ, forward చేసినది అలాగే ఉంటాయి. ఆఫ్‌లైన్‌లో ఉన్న లేదా పాత యాప్ ఉన్న ఫోన్‌లోనూ పోకపోవచ్చు.",
+     "b": [
+      "screenshot · saved · forwarded"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So think *before* Send: would I be fine if this stayed for years? If something worries you, tell a grown-up.",
+     "te": "అందుకే పంపే *ముందే* ఆలోచించు: ఇది ఏళ్ళ తరబడి ఉన్నా ఫర్వాలేదా? ఏదైనా భయపెడితే పెద్దవాళ్ళకు చెప్పు.",
+     "b": [
+      "think → then send"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Sent is hard to unsend!*",
+     "te": "ట్రిక్: *పంపినది వెనక్కి రావడం కష్టం!*",
+     "b": [
+      "think before Send"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which of these can stay after you delete a message?",
+     "o": [
+      "a screenshot someone took",
+      "nothing at all",
+      "only the time of day"
+     ],
+     "a": 0,
+     "re": "Think what a friend could have made first.",
+     "q_te": "సందేశం తీసేశాక ఏది మిగలవచ్చు?",
+     "o_te": [
+      "ఎవరో తీసిన స్క్రీన్‌షాట్",
+      "ఏమీ మిగలదు",
+      "సమయం మాత్రమే"
+     ],
+     "re_te": "స్నేహితుడు ముందే ఏం చేసి ఉండవచ్చో ఆలోచించు."
+    },
+    {
+     "q": "When is the best time to decide whether to share?",
+     "o": [
+      "before pressing Send",
+      "after a week",
+      "after someone complains"
+     ],
+     "a": 0,
+     "re": "At which moment is it still only with you?",
+     "q_te": "పంచుకోవాలో వద్దో ఎప్పుడు తేల్చాలి?",
+     "o_te": [
+      "Send నొక్కకముందే",
+      "వారం తర్వాత",
+      "ఎవరో ఫిర్యాదు చేశాక"
+     ],
+     "re_te": "అది ఇంకా నీ దగ్గరే ఉండేది ఎప్పుడు?"
+    },
+    {
+     "q": "Something sent in a group worries you. What should you do?",
+     "o": [
+      "tell a trusted grown-up",
+      "hide it from everyone",
+      "forward it to more people"
+     ],
+     "a": 0,
+     "re": "Pick the choice that brings help.",
+     "q_te": "గ్రూప్‌లో వచ్చినది భయపెడితే?",
+     "o_te": [
+      "నమ్మకమైన పెద్దవాళ్ళకు చెప్పాలి",
+      "అందరి నుంచీ దాచాలి",
+      "ఇంకా ఎక్కువమందికి పంపాలి"
+     ],
+     "re_te": "సాయం తెచ్చే పని ఏదో ఎంచుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Never forward someone else's photo without asking them.",
+     "te": "ఇతరుల ఫోటోను వాళ్ళను అడగకుండా forward చెయ్యకు.",
+     "b": [
+      "ask before sharing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b20",
+   "t": "This year's photos hide among very old ones – why?",
+   "t_te": "ఈ ఏడాది ఫోటోలు పాత ఫోటోల్లో కలిసిపోయాయి – ఎందుకు?",
+   "kw": "camera clock wrong date photo sorting metadata set date time computer class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I clicked photos *today*, but the gallery put them among the very old ones! 📷",
+     "te": "అన్నా, *ఈరోజే* ఫోటోలు తీశాను, కానీ గ్యాలరీ వాటిని చాలా పాతవాటి మధ్య పెట్టింది! 📷",
+     "a": [
+      "new photo · old place"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each photo file carries hidden *details*, called *metadata*, such as the date and time.",
+     "te": "ప్రతి ఫోటో ఫైల్‌లో తేదీ, సమయం లాంటి దాగిన *వివరాలు* (metadata) ఉంటాయి.",
+     "b": [
+      "photo + date inside"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Who writes that date? 🤔",
+     "te": "ఆ తేదీ ఎవరు రాస్తారు? 🤔",
+     "a": [
+      "who writes it?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The *camera*, from its own clock. If the clock says *2015* while it is really *2026*, the photo is marked *11 years* too old.",
+     "te": "*కెమెరా*, తన గడియారం చూసి. నిజానికి *2026* అయి, గడియారం *2015* చూపితే, ఫోటోపై *11 ఏళ్ళ* పాత తేదీ పడుతుంది.",
+     "b": [
+      "2026 − 2015 = 11"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The gallery often sorts by that date. So set the camera's date and time *before* a trip or function.",
+     "te": "గ్యాలరీ చాలాసార్లు ఆ తేదీతోనే వరుస పెడుతుంది. అందుకే ప్రయాణానికో, వేడుకకో *ముందే* కెమెరా తేదీ, సమయం సరిచేయి.",
+     "b": [
+      "set clock first"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Set the clock, then click!*",
+     "te": "ట్రిక్: *గడియారం సరిచేసి, తర్వాత క్లిక్!*",
+     "b": [
+      "clock → correct date"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where does a camera get the date it writes?",
+     "o": [
+      "from its own clock",
+      "from the colours in the picture",
+      "from the person's face"
+     ],
+     "a": 0,
+     "re": "Think what inside the device keeps track of time.",
+     "q_te": "కెమెరా రాసే తేదీ ఎక్కడి నుంచి వస్తుంది?",
+     "o_te": [
+      "తన సొంత గడియారం నుంచి",
+      "ఫోటోలోని రంగుల నుంచి",
+      "మనిషి ముఖం నుంచి"
+     ],
+     "re_te": "పరికరంలో సమయాన్ని లెక్కపెట్టేది ఏదో ఆలోచించు."
+    },
+    {
+     "q": "The camera clock says 2020 but it is 2026. How many years wrong is a new photo's date?",
+     "o": [
+      "6",
+      "26",
+      "4"
+     ],
+     "a": 0,
+     "re": "Find the gap between the two years.",
+     "q_te": "కెమెరా గడియారం 2020 చూపుతోంది, నిజానికి 2026. కొత్త ఫోటో తేదీ ఎన్ని ఏళ్ళు తప్పు?",
+     "o_te": [
+      "6",
+      "26",
+      "4"
+     ],
+     "re_te": "రెండు సంవత్సరాల మధ్య తేడా కనుక్కో."
+    },
+    {
+     "q": "What is the hidden information inside a file, like date and time, called?",
+     "o": [
+      "metadata",
+      "wallpaper",
+      "password"
+     ],
+     "a": 0,
+     "re": "Recall the new word from our talk.",
+     "q_te": "ఫైల్‌లో దాగి ఉండే తేదీ, సమయం లాంటి సమాచారాన్ని ఏమంటారు?",
+     "o_te": [
+      "metadata",
+      "wallpaper",
+      "password"
+     ],
+     "re_te": "మన మాటల్లో వచ్చిన కొత్త పదాన్ని గుర్తుచేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Photo details can also include the place. Ask a grown-up before sharing photos.",
+     "te": "ఫోటో వివరాల్లో చోటు కూడా ఉండవచ్చు. ఫోటోలు పంచేముందు పెద్దవాళ్ళను అడుగు.",
+     "b": [
+      "ask before sharing"
+     ]
+    }
+   ]
+  }
+ ]
+}

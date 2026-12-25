@@ -1,0 +1,610 @@
+{
+ "id": "c7-r17-7b-hist",
+ "ls": [
+  {
+   "id": "c7-r17-7b06",
+   "t": "Deep grooves on an old well's stone – who cut them?",
+   "t_te": "పాత బావి రాతిపై లోతైన గాడులు – ఎవరు చెక్కారు?",
+   "kw": "old well rope grooves stone wear evidence historian daily life history class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the stone edge of the old well has deep *grooves*. Did a carver make them? 🪢",
+     "te": "అన్నా, పాత బావి రాతి అంచుపై లోతైన *గాడులు* ఉన్నాయి. శిల్పి చెక్కాడా? 🪢",
+     "a": [
+      "grooves in stone"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look closely: they are smooth and run from inside to outside, just where a *rope* would slide.",
+     "te": "బాగా చూడు: అవి నునుపుగా, లోపలి నుంచి బయటికి ఉన్నాయి, సరిగ్గా *తాడు* జారే చోట.",
+     "b": [
+      "smooth · rope path"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can a soft rope cut hard stone? 😮",
+     "te": "మెత్తని తాడు గట్టి రాయిని కోయగలదా? 😮",
+     "a": [
+      "rope vs stone?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Slowly, yes. Each pull rubs off a tiny bit. After *many years* of pulls, a groove shows.",
+     "te": "నెమ్మదిగా, అవును. లాగిన ప్రతిసారీ కొంచెం అరుగుతుంది. *ఎన్నో ఏళ్ళు* లాగాక గాడి కనిపిస్తుంది.",
+     "b": [
+      "many pulls → groove"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the stone is *evidence*: many people likely drew water here for a long time, though nobody wrote it down.",
+     "te": "అంటే ఆ రాయి ఒక *ఆధారం*: ఎవరూ రాయకపోయినా, ఇక్కడ చాలా మంది చాలా కాలం నీళ్ళు తోడి ఉంటారు.",
+     "b": [
+      "wear = evidence of use"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Wear and tear tells where people were!*",
+     "te": "ట్రిక్: *అరుగుదలే చెబుతుంది వాడకం కథ!*",
+     "b": [
+      "worn = used"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What most likely made the grooves?",
+     "o": [
+      "ropes pulled again and again",
+      "a single heavy rain",
+      "a painter's brush"
+     ],
+     "a": 0,
+     "re": "Think what moves over that edge every day.",
+     "q_te": "ఆ గాడులు దేని వల్ల పడి ఉంటాయి?",
+     "o_te": [
+      "మళ్ళీ మళ్ళీ లాగిన తాళ్ళు",
+      "ఒక్క పెద్ద వాన",
+      "రంగులవాడి కుంచె"
+     ],
+     "re_te": "ఆ అంచు మీదుగా రోజూ ఏం కదులుతుందో ఆలోచించు."
+    },
+    {
+     "q": "What do deep grooves suggest?",
+     "o": [
+      "the well was used for a long time",
+      "the well was never used",
+      "the stone was made yesterday"
+     ],
+     "a": 0,
+     "re": "How quickly can stone wear away?",
+     "q_te": "లోతైన గాడులు ఏం సూచిస్తాయి?",
+     "o_te": [
+      "బావిని చాలా కాలం వాడారని",
+      "బావిని ఎప్పుడూ వాడలేదని",
+      "రాయి నిన్ననే చేశారని"
+     ],
+     "re_te": "రాయి ఎంత త్వరగా అరుగుతుంది?"
+    },
+    {
+     "q": "Which is a similar clue?",
+     "o": [
+      "a stone step dipped in the middle",
+      "a new painted gate",
+      "a sealed empty box"
+     ],
+     "a": 0,
+     "re": "Look for another thing changed by use.",
+     "q_te": "ఇలాంటిదే ఇంకో ఆధారం ఏది?",
+     "o_te": [
+      "మధ్యలో అరిగిన రాతి మెట్టు",
+      "కొత్తగా రంగు వేసిన గేటు",
+      "మూసి ఉన్న ఖాళీ పెట్టె"
+     ],
+     "re_te": "వాడకం వల్ల మారిన ఇంకో వస్తువును వెతుకు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Never lean over a well. Look at old wells only with a grown-up.",
+     "te": "బావిలోకి వంగి చూడకు. పాత బావులను పెద్దవాళ్ళతోనే చూడు.",
+     "b": [
+      "well → with a grown-up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b07",
+   "t": "Goods spread on the footpath – whose space is that?",
+   "t_te": "ఫుట్‌పాత్‌పై సరుకులు పరిచారు – ఆ చోటు ఎవరిది?",
+   "kw": "footpath public space encroachment shop walk road civics municipality class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the shop has put its boxes on the *footpath*. We had to walk on the road! 🚶",
+     "te": "అన్నా, దుకాణం వాళ్ళు పెట్టెలు *ఫుట్‌పాత్* మీద పెట్టారు. మనం రోడ్డు మీద నడవాల్సి వచ్చింది! 🚶",
+     "a": [
+      "boxes on footpath"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A footpath is *public space*. It is kept for everyone who walks, not for one shop.",
+     "te": "ఫుట్‌పాత్ *ప్రజల చోటు*. అది నడిచే అందరి కోసం, ఒక్క దుకాణం కోసం కాదు.",
+     "b": [
+      "public = for all"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But it is just in front of their shop! 🏪",
+     "te": "కానీ అది వాళ్ళ దుకాణం ముందే కదా! 🏪",
+     "a": [
+      "in front = theirs?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In front of it is not the same as *owning* it. Using public land for oneself without permission is called *encroachment* (ఆక్రమణ).",
+     "te": "ముందు ఉన్నంత మాత్రాన *సొంతం* కాదు. అనుమతి లేకుండా ప్రజల స్థలాన్ని సొంతానికి వాడుకోవడమే *ఆక్రమణ* (encroachment).",
+     "b": [
+      "encroachment"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Who suffers? Children, old people, wheelchair users. Residents can report it to the *municipality*. Some towns mark places where vendors may sell.",
+     "te": "ఇబ్బంది ఎవరికి? పిల్లలు, ముసలివాళ్ళు, చక్రాల కుర్చీ వాడేవాళ్ళు. ప్రజలు *మున్సిపాలిటీకి* చెప్పవచ్చు. కొన్ని పట్టణాల్లో వ్యాపారులకు ప్రత్యేక చోట్లు కేటాయిస్తారు.",
+     "b": [
+      "tell the municipality"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *In front of me is not mine!*",
+     "te": "ట్రిక్: *నా ముందున్నది నాది కాదు!*",
+     "b": [
+      "front ≠ owner"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who is a footpath for?",
+     "o": [
+      "everyone who walks",
+      "only the nearest shop",
+      "only parked bikes"
+     ],
+     "a": 0,
+     "re": "Look at the word 'public'.",
+     "q_te": "ఫుట్‌పాత్ ఎవరి కోసం?",
+     "o_te": [
+      "నడిచే అందరి కోసం",
+      "దగ్గరి దుకాణం కోసమే",
+      "నిలిపిన బైకుల కోసమే"
+     ],
+     "re_te": "'ప్రజల' అనే మాటను గుర్తుచేసుకో."
+    },
+    {
+     "q": "Using public land for yourself without permission is",
+     "o": [
+      "encroachment",
+      "donation",
+      "voting"
+     ],
+     "a": 0,
+     "re": "It is the new word we learnt for taking over space.",
+     "q_te": "అనుమతి లేకుండా ప్రజల స్థలాన్ని సొంతానికి వాడటం",
+     "o_te": [
+      "ఆక్రమణ",
+      "దానం",
+      "ఓటింగ్"
+     ],
+     "re_te": "చోటును కబ్జా చేయడానికి మనం నేర్చుకున్న కొత్త మాట."
+    },
+    {
+     "q": "Whom can residents tell?",
+     "o": [
+      "the municipality",
+      "the weather office",
+      "the post office"
+     ],
+     "a": 0,
+     "re": "Which body looks after town streets?",
+     "q_te": "ప్రజలు ఎవరికి చెప్పవచ్చు?",
+     "o_te": [
+      "మున్సిపాలిటీకి",
+      "వాతావరణ కేంద్రానికి",
+      "పోస్టాఫీసుకు"
+     ],
+     "re_te": "పట్టణ వీధులను చూసుకునే సంస్థ ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Raised tiles with lines on some footpaths help people who cannot see to find their way.",
+     "te": "కొన్ని ఫుట్‌పాత్‌లపై ఉబ్బెత్తు గీతల పలకలు చూపులేనివారికి దారి చూపుతాయి.",
+     "b": [
+      "lined tiles → guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b08",
+   "t": "Old coins found while digging – can you keep them?",
+   "t_te": "తవ్వుతుంటే పాత నాణేలు దొరికాయి – ఉంచుకోవచ్చా?",
+   "kw": "treasure trove act old coins digging collector heritage history civics class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, a farmer's plough hit a pot of *old coins*! Now he is rich, right? 🪙",
+     "te": "అన్నా, ఒక రైతు నాగలికి *పాత నాణేల* కుండ తగిలిందట! ఇక ఆయన ధనవంతుడే కదా? 🪙",
+     "a": [
+      "pot of coins"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not so fast. India has an old law for this, the *Treasure Trove Act* (1878). A grown-up should tell the district officials.",
+     "te": "అంత తొందర వద్దు. దీనికి భారతదేశంలో పాత చట్టం ఉంది: *నిధి చట్టం* (Treasure Trove Act, 1878). పెద్దవాళ్ళు జిల్లా అధికారులకు చెప్పాలి.",
+     "b": [
+      "find → tell officials"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But it was in his own field! 🌾",
+     "te": "కానీ అది ఆయన సొంత పొలంలోనే దొరికింది! 🌾",
+     "a": [
+      "own field?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Even then it should be reported. Officials find out who has a right to it, and experts study it. Hiding it can bring punishment.",
+     "te": "అయినా చెప్పాల్సిందే. దానిపై ఎవరికి హక్కు ఉందో అధికారులు తేలుస్తారు, నిపుణులు పరిశీలిస్తారు. దాచిపెడితే శిక్ష పడవచ్చు.",
+     "b": [
+      "hide ✘"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Why care? The pot, the coins and *where they lay* are clues about people of that time. Melt them, and that story is lost.",
+     "te": "ఎందుకంత పట్టింపు? కుండ, నాణేలు, అవి *దొరికిన చోటు* ఆ కాలం మనుషుల గురించి ఆధారాలు. కరిగిస్తే ఆ కథ పోతుంది.",
+     "b": [
+      "coins + place = clues"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Found old treasure? Don't pocket it: tell a grown-up and the officials!*",
+     "te": "ట్రిక్: *పాత నిధి దొరికిందా? జేబులో వేయకు: పెద్దవాళ్ళకు, అధికారులకు చెప్పు!*",
+     "b": [
+      "find → report"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What must the finder of treasure do?",
+     "o": [
+      "tell the district officials",
+      "melt it quickly",
+      "hide it under the bed"
+     ],
+     "a": 0,
+     "re": "Think which choice follows the law.",
+     "q_te": "నిధి దొరికినవాళ్ళు ఏం చేయాలి?",
+     "o_te": [
+      "జిల్లా అధికారులకు చెప్పాలి",
+      "త్వరగా కరిగించాలి",
+      "మంచం కింద దాచాలి"
+     ],
+     "re_te": "చట్టాన్ని పాటించేది ఏదో ఆలోచించు."
+    },
+    {
+     "q": "Why do historians want to know where it lay?",
+     "o": [
+      "the spot gives clues about its time",
+      "to sell the field",
+      "to plant more coins"
+     ],
+     "a": 0,
+     "re": "A find's surroundings can tell something.",
+     "q_te": "అది ఎక్కడ దొరికిందో చరిత్రకారులకు ఎందుకు కావాలి?",
+     "o_te": [
+      "ఆ చోటు ఆ కాలం గురించి ఆధారమిస్తుంది",
+      "పొలం అమ్మడానికి",
+      "ఇంకా నాణేలు నాటడానికి"
+     ],
+     "re_te": "దొరికిన వస్తువు చుట్టుపక్కల కూడా ఏదో చెబుతాయి."
+    },
+    {
+     "q": "It was in his own field. Must he still report it?",
+     "o": [
+      "yes",
+      "no",
+      "only if it is silver"
+     ],
+     "a": 0,
+     "re": "Did the field make the rule disappear?",
+     "q_te": "సొంత పొలంలో దొరికింది. అయినా చెప్పాలా?",
+     "o_te": [
+      "అవును",
+      "అక్కర్లేదు",
+      "వెండి అయితేనే"
+     ],
+     "re_te": "పొలం సొంతమైతే నియమం పోతుందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "If you ever see an old pot or statue in the soil, don't pull it out. Call a grown-up.",
+     "te": "మట్టిలో పాత కుండో బొమ్మో కనిపిస్తే లాగకు. పెద్దవాళ్ళను పిలువు.",
+     "b": [
+      "see it → call a grown-up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b09",
+   "t": "Whose field is this? – how does a village keep track?",
+   "t_te": "ఈ పొలం ఎవరిది? – ఊరు ఎలా లెక్క పెడుతుంది?",
+   "kw": "land record survey number village map revenue office field owner civics class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, fields have no name boards. How does anyone know *whose* field is which? 🌾",
+     "te": "అన్నా, పొలాలకు పేరు బోర్డులు ఉండవు. ఏది *ఎవరి* పొలమో ఎలా తెలుస్తుంది? 🌾",
+     "a": [
+      "no name board"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The land is measured and drawn on a *village map*. Each piece gets a *survey number* (సర్వే నంబర్).",
+     "te": "భూమిని కొలిచి *గ్రామ పటం* మీద గీస్తారు. ప్రతి ముక్కకు ఒక *సర్వే నంబర్* ఇస్తారు.",
+     "b": [
+      "map → survey number"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And where is the owner's name? 📒",
+     "te": "మరి యజమాని పేరు ఎక్కడ? 📒",
+     "a": [
+      "owner?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In the *land record* kept by the Revenue Department: survey number, area, owner, and often what is grown.",
+     "te": "*రెవెన్యూ శాఖ* దగ్గరుండే *భూమి రికార్డులో*: సర్వే నంబర్, విస్తీర్ణం, యజమాని, తరచూ ఏం పండిస్తారో కూడా.",
+     "b": [
+      "number · area · owner"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When land is sold or passed to children, the record must be *updated*. An old name left there causes quarrels.",
+     "te": "భూమి అమ్మినా, పిల్లలకు వచ్చినా రికార్డు *మార్పించాలి*. పాత పేరే ఉంటే గొడవలు వస్తాయి.",
+     "b": [
+      "sold → update"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Map shows where, record shows whose!*",
+     "te": "ట్రిక్: *పటం చెప్పేది ఎక్కడ, రికార్డు చెప్పేది ఎవరిది!*",
+     "b": [
+      "map: where · record: whose"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is a survey number?",
+     "o": [
+      "a number for one piece of land",
+      "the farmer's phone number",
+      "the count of crops"
+     ],
+     "a": 0,
+     "re": "Think of a house number, but for soil.",
+     "q_te": "సర్వే నంబర్ అంటే?",
+     "o_te": [
+      "ఒక భూమి ముక్కకు ఇచ్చే సంఖ్య",
+      "రైతు ఫోన్ నంబర్",
+      "పంటల లెక్క"
+     ],
+     "re_te": "ఇంటి నంబర్ లాంటిది, కానీ నేలకు."
+    },
+    {
+     "q": "Who keeps the land record?",
+     "o": [
+      "the Revenue Department",
+      "the fire station",
+      "the school library"
+     ],
+     "a": 0,
+     "re": "It is a government office that deals with land.",
+     "q_te": "భూమి రికార్డు ఎవరి దగ్గర ఉంటుంది?",
+     "o_te": [
+      "రెవెన్యూ శాఖ",
+      "అగ్నిమాపక కేంద్రం",
+      "బడి గ్రంథాలయం"
+     ],
+     "re_te": "భూముల పని చూసే ప్రభుత్వ విభాగం ఏది?"
+    },
+    {
+     "q": "A field is sold. What should happen to the record?",
+     "o": [
+      "the new owner's name is entered",
+      "the map is thrown away",
+      "nothing changes"
+     ],
+     "a": 0,
+     "re": "The record must match what is true today.",
+     "q_te": "పొలం అమ్మారు. రికార్డులో ఏం జరగాలి?",
+     "o_te": [
+      "కొత్త యజమాని పేరు చేర్చాలి",
+      "పటం పారేయాలి",
+      "ఏమీ మారదు"
+     ],
+     "re_te": "రికార్డు ఈనాటి నిజంతో సరిపోవాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Many States now show land records on government websites, so a grown-up can check them from home.",
+     "te": "చాలా రాష్ట్రాలు భూమి రికార్డులను ప్రభుత్వ వెబ్‌సైట్లలో చూపుతున్నాయి. పెద్దవాళ్ళు ఇంటి నుంచే చూడవచ్చు.",
+     "b": [
+      "records online"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7-r17-7b10",
+   "t": "A photo with no date – can you still tell when?",
+   "t_te": "తేదీ లేని ఫోటో – ఎప్పటిదో చెప్పగలమా?",
+   "kw": "old photo date clues evidence historian objects clothes history class 7",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, there's no date on this old family photo. So we can *never* know when! 📷",
+     "te": "అన్నా, ఈ పాత కుటుంబ ఫోటోపై తేదీ లేదు. ఇక ఎప్పటిదో *ఎప్పటికీ* తెలియదు! 📷",
+     "a": [
+      "no date"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A historian works like a detective and hunts for *clues* inside the picture and around it.",
+     "te": "చరిత్రకారుడు డిటెక్టివ్‌లా ఫోటో లోపల, చుట్టూ *ఆధారాలు* వెతుకుతాడు.",
+     "b": [
+      "look for clues"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What clues? There is a small baby on Grandma's lap. 👶",
+     "te": "ఏం ఆధారాలు? నాన్నమ్మ ఒళ్ళో ఒక చిన్న బాబు ఉన్నాడు. 👶",
+     "a": [
+      "baby = who?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "If the baby is Nanna, born in *1985*, and looks about 1 year old, the photo is from *about 1986*.",
+     "te": "ఆ బాబు నాన్న అయితే, ఆయన *1985* లో పుట్టి, ఫోటోలో సుమారు 1 ఏడాది ఉన్నట్టు కనిపిస్తే, ఫోటో *సుమారు 1986* నాటిది.",
+     "b": [
+      "1985 + 1 = 1986"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Check with a second clue: a calendar on the wall, a vehicle, or what an elder remembers. Two clues agreeing are stronger.",
+     "te": "రెండో ఆధారంతో సరిచూడు: గోడపై క్యాలెండర్, బండి, లేదా పెద్దవాళ్ళ జ్ఞాపకం. రెండు ఆధారాలు కలిస్తే బలం ఎక్కువ.",
+     "b": [
+      "2 clues agree ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *No date? Ask who, what, and check twice!*",
+     "te": "ట్రిక్: *తేదీ లేదా? ఎవరు, ఏమిటి అడుగు, రెండుసార్లు సరిచూడు!*",
+     "b": [
+      "who · what · check"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A child born in 2000 looks about 5 in a photo. The photo is from about",
+     "o": [
+      "2005",
+      "2000",
+      "1995"
+     ],
+     "a": 0,
+     "re": "Add the age to the birth year.",
+     "q_te": "2000 లో పుట్టిన పాప ఫోటోలో సుమారు 5 ఏళ్ళది. ఫోటో సుమారు",
+     "o_te": [
+      "2005",
+      "2000",
+      "1995"
+     ],
+     "re_te": "పుట్టిన సంవత్సరానికి వయసు కలుపు."
+    },
+    {
+     "q": "Why look for a second clue?",
+     "o": [
+      "to check the first one",
+      "to make the photo older",
+      "to fill the album"
+     ],
+     "a": 0,
+     "re": "One clue alone may mislead.",
+     "q_te": "రెండో ఆధారం ఎందుకు?",
+     "o_te": [
+      "మొదటిదాన్ని సరిచూడటానికి",
+      "ఫోటోను పాతది చేయడానికి",
+      "ఆల్బమ్ నింపడానికి"
+     ],
+     "re_te": "ఒక్క ఆధారం పొరబాటు పట్టించవచ్చు."
+    },
+    {
+     "q": "A phone in the photo tells us the photo is",
+     "o": [
+      "not older than that kind of phone",
+      "exactly 100 years old",
+      "older than the phone's invention"
+     ],
+     "a": 0,
+     "re": "Can a thing appear before it was made?",
+     "q_te": "ఫోటోలో ఒక ఫోన్ ఉంటే ఆ ఫోటో",
+     "o_te": [
+      "ఆ రకం ఫోన్ రాకముందుది కాదు",
+      "సరిగ్గా 100 ఏళ్ళ నాటిది",
+      "ఫోన్ కనిపెట్టకముందుది"
+     ],
+     "re_te": "తయారుకాని వస్తువు ఫోటోలో కనిపిస్తుందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Write names and the year behind today's printed photos. A future historian will thank you.",
+     "te": "ఈనాటి ఫోటోల వెనక పేర్లు, సంవత్సరం రాయి. రేపటి చరిత్రకారుడికి సాయమవుతుంది.",
+     "b": [
+      "write name + year"
+     ]
+    }
+   ]
+  }
+ ]
+}
