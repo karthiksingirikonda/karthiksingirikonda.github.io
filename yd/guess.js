@@ -305,8 +305,8 @@ function say(parts){try{Voice.stop()}catch(e){}const my=GS&&GS.tok,here=typeof y
 function dots(){const G=game(GS.g);return `<div class="gsDots">${G.items.map((_,k)=>`<i class="${k<GS.i?'d':k===GS.i?'n':''}"></i>`).join('')}</div>`}
 function head(){return `<div class="gsHd"><b>🖼️ ${gT('Guess the picture','బొమ్మని ఊహించు')}</b><span class="muted" style="font-weight:800">${GS.i+1} / ${game(GS.g).items.length}</span><button class="gsX" aria-label="Close" onclick="guessList()">✖</button></div>`}
 function clueLine(it){if(it.k==='shadow')return ['Whose shadow is this?','ఇది ఎవరి నీడ?'];if(it.k==='part')return ['A close look! What is it?','దగ్గరగా చూడు! ఇది ఏమిటి?'];return [it.hint,it.hint_te]}
-function choices(it){const G=game(GS.g),pool=G.items.filter(x=>x.w!==it.w);const rh=pool.filter(x=>it.r&&x.r===it.r),rest=pool.filter(x=>!(it.r&&x.r===it.r)).sort(()=>Math.random()-.5);
- const pick=rh.map(x=>x.w).concat(it.rw||[],rest.map(x=>x.w)).filter((w,k,a)=>w!==it.w&&a.indexOf(w)===k).slice(0,2);pick.push(it.w);return pick.sort(()=>Math.random()-.5)}
+function choices(it){const G=game(GS.g),pool=G.items.filter(x=>x.w!==it.w);const rh=pool.filter(x=>it.r&&x.r===it.r),rest=sdShuffle(pool.filter(x=>!(it.r&&x.r===it.r)));
+ const pick=rh.map(x=>x.w).concat(it.rw||[],rest.map(x=>x.w)).filter((w,k,a)=>w!==it.w&&a.indexOf(w)===k).slice(0,2);pick.push(it.w);return sdShuffle(pick)}
 
 window.openGuess=function(g,i){if(CHILD&&typeof RESTING!=='undefined'&&RESTING[CHILD.id])return showRest();if(g==null)return guessList();++NAVSEQ;try{Voice.stop()}catch(e){}css();
  const G=game(g);GS={g:G.id,i:Math.max(0,Math.min(+i||0,G.items.length-1)),first:0,tok:0};memPut({last:G.id});gsClue()};

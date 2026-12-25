@@ -63,6 +63,6 @@ const _g=goBack;goBack=function(){const n=getNav()||{};if(CHILD&&n.v==='find'){+
  const r=_g.apply(this,arguments);if(was&&CHILD&&LIST.test((getNav()||{}).v||'')){ON=false;was==='top'?YDH.open('learn'):show(Q,1)}return r};
 /* a reload opens the same screen again */
 const _rn=restoreNav;restoreNav=function(){const n=getNav()||{};let fresh=true;try{fresh=!sessionStorage.getItem('ydAlive')}catch(e){}const k=!fresh&&(BOOT.children||[]).find(c=>c.id===n.id),v=n.v||'';
- if(k){const go=/^mk/.test(v)?()=>YDMake.hub():v==='ftimer'?()=>openFTimer():v==='rem'?()=>YDRem.start():v==='find'?()=>show(n.q||''):v==='f10'?()=>YDH.open('learn'):null;if(go){CHILD=k;return go()}}return _rn.apply(this,arguments)};
+ if(k){const go=/^mk/.test(v)?()=>YDMake.hub():v==='ftimer'?()=>openFTimer():v==='rem'?()=>YDRem.start():v==='find'?()=>show(n.q||''):v==='f10'?()=>F10.again(n):null;if(go){CHILD=k;return go()}}return _rn.apply(this,arguments)};
 const _s=setNav;setNav=function(o){if(o&&/^(hub|child|home)$/.test(o.v||''))ON=false;return _s.apply(this,arguments)};
 })();

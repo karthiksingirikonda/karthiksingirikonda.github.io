@@ -29,7 +29,7 @@ function need(tab,it,ref){if(left(tab)>0)return moral(tab,it,ref);
 /* W18: one short good line first, then the new item opens (not counted if the child goes back) */
 let MV=null;
 async function moral(tab,it,ref){const L=window.YDMORAL||[],go=()=>{MV=null;take(tab,ref.sid);return run(ref)};if(!L.length)return go();
- const o=get(),m=L[(+o.c.v||0)%L.length];++NAVSEQ;const SEQ=NAVSEQ,alive=()=>SEQ===NAVSEQ;Voice.stop();STV=null;EXV=null;setNav({v:'f10',id:kid(),tab});MV={go:()=>{if(!alive())return;const p=get();p.c.v=(+p.c.v||0)+1;putL(p);go()}};
+ const o=get(),m=L[(+o.c.v||0)%L.length];++NAVSEQ;const SEQ=NAVSEQ,alive=()=>SEQ===NAVSEQ;Voice.stop();STV=null;EXV=null;setNav({v:'f10',id:kid(),tab,ref,it:{te:it.te,en:it.en,ic:it.ic}});MV={go:()=>{if(!alive())return;const p=get();p.c.v=(+p.c.v||0)+1;putL(p);go()}};
  render(`<div class="card" style="text-align:center;background:#FFF8E1;padding:22px 16px"><div style="font-size:56px">🌱</div><div class="muted" style="font-weight:800">${T('ముందు ఒక మంచి మాట','First, one good line')}</div><div style="font-size:${kid()==='ditya'?27:24}px;font-weight:900;line-height:1.45;margin-top:10px;color:#333">${esc(T(m[0],m[1]))}</div><div id="f10M" style="margin-top:18px;min-height:56px"><span class="muted">🔊 ${T('విను…','Listen…')}</span></div></div><div class="muted" style="text-align:center;margin-top:8px">${T('తర్వాత:','Next:')} <b>${esc(it.ic||'📖')} ${esc(T(it.te,it.en))}</b></div>`,true);
  if(!await ydRead(T(m[0],m[1]),LLANG,alive))return;const b=$q('#f10M');if(b&&alive())b.innerHTML=ydNextBtn('F10.mgo()',(it.ic||'📖')+' '+T('తెరువు','Open it'));ydIdleArm()}
 function run(r){if(r.t==='ex')return exStart(r.id);if(r.t==='st')return stOpenNew(r.id);if(r.t==='ls')return openLearnItem0(r.sec,r.i)}
@@ -73,7 +73,7 @@ function next(){Voice.stop();const o=get(),ky=o.ky;if(!ky)return openLearn();con
  const tab=ky.tab,ref=ky.ref,it=ky.it;o.ky=null;o.k[tab]=(o.k[tab]||0)+1;put(o);++NAVSEQ;setNav({v:'f10',id:kid(),tab});window.F10._r={tab,ref};
  render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:60px">🌟</div><div style="font-size:26px;font-weight:900">${T('భలే! ఇంకో 5 తెరుచుకున్నాయి','Well done! 5 more are open')}</div><div style="font-size:20px;margin-top:8px">${esc(it.ic||'📖')} ${esc(T(it.te,it.en))}</div><div style="margin-top:16px">${ydNextBtn('F10.go()','📖 '+T('తెరువు','Open it'))}</div></div>`,true);sayFree(T('భలే! ఇంకో అయిదు తెరుచుకున్నాయి.','Well done! Five more are open.'),LLANG)}
 function go(){const r=window.F10._r;if(!r)return openLearn();window.F10._r=null;take(r.tab,r.ref.sid);run(r.ref)}
-window.F10={mgo:()=>MV&&MV.go(),bar,ic,left,get,need,key:keyShow,ask,next,go,sync,FREE,MORE};
+window.F10={again:n=>{const o=get();return o.ky&&o.ky.ref?keyShow():n.ref&&n.it?moral(n.tab,n.it,n.ref):openLearn()},mgo:()=>MV&&MV.go(),bar,ic,left,get,need,key:keyShow,ask,next,go,sync,FREE,MORE};
 
 /* ---------- Explore ---------- */
 exOpen=async function(id){const ix=await exIndex(),it=ix.items[id];if(!it)return;await sync();if(exGet().u[id])return exPlay(id);need('ex_'+it.cat,{ic:it.ic,te:it.t_te||it.t_en,en:it.t_en},{t:'ex',id})};
