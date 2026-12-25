@@ -1,0 +1,570 @@
+{
+ "id": "c1-eng-r171b",
+ "ls": [
+  {
+   "id": "c1-r171be1",
+   "t": "Sorry or Excuse me? – before or after?",
+   "t_te": "Sorry ఆ, Excuse me ఆ? – ముందా, తర్వాతా?",
+   "kw": "sorry excuse me manners polite words class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Amma and aunty are talking. I want to pass between them. Do I say *Sorry*? 🚶‍♀️",
+     "te": "అమ్మ, ఆంటీ మాట్లాడుకుంటున్నారు. నేను మధ్యలోంచి వెళ్ళాలి. *Sorry* అనాలా? 🚶‍♀️",
+     "b": [
+      "🧍‍♀️ 🚶‍♀️ 🧍‍♀️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Think: has anything gone wrong yet? Not yet. So first say *Excuse me*.",
+     "te": "ఆలోచించు: ఇంకా ఏమైనా తప్పు జరిగిందా? లేదు. అందుకే ముందు *Excuse me* అనాలి.",
+     "b": [
+      "before → Excuse me"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Oh! My bag bumped into Ravi. Now what? 🎒",
+     "te": "అయ్యో! నా బ్యాగ్ రవికి తగిలింది. ఇప్పుడు? 🎒",
+     "b": [
+      "bump! 💥"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now it has happened. So say *Sorry*, and ask if he is all right.",
+     "te": "ఇప్పుడు జరిగిపోయింది. అందుకే *Sorry* చెప్పి, బాగున్నావా అని అడుగు.",
+     "b": [
+      "after → Sorry"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Excuse me* goes before. *Sorry* comes after. ⏪⏩",
+     "te": "ట్రిక్: *Excuse me* ముందు. *Sorry* తర్వాత. ⏪⏩",
+     "b": [
+      "before | after"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You want to ask a busy shopkeeper something. What do you say first?",
+     "o": [
+      "Excuse me",
+      "Sorry",
+      "Goodbye"
+     ],
+     "a": 0,
+     "re": "Has anything gone wrong yet?",
+     "q_te": "బిజీగా ఉన్న షాప్ అంకుల్‌ని ఏదో అడగాలి. ముందు ఏమంటావు?",
+     "o_te": [
+      "Excuse me",
+      "Sorry",
+      "Goodbye"
+     ],
+     "re_te": "ఇంకా ఏమైనా తప్పు జరిగిందా?"
+    },
+    {
+     "q": "You stepped on your friend's foot. What do you say?",
+     "o": [
+      "Sorry",
+      "Excuse me",
+      "Thank you"
+     ],
+     "a": 0,
+     "re": "Is it before the trouble, or after it?",
+     "q_te": "నువ్వు ఫ్రెండ్ కాలు తొక్కావు. ఏమంటావు?",
+     "o_te": [
+      "Sorry",
+      "Excuse me",
+      "Thank you"
+     ],
+     "re_te": "ఇది ఇబ్బందికి ముందా, తర్వాతా?"
+    },
+    {
+     "q": "You need to get past people at a door. What do you say?",
+     "o": [
+      "Excuse me",
+      "Well done",
+      "Good night"
+     ],
+     "a": 0,
+     "re": "Pick the words that ask people for a little room.",
+     "q_te": "తలుపు దగ్గర ఉన్నవాళ్ళని దాటి వెళ్ళాలి. ఏమంటావు?",
+     "o_te": [
+      "Excuse me",
+      "Well done",
+      "Good night"
+     ],
+     "re_te": "కొంచెం చోటు అడిగే మాటలు ఎంచుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*Excuse me* also helps when you did not hear someone. Say it like a question. 👂",
+     "te": "ఎవరి మాటైనా వినపడకపోతే కూడా *Excuse me?* అని అడగొచ్చు. 👂",
+     "b": [
+      "Excuse me❓"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be2",
+   "t": "'She is long hair' ✘ – is or has?",
+   "t_te": "\"She is long hair\" ✘ – is ఆ, has ఆ?",
+   "kw": "is has describing tall long hair class 1 grammar",
+   "steps": [
+    {
+     "w": "g",
+     "en": "About my doll I said: *She is long hair.* ✘ It is wrong. Why? 🎀",
+     "te": "నా బొమ్మ గురించి *She is long hair* అన్నాను. ✘ అది తప్పు. ఎందుకు? 🎀",
+     "b": [
+      "✘ She is long hair"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Ask: is she *hair*? No! She is not a bunch of hair. She *has* long hair.",
+     "te": "అడుగు: తను *జుట్టా*? కాదు! తను జుట్టు కాదు. తనకు పొడవు జుట్టు *ఉంది*. అందుకే *She has long hair.*",
+     "b": [
+      "She *has* long hair"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And tall? *She has tall*? 📏",
+     "te": "మరి పొడవు మనిషి అయితే? *She has tall* ఆ? 📏",
+     "b": [
+      "tall ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Tall* tells how she is. So *She is tall*. A thing she owns, like hair or a bag, takes *has*.",
+     "te": "*Tall* అంటే తను ఎలా ఉందో చెబుతుంది. అందుకే *She is tall*. జుట్టు, బ్యాగ్ లాంటివి తనకు ఉన్నవి, వాటికి *has*.",
+     "b": [
+      "is tall | has a bag"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *how* she is → *is*. *What* she has got → *has*. 🔑",
+     "te": "ట్రిక్: *ఎలా* ఉంది → *is*. *ఏం* ఉంది → *has*. 🔑",
+     "b": [
+      "how → is, what → has"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The elephant ___ a long trunk.",
+     "o": [
+      "has",
+      "is",
+      "am"
+     ],
+     "a": 0,
+     "re": "Is the elephant a trunk, or does it own one?",
+     "q_te": "The elephant ___ a long trunk. ఖాళీలో ఏది?",
+     "o_te": [
+      "has",
+      "is",
+      "am"
+     ],
+     "re_te": "ఏనుగే తొండమా, లేక ఏనుగుకి తొండం ఉందా?"
+    },
+    {
+     "q": "The giraffe ___ tall.",
+     "o": [
+      "is",
+      "has",
+      "have"
+     ],
+     "a": 0,
+     "re": "Does the last word tell how, or name a thing?",
+     "q_te": "The giraffe ___ tall. ఖాళీలో ఏది?",
+     "o_te": [
+      "is",
+      "has",
+      "have"
+     ],
+     "re_te": "చివరి మాట ఎలా ఉందో చెబుతోందా, వస్తువు పేరా?"
+    },
+    {
+     "q": "Which line is right?",
+     "o": [
+      "My cat has soft fur.",
+      "My cat is soft fur.",
+      "My cat am soft fur."
+     ],
+     "a": 0,
+     "re": "Think whether the cat is the fur or owns it.",
+     "q_te": "ఏ వాక్యం సరైనది?",
+     "o_te": [
+      "My cat has soft fur.",
+      "My cat is soft fur.",
+      "My cat am soft fur."
+     ],
+     "re_te": "పిల్లే బొచ్చా, లేక పిల్లికి బొచ్చు ఉందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "With *I* and *you*, *has* changes to *have*: I *have* a kite. 🪁",
+     "te": "*I*, *you* తో *has* బదులు *have*: I *have* a kite. 🪁",
+     "b": [
+      "I have | He has"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be3",
+   "t": "In the pond or into the pond?",
+   "t_te": "In the pond ఆ, into the pond ఆ?",
+   "kw": "in into moving preposition frog pond class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The frog is sitting in water. I say: *The frog is into the pond.* ✘ 🐸",
+     "te": "కప్ప నీళ్ళలో కూర్చుంది. నేను *The frog is into the pond* అంటున్నా. ✘ 🐸",
+     "b": [
+      "✘ 🐸 into"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Is it moving from outside to inside? No, it is already there. So say *in*.",
+     "te": "అది బయటి నుంచి లోపలికి వెళ్తోందా? లేదు, ముందే అక్కడ ఉంది. అందుకే *in*.",
+     "b": [
+      "is *in* the pond"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Now it sits on a stone… and jumps! Splash! 💦",
+     "te": "ఇప్పుడు రాయి మీద కూర్చుంది… దూకింది! ఛప్! 💦",
+     "b": [
+      "🪨 ➡️ 💧"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now it goes from outside to inside. So it jumps *into* the pond.",
+     "te": "ఇప్పుడు బయటి నుంచి లోపలికి వెళ్తోంది. అందుకే *jumps into the pond*.",
+     "b": [
+      "jumps *into* the pond"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: moving inside? Say *into*. Already inside? Say *in*. ➡️📦",
+     "te": "ట్రిక్: లోపలికి కదులుతోందా? *into*. ముందే లోపల ఉందా? *in*. ➡️📦",
+     "b": [
+      "move → into"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The fish is ___ the bowl. It has been there all day.",
+     "o": [
+      "in",
+      "on",
+      "under"
+     ],
+     "a": 0,
+     "re": "Is the fish moving from outside?",
+     "q_te": "The fish is ___ the bowl. అది రోజంతా అక్కడే ఉంది.",
+     "o_te": [
+      "in",
+      "on",
+      "under"
+     ],
+     "re_te": "చేప బయటి నుంచి కదులుతోందా?"
+    },
+    {
+     "q": "The boy pours milk ___ the glass.",
+     "o": [
+      "into",
+      "in front of",
+      "under"
+     ],
+     "a": 0,
+     "re": "Where was the milk first, and where does it go?",
+     "q_te": "The boy pours milk ___ the glass. ఖాళీలో ఏది?",
+     "o_te": [
+      "into",
+      "in front of",
+      "under"
+     ],
+     "re_te": "పాలు ముందు ఎక్కడున్నాయి, ఎక్కడికి వెళ్తున్నాయి?"
+    },
+    {
+     "q": "Which one shows moving from outside to inside?",
+     "o": [
+      "The cat ran into the room.",
+      "The cat sleeps in the room.",
+      "The cat is in the room."
+     ],
+     "a": 0,
+     "re": "Look for an action that takes the cat from one place to another.",
+     "q_te": "బయటి నుంచి లోపలికి వెళ్ళడం ఏ వాక్యంలో ఉంది?",
+     "o_te": [
+      "The cat ran into the room.",
+      "The cat sleeps in the room.",
+      "The cat is in the room."
+     ],
+     "re_te": "పిల్లిని ఒక చోటు నుంచి ఇంకో చోటుకి తీసుకెళ్ళే పని ఏదో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The opposite of *into* is *out of*: the frog jumps *out of* the pond. 🐸",
+     "te": "*into* కి వ్యతిరేకం *out of*: కప్ప *out of* the pond దూకుతుంది. 🐸",
+     "b": [
+      "into ↔ out of"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be4",
+   "t": "Ravi's bag – what is that little mark?",
+   "t_te": "Ravi's bag – ఆ చిన్న గుర్తు ఏమిటి?",
+   "kw": "apostrophe s owner belonging class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I see a tiny mark in *Ravi's bag*. Did a dot fall from the sky? 🎒",
+     "te": "*Ravi's bag* లో ఒక చిన్న గుర్తు ఉంది. చుక్క పైనుంచి పడిందా? 🎒",
+     "b": [
+      "Ravi's"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That mark with an s tells the *owner*. Ravi's bag means the bag of Ravi.",
+     "te": "ఆ గుర్తు, s కలిసి *ఎవరిదో* చెబుతాయి. Ravi's bag అంటే రవి బ్యాగ్.",
+     "b": [
+      "Ravi's = of Ravi"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the ribbon that is my friend Sita's… 🎀",
+     "te": "అయితే నా ఫ్రెండ్ సీత రిబ్బన్… 🎀",
+     "b": [
+      "Sita ➡️ ribbon"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Write the owner first, add the mark and s, then the thing: *Sita's ribbon*.",
+     "te": "ముందు ఎవరిదో రాయి, గుర్తు, s పెట్టు, తర్వాత వస్తువు: *Sita's ribbon*.",
+     "b": [
+      "Sita's ribbon"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *owner + 's + thing*. 🏷️",
+     "te": "ట్రిక్: *యజమాని + 's + వస్తువు*. 🏷️",
+     "b": [
+      "who + 's + what"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How do you write: the kite of Anu?",
+     "o": [
+      "Anu's kite",
+      "Anu kite's",
+      "Kite's Anu"
+     ],
+     "a": 0,
+     "re": "Which one owns, and which one is owned?",
+     "q_te": "అను గాలిపటం అని ఇంగ్లీష్‌లో ఎలా రాస్తావు?",
+     "o_te": [
+      "Anu's kite",
+      "Anu kite's",
+      "Kite's Anu"
+     ],
+     "re_te": "ఎవరిది, ఏ వస్తువు – విడిగా ఆలోచించు."
+    },
+    {
+     "q": "In 'the dog's bone', who is the owner?",
+     "o": [
+      "the dog",
+      "the bone",
+      "the house"
+     ],
+     "a": 0,
+     "re": "Ask yourself: whose thing is it?",
+     "q_te": "'the dog's bone' లో యజమాని ఎవరు?",
+     "o_te": [
+      "కుక్క",
+      "ఎముక",
+      "ఇల్లు"
+     ],
+     "re_te": "అది ఎవరి వస్తువు అని నిన్ను నువ్వు అడుగు."
+    },
+    {
+     "q": "Which one means Amma has a spoon?",
+     "o": [
+      "Amma's spoon",
+      "Spoon's Amma",
+      "Amma and spoon"
+     ],
+     "a": 0,
+     "re": "The owner should come first.",
+     "q_te": "అమ్మకి ఒక చెంచా ఉంది అని ఏది చెబుతుంది?",
+     "o_te": [
+      "Amma's spoon",
+      "Spoon's Amma",
+      "Amma and spoon"
+     ],
+     "re_te": "యజమాని ముందు రావాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "This mark is called an *apostrophe*. It looks like a comma that jumped up! ✨",
+     "te": "ఈ గుర్తు పేరు *apostrophe*. పైకి ఎగిరిన కామా లాగా ఉంటుంది! ✨",
+     "b": [
+      "' = apostrophe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be5",
+   "t": "'Do you want a banana?' – how do you answer nicely?",
+   "t_te": "\"Do you want a banana?\" – మర్యాదగా ఎలా చెప్పాలి?",
+   "kw": "yes please no thank you offer polite answer class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Aunty asks: *Do you want a banana?* I just shake my head. 🍌",
+     "te": "ఆంటీ అడిగింది: *Do you want a banana?* నేను తల మాత్రం ఊపాను. 🍌",
+     "b": [
+      "🍌❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Use words. If you want it, say *Yes, please*.",
+     "te": "మాటలతో చెప్పు. కావాలంటే *Yes, please* అను.",
+     "b": [
+      "😊 Yes, please"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And if my tummy is full? 😌",
+     "te": "పొట్ట నిండిపోయి ఉంటే? 😌",
+     "b": [
+      "🙅‍♀️❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then say *No, thank you*. You do not take it, but you still thank her for asking.",
+     "te": "అప్పుడు *No, thank you* అను. తీసుకోకపోయినా, అడిగినందుకు థాంక్స్ చెబుతున్నావు.",
+     "b": [
+      "No, thank you"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Yes* goes with *please*. *No* goes with *thank you*. 🤝",
+     "te": "ట్రిక్: *Yes* తో *please*. *No* తో *thank you*. 🤝",
+     "b": [
+      "Yes, please | No, thank you"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You would love some water. Someone offers it. What do you say?",
+     "o": [
+      "Yes, please",
+      "No, thank you",
+      "Excuse me"
+     ],
+     "a": 0,
+     "re": "Do you want it or not? Then add the kind word.",
+     "q_te": "నీకు నీళ్ళు కావాలి. ఎవరో ఇస్తానంటున్నారు. ఏమంటావు?",
+     "o_te": [
+      "Yes, please",
+      "No, thank you",
+      "Excuse me"
+     ],
+     "re_te": "కావాలా వద్దా చూసి, మంచి మాట కలుపు."
+    },
+    {
+     "q": "You do not want more rice. What do you say?",
+     "o": [
+      "No, thank you",
+      "Yes, please",
+      "Give me"
+     ],
+     "a": 0,
+     "re": "You are refusing, but staying kind.",
+     "q_te": "నీకు ఇంకా అన్నం వద్దు. ఏమంటావు?",
+     "o_te": [
+      "No, thank you",
+      "Yes, please",
+      "Give me"
+     ],
+     "re_te": "వద్దంటున్నావు, కానీ మర్యాదగా."
+    },
+    {
+     "q": "Why say thank you even when you say no?",
+     "o": [
+      "The person was kind to ask",
+      "To get two bananas",
+      "Because no is a bad word"
+     ],
+     "a": 0,
+     "re": "Think about what the other person did for you.",
+     "q_te": "వద్దన్నప్పుడు కూడా థాంక్స్ ఎందుకు?",
+     "o_te": [
+      "వాళ్ళు ప్రేమగా అడిగారు కాబట్టి",
+      "రెండు అరటిపండ్లు రావాలని",
+      "వద్దు అనడం చెడ్డ మాట కాబట్టి"
+     ],
+     "re_te": "ఎదుటివాళ్ళు నీ కోసం ఏం చేశారో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "You can offer too: *Would you like some?* Try it at snack time. 🍪",
+     "te": "నువ్వూ అడగొచ్చు: *Would you like some?* స్నాక్స్ టైమ్‌లో ప్రయత్నించు. 🍪",
+     "b": [
+      "Would you like…?"
+     ]
+    }
+   ]
+  }
+ ]
+}

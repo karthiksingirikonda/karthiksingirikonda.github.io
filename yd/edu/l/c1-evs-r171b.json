@@ -1,0 +1,610 @@
+{
+ "id": "c1-evs-r171b",
+ "ls": [
+  {
+   "id": "c1-r171be6",
+   "t": "Why does a vegetable basket have gaps?",
+   "t_te": "కూరగాయల బుట్టకి సందులు ఎందుకు?",
+   "kw": "basket holes air vegetables fresh class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "This basket is full of little gaps. Did the maker forget to close them? 🧺",
+     "te": "ఈ బుట్టలో అన్నీ చిన్న సందులే. చేసినవాళ్ళు మూయడం మర్చిపోయారా? 🧺",
+     "b": [
+      "🧺 ▫️▫️▫️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No, the gaps are useful. Air can go in and out through them.",
+     "te": "లేదు, సందులు పనికొస్తాయి. వాటిలోంచి గాలి లోపలికీ బయటికీ వెళ్తుంది.",
+     "b": [
+      "🌬️ ➡️ 🧺"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why do vegetables want air? 🍅",
+     "te": "కూరగాయలకి గాలి ఎందుకు? 🍅",
+     "b": [
+      "🍅🥒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Shut tight, they get damp and warm, and spoil sooner. With air, they stay dry and fresh longer.",
+     "te": "గట్టిగా మూసేస్తే తడిగా, వెచ్చగా అయ్యి తొందరగా పాడవుతాయి. గాలి ఆడితే పొడిగా ఉండి ఎక్కువసేపు తాజాగా ఉంటాయి.",
+     "b": [
+      "air → fresh longer"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And washing water can drip out too! 💧",
+     "te": "కడిగిన నీళ్ళు కూడా కారిపోతాయి! 💧",
+     "b": [
+      "💧⬇️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *gaps let air in and water out.* 🌬️💧",
+     "te": "ట్రిక్: *సందులు – గాలి లోపలికి, నీరు బయటికి.* 🌬️💧",
+     "b": [
+      "air in, water out"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where will wet greens stay fresh longer?",
+     "o": [
+      "In a basket with gaps",
+      "In a tied plastic bag",
+      "In a shut box in the sun"
+     ],
+     "a": 0,
+     "re": "In which one can the air move?",
+     "q_te": "తడి ఆకుకూరలు ఎక్కడ ఎక్కువసేపు బాగుంటాయి?",
+     "o_te": [
+      "సందులున్న బుట్టలో",
+      "ముడేసిన ప్లాస్టిక్ కవర్‌లో",
+      "ఎండలో మూసిన డబ్బాలో"
+     ],
+     "re_te": "దేనిలో గాలి కదలగలదు?"
+    },
+    {
+     "q": "What happens to water on washed fruit in such a basket?",
+     "o": [
+      "It drips out below",
+      "It stays in a pool",
+      "It turns into juice"
+     ],
+     "a": 0,
+     "re": "Think where water goes when there is an opening.",
+     "q_te": "ఇలాంటి బుట్టలో కడిగిన పండ్ల మీది నీళ్ళు ఏమవుతాయి?",
+     "o_te": [
+      "కిందకి కారిపోతాయి",
+      "లోపలే నిలిచిపోతాయి",
+      "జ్యూస్‌గా మారతాయి"
+     ],
+     "re_te": "దారి ఉంటే నీరు ఎటు వెళ్తుందో ఆలోచించు."
+    },
+    {
+     "q": "Which thing has gaps for the same kind of reason?",
+     "o": [
+      "A rice-washing strainer",
+      "A drinking glass",
+      "A water bottle"
+     ],
+     "a": 0,
+     "re": "Which one must let water pass through?",
+     "q_te": "ఇలాంటి కారణంతోనే రంధ్రాలు ఉన్నది ఏది?",
+     "o_te": [
+      "బియ్యం కడిగే జల్లెడ గిన్నె",
+      "నీళ్ళు తాగే గ్లాసు",
+      "వాటర్ బాటిల్"
+     ],
+     "re_te": "దేనిలోంచి నీళ్ళు బయటికి పోవాలి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some baskets are woven from thin strips of bamboo. Weaving them by hand is a skill. 🎋",
+     "te": "కొన్ని బుట్టలు సన్నని వెదురు బద్దలతో అల్లుతారు. చేత్తో అల్లడం ఒక నైపుణ్యం. 🎋",
+     "b": [
+      "🎋 → 🧺"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be7",
+   "t": "Why sweep first and mop after?",
+   "t_te": "ముందు ఊడ్చి, తర్వాత తడిగుడ్డ పెట్టడం ఎందుకు?",
+   "kw": "sweep before mop order cleaning floor class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I will mop first. Water cleans everything! 🪣",
+     "te": "నేను ముందే తడిగుడ్డ పెట్టేస్తా. నీళ్ళు అన్నీ శుభ్రం చేస్తాయి! 🪣",
+     "b": [
+      "mop ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at the floor. There is dust, hair and crumbs lying on it.",
+     "te": "నేల చూడు. దుమ్ము, వెంట్రుకలు, పొడి పడి ఉన్నాయి.",
+     "b": [
+      "🍞 dust"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What if a wet cloth touches them? 🤔",
+     "te": "తడిగుడ్డ వాటికి తగిలితే? 🤔",
+     "b": [
+      "💧 + dust"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wet dust turns muddy and smears. So *sweep* the loose bits away first. Then *mop* what is stuck.",
+     "te": "తడిసిన దుమ్ము బురదలా అయ్యి పూసుకుపోతుంది. అందుకే ముందు *ఊడ్చి* విడి చెత్త తీసేయాలి. తర్వాత అతుక్కున్నదాన్ని *తుడవాలి*.",
+     "b": [
+      "🧹 → 🪣"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And I wait till the floor is dry, or I may slip! 🚫",
+     "te": "నేల ఆరేదాకా ఆగుతా, లేకపోతే జారిపడతా! 🚫",
+     "b": [
+      "dry → walk"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *loose things first, stuck things next.* 🧹➡️🪣",
+     "te": "ట్రిక్: *ముందు విడిగా ఉన్నవి, తర్వాత అతుక్కున్నవి.* 🧹➡️🪣",
+     "b": [
+      "sweep, then mop"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What goes wrong if you mop a dusty floor first?",
+     "o": [
+      "The dust smears into muddy marks",
+      "The floor becomes new",
+      "The dust flies to the sky"
+     ],
+     "a": 0,
+     "re": "What do dust and water make together?",
+     "q_te": "దుమ్ము నేలని ముందే తడిగుడ్డతో తుడిస్తే ఏమవుతుంది?",
+     "o_te": [
+      "దుమ్ము బురద మరకలుగా పూసుకుంటుంది",
+      "నేల కొత్తదిగా అవుతుంది",
+      "దుమ్ము ఆకాశంలోకి ఎగిరిపోతుంది"
+     ],
+     "re_te": "దుమ్ము, నీళ్ళు కలిస్తే ఏమవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "A sticky drop of juice is on the floor. What removes it?",
+     "o": [
+      "A wet cloth",
+      "A dry broom",
+      "A fan"
+     ],
+     "a": 0,
+     "re": "Is it loose, or is it stuck?",
+     "q_te": "నేల మీద జిగట జ్యూస్ చుక్క ఉంది. దేనితో పోతుంది?",
+     "o_te": [
+      "తడిగుడ్డ",
+      "పొడి చీపురు",
+      "ఫ్యాన్"
+     ],
+     "re_te": "అది విడిగా ఉందా, అతుక్కుందా?"
+    },
+    {
+     "q": "Why should you not run on a just-mopped floor?",
+     "o": [
+      "You may slip and fall",
+      "The floor may run away",
+      "Your feet will grow"
+     ],
+     "a": 0,
+     "re": "How does a wet floor feel under your feet?",
+     "q_te": "అప్పుడే తుడిచిన నేల మీద ఎందుకు పరుగెత్తకూడదు?",
+     "o_te": [
+      "జారి పడొచ్చు",
+      "నేల పారిపోతుంది",
+      "కాళ్ళు పెరిగిపోతాయి"
+     ],
+     "re_te": "తడి నేల కాలికింద ఎలా ఉంటుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The same order works for a table: brush off the crumbs, then wipe. 🍽️",
+     "te": "టేబుల్‌కీ అదే వరుస: ముందు మెతుకులు తీసి, తర్వాత తుడవాలి. 🍽️",
+     "b": [
+      "crumbs off → wipe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be8",
+   "t": "Why soak muddy socks before washing?",
+   "t_te": "బురద సాక్సులు ఉతికే ముందు ఎందుకు నానబెడతారు?",
+   "kw": "soak clothes water loosens dirt class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My socks are brown with mud. Rub them hard, right now! 🧦",
+     "te": "నా సాక్సులు బురదతో గోధుమ రంగయ్యాయి. ఇప్పుడే గట్టిగా రుద్దేయ్! 🧦",
+     "b": [
+      "🧦 🟤"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Amma keeps them in water for a while first. That is *soaking*.",
+     "te": "అమ్మ ముందు వాటిని కాసేపు నీళ్ళలో ఉంచుతుంది. అదే *నానబెట్టడం*.",
+     "b": [
+      "💧 + 🧦 + ⏳"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "They are just sitting there. Is anything happening? 👀",
+     "te": "అవి ఊరికే పడున్నాయి. ఏమైనా జరుగుతోందా? 👀",
+     "b": [
+      "⏳"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. Water slowly gets into the threads and softens the dried mud. The mud lets go.",
+     "te": "అవును. నీళ్ళు మెల్లగా దారాల్లోకి వెళ్ళి ఎండిన బురదని మెత్తబరుస్తాయి. బురద వదులవుతుంది.",
+     "b": [
+      "mud → soft → loose"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So less rubbing, and my socks last longer! 😄",
+     "te": "అంటే తక్కువ రుద్దాలి, సాక్సులు ఎక్కువ రోజులు వస్తాయి! 😄",
+     "b": [
+      "less rubbing"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *first let water work, then let hands work.* 💧✋",
+     "te": "ట్రిక్: *ముందు నీటి పని, తర్వాత చేతుల పని.* 💧✋",
+     "b": [
+      "wait → rub"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What does soaking do to dried mud?",
+     "o": [
+      "Makes it soft and loose",
+      "Makes it hard like stone",
+      "Paints it white"
+     ],
+     "a": 0,
+     "re": "Think of dry soil after rain.",
+     "q_te": "నానబెడితే ఎండిన బురద ఏమవుతుంది?",
+     "o_te": [
+      "మెత్తగా, వదులుగా అవుతుంది",
+      "రాయిలా గట్టిపడుతుంది",
+      "తెల్లగా మారుతుంది"
+     ],
+     "re_te": "వాన పడ్డాక ఎండు మట్టి ఎలా ఉంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Rice is stuck and dry inside a lunch box. What helps first?",
+     "o": [
+      "Fill it with water and wait",
+      "Keep it in the sun",
+      "Shut the lid tight"
+     ],
+     "a": 0,
+     "re": "Use the same idea as with the socks.",
+     "q_te": "లంచ్ బాక్స్ లోపల అన్నం ఎండి అతుక్కుంది. ముందు ఏది సాయం?",
+     "o_te": [
+      "నీళ్ళు పోసి కాసేపు ఆగడం",
+      "ఎండలో పెట్టడం",
+      "మూత గట్టిగా పెట్టడం"
+     ],
+     "re_te": "సాక్సులకి వాడిన ఐడియానే వాడు."
+    },
+    {
+     "q": "Why is less rubbing good for clothes?",
+     "o": [
+      "The threads wear out more slowly",
+      "The clothes grow bigger",
+      "The colour becomes mud"
+     ],
+     "a": 0,
+     "re": "What can hard rubbing do to thin threads?",
+     "q_te": "తక్కువ రుద్దడం బట్టలకి ఎందుకు మంచిది?",
+     "o_te": [
+      "దారాలు అంత తొందరగా అరిగిపోవు",
+      "బట్టలు పెద్దవవుతాయి",
+      "రంగు బురదలా అవుతుంది"
+     ],
+     "re_te": "గట్టిగా రుద్దితే సన్నని దారాలకి ఏమవుతుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Put your own muddy clothes apart, so the mud does not get on clean ones. 🧺",
+     "te": "బురద బట్టలు విడిగా పెట్టు, శుభ్రమైన వాటికి బురద అంటదు. 🧺",
+     "b": [
+      "muddy ≠ clean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be9",
+   "t": "Why not sit right under a coconut tree?",
+   "t_te": "కొబ్బరి చెట్టు సరిగ్గా కింద ఎందుకు కూర్చోకూడదు?",
+   "kw": "coconut falling safety tree shade class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "This coconut tree is so tall. I will sit right under it and eat my snack. 🌴",
+     "te": "ఈ కొబ్బరి చెట్టు ఎంత పొడవో. దీని కిందే కూర్చుని స్నాక్ తింటా. 🌴",
+     "b": [
+      "🌴 🧒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look up. What is hanging at the top?",
+     "te": "పైకి చూడు. పైన ఏం వేలాడుతున్నాయి?",
+     "b": [
+      "⬆️ 🥥"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Coconuts! Big heavy ones. 🥥",
+     "te": "కొబ్బరికాయలు! పెద్దవి, బరువైనవి. 🥥",
+     "b": [
+      "heavy 🥥"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A ripe coconut or a dry branch can sometimes fall by itself. It is heavy, so it can hurt.",
+     "te": "ముదిరిన కాయ గానీ, ఎండిన మట్ట గానీ ఒక్కోసారి దానంతట అదే పడొచ్చు. బరువుగా ఉంటుంది కాబట్టి దెబ్బ తగలొచ్చు.",
+     "b": [
+      "fall ⬇️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I sit away from it, and tell a grown-up if I see a dry branch hanging. 👍",
+     "te": "అయితే దూరంగా కూర్చుంటా, ఎండు మట్ట వేలాడుతుంటే పెద్దవాళ్ళకి చెబుతా. 👍",
+     "b": [
+      "stay away ✔️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *look up before you sit down.* 👀⬆️",
+     "te": "ట్రిక్: *కూర్చునే ముందు పైకి చూడు.* 👀⬆️",
+     "b": [
+      "look up first"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where is a safer place to sit?",
+     "o": [
+      "Away from the coconut tree",
+      "Right under the coconuts",
+      "Leaning on the trunk"
+     ],
+     "a": 0,
+     "re": "Think what could drop from above.",
+     "q_te": "కూర్చోవడానికి ఏ చోటు మంచిది?",
+     "o_te": [
+      "కొబ్బరి చెట్టుకి దూరంగా",
+      "కాయల సరిగ్గా కింద",
+      "చెట్టు కాండానికి ఆనుకుని"
+     ],
+     "re_te": "పైనుంచి ఏం పడొచ్చో ఆలోచించు."
+    },
+    {
+     "q": "Why does a fall from high up hurt more?",
+     "o": [
+      "The thing is moving fast when it lands",
+      "The thing becomes hot",
+      "The thing becomes soft"
+     ],
+     "a": 0,
+     "re": "Does a falling thing go slower or quicker on the way down?",
+     "q_te": "ఎత్తు నుంచి పడితే ఎందుకు ఎక్కువ దెబ్బ?",
+     "o_te": [
+      "కిందకి వచ్చేసరికి వేగంగా ఉంటుంది",
+      "అది వేడెక్కుతుంది",
+      "అది మెత్తబడుతుంది"
+     ],
+     "re_te": "కిందకి పడేకొద్దీ వేగం తగ్గుతుందా, పెరుగుతుందా?"
+    },
+    {
+     "q": "You see a dry branch hanging from a tall tree. What do you do?",
+     "o": [
+      "Stay away and tell a grown-up",
+      "Pull it down yourself",
+      "Stand below and watch"
+     ],
+     "a": 0,
+     "re": "Who can handle it safely?",
+     "q_te": "పొడవు చెట్టు నుంచి ఎండు మట్ట వేలాడుతోంది. ఏం చేస్తావు?",
+     "o_te": [
+      "దూరంగా ఉండి పెద్దవాళ్ళకి చెప్పడం",
+      "నువ్వే లాగడం",
+      "కింద నిలబడి చూడటం"
+     ],
+     "re_te": "దాన్ని సురక్షితంగా ఎవరు చూసుకోగలరు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "People who climb coconut trees to pick them use ropes or belts and need much practice. 🧗",
+     "te": "కొబ్బరి చెట్లు ఎక్కి కాయలు దింపేవాళ్ళు తాళ్ళు, బెల్టులు వాడతారు, చాలా సాధన కావాలి. 🧗",
+     "b": [
+      "climbing = skill"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171be10",
+   "t": "Why does a loaded lorry wear a big cover?",
+   "t_te": "సరుకు ఉన్న లారీ మీద పెద్ద పట్టా ఎందుకు కప్పుతారు?",
+   "kw": "lorry tarpaulin cover load rain dust wind class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "That lorry has a big blue sheet tied on top. Is the lorry feeling cold? 🚛",
+     "te": "ఆ లారీ మీద పెద్ద నీలం పట్టా కట్టారు. లారీకి చలేస్తోందా? 🚛",
+     "b": [
+      "🚛 🟦"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Ha, no! The sheet protects what is inside, like sacks of rice or bags of cement.",
+     "te": "హహ, కాదు! లోపలున్న బియ్యం బస్తాలు, సిమెంట్ బస్తాల్లాంటి వాటిని పట్టా కాపాడుతుంది.",
+     "b": [
+      "cover → load safe"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "From what? 🤷",
+     "te": "దేని నుంచి? 🤷",
+     "b": [
+      "❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Rain would wet them. On the road, wind and dust would hit them. Light things could even fly off.",
+     "te": "వాన వస్తే తడిసిపోతాయి. రోడ్డు మీద గాలి, దుమ్ము కొడతాయి. తేలికైనవి ఎగిరిపోవచ్చు కూడా.",
+     "b": [
+      "🌧️ 🌬️ dust"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the cover helps people behind, too! Nothing flies into their eyes. 🛵",
+     "te": "అంటే వెనక వచ్చేవాళ్ళకీ మంచిదే! వాళ్ళ కళ్ళలో ఏమీ పడదు. 🛵",
+     "b": [
+      "👀 safe"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: think *rain, wind, road*. 🌧️🌬️🛣️",
+     "te": "ట్రిక్: *వాన, గాలి, రోడ్డు* గుర్తుంచుకో. 🌧️🌬️🛣️",
+     "b": [
+      "rain, wind, road"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A lorry carries sand. Why cover it?",
+     "o": [
+      "So sand does not blow into people's eyes",
+      "So the sand can sleep",
+      "So the lorry goes backwards"
+     ],
+     "a": 0,
+     "re": "What does wind do to tiny grains?",
+     "q_te": "లారీలో ఇసుక ఉంది. ఎందుకు కప్పాలి?",
+     "o_te": [
+      "ఇసుక ఎగిరి జనం కళ్ళలో పడకుండా",
+      "ఇసుక నిద్రపోవడానికి",
+      "లారీ వెనక్కి వెళ్ళడానికి"
+     ],
+     "re_te": "చిన్న రేణువులని గాలి ఏం చేస్తుంది?"
+    },
+    {
+     "q": "Why is the cover tied tightly with ropes?",
+     "o": [
+      "So the wind does not pull it off",
+      "So the wheels turn",
+      "So it makes a noise"
+     ],
+     "a": 0,
+     "re": "Think what pushes on it when the lorry runs fast.",
+     "q_te": "పట్టాని తాళ్ళతో గట్టిగా ఎందుకు కడతారు?",
+     "o_te": [
+      "గాలికి లేచిపోకుండా",
+      "చక్రాలు తిరగడానికి",
+      "శబ్దం రావడానికి"
+     ],
+     "re_te": "లారీ వేగంగా వెళ్తే పట్టాని ఏది నెడుతుందో ఆలోచించు."
+    },
+    {
+     "q": "Which load would be spoilt most by rain?",
+     "o": [
+      "Sacks of sugar",
+      "Big stones",
+      "Iron buckets"
+     ],
+     "a": 0,
+     "re": "Which one changes when water gets in?",
+     "q_te": "ఏ సరుకు వానకి ఎక్కువ పాడవుతుంది?",
+     "o_te": [
+      "చక్కెర బస్తాలు",
+      "పెద్ద రాళ్ళు",
+      "ఇనుప బకెట్లు"
+     ],
+     "re_te": "నీళ్ళు తగిలితే ఏది మారిపోతుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A sheet like this is called a *tarpaulin*. Farmers also use it to cover grain. 🌾",
+     "te": "ఇలాంటి పట్టాని ఇంగ్లీష్‌లో *tarpaulin* అంటారు. రైతులు ధాన్యం కప్పడానికీ వాడతారు. 🌾",
+     "b": [
+      "tarpaulin"
+     ]
+    }
+   ]
+  }
+ ]
+}

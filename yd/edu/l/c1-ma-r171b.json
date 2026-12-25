@@ -1,0 +1,594 @@
+{
+ "id": "c1-ma-r171b",
+ "ls": [
+  {
+   "id": "c1-r171bm1",
+   "t": "9 days of holiday – is it more than a week?",
+   "t_te": "9 రోజుల సెలవులు – ఒక వారం కన్నా ఎక్కువా?",
+   "kw": "week 7 days compare holiday class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "We get 9 days of holiday. Is that more than a week, or less? 🎒",
+     "te": "మనకి 9 రోజులు సెలవులు. అది ఒక వారం కన్నా ఎక్కువా, తక్కువా? 🎒",
+     "b": [
+      "9 days ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "First remember: how many days are in one week?",
+     "te": "ముందు గుర్తు చేసుకో: ఒక వారంలో ఎన్ని రోజులు?",
+     "b": [
+      "1 week ❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Sunday to Saturday... *7* days! 🗓️",
+     "te": "ఆదివారం నుంచి శనివారం వరకు... *7* రోజులు! 🗓️",
+     "b": [
+      "1 week = 7"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count on from 7: 8, 9. So 9 days is one week and *2* days more.",
+     "te": "7 నుంచి ముందుకి లెక్కపెట్టు: 8, 9. అంటే 9 రోజులు ఒక వారం, ఇంకా *2* రోజులు.",
+     "b": [
+      "9 = 7 + 2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So our holiday is *more* than a week! 🎉",
+     "te": "అయితే మన సెలవులు వారం కన్నా *ఎక్కువే*! 🎉",
+     "b": [
+      "9 > 7"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: hold *7* in your head for one week. 🗓️",
+     "te": "ట్రిక్: ఒక వారం అంటే *7* గుర్తుంచుకో. 🗓️",
+     "b": [
+      "week = 7"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is longer: 5 days or one week?",
+     "o": [
+      "One week",
+      "5 days",
+      "Both the same"
+     ],
+     "a": 0,
+     "re": "How many days hide inside a week?",
+     "q_te": "ఏది ఎక్కువ కాలం: 5 రోజులా, ఒక వారమా?",
+     "o_te": [
+      "ఒక వారం",
+      "5 రోజులు",
+      "రెండూ సమానం"
+     ],
+     "re_te": "వారంలో ఎన్ని రోజులు ఉంటాయి?"
+    },
+    {
+     "q": "10 days is one week and how many days more?",
+     "o": [
+      "3",
+      "7",
+      "10"
+     ],
+     "a": 0,
+     "re": "Start at the week's number and count up to ten.",
+     "q_te": "10 రోజులంటే ఒక వారం, ఇంకా ఎన్ని రోజులు?",
+     "o_te": [
+      "3",
+      "7",
+      "10"
+     ],
+     "re_te": "వారం సంఖ్య నుంచి పది దాకా లెక్కపెట్టు."
+    },
+    {
+     "q": "How many days are in two weeks?",
+     "o": [
+      "14",
+      "9",
+      "12"
+     ],
+     "a": 0,
+     "re": "Take one week, then one more week.",
+     "q_te": "రెండు వారాల్లో ఎన్ని రోజులు?",
+     "o_te": [
+      "14",
+      "9",
+      "12"
+     ],
+     "re_te": "ఒక వారం, ఇంకో వారం కలుపు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Two weeks are 7 and 7, that is 14 days. 📆",
+     "te": "రెండు వారాలంటే 7, 7 కలిపి 14 రోజులు. 📆",
+     "b": [
+      "7 + 7 = 14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bm2",
+   "t": "6 and 3 make 2? – spot the mistake without counting",
+   "t_te": "6, 3 కలిపితే 2 అంట? – లెక్కపెట్టకుండా తప్పు పట్టు",
+   "kw": "check answer addition cannot be smaller sense class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My puppet says *6 + 3 = 2*. That is wrong ✘. But how can I tell quickly? 🧸",
+     "te": "నా బొమ్మ *6 + 3 = 2* అంటోంది. అది తప్పు ✘. తొందరగా ఎలా పట్టాలి? 🧸",
+     "b": [
+      "✘ 6 + 3 = 2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Picture it. You have 6 shells, and someone gives you more. Can you end up with fewer?",
+     "te": "ఊహించు. నీ దగ్గర 6 గవ్వలు ఉన్నాయి, ఎవరో ఇంకా ఇచ్చారు. తక్కువ అవుతాయా?",
+     "b": [
+      "6 🐚 + more"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No! I must have more than 6 now. 🐚",
+     "te": "లేదు! ఇప్పుడు 6 కన్నా ఎక్కువే ఉండాలి. 🐚",
+     "b": [
+      "more than 6"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. When you add, the answer is *never smaller* than the number you began with. 2 is smaller than 6.",
+     "te": "అవును. కలిపినప్పుడు జవాబు మొదటి సంఖ్య కన్నా *ఎప్పుడూ చిన్నది కాదు*. 2, 6 కన్నా చిన్నది.",
+     "b": [
+      "2 < 6 ✘"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Now count: 6, then 7, 8, 9. It is *9*. ✅",
+     "te": "ఇప్పుడు లెక్కపెడతా: 6, తర్వాత 7, 8, 9. జవాబు *9*. ✅",
+     "b": [
+      "6 + 3 = 9 ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: after adding, ask *did it grow?* 🌱",
+     "te": "ట్రిక్: కలిపాక *పెరిగిందా?* అని అడుగు. 🌱",
+     "b": [
+      "add → not smaller"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which one must be wrong?",
+     "o": [
+      "7 + 2 = 5",
+      "3 + 1 = 4",
+      "2 + 2 = 4"
+     ],
+     "a": 0,
+     "re": "Look for an adding sum that got smaller.",
+     "q_te": "వీటిలో తప్పకుండా తప్పు ఏది?",
+     "o_te": [
+      "7 + 2 = 5",
+      "3 + 1 = 4",
+      "2 + 2 = 4"
+     ],
+     "re_te": "కలిపాక చిన్నదైపోయిన లెక్క వెతుకు."
+    },
+    {
+     "q": "8 + 1 = ? Which answer makes sense?",
+     "o": [
+      "9",
+      "7",
+      "1"
+     ],
+     "a": 0,
+     "re": "You got one more. Should it go up or down?",
+     "q_te": "8 + 1 = ? ఏ జవాబు సరిపోతుంది?",
+     "o_te": [
+      "9",
+      "7",
+      "1"
+     ],
+     "re_te": "ఒకటి ఎక్కువ వచ్చింది. పెరగాలా, తగ్గాలా?"
+    },
+    {
+     "q": "9 − 4 = ? Which answer cannot be right?",
+     "o": [
+      "13",
+      "5",
+      "4"
+     ],
+     "a": 0,
+     "re": "You took some away. Can there be more than before?",
+     "q_te": "9 − 4 = ? ఏ జవాబు అస్సలు సరి కాదు?",
+     "o_te": [
+      "13",
+      "5",
+      "4"
+     ],
+     "re_te": "కొన్ని తీసేశావు. ముందు కన్నా ఎక్కువ ఉంటాయా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Taking away is the other way: the answer is never bigger than what you began with. 🍪",
+     "te": "తీసేయడం దీనికి ఉల్టా: జవాబు మొదటి సంఖ్య కన్నా ఎప్పుడూ పెద్దది కాదు. 🍪",
+     "b": [
+      "take away → not bigger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bm3",
+   "t": "10 take away 2, or 10 take away 7 – which leaves more?",
+   "t_te": "10 లోంచి 2 తీస్తే, 7 తీస్తే – దేనిలో ఎక్కువ మిగులుతాయి?",
+   "kw": "compare subtraction without counting take away less left more class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "7 is bigger than 2. So *10 − 7* must give the bigger answer! 🍪",
+     "te": "2 కన్నా 7 పెద్దది. కాబట్టి *10 − 7* జవాబే పెద్దది! 🍪",
+     "b": [
+      "10−2 ❓ 10−7"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Think of 10 biscuits. In one box you eat 2. In the other you eat 7.",
+     "te": "10 బిస్కెట్లు అనుకో. ఒక డబ్బాలోంచి 2 తిన్నావు. ఇంకో డబ్బాలోంచి 7 తిన్నావు.",
+     "b": [
+      "🍪 eat 2 | eat 7"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "If I eat 7, the box is nearly empty! 😲",
+     "te": "7 తింటే డబ్బా దాదాపు ఖాళీ! 😲",
+     "b": [
+      "7 gone"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Right. Take away *more*, and *less* is left. 10 − 2 = 8 and 10 − 7 = 3.",
+     "te": "అవును. *ఎక్కువ* తీస్తే *తక్కువ* మిగులుతుంది. 10 − 2 = 8, 10 − 7 = 3.",
+     "b": [
+      "8 > 3"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: same start? *Take less, keep more.* 🫙",
+     "te": "ట్రిక్: మొదలు ఒకటే అయితే – *తక్కువ తీస్తే ఎక్కువ మిగులు.* 🫙",
+     "b": [
+      "less out → more left"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which leaves more: 9 − 1 or 9 − 5?",
+     "o": [
+      "9 − 1",
+      "9 − 5",
+      "Both the same"
+     ],
+     "a": 0,
+     "re": "Who ate fewer from the same nine?",
+     "q_te": "ఏది ఎక్కువ మిగులుస్తుంది: 9 − 1 ఆ, 9 − 5 ఆ?",
+     "o_te": [
+      "9 − 1",
+      "9 − 5",
+      "రెండూ సమానం"
+     ],
+     "re_te": "అవే తొమ్మిదిలోంచి ఎవరు తక్కువ తిన్నారు?"
+    },
+    {
+     "q": "Two full packs of 8. Anu gives away 6, Ravi gives away 3. Who has more left?",
+     "o": [
+      "Ravi",
+      "Anu",
+      "Both the same"
+     ],
+     "a": 0,
+     "re": "The one who gives less keeps what?",
+     "q_te": "ఇద్దరి దగ్గరా 8 చొప్పున ఉన్నాయి. అను 6, రవి 3 ఇచ్చేశారు. ఎవరి దగ్గర ఎక్కువ మిగిలాయి?",
+     "o_te": [
+      "రవి",
+      "అను",
+      "ఇద్దరికీ సమానం"
+     ],
+     "re_te": "తక్కువ ఇచ్చినవాళ్ళ దగ్గర ఏమవుతుంది?"
+    },
+    {
+     "q": "Which leaves the least?",
+     "o": [
+      "10 − 9",
+      "10 − 4",
+      "10 − 1"
+     ],
+     "a": 0,
+     "re": "Find where the most is taken out.",
+     "q_te": "ఏది అన్నిటికన్నా తక్కువ మిగులుస్తుంది?",
+     "o_te": [
+      "10 − 9",
+      "10 − 4",
+      "10 − 1"
+     ],
+     "re_te": "ఎక్కడ ఎక్కువ తీస్తున్నారో వెతుకు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "This works only when both start with the same number. 5 − 1 and 20 − 9 need counting. 🔎",
+     "te": "ఇది రెండింటి మొదటి సంఖ్య ఒకటే అయినప్పుడే పనిచేస్తుంది. 5 − 1, 20 − 9 అయితే లెక్కపెట్టాలి. 🔎",
+     "b": [
+      "same start only"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bm4",
+   "t": "4 friends at the door – how many shoes outside?",
+   "t_te": "తలుపు దగ్గర 4 ఫ్రెండ్స్ – బయట ఎన్ని చెప్పులు?",
+   "kw": "count in twos pairs shoes skip counting class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "4 friends came to play. I will count every shoe one by one… 👟",
+     "te": "ఆడుకోవడానికి 4 ఫ్రెండ్స్ వచ్చారు. ప్రతి చెప్పునీ ఒక్కొక్కటిగా లెక్కపెడతా… 👟",
+     "b": [
+      "👧👦👧👦"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each friend has two feet. So jump by *2* for each friend.",
+     "te": "ప్రతి ఒక్కరికీ రెండు కాళ్ళు. అందుకే ఒక్కొక్కరికి *2* చొప్పున దూకు.",
+     "b": [
+      "+2 +2 +2 +2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "2… 4… 6… 8! That was quick. 🐇",
+     "te": "2… 4… 6… 8! భలే తొందరగా అయింది. 🐇",
+     "b": [
+      "2, 4, 6, 8"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So there are *8* shoes. Count the friends on your fingers, and say one jump for each finger.",
+     "te": "కాబట్టి *8* చెప్పులు. ఫ్రెండ్స్‌ని వేళ్ళ మీద పెట్టుకుని, ఒక్కో వేలుకి ఒక్కో దూకు చెప్పు.",
+     "b": [
+      "4 friends → 8"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *one person, one jump of 2.* 🦘",
+     "te": "ట్రిక్: *ఒక్కో మనిషికి 2 చొప్పున ఒక దూకు.* 🦘",
+     "b": [
+      "1 child = 2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "3 children. How many feet?",
+     "o": [
+      "6",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "re": "Say one jump of two for each child.",
+     "q_te": "3 పిల్లలు. ఎన్ని కాళ్ళు?",
+     "o_te": [
+      "6",
+      "3",
+      "5"
+     ],
+     "re_te": "ఒక్కో పిల్లకి రెండు చొప్పున దూకు."
+    },
+    {
+     "q": "5 children. How many ears?",
+     "o": [
+      "10",
+      "5",
+      "7"
+     ],
+     "a": 0,
+     "re": "How many ears on one head? Then jump.",
+     "q_te": "5 పిల్లలు. ఎన్ని చెవులు?",
+     "o_te": [
+      "10",
+      "5",
+      "7"
+     ],
+     "re_te": "ఒక తలకి ఎన్ని చెవులు? తర్వాత దూకు."
+    },
+    {
+     "q": "You see 12 shoes, all in pairs. How many children?",
+     "o": [
+      "6",
+      "12",
+      "24"
+     ],
+     "a": 0,
+     "re": "Go the other way: put two shoes with one child.",
+     "q_te": "12 చెప్పులు, అన్నీ జతలుగా ఉన్నాయి. ఎంతమంది పిల్లలు?",
+     "o_te": [
+      "6",
+      "12",
+      "24"
+     ],
+     "re_te": "ఈసారి వెనక్కి: రెండు చెప్పులకి ఒక పిల్ల."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Hands, eyes and cycle wheels also come in twos. Jump by 2 for them too. 🚲",
+     "te": "చేతులు, కళ్ళు, సైకిల్ చక్రాలు కూడా రెండు రెండుగా ఉంటాయి. వాటికీ 2 చొప్పున దూకు. 🚲",
+     "b": [
+      "👀 🙌 🚲"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bm5",
+   "t": "8 idlis and 5 more – will one plate of 10 hold them?",
+   "t_te": "8 ఇడ్లీలు, ఇంకో 5 – 10 పట్టే పళ్ళెం సరిపోతుందా?",
+   "kw": "make ten estimate more than 10 plate class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "This plate holds only 10 idlis. I have 8 on it, and 5 more are coming. 🍽️",
+     "te": "ఈ పళ్ళెంలో 10 ఇడ్లీలే పడతాయి. 8 పెట్టాను, ఇంకో 5 వస్తున్నాయి. 🍽️",
+     "b": [
+      "8 + 5, plate 10"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No need to count everything. How many empty places are left after 8?",
+     "te": "అన్నీ లెక్కపెట్టక్కర్లేదు. 8 పెట్టాక ఇంకా ఎన్ని ఖాళీలు ఉన్నాయి?",
+     "b": [
+      "8 → 10 ❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "9, 10. Only *2* places! ✌️",
+     "te": "9, 10. *2* ఖాళీలే! ✌️",
+     "b": [
+      "8 + 2 = 10"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "5 idlis want places, but there are 2. So they will *not* all fit.",
+     "te": "5 ఇడ్లీలకి చోటు కావాలి, ఉన్నవి 2. అంటే అన్నీ *పట్టవు*.",
+     "b": [
+      "5 > 2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "2 go on this plate and *3* go on another plate. 8 + 5 = 13. 😋",
+     "te": "2 ఈ పళ్ళెంలో, *3* ఇంకో పళ్ళెంలో. 8 + 5 = 13. 😋",
+     "b": [
+      "10 + 3 = 13"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: find the *empty places up to 10* first. 🔟",
+     "te": "ట్రిక్: ముందు *10 కి ఎన్ని ఖాళీలో* చూడు. 🔟",
+     "b": [
+      "fill 10 first"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A box holds 10 pencils. It has 7. Will 2 more fit?",
+     "o": [
+      "Yes, with one place empty",
+      "No, one is left out",
+      "No, two are left out"
+     ],
+     "a": 0,
+     "re": "First count the empty places.",
+     "q_te": "పెట్టెలో 10 పెన్సిళ్ళు పడతాయి. 7 ఉన్నాయి. ఇంకో 2 పడతాయా?",
+     "o_te": [
+      "పడతాయి, ఒక చోటు ఖాళీ",
+      "పట్టవు, ఒకటి మిగులుతుంది",
+      "పట్టవు, రెండు మిగులుతాయి"
+     ],
+     "re_te": "ముందు ఖాళీలు లెక్కపెట్టు."
+    },
+    {
+     "q": "How many more does 6 need to make 10?",
+     "o": [
+      "4",
+      "6",
+      "16"
+     ],
+     "a": 0,
+     "re": "Count up from six on your fingers.",
+     "q_te": "6 ని 10 చేయడానికి ఇంకా ఎన్ని కావాలి?",
+     "o_te": [
+      "4",
+      "6",
+      "16"
+     ],
+     "re_te": "ఆరు నుంచి వేళ్ళ మీద పైకి లెక్కపెట్టు."
+    },
+    {
+     "q": "Which one goes past 10?",
+     "o": [
+      "9 + 3",
+      "5 + 4",
+      "6 + 2"
+     ],
+     "a": 0,
+     "re": "See which pair has more to add than empty places.",
+     "q_te": "ఏది 10 దాటుతుంది?",
+     "o_te": [
+      "9 + 3",
+      "5 + 4",
+      "6 + 2"
+     ],
+     "re_te": "ఖాళీల కన్నా ఎక్కువ కలుపుతున్నది ఏదో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "An egg tray or your ten fingers can help you see the empty places. 🖐️🖐️",
+     "te": "ఎగ్ ట్రే గానీ, నీ పది వేళ్ళు గానీ ఖాళీలు చూడటానికి సాయం చేస్తాయి. 🖐️🖐️",
+     "b": [
+      "10 places"
+     ]
+    }
+   ]
+  }
+ ]
+}

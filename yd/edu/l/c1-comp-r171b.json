@@ -1,0 +1,610 @@
+{
+ "id": "c1-comp-r171b",
+ "ls": [
+  {
+   "id": "c1-r171bc1",
+   "t": "The screen went dark by itself – is it broken?",
+   "t_te": "స్క్రీన్ దానంతట అదే నల్లగా అయింది – పాడైందా?",
+   "kw": "screen sleep timeout dark saves battery class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I was looking away, and the screen turned black. I broke it! 😨",
+     "te": "నేను అటు చూస్తుంటే స్క్రీన్ నల్లగా అయిపోయింది. పాడుచేసేశానా! 😨",
+     "b": [
+      "⬛"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait. Did anyone touch it for a while?",
+     "te": "ఆగు. కాసేపటి నుంచి ఎవరైనా ముట్టుకున్నారా?",
+     "b": [
+      "no touch ⏳"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, nobody. 🤷",
+     "te": "లేదు, ఎవరూ లేదు. 🤷",
+     "b": [
+      "⏳"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then it is only *resting*. When nobody uses it, the screen switches off to save power.",
+     "te": "అయితే అది *విశ్రాంతి* తీసుకుంటోందంతే. ఎవరూ వాడకపోతే కరెంట్ ఆదా చేయడానికి స్క్రీన్ ఆగిపోతుంది.",
+     "b": [
+      "rest → save power"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I will ask a grown-up to move the mouse or press a key. It is back! 🎉",
+     "te": "పెద్దవాళ్ళని మౌస్ కదిపి గానీ, కీ నొక్కి గానీ చూడమంటా. వచ్చేసింది! 🎉",
+     "b": [
+      "🖱️ / ⌨️ → 💡"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: dark and quiet? *Wake it gently* before you worry. 😴",
+     "te": "ట్రిక్: నల్లగా ఉందా? కంగారు పడకముందు *మెల్లగా లేపి చూడు.* 😴",
+     "b": [
+      "gentle wake"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does the screen switch off when nobody uses it?",
+     "o": [
+      "To save power",
+      "To play hide and seek",
+      "To become bigger"
+     ],
+     "a": 0,
+     "re": "A glowing screen uses something. What?",
+     "q_te": "ఎవరూ వాడకపోతే స్క్రీన్ ఎందుకు ఆగిపోతుంది?",
+     "o_te": [
+      "కరెంట్ ఆదా చేయడానికి",
+      "దాగుడుమూతలు ఆడటానికి",
+      "పెద్దది అవ్వడానికి"
+     ],
+     "re_te": "వెలిగే స్క్రీన్ దేన్ని ఖర్చు చేస్తుంది?"
+    },
+    {
+     "q": "What should you try first on a resting computer?",
+     "o": [
+      "Move the mouse a little",
+      "Pour water on it",
+      "Hit the screen"
+     ],
+     "a": 0,
+     "re": "Does a resting computer need anything rough?",
+     "q_te": "విశ్రాంతిలో ఉన్న కంప్యూటర్‌కి ముందు ఏం చేయాలి?",
+     "o_te": [
+      "మౌస్ కొంచెం కదపడం",
+      "నీళ్ళు పోయడం",
+      "స్క్రీన్‌ని కొట్టడం"
+     ],
+     "re_te": "విశ్రాంతిలో ఉన్న కంప్యూటర్‌కి మొరటు పని అవసరమా?"
+    },
+    {
+     "q": "It still stays black. What now?",
+     "o": [
+      "Call a grown-up",
+      "Open the back of it",
+      "Pull all the wires"
+     ],
+     "a": 0,
+     "re": "Think what is safe for a child to do.",
+     "q_te": "అయినా నల్లగానే ఉంది. ఇప్పుడు?",
+     "o_te": [
+      "పెద్దవాళ్ళని పిలవడం",
+      "వెనక భాగం విప్పడం",
+      "వైర్లన్నీ లాగడం"
+     ],
+     "re_te": "పిల్లలు ఏది చేస్తే సురక్షితమో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A phone does this too. It also keeps others from tapping things by mistake. 📱",
+     "te": "ఫోన్ కూడా ఇలాగే చేస్తుంది. పొరపాటున ఏదీ నొక్కుకోకుండా కూడా ఇది సాయం. 📱",
+     "b": [
+      "📱 → ⬛"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bc2",
+   "t": "One tap of the paint bucket – why did the whole page turn red?",
+   "t_te": "పెయింట్ బకెట్ ఒక్కసారి నొక్కితే పేజీ అంతా ఎర్రగా అయింది ఎందుకు?",
+   "kw": "paint fill bucket gap open shape undo class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I wanted a red ball. I used the paint bucket, and the whole page turned red! 🪣",
+     "te": "నాకు ఎర్ర బంతి కావాలి. పెయింట్ బకెట్ వాడితే పేజీ అంతా ఎర్రగా అయిపోయింది! 🪣",
+     "b": [
+      "🔴 ❓ 🟥"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look closely at your circle. Does the line meet all the way round?",
+     "te": "నీ గుండ్రం బాగా చూడు. గీత చుట్టూ పూర్తిగా కలిసిందా?",
+     "b": [
+      "⭕ ❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Oh, there is a tiny gap at the top. 👀",
+     "te": "అయ్యో, పైన చిన్న ఖాళీ ఉంది. 👀",
+     "b": [
+      "gap"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The bucket spreads colour until a line stops it. Through a gap, the colour goes outside.",
+     "te": "బకెట్ రంగు గీత అడ్డు వచ్చేదాకా పాకుతుంది. ఖాళీ ఉంటే రంగు బయటికి వెళ్ళిపోతుంది.",
+     "b": [
+      "gap → colour out"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I will press *undo*, close the gap, and pour again. Now only the ball is red! 🔴",
+     "te": "*undo* నొక్కి, ఖాళీ మూసి, మళ్ళీ రంగు పోస్తా. ఇప్పుడు బంతే ఎర్రగా అయింది! 🔴",
+     "b": [
+      "undo → close → fill"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *close the shape before you fill.* ⭕",
+     "te": "ట్రిక్: *రంగు నింపే ముందు ఆకారం మూయి.* ⭕",
+     "b": [
+      "close, then fill"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which shape keeps the colour inside?",
+     "o": [
+      "A closed square",
+      "A square with one side missing",
+      "A single straight line"
+     ],
+     "a": 0,
+     "re": "Think where colour could leak out.",
+     "q_te": "ఏ ఆకారం రంగుని లోపలే ఉంచుతుంది?",
+     "o_te": [
+      "మూసిన చతురస్రం",
+      "ఒక పక్క లేని చతురస్రం",
+      "ఒక్క నిలువు గీత"
+     ],
+     "re_te": "రంగు ఎక్కడి నుంచి బయటికి పోగలదో ఆలోచించు."
+    },
+    {
+     "q": "The colour spilled everywhere. What can you try first?",
+     "o": [
+      "Undo",
+      "Switch off the computer",
+      "Draw on the screen with a pen"
+     ],
+     "a": 0,
+     "re": "Which one takes you one step back?",
+     "q_te": "రంగు అంతా పాకిపోయింది. ముందు ఏం చేయొచ్చు?",
+     "o_te": [
+      "Undo",
+      "కంప్యూటర్ ఆపేయడం",
+      "స్క్రీన్ మీద పెన్నుతో గీయడం"
+     ],
+     "re_te": "ఒక అడుగు వెనక్కి తీసుకెళ్ళేది ఏది?"
+    },
+    {
+     "q": "Why did the colour go outside the circle?",
+     "o": [
+      "The line had a gap",
+      "The circle was too round",
+      "The colour was red"
+     ],
+     "a": 0,
+     "re": "Look for a way out of the shape.",
+     "q_te": "రంగు గుండ్రం బయటికి ఎందుకు వెళ్ళింది?",
+     "o_te": [
+      "గీతలో ఖాళీ ఉంది",
+      "గుండ్రం మరీ గుండ్రంగా ఉంది",
+      "రంగు ఎరుపు కాబట్టి"
+     ],
+     "re_te": "ఆకారంలోంచి బయటికి దారి ఉందేమో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Making the picture bigger on the screen can help you find a tiny gap. 🔍",
+     "te": "బొమ్మని స్క్రీన్ మీద పెద్దది చేస్తే చిన్న ఖాళీ కనిపెట్టడం సులభం. 🔍",
+     "b": [
+      "🔍 → gap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bc3",
+   "t": "aaaaaaaa – why did so many letters come?",
+   "t_te": "aaaaaaaa – ఇన్ని అక్షరాలు ఎందుకు వచ్చాయి?",
+   "kw": "key held down repeats letters keyboard class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I wanted one *a*. I got aaaaaaaa! The computer is being silly. ⌨️",
+     "te": "నాకు ఒక్క *a* కావాలి. aaaaaaaa వచ్చాయి! కంప్యూటర్ అల్లరి చేస్తోంది. ⌨️",
+     "b": [
+      "aaaaaaaa"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Show me how you pressed the key.",
+     "te": "కీ ఎలా నొక్కావో చూపించు.",
+     "b": [
+      "⌨️ 👇"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I pushed it down and kept my finger there. 👇",
+     "te": "కిందకి నొక్కి, వేలు అలాగే ఉంచా. 👇",
+     "b": [
+      "hold…"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is why. If you *hold* a key down, the computer keeps typing it again and again.",
+     "te": "అందుకే. కీని *నొక్కి పట్టుకుంటే*, కంప్యూటర్ దాన్ని మళ్ళీ మళ్ళీ టైప్ చేస్తూనే ఉంటుంది.",
+     "b": [
+      "hold → aaaa"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I tap and lift! Just *a*. ✅",
+     "te": "అంటే నొక్కి వెంటనే ఎత్తాలి! ఒక్క *a* యే. ✅",
+     "b": [
+      "tap → a"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: type like a bird pecking: *tap and up!* 🐦",
+     "te": "ట్రిక్: పిట్ట గింజ పొడిచినట్టు: *టక్‌మని నొక్కి ఎత్తు!* 🐦",
+     "b": [
+      "tap ⬆️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You want one letter m. What do you do?",
+     "o": [
+      "Press once and lift the finger",
+      "Press and count to ten",
+      "Press with the whole hand"
+     ],
+     "a": 0,
+     "re": "Think how long the finger should stay.",
+     "q_te": "ఒక్క m కావాలి. ఏం చేస్తావు?",
+     "o_te": [
+      "ఒకసారి నొక్కి వేలు ఎత్తడం",
+      "నొక్కి పది లెక్కపెట్టడం",
+      "అరచేతితో నొక్కడం"
+     ],
+     "re_te": "వేలు ఎంతసేపు ఉండాలో ఆలోచించు."
+    },
+    {
+     "q": "Extra letters have come. Which key can rub them out?",
+     "o": [
+      "Backspace",
+      "Shift",
+      "Enter"
+     ],
+     "a": 0,
+     "re": "Which key goes backwards and removes?",
+     "q_te": "ఎక్కువ అక్షరాలు వచ్చాయి. ఏ కీ తుడుస్తుంది?",
+     "o_te": [
+      "Backspace",
+      "Shift",
+      "Enter"
+     ],
+     "re_te": "వెనక్కి వెళ్తూ తీసేసే కీ ఏది?"
+    },
+    {
+     "q": "A book is resting on the keyboard. What may happen?",
+     "o": [
+      "One letter keeps filling the page",
+      "The computer reads the book",
+      "The keys become bigger"
+     ],
+     "a": 0,
+     "re": "A book is pushing a key down. For how long?",
+     "q_te": "కీబోర్డ్ మీద పుస్తకం పెట్టారు. ఏమవ్వొచ్చు?",
+     "o_te": [
+      "ఒకే అక్షరం పేజీ నిండా వస్తూ ఉంటుంది",
+      "కంప్యూటర్ పుస్తకం చదువుతుంది",
+      "కీలు పెద్దవవుతాయి"
+     ],
+     "re_te": "పుస్తకం ఒక కీని ఎంతసేపు నొక్కి ఉంచుతుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Holding Backspace repeats too. It can rub out many letters quickly, so take care. ⌫",
+     "te": "Backspace నొక్కి పట్టుకున్నా అంతే. చాలా అక్షరాలు చకచకా తుడిచేస్తుంది, జాగ్రత్త. ⌫",
+     "b": [
+      "hold ⌫ → ⌫⌫⌫"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bc4",
+   "t": "I chose white and drew – where is my line?",
+   "t_te": "తెల్ల రంగు తీసుకుని గీశాను – నా గీత ఏది?",
+   "kw": "white colour on white page invisible paint class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I am drawing and drawing, but nothing shows. Is the mouse broken? 🖱️",
+     "te": "గీస్తూనే ఉన్నా, ఏమీ కనిపించడం లేదు. మౌస్ పాడైందా? 🖱️",
+     "b": [
+      "⬜ ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at the colour you have chosen.",
+     "te": "నువ్వు ఏ రంగు తీసుకున్నావో చూడు.",
+     "b": [
+      "colour ❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "It is *white*. And my page is white too! 😲",
+     "te": "*తెలుపు*. నా పేజీ కూడా తెల్లగానే ఉంది! 😲",
+     "b": [
+      "white + white"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The line is there, but your eyes cannot tell it from the page.",
+     "te": "గీత ఉంది, కానీ పేజీకీ దానికీ తేడా కంటికి కనిపించదు.",
+     "b": [
+      "same colour → hidden"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I pick blue, and my line shows at once! 🔵",
+     "te": "నీలం తీసుకున్నా, గీత వెంటనే కనిపించింది! 🔵",
+     "b": [
+      "🔵 on ⬜ ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: nothing shows? *Check the colour first.* 🎨",
+     "te": "ట్రిక్: ఏమీ కనిపించట్లేదా? *ముందు రంగు చూడు.* 🎨",
+     "b": [
+      "check colour"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "On a black page, which line is hard to see?",
+     "o": [
+      "A black line",
+      "A yellow line",
+      "A white line"
+     ],
+     "a": 0,
+     "re": "Compare the line's colour with the page.",
+     "q_te": "నల్ల పేజీ మీద ఏ గీత కనిపించడం కష్టం?",
+     "o_te": [
+      "నల్ల గీత",
+      "పసుపు గీత",
+      "తెల్ల గీత"
+     ],
+     "re_te": "గీత రంగుని పేజీ రంగుతో పోల్చు."
+    },
+    {
+     "q": "Your typed words are white on a white page. What helps?",
+     "o": [
+      "Change the letter colour",
+      "Type very fast",
+      "Shake the mouse"
+     ],
+     "a": 0,
+     "re": "What is wrong: the typing, or how it looks?",
+     "q_te": "తెల్ల పేజీ మీద తెల్ల అక్షరాలు టైప్ చేశావు. ఏది సాయం?",
+     "o_te": [
+      "అక్షరాల రంగు మార్చడం",
+      "చాలా వేగంగా టైప్ చేయడం",
+      "మౌస్ ఊపడం"
+     ],
+     "re_te": "సమస్య టైప్ చేయడంలోనా, కనిపించడంలోనా?"
+    },
+    {
+     "q": "What should you check when your drawing does not show?",
+     "o": [
+      "The chosen colour",
+      "The chair",
+      "The clock"
+     ],
+     "a": 0,
+     "re": "Think about what makes a line visible.",
+     "q_te": "గీసింది కనిపించకపోతే ఏం చూడాలి?",
+     "o_te": [
+      "తీసుకున్న రంగు",
+      "కుర్చీ",
+      "గడియారం"
+     ],
+     "re_te": "గీత కనిపించేలా చేసేది ఏమిటో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "White chalk shows well on a black board for the same reason: the two colours differ. 🖍️",
+     "te": "నల్ల బోర్డు మీద తెల్ల సుద్ద బాగా కనిపించేదీ అందుకే: రెండు రంగులు వేరు. 🖍️",
+     "b": [
+      "different → seen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r171bc5",
+   "t": "My mouse is at the table edge – how do I go more?",
+   "t_te": "మౌస్ టేబుల్ అంచుకి వచ్చేసింది – ఇంకా ఎలా జరపాలి?",
+   "kw": "mouse lift and place again pointer edge class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The arrow must go further right, but my mouse has reached the table edge! 🖱️",
+     "te": "బాణం ఇంకా కుడికి వెళ్ళాలి, కానీ మౌస్ టేబుల్ అంచుకి వచ్చేసింది! 🖱️",
+     "b": [
+      "🖱️ | edge"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Lift the mouse up, put it back in the middle, and move right again.",
+     "te": "మౌస్‌ని పైకి ఎత్తి, మళ్ళీ మధ్యలో పెట్టి, కుడికి జరుపు.",
+     "b": [
+      "⬆️ ⬅️ ⬇️ ➡️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Will the arrow come back to the left when I carry the mouse? 😯",
+     "te": "మౌస్‌ని వెనక్కి తెస్తుంటే బాణం కూడా ఎడమకి వచ్చేస్తుందా? 😯",
+     "b": [
+      "❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. A usual mouse feels movement by looking at the surface under it. In the air it sees no movement, so the arrow waits.",
+     "te": "రాదు. మామూలు మౌస్ కింద ఉన్న తలాన్ని చూసి కదలిక తెలుసుకుంటుంది. గాల్లో ఉంటే దానికి కదలిక కనిపించదు, బాణం అక్కడే ఆగుతుంది.",
+     "b": [
+      "in air → arrow waits"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I can walk the arrow far: move, lift, move! 👣",
+     "te": "అంటే బాణాన్ని దూరం నడిపించొచ్చు: జరుపు, ఎత్తు, జరుపు! 👣",
+     "b": [
+      "move, lift, move"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: at the edge? *Lift, go back, move again.* 🔁",
+     "te": "ట్రిక్: అంచుకి వచ్చావా? *ఎత్తు, వెనక్కి పెట్టు, మళ్ళీ జరుపు.* 🔁",
+     "b": [
+      "lift → back → move"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The mouse reaches the left edge but the arrow must go more left. What do you do?",
+     "o": [
+      "Lift it and place it in the middle again",
+      "Push it off the table",
+      "Change the computer"
+     ],
+     "a": 0,
+     "re": "How can the hand get more room?",
+     "q_te": "మౌస్ ఎడమ అంచుకి వచ్చింది, బాణం ఇంకా ఎడమకి వెళ్ళాలి. ఏం చేస్తావు?",
+     "o_te": [
+      "ఎత్తి మళ్ళీ మధ్యలో పెట్టడం",
+      "టేబుల్ కిందకి తోయడం",
+      "కంప్యూటర్ మార్చడం"
+     ],
+     "re_te": "చేతికి మళ్ళీ చోటు ఎలా దొరుకుతుంది?"
+    },
+    {
+     "q": "You carry the mouse in the air. What does the arrow usually do?",
+     "o": [
+      "It stays where it is",
+      "It flies off the screen",
+      "It follows in circles"
+     ],
+     "a": 0,
+     "re": "Can the mouse see the table from up there?",
+     "q_te": "మౌస్‌ని గాల్లో పట్టుకుని కదిపితే బాణం సాధారణంగా ఏం చేస్తుంది?",
+     "o_te": [
+      "ఉన్నచోటే ఉంటుంది",
+      "స్క్రీన్ బయటికి ఎగిరిపోతుంది",
+      "గుండ్రంగా తిరుగుతుంది"
+     ],
+     "re_te": "అంత పైనుంచి మౌస్‌కి టేబుల్ కనిపిస్తుందా?"
+    },
+    {
+     "q": "What moves the arrow on the screen?",
+     "o": [
+      "Sliding the mouse on the table",
+      "Looking at the mouse",
+      "Talking to the mouse"
+     ],
+     "a": 0,
+     "re": "Think what your hand does.",
+     "q_te": "స్క్రీన్ మీద బాణాన్ని ఏది కదుపుతుంది?",
+     "o_te": [
+      "టేబుల్ మీద మౌస్‌ని జరపడం",
+      "మౌస్‌ని చూడటం",
+      "మౌస్‌తో మాట్లాడటం"
+     ],
+     "re_te": "నీ చెయ్యి ఏం చేస్తుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A laptop touchpad works the same way: lift your finger and begin again in the middle. 💻",
+     "te": "ల్యాప్‌టాప్ touchpad కూడా అంతే: వేలు ఎత్తి మళ్ళీ మధ్యలో మొదలుపెట్టు. 💻",
+     "b": [
+      "lift finger ↩️"
+     ]
+    }
+   ]
+  }
+ ]
+}
