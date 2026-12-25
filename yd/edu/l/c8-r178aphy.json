@@ -1,0 +1,578 @@
+{
+ "id": "c8-r178aphy",
+ "ls": [
+  {
+   "id": "c8-r178ap1",
+   "t": "A light ray makes 30° with a mirror: is that the angle of reflection?",
+   "t_te": "కాంతి కిరణం అద్దంతో 30° చేస్తే పరావర్తన కోణం 30° యేనా?",
+   "kw": "reflection angle of incidence normal 30 60 degrees light class 8 physics trap",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A ray hits a flat mirror, making 30° with the mirror. So it reflects at 30°, right? 🪞",
+     "te": "ఒక కిరణం సమతల అద్దంతో 30° చేస్తూ పడింది. అంటే పరావర్తన కోణం 30° కదా?",
+     "b": [
+      "30° with mirror"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Careful! Physics measures from the *normal* (లంబం), a line standing straight up from the mirror.",
+     "te": "జాగ్రత్త! భౌతిక శాస్త్రంలో కోణాన్ని *లంబం* (normal) నుంచి కొలుస్తారు. అది అద్దంపై నిటారుగా గీసిన గీత.",
+     "a": [
+      "normal ⟂ mirror"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The normal makes 90° with the mirror.",
+     "te": "లంబం అద్దంతో 90° చేస్తుంది.",
+     "b": [
+      "90°"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the *angle of incidence* (పతన కోణం) is 90 − 30 = 60°. The angle of reflection is also 60°.",
+     "te": "కాబట్టి *పతన కోణం* (angle of incidence) 90 − 30 = 60°. పరావర్తన కోణం కూడా 60°.",
+     "a": [
+      "i = r = 60°"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then the angle between the two rays is 120°.",
+     "te": "అయితే రెండు కిరణాల మధ్య కోణం 120°.",
+     "b": [
+      "60° + 60°"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *first draw the normal, then measure.*",
+     "te": "ట్రిక్: *ముందు లంబం గీయి, తర్వాత కొలువు.*",
+     "b": [
+      "i = r"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A ray makes 20° with the mirror. The angle of reflection is?",
+     "o": [
+      "70°",
+      "20°",
+      "90°"
+     ],
+     "a": 0,
+     "re": "Measure from the upright line.",
+     "q_te": "కిరణం అద్దంతో 20° చేస్తే పరావర్తన కోణం?",
+     "o_te": [
+      "70°",
+      "20°",
+      "90°"
+     ],
+     "re_te": "నిటారు గీత నుంచి కొలువు."
+    },
+    {
+     "q": "The angle of incidence is measured between the ray and the?",
+     "o": [
+      "Normal",
+      "Mirror surface",
+      "Table"
+     ],
+     "a": 0,
+     "re": "Recall where physics starts measuring from.",
+     "q_te": "పతన కోణం కిరణానికీ దేనికీ మధ్య?",
+     "o_te": [
+      "లంబం",
+      "అద్దం తలం",
+      "బల్ల"
+     ],
+     "re_te": "భౌతిక శాస్త్రంలో కొలత ఎక్కడి నుంచి మొదలుపెడతారో గుర్తు చేసుకో."
+    },
+    {
+     "q": "A ray falls straight along the normal. It goes?",
+     "o": [
+      "Straight back",
+      "Along the mirror",
+      "At 45°"
+     ],
+     "a": 0,
+     "re": "What is its angle of incidence?",
+     "q_te": "కిరణం లంబం వెంటే పడితే ఎటు వెళ్తుంది?",
+     "o_te": [
+      "నేరుగా వెనక్కి",
+      "అద్దం వెంట",
+      "45° లో"
+     ],
+     "re_te": "అప్పుడు పతన కోణం ఎంతో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a carrom coin bouncing off the side nearly follows the same equal-angle idea.",
+     "te": "పుస్తకం దాటి: క్యారమ్ కాయిన్ అంచుకు తగిలి తిరిగేటప్పుడు దాదాపు ఇలాగే సమాన కోణాలు కనిపిస్తాయి.",
+     "b": [
+      "equal angles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ap2",
+   "t": "1200 vibrations in a minute: how many hertz is that?",
+   "t_te": "నిమిషానికి 1200 కంపనాలు: ఎన్ని హెర్ట్జ్?",
+   "kw": "frequency hertz per second time period vibrations per minute sound class 8 physics units",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A string shakes 1200 times in one minute. So its frequency is 1200 Hz? 🎸",
+     "te": "ఒక తీగ నిమిషంలో 1200 సార్లు కంపించింది. అంటే పౌనఃపున్యం 1200 Hz యేనా?",
+     "b": [
+      "1200 per minute"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. *Frequency* (పౌనఃపున్యం) in hertz counts vibrations in one *second*.",
+     "te": "కాదు. హెర్ట్జ్‌లో *పౌనఃపున్యం* (frequency) అంటే ఒక్క *సెకనులో* కంపనాల సంఖ్య.",
+     "a": [
+      "Hz = per second"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "One minute is 60 seconds, so 1200 ÷ 60 = 20.",
+     "te": "నిమిషం అంటే 60 సెకన్లు, కాబట్టి 1200 ÷ 60 = 20.",
+     "b": [
+      "f = 20 Hz"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Time for one vibration is the *time period* (ఆవర్తన కాలం): 1 ÷ 20 = 0.05 second.",
+     "te": "ఒక కంపనానికి పట్టే సమయం *ఆవర్తన కాలం* (time period): 1 ÷ 20 = 0.05 సెకను.",
+     "a": [
+      "T = 1/f = 0.05 s"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *hertz means 'each second', so change minutes first.*",
+     "te": "ట్రిక్: *హెర్ట్జ్ అంటే 'ప్రతి సెకనుకు', ముందు నిమిషాలు మార్చు.*",
+     "b": [
+      "f = count ÷ seconds"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "600 vibrations in one minute is?",
+     "o": [
+      "10 Hz",
+      "600 Hz",
+      "60 Hz"
+     ],
+     "a": 0,
+     "re": "Change the minute into seconds.",
+     "q_te": "నిమిషంలో 600 కంపనాలు అంటే?",
+     "o_te": [
+      "10 Hz",
+      "600 Hz",
+      "60 Hz"
+     ],
+     "re_te": "నిమిషాన్ని సెకన్లలోకి మార్చు."
+    },
+    {
+     "q": "Frequency is 50 Hz. The time period is?",
+     "o": [
+      "0.02 s",
+      "50 s",
+      "0.5 s"
+     ],
+     "a": 0,
+     "re": "Divide one by the frequency.",
+     "q_te": "పౌనఃపున్యం 50 Hz. ఆవర్తన కాలం?",
+     "o_te": [
+      "0.02 s",
+      "50 s",
+      "0.5 s"
+     ],
+     "re_te": "1 ను పౌనఃపున్యంతో భాగించు."
+    },
+    {
+     "q": "The unit of frequency is?",
+     "o": [
+      "Hertz",
+      "Second",
+      "Metre"
+     ],
+     "a": 0,
+     "re": "It is named for 'how many each second'.",
+     "q_te": "పౌనఃపున్యం ప్రమాణం?",
+     "o_te": [
+      "హెర్ట్జ్",
+      "సెకను",
+      "మీటర్"
+     ],
+     "re_te": "'సెకనుకు ఎన్ని' అనేదాన్ని కొలిచే ప్రమాణం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: people can usually hear about 20 Hz to 20,000 Hz, so 20 Hz is near the lowest edge.",
+     "te": "పుస్తకం దాటి: మనుషులు సాధారణంగా సుమారు 20 Hz నుంచి 20,000 Hz వరకు వినగలరు.",
+     "b": [
+      "≈ 20 to 20,000 Hz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ap3",
+   "t": "How heavy does a force of 1 newton feel?",
+   "t_te": "1 న్యూటన్ బలం చేతిలో ఎంత బరువుగా అనిపిస్తుంది?",
+   "kw": "newton unit of force weight 100 g apple 1 kg 9.8 N class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The book says force is measured in newtons. But how big is one newton? 🍎",
+     "te": "బలాన్ని న్యూటన్లలో కొలుస్తారని పుస్తకంలో ఉంది. ఒక న్యూటన్ అంటే ఎంత?",
+     "b": [
+      "1 N = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Hold a small apple of about 100 grams. Your hand pushes up with about 1 *newton* (N).",
+     "te": "సుమారు 100 గ్రాముల చిన్న ఆపిల్ చేతిలో పట్టుకో. నీ చేయి సుమారు 1 *న్యూటన్* (N) బలంతో పైకి నెడుతుంది.",
+     "a": [
+      "100 g → ≈ 1 N"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So a 1 kg packet of rice pulls down with about 10 N!",
+     "te": "అంటే 1 కిలో బియ్యం ప్యాకెట్ సుమారు 10 N తో కిందికి లాగుతుంది!",
+     "b": [
+      "1 kg → ≈ 10 N"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "More exactly, 9.8 N. Kilogram tells the *mass* (ద్రవ్యరాశి); newton tells the force, here the *weight* (భారం).",
+     "te": "ఖచ్చితంగా చెప్పాలంటే 9.8 N. కిలోగ్రామ్ *ద్రవ్యరాశిని* (mass) చెబుతుంది; న్యూటన్ బలాన్ని, ఇక్కడ *భారాన్ని* (weight) చెబుతుంది.",
+     "a": [
+      "1 kg weighs ≈ 9.8 N"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *one small apple, one newton.*",
+     "te": "ట్రిక్: *ఒక చిన్న ఆపిల్, ఒక న్యూటన్.*",
+     "b": [
+      "🍎 ≈ 1 N"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "About how much does a 2 kg bag pull down?",
+     "o": [
+      "20 N",
+      "2 N",
+      "200 N"
+     ],
+     "a": 0,
+     "re": "Start from what 1 kg pulls.",
+     "q_te": "2 కిలోల సంచి సుమారు ఎంత బలంతో లాగుతుంది?",
+     "o_te": [
+      "20 N",
+      "2 N",
+      "200 N"
+     ],
+     "re_te": "1 కిలో లాగే బలం నుంచి మొదలుపెట్టు."
+    },
+    {
+     "q": "Which is the unit of force?",
+     "o": [
+      "Newton",
+      "Kilogram",
+      "Litre"
+     ],
+     "a": 0,
+     "re": "Recall the apple in the hand.",
+     "q_te": "బలానికి ప్రమాణం ఏది?",
+     "o_te": [
+      "న్యూటన్",
+      "కిలోగ్రామ్",
+      "లీటర్"
+     ],
+     "re_te": "చేతిలోని ఆపిల్ గుర్తు చేసుకో."
+    },
+    {
+     "q": "Weight is a kind of?",
+     "o": [
+      "Force",
+      "Length",
+      "Time"
+     ],
+     "a": 0,
+     "re": "The earth pulls the object.",
+     "q_te": "భారం ఒక రకమైన?",
+     "o_te": [
+      "బలం",
+      "పొడవు",
+      "సమయం"
+     ],
+     "re_te": "భూమి వస్తువును లాగుతుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a spring balance can show newtons directly. Ask your teacher to let you hang a pencil box.",
+     "te": "పుస్తకం దాటి: స్ప్రింగ్ త్రాసు న్యూటన్లను నేరుగా చూపగలదు. టీచర్‌ని అడిగి పెన్సిల్ బాక్స్ వేలాడదీసి చూడు.",
+     "b": [
+      "spring balance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ap4",
+   "t": "50 N one way, 30 N the other: what does the box feel?",
+   "t_te": "ఒకవైపు 50 N, ఎదురుగా 30 N: పెట్టెపై ఫలిత బలం ఎంత?",
+   "kw": "net force resultant opposite directions same direction 50 N 30 N class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I push a box right with 50 N. My friend pushes it left with 30 N. Is that 80 N? 📦",
+     "te": "నేను పెట్టెను కుడివైపుకు 50 N తో, నా స్నేహితుడు ఎడమవైపుకు 30 N తో నెట్టాం. మొత్తం 80 N ఆ?",
+     "b": [
+      "50 → ← 30"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Forces have *direction* (దిశ). Opposite pushes cancel a part of each other.",
+     "te": "బలాలకు *దిశ* (direction) ఉంటుంది. ఎదురెదురు బలాలు కొంతవరకు ఒకదాన్నొకటి రద్దు చేస్తాయి.",
+     "a": [
+      "opposite → subtract"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 50 − 30 = 20 N, towards the right.",
+     "te": "అంటే 50 − 30 = 20 N, కుడివైపుకు.",
+     "b": [
+      "net = 20 N →"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "This is the *net force* (ఫలిత బలం). If both of us push right, then it is 50 + 30 = 80 N.",
+     "te": "దీన్ని *ఫలిత బలం* (net force) అంటారు. ఇద్దరం కుడివైపుకే నెడితే 50 + 30 = 80 N.",
+     "a": [
+      "same way → add"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *same way add, opposite way subtract.*",
+     "te": "ట్రిక్: *ఒకే దిశ కూడు, ఎదురు దిశ తీసేయ్.*",
+     "b": [
+      "→→ + · →← −"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "40 N east and 15 N west. Net force?",
+     "o": [
+      "25 N east",
+      "55 N east",
+      "25 N west"
+     ],
+     "a": 0,
+     "re": "The two are opposite; the bigger one wins the direction.",
+     "q_te": "తూర్పుకు 40 N, పడమరకు 15 N. ఫలిత బలం?",
+     "o_te": [
+      "25 N తూర్పుకు",
+      "55 N తూర్పుకు",
+      "25 N పడమరకు"
+     ],
+     "re_te": "ఎదురు బలాలు; పెద్ద బలం దిశను చూడు."
+    },
+    {
+     "q": "Two pushes of 10 N in the same direction give?",
+     "o": [
+      "20 N",
+      "15 N",
+      "10 N"
+     ],
+     "a": 0,
+     "re": "They help each other.",
+     "q_te": "ఒకే దిశలో రెండు 10 N బలాలు ఇస్తే?",
+     "o_te": [
+      "20 N",
+      "15 N",
+      "10 N"
+     ],
+     "re_te": "రెండూ ఒకదానికొకటి సాయం చేస్తాయి."
+    },
+    {
+     "q": "Besides its size, a force also has?",
+     "o": [
+      "Direction",
+      "Colour",
+      "Smell"
+     ],
+     "a": 0,
+     "re": "Think of which way you push.",
+     "q_te": "పరిమాణంతో పాటు బలానికి ఇంకేముంటుంది?",
+     "o_te": [
+      "దిశ",
+      "రంగు",
+      "వాసన"
+     ],
+     "re_te": "నువ్వు ఎటు నెడుతున్నావో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: two people moving a cot do best when both push the same way.",
+     "te": "పుస్తకం దాటి: మంచం జరిపేటప్పుడు ఇద్దరూ ఒకే వైపుకు నెడితే తేలిక.",
+     "b": [
+      "push together"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ap5",
+   "t": "200 N on 2 m² or 100 N on half a m²: which presses more?",
+   "t_te": "2 m² మీద 200 N, అర m² మీద 100 N: ఏది ఎక్కువ ఒత్తిడి?",
+   "kw": "pressure force divided by area pascal compare numerical class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Box A weighs 200 N and sits on 2 m². Box B weighs 100 N on 0.5 m². A presses harder, surely? 📦",
+     "te": "A పెట్టె భారం 200 N, 2 m² మీద ఉంది. B భారం 100 N, 0.5 m² మీద. A యే ఎక్కువ నొక్కుతుంది కదా?",
+     "b": [
+      "A: 200 N · B: 100 N"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Pressure* (పీడనం) is not only force. It is force on each square metre.",
+     "te": "*పీడనం* (pressure) అంటే బలం మాత్రమే కాదు. ప్రతి చదరపు మీటరుపై పడే బలం.",
+     "a": [
+      "P = F ÷ A"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A: 200 ÷ 2 = 100. B: 100 ÷ 0.5 = 200!",
+     "te": "A: 200 ÷ 2 = 100. B: 100 ÷ 0.5 = 200!",
+     "b": [
+      "100 Pa · 200 Pa"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the lighter box presses twice as hard. The unit is the *pascal* (Pa), one newton on one square metre.",
+     "te": "అంటే తేలికైన పెట్టె రెట్టింపు పీడనం కలిగిస్తుంది. ప్రమాణం *పాస్కల్* (Pa), ఒక చదరపు మీటరుపై ఒక న్యూటన్.",
+     "a": [
+      "1 Pa = 1 N/m²"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *don't compare force, compare force for each square metre.*",
+     "te": "ట్రిక్: *బలాన్ని కాదు, చదరపు మీటరుకు బలాన్ని పోల్చు.*",
+     "b": [
+      "F/A"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "300 N on 3 m² gives a pressure of?",
+     "o": [
+      "100 Pa",
+      "900 Pa",
+      "303 Pa"
+     ],
+     "a": 0,
+     "re": "Share the force over the area.",
+     "q_te": "3 m² మీద 300 N అయితే పీడనం?",
+     "o_te": [
+      "100 Pa",
+      "900 Pa",
+      "303 Pa"
+     ],
+     "re_te": "బలాన్ని వైశాల్యానికి పంచు."
+    },
+    {
+     "q": "Same force, smaller area. The pressure?",
+     "o": [
+      "Increases",
+      "Decreases",
+      "Stays same"
+     ],
+     "a": 0,
+     "re": "Each small part now carries more.",
+     "q_te": "బలం అదే, వైశాల్యం తగ్గితే పీడనం?",
+     "o_te": [
+      "పెరుగుతుంది",
+      "తగ్గుతుంది",
+      "మారదు"
+     ],
+     "re_te": "ప్రతి చిన్న భాగం మీద ఎంత పడుతుందో ఆలోచించు."
+    },
+    {
+     "q": "The unit of pressure is?",
+     "o": [
+      "Pascal",
+      "Newton",
+      "Metre"
+     ],
+     "a": 0,
+     "re": "One newton on one square metre has its own name.",
+     "q_te": "పీడనం ప్రమాణం?",
+     "o_te": [
+      "పాస్కల్",
+      "న్యూటన్",
+      "మీటర్"
+     ],
+     "re_te": "చదరపు మీటరుపై ఒక న్యూటన్‌కు ప్రత్యేక పేరు ఉంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a tractor has wide tyres so that it does not sink into a soft field.",
+     "te": "పుస్తకం దాటి: మెత్తని పొలంలో దిగబడకుండా ట్రాక్టర్‌కు వెడల్పు టైర్లు ఉంటాయి.",
+     "b": [
+      "wide tyre → less pressure"
+     ]
+    }
+   ]
+  }
+ ]
+}

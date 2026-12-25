@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178achem",
+ "ls": [
+  {
+   "id": "c8-r178ac1",
+   "t": "How many atoms are hiding in 3H₂O?",
+   "t_te": "3H₂O లో ఎన్ని పరమాణువులు ఉన్నాయి?",
+   "kw": "count atoms coefficient subscript 3H2O molecules chemical formula class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The board says 3H₂O. I see a 3, an H, a 2 and an O. How many atoms? 💧",
+     "te": "బోర్డు మీద 3H₂O ఉంది. 3, H, 2, O కనిపిస్తున్నాయి. ఎన్ని పరమాణువులు?",
+     "b": [
+      "3H₂O"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The small 2 is a *subscript*: one water *molecule* (అణువు) has 2 H and 1 O.",
+     "te": "చిన్న 2 ని *subscript* అంటారు: ఒక నీటి *అణువు* (molecule) లో 2 H, 1 O.",
+     "a": [
+      "H₂O → 3 atoms"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the big 3 in front?",
+     "te": "ముందున్న పెద్ద 3 ఏమిటి?",
+     "b": [
+      "3 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It means three whole molecules. So H is 3 × 2 = 6, O is 3 × 1 = 3, total 9 *atoms* (పరమాణువులు).",
+     "te": "అంటే మూడు పూర్తి అణువులు. H = 3 × 2 = 6, O = 3 × 1 = 3, మొత్తం 9 *పరమాణువులు* (atoms).",
+     "a": [
+      "6 H + 3 O = 9"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The mistake is giving the 3 only to H. It belongs to the whole formula.",
+     "te": "3 ని H కి మాత్రమే ఇవ్వడం తప్పు. అది మొత్తం ఫార్ములాకు చెందుతుంది.",
+     "b": [
+      "3 × (H₂O)"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *big number multiplies all, small number only its neighbour.*",
+     "te": "ట్రిక్: *పెద్ద అంకె అందరికీ, చిన్న అంకె పక్కవాడికే.*",
+     "b": [
+      "3 × (2 + 1)"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many atoms are in 2CO₂?",
+     "o": [
+      "6",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "re": "Count one molecule first.",
+     "q_te": "2CO₂ లో ఎన్ని పరమాణువులు?",
+     "o_te": [
+      "6",
+      "4",
+      "5"
+     ],
+     "re_te": "ముందు ఒక అణువులో లెక్కించు."
+    },
+    {
+     "q": "In 4NH₃, how many H atoms?",
+     "o": [
+      "12",
+      "7",
+      "3"
+     ],
+     "a": 0,
+     "re": "The front number works on every part.",
+     "q_te": "4NH₃ లో H పరమాణువులు ఎన్ని?",
+     "o_te": [
+      "12",
+      "7",
+      "3"
+     ],
+     "re_te": "ముందు అంకె ప్రతి భాగానికీ వర్తిస్తుంది."
+    },
+    {
+     "q": "In H₂O, the small 2 belongs to?",
+     "o": [
+      "Hydrogen",
+      "Oxygen",
+      "Neither of them"
+     ],
+     "a": 0,
+     "re": "Look at the letter just before it.",
+     "q_te": "H₂O లో చిన్న 2 దేనికి చెందుతుంది?",
+     "o_te": [
+      "హైడ్రోజన్",
+      "ఆక్సిజన్",
+      "దేనికీ కాదు"
+     ],
+     "re_te": "దానికి ముందున్న అక్షరం చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: while balancing equations we change only the front numbers, never the small ones.",
+     "te": "పుస్తకం దాటి: సమీకరణం తుల్యం చేసేటప్పుడు ముందు అంకెలే మారుస్తాం, చిన్నవి కాదు.",
+     "b": [
+      "change front only"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ac6",
+   "t": "Rayon comes from wood: why is it called artificial silk?",
+   "t_te": "రేయాన్ కలప నుంచి వస్తుంది: దాన్ని కృత్రిమ పట్టు అని ఎందుకంటారు?",
+   "kw": "rayon artificial silk wood pulp synthetic fibre chemicals class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My shiny scarf says rayon. It looks like silk. Did a silkworm make it? 🧣",
+     "te": "నా మెరిసే స్కార్ఫ్ మీద rayon అని ఉంది. పట్టులా ఉంది. పట్టు పురుగు చేసిందా?",
+     "b": [
+      "rayon = silk?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Rayon starts as *wood pulp* (కలప గుజ్జు), which has cellulose from trees.",
+     "te": "కాదు. రేయాన్ *కలప గుజ్జు* (wood pulp) నుంచి మొదలవుతుంది; అందులో చెట్ల సెల్యులోజ్ ఉంటుంది.",
+     "a": [
+      "wood → pulp"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Factories treat the pulp with chemicals and push it through tiny holes to make threads.",
+     "te": "కర్మాగారాల్లో గుజ్జును రసాయనాలతో శుద్ధి చేసి, సన్న రంధ్రాల గుండా నెట్టి దారాలు చేస్తారు.",
+     "a": [
+      "pulp → thread"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the start is natural, but the thread is made by people!",
+     "te": "అంటే మొదలు సహజమే, కానీ దారం మనుషులు తయారు చేసింది!",
+     "b": [
+      "natural start, man-made"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. It shines like silk and costs less, so it got the name *artificial silk* (కృత్రిమ పట్టు).",
+     "te": "అవును. పట్టులా మెరుస్తుంది, ధర తక్కువ, అందుకే *కృత్రిమ పట్టు* (artificial silk) అనే పేరు.",
+     "a": [
+      "shiny + cheaper"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *rayon: from tree, by factory, like silk.*",
+     "te": "ట్రిక్: *రేయాన్: చెట్టు నుంచి, ఫ్యాక్టరీలో, పట్టులా.*",
+     "b": [
+      "tree → factory → shine"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Rayon is made from?",
+     "o": [
+      "Wood pulp",
+      "Silkworm cocoons",
+      "Sheep hair"
+     ],
+     "a": 0,
+     "re": "Recall where the story of the scarf's thread began.",
+     "q_te": "రేయాన్ దేనితో తయారవుతుంది?",
+     "o_te": [
+      "కలప గుజ్జు",
+      "పట్టు గూళ్ళు",
+      "గొర్రె బొచ్చు"
+     ],
+     "re_te": "స్కార్ఫ్ దారం కథ ఎక్కడ మొదలైందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why is rayon called man-made?",
+     "o": [
+      "Factories turn pulp into thread",
+      "It grows as thread on trees",
+      "Insects spin it"
+     ],
+     "a": 0,
+     "re": "Ask who makes the thread.",
+     "q_te": "రేయాన్‌ను మనిషి చేసినది అని ఎందుకంటారు?",
+     "o_te": [
+      "ఫ్యాక్టరీలో గుజ్జును దారంగా చేస్తారు",
+      "చెట్లపై దారంగా పెరుగుతుంది",
+      "పురుగులు నేస్తాయి"
+     ],
+     "re_te": "దారాన్ని ఎవరు తయారు చేస్తారో ఆలోచించు."
+    },
+    {
+     "q": "Rayon got its nickname because it is?",
+     "o": [
+      "Shiny like silk",
+      "Hard like iron",
+      "Clear like glass"
+     ],
+     "a": 0,
+     "re": "Think how the scarf looked.",
+     "q_te": "రేయాన్‌కు ఆ పేరు ఎందుకు వచ్చింది?",
+     "o_te": [
+      "పట్టులా మెరుస్తుంది",
+      "ఇనుములా గట్టిది",
+      "గాజులా పారదర్శకం"
+     ],
+     "re_te": "స్కార్ఫ్ ఎలా కనిపించిందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: rayon can be mixed with cotton to make cloth such as bedsheets.",
+     "te": "పుస్తకం దాటి: రేయాన్‌ను నూలుతో కలిపి దుప్పట్ల వంటి బట్టలు చేస్తారు.",
+     "b": [
+      "rayon + cotton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ac3",
+   "t": "One lump of coal: what useful things hide inside?",
+   "t_te": "ఒక బొగ్గు ముక్కలో ఏమేం ఉపయోగపడేవి దాగున్నాయి?",
+   "kw": "coal products coke coal tar coal gas destructive distillation class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Coal is only for burning, isn't it? ⚫",
+     "te": "బొగ్గు కాల్చడానికే కదా?",
+     "b": [
+      "coal → fire only?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not only. Factories heat coal strongly *without air*. Then it cannot burn, so it breaks into parts.",
+     "te": "అంతే కాదు. కర్మాగారాల్లో బొగ్గును *గాలి లేకుండా* బాగా వేడి చేస్తారు. అప్పుడు అది మండదు, భాగాలుగా విడిపోతుంది.",
+     "a": [
+      "heat, no air"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "One part is *coke* (కోక్), a hard, almost pure carbon used in making steel.",
+     "te": "ఒక భాగం *కోక్* (coke): దాదాపు శుద్ధమైన కార్బన్, ఉక్కు తయారీలో వాడతారు.",
+     "a": [
+      "coke → steel"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Another is *coal tar* (బొగ్గు తారు), a thick black liquid used to make dyes, paints and mothballs.",
+     "te": "ఇంకొకటి *బొగ్గు తారు* (coal tar): చిక్కని నల్ల ద్రవం; రంగులు, పెయింట్లు, నాఫ్తలీన్ గోళీల తయారీలో వాడతారు.",
+     "a": [
+      "coal tar → dyes"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the third is *coal gas* (కోల్ గ్యాస్), which can be burnt as fuel!",
+     "te": "మూడోది *కోల్ గ్యాస్* (coal gas), ఇంధనంగా వాడొచ్చు!",
+     "b": [
+      "coal gas → fuel"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *C-T-G: coke, tar, gas.*",
+     "te": "ట్రిక్: *కోక్, తారు, గ్యాస్.*",
+     "b": [
+      "coke · tar · gas"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Coal is heated without air to get?",
+     "o": [
+      "Coke, coal tar and coal gas",
+      "Only ash",
+      "Petrol and diesel"
+     ],
+     "a": 0,
+     "re": "Count the parts the friends talked about.",
+     "q_te": "గాలి లేకుండా బొగ్గును వేడి చేస్తే?",
+     "o_te": [
+      "కోక్, బొగ్గు తారు, కోల్ గ్యాస్",
+      "బూడిద మాత్రమే",
+      "పెట్రోల్, డీజిల్"
+     ],
+     "re_te": "మాటల్లో వచ్చిన భాగాలను లెక్కించు."
+    },
+    {
+     "q": "Which coal product is used in making steel?",
+     "o": [
+      "Coke",
+      "Coal gas",
+      "Mothballs"
+     ],
+     "a": 0,
+     "re": "Which product was linked with a metal industry?",
+     "q_te": "ఉక్కు తయారీలో ఏ బొగ్గు ఉత్పత్తి వాడతారు?",
+     "o_te": [
+      "కోక్",
+      "కోల్ గ్యాస్",
+      "నాఫ్తలీన్ గోళీలు"
+     ],
+     "re_te": "ఏ ఉత్పత్తిని లోహ పరిశ్రమతో కలిపి చెప్పారో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Coal tar is a?",
+     "o": [
+      "Thick black liquid",
+      "Clear gas",
+      "White solid"
+     ],
+     "a": 0,
+     "re": "Recall how the second part was described.",
+     "q_te": "బొగ్గు తారు ఎలా ఉంటుంది?",
+     "o_te": [
+      "చిక్కని నల్ల ద్రవం",
+      "కనిపించని వాయువు",
+      "తెల్ల ఘనపదార్థం"
+     ],
+     "re_te": "రెండో భాగాన్ని ఎలా వర్ణించారో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: coal formed from plants buried millions of years ago, so we should use it with care.",
+     "te": "పుస్తకం దాటి: బొగ్గు లక్షల ఏళ్ళ క్రితం పూడుకుపోయిన మొక్కల నుంచి ఏర్పడింది, అందుకే పొదుపుగా వాడాలి.",
+     "b": [
+      "millions of years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ac4",
+   "t": "A 200 g brass pot: how much of it is copper?",
+   "t_te": "200 గ్రాముల ఇత్తడి చెంబులో రాగి ఎంత?",
+   "kw": "brass alloy copper zinc 70 percent mixture composition grams class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Is brass a new element dug from the ground? 🏺",
+     "te": "ఇత్తడి భూమి నుంచి తవ్వే ఒక మూలకమా?",
+     "b": [
+      "brass = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Brass is an *alloy* (మిశ్రమ లోహం): mainly copper and zinc, melted and mixed.",
+     "te": "కాదు. ఇత్తడి ఒక *మిశ్రమ లోహం* (alloy): ముఖ్యంగా రాగి, జింక్ కరిగించి కలిపినది.",
+     "a": [
+      "Cu + Zn"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "If one brass pot is 70% copper and weighs 200 g?",
+     "te": "ఒక చెంబులో 70% రాగి ఉండి, బరువు 200 గ్రాములైతే?",
+     "b": [
+      "70% of 200 g"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "70 × 200 ÷ 100 = 140 g copper. The other 60 g is zinc. The amounts can differ from pot to pot.",
+     "te": "70 × 200 ÷ 100 = 140 గ్రా రాగి. మిగతా 60 గ్రా జింక్. ఈ పాళ్ళు చెంబును బట్టి మారవచ్చు.",
+     "a": [
+      "140 g + 60 g"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So it is a mixture, because the share of each metal can change.",
+     "te": "ప్రతి లోహం వాటా మారవచ్చు కాబట్టి ఇది మిశ్రమం.",
+     "b": [
+      "mixture"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *alloy = metal mix, share can change.*",
+     "te": "ట్రిక్: *మిశ్రమ లోహం అంటే లోహాల కలయిక, వాటా మారవచ్చు.*",
+     "b": [
+      "70 : 30"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Brass is mainly made of?",
+     "o": [
+      "Copper and zinc",
+      "Iron and carbon",
+      "Gold and silver"
+     ],
+     "a": 0,
+     "re": "Recall the two metals melted together for the pot.",
+     "q_te": "ఇత్తడి ముఖ్యంగా దేనితో తయారవుతుంది?",
+     "o_te": [
+      "రాగి, జింక్",
+      "ఇనుము, కార్బన్",
+      "బంగారం, వెండి"
+     ],
+     "re_te": "చెంబు కోసం కరిగించి కలిపిన రెండు లోహాలను గుర్తు చేసుకో."
+    },
+    {
+     "q": "A 100 g piece is 70% copper. How much is not copper?",
+     "o": [
+      "30 g",
+      "70 g",
+      "170 g"
+     ],
+     "a": 0,
+     "re": "Take the copper away from the whole.",
+     "q_te": "100 గ్రా ముక్కలో 70% రాగి. రాగి కానిది ఎంత?",
+     "o_te": [
+      "30 గ్రా",
+      "70 గ్రా",
+      "170 గ్రా"
+     ],
+     "re_te": "మొత్తం నుంచి రాగిని తీసేయ్."
+    },
+    {
+     "q": "An alloy is a?",
+     "o": [
+      "Mixture",
+      "Single element",
+      "Gas"
+     ],
+     "a": 0,
+     "re": "Its shares are not fixed.",
+     "q_te": "మిశ్రమ లోహం అంటే?",
+     "o_te": [
+      "మిశ్రమం",
+      "ఒకే మూలకం",
+      "వాయువు"
+     ],
+     "re_te": "దానిలో పాళ్ళు స్థిరంగా ఉండవు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: brass makes a clear ringing sound, so it is used for bells and music instruments.",
+     "te": "పుస్తకం దాటి: ఇత్తడి చక్కగా మోగుతుంది, అందుకే గంటలు, వాయిద్యాలలో వాడతారు.",
+     "b": [
+      "bells 🔔"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178ac5",
+   "t": "How long a wire can one gram of gold make?",
+   "t_te": "ఒక గ్రాము బంగారంతో ఎంత పొడవు తీగ తీయొచ్చు?",
+   "kw": "ductility gold wire one gram about 2 km metals property class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "One gram of gold is smaller than a tiny button. How long a wire can it make? 💛",
+     "te": "ఒక గ్రాము బంగారం చిన్న గుండీ కన్నా చిన్నది. దానితో ఎంత పొడవు తీగ వస్తుంది?",
+     "b": [
+      "1 g gold"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "About 2 *kilometres*! Metals can be drawn into wires. This is called *ductility* (తాంతవత).",
+     "te": "సుమారు 2 *కిలోమీటర్లు*! లోహాలను తీగలుగా సాగదీయొచ్చు. దీన్ని *తాంతవత* (ductility) అంటారు.",
+     "a": [
+      "≈ 2 km"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "That is about 2000 metres from a speck. The wire must be very thin!",
+     "te": "అంటే సుమారు 2000 మీటర్లు. తీగ చాలా సన్నగా ఉండాలి!",
+     "b": [
+      "≈ 2000 m"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. Beating a metal into thin sheets is different: that is *malleability* (రేకులుగా సాగే గుణం).",
+     "te": "అవును. లోహాన్ని కొట్టి పలచని రేకులు చేయడం వేరు: దాన్ని *malleability* (రేకులుగా సాగే గుణం) అంటారు.",
+     "a": [
+      "sheet ≠ wire"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Coal and sulphur can do neither. They break.",
+     "te": "బొగ్గు, గంధకం రెండూ చేయలేవు. విరిగిపోతాయి.",
+     "b": [
+      "non-metal → breaks"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *ductile = draw a wire.*",
+     "te": "ట్రిక్: *డక్టైల్ అంటే తీగ లాగడం.*",
+     "b": [
+      "ductile → wire"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Drawing a metal into wire is called?",
+     "o": [
+      "Ductility",
+      "Malleability",
+      "Rusting"
+     ],
+     "a": 0,
+     "re": "It is about pulling, not beating.",
+     "q_te": "లోహాన్ని తీగగా సాగదీసే గుణం?",
+     "o_te": [
+      "తాంతవత",
+      "రేకులుగా సాగే గుణం",
+      "తుప్పు పట్టడం"
+     ],
+     "re_te": "ఇది కొట్టడం కాదు, లాగడం."
+    },
+    {
+     "q": "About how long a wire can 1 g of gold give?",
+     "o": [
+      "2 km",
+      "2 cm",
+      "2 m"
+     ],
+     "a": 0,
+     "re": "It is far longer than any room.",
+     "q_te": "1 గ్రా బంగారంతో సుమారు ఎంత పొడవు తీగ?",
+     "o_te": [
+      "2 కి.మీ",
+      "2 సెం.మీ",
+      "2 మీ"
+     ],
+     "re_te": "ఏ గది కన్నా చాలా పొడవు."
+    },
+    {
+     "q": "Which one breaks instead of making a wire?",
+     "o": [
+      "Sulphur",
+      "Copper",
+      "Aluminium"
+     ],
+     "a": 0,
+     "re": "Find the non-metal.",
+     "q_te": "తీగ కాకుండా విరిగిపోయేది ఏది?",
+     "o_te": [
+      "గంధకం",
+      "రాగి",
+      "అల్యూమినియం"
+     ],
+     "re_te": "లోహం కానిదాన్ని కనుక్కో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: fine gold wires, thinner than a hair, are used inside many electronic chips.",
+     "te": "పుస్తకం దాటి: వెంట్రుక కన్నా సన్నని బంగారు తీగలను చాలా ఎలక్ట్రానిక్ చిప్‌లలో వాడతారు.",
+     "b": [
+      "inside chips"
+     ]
+    }
+   ]
+  }
+ ]
+}

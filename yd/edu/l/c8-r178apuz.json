@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178apuz",
+ "ls": [
+  {
+   "id": "c8-r178az6",
+   "t": "A pole: 1/3 in mud, 1/4 in water, 5 m above",
+   "t_te": "స్తంభం: 1/3 బురదలో, 1/4 నీళ్ళలో, పైన 5 మీ",
+   "kw": "pole in mud and water fraction of whole length puzzle class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A pole has 1/3 in mud, 1/4 in water and 5 m above the water. How long is it? 🪵",
+     "te": "ఒక స్తంభం 1/3 బురదలో, 1/4 నీళ్ళలో, 5 మీ నీటి పైన ఉంది. దాని పొడవు ఎంత?",
+     "b": [
+      "1/3 · 1/4 · 5 m"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Don't add 5 to the fractions. First find what *fraction* (భిన్నం) is hidden.",
+     "te": "5 ని భిన్నాలతో కలపకు. ముందు దాగి ఉన్న *భిన్నం* ఎంతో చూడు.",
+     "a": [
+      "1/3 + 1/4"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "4/12 + 3/12 = 7/12 is hidden.",
+     "te": "4/12 + 3/12 = 7/12 దాగి ఉంది.",
+     "b": [
+      "7/12"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the part you see is 5/12 of the pole, and that is 5 m.",
+     "te": "అంటే కనిపించేది స్తంభంలో 5/12 భాగం, అదే 5 మీ.",
+     "a": [
+      "5/12 = 5 m"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then 1/12 is 1 m, and the full pole is 12 m.",
+     "te": "అయితే 1/12 భాగం 1 మీ, పూర్తి స్తంభం 12 మీ.",
+     "a": [
+      "12 m"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *find the seen fraction, then match it to the metres.*",
+     "te": "ట్రిక్: *కనిపించే భిన్నం కనుక్కో, దాన్ని మీటర్లతో సరిపోల్చు.*",
+     "b": [
+      "rest = seen"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Half a pole is in mud and 3 m is above. Length?",
+     "o": [
+      "6 m",
+      "3 m",
+      "5 m"
+     ],
+     "a": 0,
+     "re": "Ask what fraction you can see.",
+     "q_te": "స్తంభంలో సగం బురదలో, 3 మీ పైన. పొడవు?",
+     "o_te": [
+      "6 మీ",
+      "3 మీ",
+      "5 మీ"
+     ],
+     "re_te": "కనిపించే భిన్నం ఎంతో ఆలోచించు."
+    },
+    {
+     "q": "1/4 is buried and 1/4 is in water. What fraction shows?",
+     "o": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "a": 0,
+     "re": "Take both hidden parts from one whole.",
+     "q_te": "1/4 మట్టిలో, 1/4 నీళ్ళలో. కనిపించేది?",
+     "o_te": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "re_te": "ఒక మొత్తం నుంచి దాగిన రెండు భాగాలు తీసేయ్."
+    },
+    {
+     "q": "2/5 of a pole is 4 m. The full pole is?",
+     "o": [
+      "10 m",
+      "8 m",
+      "20 m"
+     ],
+     "a": 0,
+     "re": "First find one fifth.",
+     "q_te": "స్తంభంలో 2/5 భాగం 4 మీ. పూర్తి పొడవు?",
+     "o_te": [
+      "10 మీ",
+      "8 మీ",
+      "20 మీ"
+     ],
+     "re_te": "ముందు ఐదో భాగం ఎంతో కనుక్కో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: check your answer: 4 m in mud, 3 m in water and 5 m above make 12 m.",
+     "te": "పుస్తకం దాటి: సరిచూడు: 4 మీ బురద, 3 మీ నీరు, 5 మీ పైన, మొత్తం 12 మీ.",
+     "b": [
+      "4 + 3 + 5 = 12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178az10",
+   "t": "Only a 1 kg and a 3 kg weight: can you weigh 2 kg?",
+   "t_te": "1 కిలో, 3 కిలోల రాళ్ళే ఉన్నాయి: 2 కిలోలు తూయగలవా?",
+   "kw": "balance scale weights 1 kg 3 kg both pans weigh 2 kg puzzle class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The shop has a two-pan balance and only 1 kg and 3 kg weights. A customer wants 2 kg rice! ⚖️",
+     "te": "కొట్లో రెండు పళ్ళేల త్రాసు, 1 కిలో, 3 కిలోల రాళ్ళే ఉన్నాయి. ఒకరికి 2 కిలోల బియ్యం కావాలి!",
+     "b": [
+      "1 kg · 3 kg → 2 kg?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Who said both weights must sit on the same side?",
+     "te": "రెండు రాళ్ళూ ఒకే పక్కన ఉండాలని ఎవరు చెప్పారు?",
+     "a": [
+      "two pans"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Put 3 kg on one pan and 1 kg on the other!",
+     "te": "ఒక పళ్ళెంలో 3 కిలోలు, రెండో దానిలో 1 కిలో పెడతాను!",
+     "b": [
+      "3 | 1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now pour rice beside the 1 kg until it balances. Then 1 + rice = 3, so the rice is 2 kg.",
+     "te": "ఇప్పుడు 1 కిలో పక్కన సమానం అయ్యేదాకా బియ్యం పోయ్. 1 + బియ్యం = 3, అంటే బియ్యం 2 కిలోలు.",
+     "a": [
+      "1 + 2 = 3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So these two weights give 1, 2, 3 and 4 kg.",
+     "te": "అంటే ఈ రెండు రాళ్ళతో 1, 2, 3, 4 కిలోలు తూయొచ్చు.",
+     "a": [
+      "1 · 2 · 3 · 4"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *a weight beside the goods is subtracted.*",
+     "te": "ట్రిక్: *సరుకు పక్కన పెట్టిన రాయి తీసివేత అవుతుంది.*",
+     "b": [
+      "far − near"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Weights 2 kg and 5 kg on opposite pans measure?",
+     "o": [
+      "3 kg",
+      "7 kg",
+      "10 kg"
+     ],
+     "a": 0,
+     "re": "The goods join the lighter side.",
+     "q_te": "2 కిలోలు, 5 కిలోలు ఎదురు పళ్ళేల్లో పెడితే ఎంత తూయొచ్చు?",
+     "o_te": [
+      "3 కిలోలు",
+      "7 కిలోలు",
+      "10 కిలోలు"
+     ],
+     "re_te": "సరుకు తేలిక పక్కన చేరుతుంది."
+    },
+    {
+     "q": "With 1 kg and 3 kg on the same pan, you weigh?",
+     "o": [
+      "4 kg",
+      "2 kg",
+      "3 kg"
+     ],
+     "a": 0,
+     "re": "Now both push down together.",
+     "q_te": "1, 3 కిలోలు ఒకే పళ్ళెంలో పెడితే?",
+     "o_te": [
+      "4 కిలోలు",
+      "2 కిలోలు",
+      "3 కిలోలు"
+     ],
+     "re_te": "ఇప్పుడు రెండూ కలిసి నొక్కుతాయి."
+    },
+    {
+     "q": "A balanced scale means the two pans carry?",
+     "o": [
+      "Equal weight",
+      "Equal number of things",
+      "Equal size of things"
+     ],
+     "a": 0,
+     "re": "Think what makes the beam level.",
+     "q_te": "త్రాసు సమంగా ఉంటే రెండు పళ్ళేల్లో ఏది సమానం?",
+     "o_te": [
+      "బరువు",
+      "వస్తువుల సంఖ్య",
+      "వస్తువుల పరిమాణం"
+     ],
+     "re_te": "కమ్మీ సమంగా ఉండటానికి కారణం ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: with 1, 3 and 9 kg you can weigh every whole kilogram up to 13.",
+     "te": "పుస్తకం దాటి: 1, 3, 9 కిలోల రాళ్ళతో 13 కిలోల వరకు ప్రతి పూర్తి కిలో తూయొచ్చు.",
+     "b": [
+      "1 · 3 · 9 → 13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178az11",
+   "t": "5 bus stops: how many different from-to tickets?",
+   "t_te": "5 బస్ స్టాపులు: ఎక్కడి నుంచి ఎక్కడికి అనే టికెట్లు ఎన్ని రకాలు?",
+   "kw": "bus stops different tickets from to counting order matters 5 times 4 puzzle class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A bus line has 5 stops. How many different from-to tickets can be printed? 🎫",
+     "te": "ఒక బస్ దారిలో 5 స్టాపులు. ఎక్కే చోటు, దిగే చోటుతో ఎన్ని రకాల టికెట్లు ఉంటాయి?",
+     "b": [
+      "5 stops"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Don't list them all. First choose where you get on: 5 choices.",
+     "te": "అన్నీ రాయకు. ముందు ఎక్కడ ఎక్కుతావో ఎంచుకో: 5 అవకాశాలు.",
+     "a": [
+      "from: 5"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then where I get down: any of the other 4.",
+     "te": "తర్వాత ఎక్కడ దిగుతానో: మిగతా 4 లో ఒకటి.",
+     "b": [
+      "to: 4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So 5 × 4 = 20 tickets. A to B and B to A are different tickets.",
+     "te": "కాబట్టి 5 × 4 = 20 టికెట్లు. A నుంచి B, B నుంచి A వేరు వేరు.",
+     "a": [
+      "5 × 4 = 20"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "If one ticket worked both ways, it would be only half: 10.",
+     "te": "ఒకే టికెట్ రెండు వైపులా పనిచేస్తే సగమే: 10.",
+     "b": [
+      "20 ÷ 2 = 10"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *does order matter? if yes, don't halve.*",
+     "te": "ట్రిక్: *వరుస ముఖ్యమా? ముఖ్యమైతే సగం చేయకు.*",
+     "b": [
+      "A→B ≠ B→A"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "4 stops. How many from-to tickets?",
+     "o": [
+      "12",
+      "6",
+      "16"
+     ],
+     "a": 0,
+     "re": "Choose the start, then a different end.",
+     "q_te": "4 స్టాపులు. ఎన్ని రకాల టికెట్లు?",
+     "o_te": [
+      "12",
+      "6",
+      "16"
+     ],
+     "re_te": "ముందు ఎక్కే చోటు, తర్వాత వేరే దిగే చోటు ఎంచుకో."
+    },
+    {
+     "q": "A class picks a monitor and then a helper from 6 children. Ways?",
+     "o": [
+      "30",
+      "15",
+      "12"
+     ],
+     "a": 0,
+     "re": "The two jobs are different, so order counts.",
+     "q_te": "6 మందిలో ఒక మానిటర్, ఒక సహాయకుడు. ఎన్ని విధాలు?",
+     "o_te": [
+      "30",
+      "15",
+      "12"
+     ],
+     "re_te": "రెండు పనులు వేరు, కాబట్టి వరుస లెక్కే."
+    },
+    {
+     "q": "Why is A to B counted apart from B to A?",
+     "o": [
+      "The direction differs",
+      "The bus differs",
+      "The stops are new"
+     ],
+     "a": 0,
+     "re": "Read where each ticket starts.",
+     "q_te": "A నుంచి B, B నుంచి A ఎందుకు వేరు?",
+     "o_te": [
+      "దిశ వేరు",
+      "బస్సు వేరు",
+      "స్టాపులు కొత్తవి"
+     ],
+     "re_te": "ప్రతి టికెట్ ఎక్కడ మొదలవుతుందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: with 10 stops it grows to 90 tickets, far too many to list one by one.",
+     "te": "పుస్తకం దాటి: 10 స్టాపులైతే 90 రకాలు అవుతాయి, ఒక్కొక్కటిగా రాయడం చాలా కష్టం.",
+     "b": [
+      "10 × 9 = 90"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178az8",
+   "t": "Cards in a row share pins: how many pins for 10 cards?",
+   "t_te": "పక్కపక్క కార్డులు పిన్నులు పంచుకుంటే 10 కార్డులకు ఎన్ని పిన్నులు?",
+   "kw": "drawing pins cards in a row shared corners pattern puzzle class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Each drawing on our class board needs 4 pins, one at each corner. So 10 drawings need 40? 📌",
+     "te": "మన తరగతి బోర్డుపై ఒక్కో బొమ్మకు నాలుగు మూలల్లో 4 పిన్నులు కావాలి. 10 బొమ్మలకు 40 యేనా?",
+     "b": [
+      "1 card → 4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not if they sit side by side with edges overlapping a little. Then one pin holds two corners.",
+     "te": "పక్కపక్కన అంచులు కొంచెం కలిపి పెడితే కాదు. అప్పుడు ఒక పిన్ను రెండు మూలలను పట్టుకుంటుంది.",
+     "a": [
+      "shared pins"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "One card takes 4 pins. Two cards take 6, three take 8.",
+     "te": "ఒక కార్డుకు 4, రెండింటికి 6, మూడింటికి 8.",
+     "b": [
+      "4 · 6 · 8"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each new card adds only 2 pins. Picture 2 pins at the left end, then 2 for every card.",
+     "te": "ప్రతి కొత్త కార్డుకు 2 పిన్నులే పెరుగుతాయి. ఎడమ చివర 2, తర్వాత ప్రతి కార్డుకు 2.",
+     "a": [
+      "pins = 2n + 2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "For 10 cards it is 2 × 10 + 2 = 22 pins!",
+     "te": "10 కార్డులకు 2 × 10 + 2 = 22 పిన్నులు!",
+     "b": [
+      "22"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *find what each new one adds, then count the start once.*",
+     "te": "ట్రిక్: *ప్రతి కొత్తది ఎంత పెంచుతుందో చూడు, మొదటిదాన్ని ఒక్కసారి కలుపు.*",
+     "b": [
+      "2n + 2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Pins needed for 6 cards in one overlapping row?",
+     "o": [
+      "14",
+      "24",
+      "12"
+     ],
+     "a": 0,
+     "re": "Start with the end pins, then see what each card adds.",
+     "q_te": "ఒకే వరుసలో కలిపి పెట్టిన 6 కార్డులకు ఎన్ని పిన్నులు?",
+     "o_te": [
+      "14",
+      "24",
+      "12"
+     ],
+     "re_te": "చివరి పిన్నులతో మొదలుపెట్టి, ప్రతి కార్డు ఎంత పెంచుతుందో చూడు."
+    },
+    {
+     "q": "20 pins are used in one such row. How many cards?",
+     "o": [
+      "9",
+      "5",
+      "10"
+     ],
+     "a": 0,
+     "re": "Keep the starting pins aside first.",
+     "q_te": "అలాంటి ఒక వరుసలో 20 పిన్నులు వాడారు. కార్డులు ఎన్ని?",
+     "o_te": [
+      "9",
+      "5",
+      "10"
+     ],
+     "re_te": "ముందు మొదటి పిన్నులను పక్కన పెట్టు."
+    },
+    {
+     "q": "In such a row, one more card needs how many more pins?",
+     "o": [
+      "2",
+      "4",
+      "1"
+     ],
+     "a": 0,
+     "re": "Which corners of the new card are already held?",
+     "q_te": "అలాంటి వరుసలో ఇంకో కార్డుకు ఇంకా ఎన్ని పిన్నులు?",
+     "o_te": [
+      "2",
+      "4",
+      "1"
+     ],
+     "re_te": "కొత్త కార్డులో ఏ మూలలు ఇప్పటికే పట్టుకుని ఉన్నాయి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: writing the rule with n lets you answer for 100 cards in one line.",
+     "te": "పుస్తకం దాటి: n తో సూత్రం రాస్తే 100 కార్డులకు కూడా ఒక్క వరుసలో జవాబు వస్తుంది.",
+     "b": [
+      "n = 100 → 202"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178az5",
+   "t": "From 1:00 to 1:59, how often does the clock read the same backwards?",
+   "t_te": "1:00 నుంచి 1:59 వరకు, వెనక నుంచి చదివినా ఒకేలా ఉండే సమయాలు ఎన్ని?",
+   "kw": "digital clock palindrome times 1:01 1:11 counting puzzle class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The oven clock shows 1:01. It reads the same from both ends! How many such times are there till 1:59? 🕐",
+     "te": "గడియారంలో 1:01 ఉంది. రెండు వైపుల నుంచీ ఒకేలా చదవొచ్చు! 1:59 లోపు ఇలాంటివి ఎన్ని?",
+     "b": [
+      "1:01"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Don't check all 60 minutes. The first digit is 1, so the last digit must be 1.",
+     "te": "60 నిమిషాలూ చూడకు. మొదటి అంకె 1, కాబట్టి చివరి అంకె కూడా 1 కావాలి.",
+     "a": [
+      "1 _ 1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So only the middle digit is free.",
+     "te": "అంటే మధ్య అంకె ఒక్కటే మారుతుంది.",
+     "b": [
+      "middle = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In minutes, the middle digit is the tens digit: 0, 1, 2, 3, 4 or 5.",
+     "te": "నిమిషాల్లో మధ్య అంకె పదుల స్థానం: 0, 1, 2, 3, 4 లేదా 5.",
+     "a": [
+      "0 to 5"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "That gives 1:01, 1:11, 1:21, 1:31, 1:41, 1:51. Six times!",
+     "te": "అవి 1:01, 1:11, 1:21, 1:31, 1:41, 1:51. ఆరు సమయాలు!",
+     "b": [
+      "6 times"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *fix the end digits, then count the middle.*",
+     "te": "ట్రిక్: *చివరి అంకెలు ముందు నిర్ణయించు, తర్వాత మధ్యది లెక్కించు.*",
+     "b": [
+      "ends → middle"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "From 2:00 to 2:59, how many times read the same both ways?",
+     "o": [
+      "6",
+      "10",
+      "5"
+     ],
+     "a": 0,
+     "re": "Ask which digits the middle place can take.",
+     "q_te": "2:00 నుంచి 2:59 వరకు అలాంటి సమయాలు ఎన్ని?",
+     "o_te": [
+      "6",
+      "10",
+      "5"
+     ],
+     "re_te": "మధ్య స్థానంలో ఏ అంకెలు రావచ్చో చూడు."
+    },
+    {
+     "q": "Which time reads the same both ways?",
+     "o": [
+      "3:43",
+      "3:34",
+      "4:34"
+     ],
+     "a": 0,
+     "re": "Compare the first and the last digit.",
+     "q_te": "ఏ సమయం రెండు వైపులా ఒకేలా ఉంటుంది?",
+     "o_te": [
+      "3:43",
+      "3:34",
+      "4:34"
+     ],
+     "re_te": "మొదటి, చివరి అంకెలను పోల్చు."
+    },
+    {
+     "q": "How many 3-digit numbers from 100 to 199 read the same backwards?",
+     "o": [
+      "10",
+      "6",
+      "9"
+     ],
+     "a": 0,
+     "re": "This time no clock limits the middle digit.",
+     "q_te": "100 నుంచి 199 లో వెనక నుంచి చదివినా మారని సంఖ్యలు ఎన్ని?",
+     "o_te": [
+      "10",
+      "6",
+      "9"
+     ],
+     "re_te": "ఈసారి మధ్య అంకెకు గడియారం హద్దు లేదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: such numbers or words are called palindromes.",
+     "te": "పుస్తకం దాటి: ఇలాంటి సంఖ్యలు, పదాలను పాలిండ్రోమ్ అంటారు.",
+     "b": [
+      "121 · 1331"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "id": "c8-r178ama",
+ "ls": [
+  {
+   "id": "c8-r178am1",
+   "t": "What is the smallest number to multiply 392 by to get a cube?",
+   "t_te": "392 ని ఘనంగా మార్చాలంటే ఏ చిన్న సంఖ్యతో గుణించాలి?",
+   "kw": "perfect cube prime factors triplets 392 multiply cubes class 8 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I have 392 tiny blocks. I want one big solid cube, but they don't fit! 🧊",
+     "te": "నా దగ్గర 392 చిన్న దిమ్మెలు ఉన్నాయి. ఒక పెద్ద ఘనం కట్టాలి, కానీ కుదరట్లేదు!",
+     "b": [
+      "392 → cube?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *perfect cube* (ఘన సంఖ్య) has its prime factors in groups of three. Break 392 up.",
+     "te": "*ఘన సంఖ్య* (perfect cube) లో ప్రధాన కారణాంకాలు మూడేసి గుంపులుగా ఉంటాయి. 392 ని విడగొట్టు.",
+     "a": [
+      "392 = 2×2×2×7×7"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The 2s make a group of three. The 7s are only two!",
+     "te": "2 లు మూడు ఉన్నాయి. 7 లు రెండే ఉన్నాయి!",
+     "b": [
+      "2³ × 7²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So give one more 7. Then 392 × 7 = 2744, which is 14 × 14 × 14.",
+     "te": "అయితే ఇంకొక 7 ఇవ్వు. 392 × 7 = 2744, అంటే 14 × 14 × 14.",
+     "a": [
+      "2744 = 14³"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A common slip is multiplying by 2, because 392 is even. That only makes four 2s.",
+     "te": "392 సరి సంఖ్య కదా అని 2 తో గుణిస్తే తప్పు. అప్పుడు 2 లు నాలుగు అవుతాయి.",
+     "b": [
+      "×2 ✗"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *make triplets, fill only the short group.*",
+     "te": "ట్రిక్: *మూడేసి గుంపులు చెయ్, తక్కువున్న గుంపునే నింపు.*",
+     "b": [
+      "3, 3, 3"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "392 × ? is the smallest perfect cube.",
+     "o": [
+      "7",
+      "2",
+      "49"
+     ],
+     "a": 0,
+     "re": "Group the prime factors in threes.",
+     "q_te": "392 × ? అతి చిన్న ఘన సంఖ్య.",
+     "o_te": [
+      "7",
+      "2",
+      "49"
+     ],
+     "re_te": "ప్రధాన కారణాంకాలను మూడేసి చొప్పున గుంపు చెయ్."
+    },
+    {
+     "q": "72 = 2³ × 3². What makes it a cube?",
+     "o": [
+      "3",
+      "2",
+      "9"
+     ],
+     "a": 0,
+     "re": "Which group has fewer than three?",
+     "q_te": "72 = 2³ × 3². ఘనం కావాలంటే దేనితో గుణించాలి?",
+     "o_te": [
+      "3",
+      "2",
+      "9"
+     ],
+     "re_te": "ఏ గుంపులో మూడు కన్నా తక్కువ ఉన్నాయి?"
+    },
+    {
+     "q": "In a perfect cube, each prime factor comes how many times?",
+     "o": [
+      "In threes",
+      "In twos",
+      "Only once"
+     ],
+     "a": 0,
+     "re": "Think of length, width and height.",
+     "q_te": "ఘన సంఖ్యలో ప్రతి ప్రధాన కారణాంకం ఎలా వస్తుంది?",
+     "o_te": [
+      "మూడేసిగా",
+      "రెండేసిగా",
+      "ఒక్కసారే"
+     ],
+     "re_te": "పొడవు, వెడల్పు, ఎత్తు గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: you can divide instead. 392 ÷ 49 = 8, which is also a cube.",
+     "te": "పుస్తకం దాటి: భాగించి కూడా చేయొచ్చు. 392 ÷ 49 = 8, ఇదీ ఘన సంఖ్యే.",
+     "b": [
+      "392 ÷ 49 = 2³"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178am6",
+   "t": "Does zero have a reciprocal?",
+   "t_te": "సున్నాకు గుణకార విలోమం ఉంటుందా?",
+   "kw": "reciprocal multiplicative inverse zero rational numbers division class 8 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The reciprocal of 5 is 1/5. So the reciprocal of 0 is 1/0, right? 🤔",
+     "te": "5 కి విలోమం 1/5. అంటే 0 కి విలోమం 1/0 యేనా?",
+     "b": [
+      "0 → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *reciprocal* (గుణకార విలోమం) is the partner that multiplies with the number to give 1.",
+     "te": "*గుణకార విలోమం* (reciprocal) అంటే ఆ సంఖ్యతో గుణిస్తే 1 ఇచ్చే జత సంఖ్య.",
+     "a": [
+      "a × b = 1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "5 × 1/5 = 1. And 2/3 × 3/2 = 1.",
+     "te": "5 × 1/5 = 1. అలాగే 2/3 × 3/2 = 1.",
+     "b": [
+      "✓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now find 0 × ? = 1. But zero times anything is 0, never 1.",
+     "te": "ఇప్పుడు 0 × ? = 1 కనుక్కో. కానీ సున్నాను దేనితో గుణించినా 0 యే, 1 రాదు.",
+     "a": [
+      "0 × ? = 0"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So 0 has no reciprocal. That is also why we never divide by 0.",
+     "te": "కాబట్టి 0 కి విలోమం లేదు. అందుకే 0 తో భాగించము.",
+     "a": [
+      "1/0 ✗"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *ask 'what times this gives 1?'*",
+     "te": "ట్రిక్: *'దీన్ని దేనితో గుణిస్తే 1 వస్తుంది?' అని అడుగు.*",
+     "b": [
+      "× ? = 1"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which number has no reciprocal?",
+     "o": [
+      "0",
+      "1",
+      "−1"
+     ],
+     "a": 0,
+     "re": "Try to reach 1 by multiplying each.",
+     "q_te": "ఏ సంఖ్యకు గుణకార విలోమం లేదు?",
+     "o_te": [
+      "0",
+      "1",
+      "−1"
+     ],
+     "re_te": "ప్రతిదాన్ని గుణించి 1 వస్తుందో చూడు."
+    },
+    {
+     "q": "The reciprocal of 2/7 is?",
+     "o": [
+      "7/2",
+      "−2/7",
+      "2/7"
+     ],
+     "a": 0,
+     "re": "The product of the pair must be 1.",
+     "q_te": "2/7 విలోమం?",
+     "o_te": [
+      "7/2",
+      "−2/7",
+      "2/7"
+     ],
+     "re_te": "జత లబ్ధం 1 కావాలి."
+    },
+    {
+     "q": "The reciprocal of −4 is?",
+     "o": [
+      "−1/4",
+      "1/4",
+      "4"
+     ],
+     "a": 0,
+     "re": "Two signs must make a positive 1.",
+     "q_te": "−4 విలోమం?",
+     "o_te": [
+      "−1/4",
+      "1/4",
+      "4"
+     ],
+     "re_te": "గుర్తులు కలిసి ధన 1 రావాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: only 1 and −1 are their own reciprocals.",
+     "te": "పుస్తకం దాటి: 1, −1 మాత్రమే తమకు తామే విలోమాలు.",
+     "b": [
+      "1 and −1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178am3",
+   "t": "500 students make a square: how many are left out?",
+   "t_te": "500 మంది విద్యార్థులు చతురస్రంగా నిలబడితే ఎంతమంది మిగులుతారు?",
+   "kw": "square root estimate largest perfect square 500 students rows columns class 8 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "500 students must stand in as many rows as columns for the drill. Will all fit? 🧍",
+     "te": "డ్రిల్‌లో 500 మంది, ఎన్ని అడ్డు వరుసలో అన్నే నిలువు వరుసలుగా నిలబడాలి. అందరూ సరిపోతారా?",
+     "b": [
+      "rows = columns"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That needs a *square number* (వర్గ సంఖ్య). Find the biggest square that is not more than 500.",
+     "te": "దానికి *వర్గ సంఖ్య* (square number) కావాలి. 500 దాటని పెద్ద వర్గం కనుక్కో.",
+     "a": [
+      "n × n ≤ 500"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "20 × 20 is 400. Still room. 23 × 23 is 529, too big.",
+     "te": "20 × 20 = 400. ఇంకా చోటుంది. 23 × 23 = 529, ఎక్కువైపోయింది.",
+     "b": [
+      "400 < 500 < 529"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "22 × 22 = 484. So 22 rows of 22 stand, and 500 − 484 = 16 are left.",
+     "te": "22 × 22 = 484. అంటే 22 వరుసల్లో 22 మంది చొప్పున, మిగిలేది 500 − 484 = 16.",
+     "a": [
+      "500 − 484 = 16"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And to fill 23 rows we would need 29 more students.",
+     "te": "23 వరుసలు నింపాలంటే ఇంకా 29 మంది కావాలి.",
+     "b": [
+      "529 − 500 = 29"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *left out = go down to a square; need more = go up.*",
+     "te": "ట్రిక్: *మిగిలేవారు = కింది వర్గం; కావలసినవారు = పై వర్గం.*",
+     "b": [
+      "↓ left · ↑ add"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "500 students in a solid square. How many are left out?",
+     "o": [
+      "16",
+      "29",
+      "0"
+     ],
+     "a": 0,
+     "re": "Take away the biggest square below 500.",
+     "q_te": "500 మంది చతురస్రంగా. ఎంతమంది మిగులుతారు?",
+     "o_te": [
+      "16",
+      "29",
+      "0"
+     ],
+     "re_te": "500 లోపలి పెద్ద వర్గాన్ని తీసేయ్."
+    },
+    {
+     "q": "130 chairs in a square. The biggest square uses?",
+     "o": [
+      "121",
+      "100",
+      "144"
+     ],
+     "a": 0,
+     "re": "It must not cross 130.",
+     "q_te": "130 కుర్చీలు చతురస్రంగా. పెద్ద చతురస్రంలో ఎన్ని?",
+     "o_te": [
+      "121",
+      "100",
+      "144"
+     ],
+     "re_te": "130 దాటకూడదు."
+    },
+    {
+     "q": "To make 60 into a square by adding, add at least?",
+     "o": [
+      "4",
+      "11",
+      "16"
+     ],
+     "a": 0,
+     "re": "Look for the next square above 60.",
+     "q_te": "60 కి కలిపి వర్గం చేయాలంటే కనీసం ఎంత?",
+     "o_te": [
+      "4",
+      "11",
+      "16"
+     ],
+     "re_te": "60 పైన ఉన్న తరువాతి వర్గం చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: gardeners planting saplings in equal rows and columns use the same sum.",
+     "te": "పుస్తకం దాటి: సమాన వరుసల్లో మొక్కలు నాటేటప్పుడు కూడా ఇదే లెక్క.",
+     "b": [
+      "same sum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178am7",
+   "t": "Is −3² the same as (−3)²?",
+   "t_te": "−3², (−3)² ఒకటేనా?",
+   "kw": "negative number square brackets minus sign order of operations exponents class 8 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "−3² and (−3)² look alike. Both must be 9! ✏️",
+     "te": "−3², (−3)² ఒకేలా ఉన్నాయి. రెండూ 9 యే!",
+     "b": [
+      "−3² ? (−3)²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at the *brackets* (బ్రాకెట్లు). In (−3)², the minus is inside, so it is squared too.",
+     "te": "*బ్రాకెట్లు* చూడు. (−3)² లో మైనస్ లోపల ఉంది, కాబట్టి దాని వర్గం కూడా తీసుకోవాలి.",
+     "a": [
+      "(−3)×(−3) = 9"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And without brackets?",
+     "te": "బ్రాకెట్లు లేకపోతే?",
+     "b": [
+      "−3²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then the *power* (ఘాతం) touches only the 3. Square first, put the minus after: −9.",
+     "te": "అప్పుడు *ఘాతం* (power) 3 కి మాత్రమే. ముందు వర్గం, తర్వాత మైనస్: −9.",
+     "a": [
+      "−(3×3) = −9"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So two tiny brackets change the answer by 18!",
+     "te": "రెండు చిన్న బ్రాకెట్ల వల్ల జవాబులో 18 తేడా!",
+     "b": [
+      "9 − (−9) = 18"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *the power grabs only what it touches.*",
+     "te": "ట్రిక్: *ఘాతం తను తాకినదాన్నే పట్టుకుంటుంది.*",
+     "b": [
+      "( ) inside = squared"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is −5²?",
+     "o": [
+      "−25",
+      "25",
+      "−10"
+     ],
+     "a": 0,
+     "re": "Is the minus inside any bracket?",
+     "q_te": "−5² ఎంత?",
+     "o_te": [
+      "−25",
+      "25",
+      "−10"
+     ],
+     "re_te": "మైనస్ బ్రాకెట్ లోపల ఉందా చూడు."
+    },
+    {
+     "q": "What is (−2)²?",
+     "o": [
+      "4",
+      "−4",
+      "−2"
+     ],
+     "a": 0,
+     "re": "Write the whole bracket two times.",
+     "q_te": "(−2)² ఎంత?",
+     "o_te": [
+      "4",
+      "−4",
+      "−2"
+     ],
+     "re_te": "బ్రాకెట్ మొత్తాన్ని రెండుసార్లు రాయి."
+    },
+    {
+     "q": "Which one equals −16?",
+     "o": [
+      "−4²",
+      "(−4)²",
+      "−4 × 2"
+     ],
+     "a": 0,
+     "re": "Work out each one: what exactly is being squared?",
+     "q_te": "వీటిలో −16 ఏది?",
+     "o_te": [
+      "−4²",
+      "(−4)²",
+      "−4 × 2"
+     ],
+     "re_te": "ప్రతిదాన్నీ లెక్కించు: దేని వర్గం తీస్తున్నామో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: calculators can differ in how they read a minus, so always type the brackets you mean.",
+     "te": "పుస్తకం దాటి: క్యాలిక్యులేటర్లు మైనస్‌ను వేరుగా చదవొచ్చు, అందుకే కావలసిన బ్రాకెట్లు టైప్ చెయ్.",
+     "b": [
+      "type ( )"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r178am5",
+   "t": "Can a regular polygon have an outside angle of 50°?",
+   "t_te": "క్రమ బహుభుజికి 50° బాహ్య కోణం ఉంటుందా?",
+   "kw": "regular polygon exterior angle 360 number of sides 50 degrees quadrilaterals class 8 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I want to draw a shape with equal sides, turning 50° at every corner. ✏️",
+     "te": "సమాన భుజాల ఆకారం గీయాలి. ప్రతి మూలలో 50° తిరగాలి.",
+     "b": [
+      "50° turns ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In a *regular polygon* (క్రమ బహుభుజి) all sides and angles are equal. The turn outside each corner is the *exterior angle* (బాహ్య కోణం).",
+     "te": "*క్రమ బహుభుజి* (regular polygon) లో అన్ని భుజాలు, కోణాలు సమానం. ప్రతి మూల బయట తిరిగే కోణమే *బాహ్య కోణం* (exterior angle).",
+     "a": [
+      "equal turns"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Going once around, all the turns add to 360°. So the sides are 360 ÷ 50.",
+     "te": "ఒకసారి చుట్టూ తిరిగితే మలుపులన్నీ కలిపి 360°. కాబట్టి భుజాలు 360 ÷ 50.",
+     "b": [
+      "360 ÷ 50 = 7.2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A shape cannot have 7.2 sides! So no regular polygon turns 50°.",
+     "te": "7.2 భుజాలు ఉండవు! కాబట్టి 50° తో క్రమ బహుభుజి లేదు.",
+     "a": [
+      "7.2 sides ✗"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And 45° works: 360 ÷ 45 = 8 sides.",
+     "te": "45° అయితే కుదురుతుంది: 360 ÷ 45 = 8 భుజాలు.",
+     "b": [
+      "8 sides ✓"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *360 ÷ turn must be a whole number.*",
+     "te": "ట్రిక్: *360 ÷ బాహ్య కోణం పూర్ణ సంఖ్య కావాలి.*",
+     "b": [
+      "n = 360 ÷ angle"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Each exterior angle is 60°. How many sides?",
+     "o": [
+      "6",
+      "5",
+      "12"
+     ],
+     "a": 0,
+     "re": "Share one full turn equally.",
+     "q_te": "ప్రతి బాహ్య కోణం 60°. భుజాలు ఎన్ని?",
+     "o_te": [
+      "6",
+      "5",
+      "12"
+     ],
+     "re_te": "ఒక పూర్తి మలుపును సమానంగా పంచు."
+    },
+    {
+     "q": "Which exterior angle is possible for a regular polygon?",
+     "o": [
+      "40°",
+      "50°",
+      "70°"
+     ],
+     "a": 0,
+     "re": "Divide the full turn by each and see.",
+     "q_te": "క్రమ బహుభుజికి ఏ బాహ్య కోణం సాధ్యం?",
+     "o_te": [
+      "40°",
+      "50°",
+      "70°"
+     ],
+     "re_te": "ప్రతిదానితో పూర్తి మలుపును భాగించి చూడు."
+    },
+    {
+     "q": "A regular pentagon has an exterior angle of?",
+     "o": [
+      "72°",
+      "60°",
+      "108°"
+     ],
+     "a": 0,
+     "re": "Count its sides, then share the turn.",
+     "q_te": "క్రమ పంచభుజి బాహ్య కోణం?",
+     "o_te": [
+      "72°",
+      "60°",
+      "108°"
+     ],
+     "re_te": "భుజాలు లెక్కించి, మలుపును పంచు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: the inside and outside angles at a corner make 180°, so an 8-sided one has 135° inside.",
+     "te": "పుస్తకం దాటి: ఒక మూలలో లోపలి, బాహ్య కోణాల మొత్తం 180°. అందుకే 8 భుజాల ఆకారంలో లోపలి కోణం 135°.",
+     "b": [
+      "180 − 45 = 135"
+     ]
+    }
+   ]
+  }
+ ]
+}
