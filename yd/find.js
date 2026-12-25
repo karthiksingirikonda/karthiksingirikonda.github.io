@@ -47,7 +47,7 @@ function wire(){const q=$i('#ydFQ'),m=$i('#ydFM'),g=$i('#ydFMsg');if(!q)return;q
 const day=()=>Math.floor((Date.now()+198e5)/864e5),tk=()=>'ydToday_'+CHILD.id;
 function pickOf(L,seed){return L.length?L[(seed*7919+L.length*31)%L.length]:null}
 async function today(){const A=await all(),d=day();let o=null;try{o=JSON.parse(localStorage.getItem(tk())||'null')}catch(e){}
- if(!o||o.d!==d||!(o.p||[]).length){const free=k=>A.filter(x=>x.k===k&&!x.seen()),cl=dit()?'lkg':'c4';
+ if(!o||o.d!==d||!(o.p||[]).length){const free=k=>A.filter(x=>x.k===k&&!x.seen()),cl=eduMyCl();
   const les=A.filter(x=>x.k==='edu'&&x.c===cl&&!x.seen()),oth=dit()?['proverbs','htw']:['history','htw','proverbs','stories'],k4=oth[d%oth.length];
   const p=[pickOf(free('ex'),d),dit()?free('st')[0]:pickOf(free(d%2?'st':'epics'),d),pickOf(les,d),pickOf(free(k4),d)].filter(Boolean).map(x=>x.open);if(p.length<3)return null;o={d,p};try{localStorage.setItem(tk(),JSON.stringify(o))}catch(e){}}
  return o.p.map(f=>A.find(x=>x.open===f)).filter(Boolean)}
