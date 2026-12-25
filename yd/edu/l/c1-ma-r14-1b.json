@@ -1,0 +1,570 @@
+{
+ "id": "c1-ma-r14-1b",
+ "ls": [
+  {
+   "id": "c1-r141bm1",
+   "t": "52, 51, 50 … what comes next going back?",
+   "t_te": "52, 51, 50 … వెనక్కి వెళ్తే తర్వాత ఏది?",
+   "kw": "count backwards over a ten 50 to 49 class 1 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Counting back: 52, 51, 50 and then … 40! 🚀",
+     "te": "వెనక్కి లెక్క: 52, 51, 50, తర్వాత … 40! 🚀",
+     "b": [
+      "50 → 40 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Going back means *1 less* each time, not 10 less.",
+     "te": "వెనక్కి అంటే ప్రతిసారీ *1 తక్కువ*, 10 తక్కువ కాదు.",
+     "b": [
+      "−1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "1 less than 50 is in the *forties* family, the last one: 49.",
+     "te": "50 కన్నా 1 తక్కువ *40ల* కుటుంబంలో చివరిది: 49.",
+     "b": [
+      "40 … 48 49 | 50"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So it goes 52, 51, 50, 49, 48!",
+     "te": "అంటే 52, 51, 50, 49, 48!",
+     "b": [
+      "52 → 51 → 50 → 49"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *after a round number going back comes a 9.* 9️⃣",
+     "te": "ట్రిక్: *వెనక్కి వెళ్తూ, సున్నాతో ముగిసే అంకె దాటగానే 9తో ముగిసే అంకె వస్తుంది.* 9️⃣",
+     "b": [
+      "…0 → …9"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "62, 61, 60, __",
+     "o": [
+      "59",
+      "50",
+      "69"
+     ],
+     "a": 0,
+     "re": "Take just one step back from the last number.",
+     "q_te": "62, 61, 60, __",
+     "o_te": [
+      "59",
+      "50",
+      "69"
+     ],
+     "re_te": "చివరి అంకె నుంచి ఒక్క అడుగే వెనక్కి వెయ్యి."
+    },
+    {
+     "q": "31, 30, __",
+     "o": [
+      "29",
+      "20",
+      "39"
+     ],
+     "a": 0,
+     "re": "Which family comes just before the thirties?",
+     "q_te": "31, 30, __",
+     "o_te": [
+      "29",
+      "20",
+      "39"
+     ],
+     "re_te": "30ల ముందు ఏ కుటుంబం వస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "What is 1 less than 80?",
+     "o": [
+      "79",
+      "70",
+      "81"
+     ],
+     "a": 0,
+     "re": "Count up to 80 slowly and notice who stands just before it.",
+     "q_te": "80 కన్నా 1 తక్కువ ఎంత?",
+     "o_te": [
+      "79",
+      "70",
+      "81"
+     ],
+     "re_te": "80 దాకా మెల్లగా లెక్కపెట్టి, దాని ముందు ఎవరున్నారో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Rockets count backwards before they fly! 🚀",
+     "te": "రాకెట్లు ఎగిరే ముందు వెనక్కి లెక్కపెడతారు! 🚀",
+     "b": [
+      "3 2 1 🚀"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bm2",
+   "t": "6 + 7 – can twins help you add?",
+   "t_te": "6 + 7 – కవల అంకెలు కలపడానికి సాయం చేస్తాయా?",
+   "kw": "doubles plus one near doubles 6 plus 7 mental addition class 1 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "6 + 7! Must I count seven more on my fingers? 🖐️",
+     "te": "6 + 7! వేళ్ళ మీద ఇంకా ఏడు లెక్కపెట్టాలా? 🖐️",
+     "b": [
+      "6 + 7 = ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Twins are easy to remember: 5 + 5 = 10, *6 + 6 = 12*.",
+     "te": "ఒకేలాంటి రెండు అంకెలు బాగా గుర్తుంటాయి: 5 + 5 = 10, *6 + 6 = 12*.",
+     "b": [
+      "👯 6 + 6 = 12"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "7 is just 6 and 1 more. So 6 + 7 is 6 + 6 and 1 more.",
+     "te": "7 అంటే 6కి ఇంకో 1. కాబట్టి 6 + 7 అంటే 6 + 6, పైన ఇంకో 1.",
+     "b": [
+      "7 = 6 + 1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "12 and 1 more is 13! So fast! ✅",
+     "te": "12కి ఇంకో 1 అంటే 13! భలే తొందరగా! ✅",
+     "b": [
+      "12 + 1 = 13"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *next-door numbers? Double the small one, add 1.* 👯",
+     "te": "ట్రిక్: *పక్కపక్క అంకెలా? చిన్నదాన్ని రెండుసార్లు కలిపి, 1 కలుపు.* 👯",
+     "b": [
+      "👯 + 1"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "5 + 6 = __",
+     "o": [
+      "11",
+      "10",
+      "12"
+     ],
+     "a": 0,
+     "re": "Start with the twins of the smaller number.",
+     "q_te": "5 + 6 = __",
+     "o_te": [
+      "11",
+      "10",
+      "12"
+     ],
+     "re_te": "చిన్న అంకెని దానితోనే కలిపి మొదలుపెట్టు."
+    },
+    {
+     "q": "8 + 9 = __",
+     "o": [
+      "17",
+      "16",
+      "18"
+     ],
+     "a": 0,
+     "re": "Which twin sum is nearest? Then see how much is left to add.",
+     "q_te": "8 + 9 = __",
+     "o_te": [
+      "17",
+      "16",
+      "18"
+     ],
+     "re_te": "దగ్గర్లో ఉన్న ఏ కవల కూడిక తెలుసు? తర్వాత ఇంకా ఎంత కలపాలో చూడు."
+    },
+    {
+     "q": "Which way works for 4 + 5?",
+     "o": [
+      "4 + 4, then 1 more",
+      "4 + 4, then 1 less",
+      "5 + 5, then 1 more"
+     ],
+     "a": 0,
+     "re": "Compare 5 with 4. Is it bigger or smaller?",
+     "q_te": "4 + 5కి సరైన పద్ధతి ఏది?",
+     "o_te": [
+      "4 + 4, తర్వాత 1 కలపాలి",
+      "4 + 4, తర్వాత 1 తీయాలి",
+      "5 + 5, తర్వాత 1 కలపాలి"
+     ],
+     "re_te": "5ని 4తో పోల్చు. పెద్దదా, చిన్నదా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Use two hands with a friend to show twins: 3 and 3, 4 and 4! 🤝",
+     "te": "ఫ్రెండ్‌తో కలిసి వేళ్ళతో కవలలు చూపించు: 3, 3; 4, 4! 🤝",
+     "b": [
+      "✋✋"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bm3",
+   "t": "Cards 2 and 5 – which two numbers can you make?",
+   "t_te": "2, 5 కార్డులతో – ఏ రెండు అంకెలు తయారవుతాయి?",
+   "kw": "digit cards make two numbers place value bigger class 1 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I have a 2 card and a 5 card. I made 25. Done! 🃏",
+     "te": "నా దగ్గర 2 కార్డు, 5 కార్డు ఉన్నాయి. 25 చేశా. అయిపోయింది! 🃏",
+     "b": [
+      "2️⃣5️⃣"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Swap the cards! Now 5 comes first.",
+     "te": "కార్డులు మార్చు! ఇప్పుడు 5 ముందు వస్తుంది.",
+     "b": [
+      "5️⃣2️⃣"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "25 is 2 tens and 5 ones. 52 is 5 tens and 2 ones.",
+     "te": "25 అంటే 2 పదులు, 5 ఒకట్లు. 52 అంటే 5 పదులు, 2 ఒకట్లు.",
+     "b": [
+      "25 · 52"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Same cards, two numbers, and 52 is bigger! 😲",
+     "te": "అవే కార్డులు, రెండు అంకెలు, 52 పెద్దది! 😲",
+     "b": [
+      "52 > 25"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *bigger card in front makes the bigger number.* 👑",
+     "te": "ట్రిక్: *పెద్ద కార్డు ముందు పెడితే పెద్ద అంకె.* 👑",
+     "b": [
+      "5️⃣ first"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Using cards 3 and 7 once each, which two numbers can you make?",
+     "o": [
+      "37 and 73",
+      "33 and 77",
+      "3 and 10"
+     ],
+     "a": 0,
+     "re": "Keep both cards and only change their places.",
+     "q_te": "3, 7 కార్డులు ఒక్కోసారి వాడితే ఏ రెండు అంకెలు?",
+     "o_te": [
+      "37, 73",
+      "33, 77",
+      "3, 10"
+     ],
+     "re_te": "రెండు కార్డులూ ఉంచి, చోట్లు మాత్రమే మార్చు."
+    },
+    {
+     "q": "Which is the bigger number from cards 4 and 8?",
+     "o": [
+      "84",
+      "48",
+      "44"
+     ],
+     "a": 0,
+     "re": "Which card gives more tens when it stands first?",
+     "q_te": "4, 8 కార్డులతో పెద్ద అంకె ఏది?",
+     "o_te": [
+      "84",
+      "48",
+      "44"
+     ],
+     "re_te": "ఏ కార్డు ముందు ఉంటే ఎక్కువ పదులు వస్తాయి?"
+    },
+    {
+     "q": "In 52, what does the 5 show?",
+     "o": [
+      "5 tens",
+      "5 ones",
+      "5 hundreds"
+     ],
+     "a": 0,
+     "re": "Look at which place the 5 is sitting in.",
+     "q_te": "52 లో 5 ఏం చూపిస్తుంది?",
+     "o_te": [
+      "5 పదులు",
+      "5 ఒకట్లు",
+      "5 వందలు"
+     ],
+     "re_te": "5 ఏ స్థానంలో కూర్చుందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Try 1 and 9: one is very small and one very big. 🔢",
+     "te": "1, 9తో చూడు: ఒకటి చాలా చిన్నది, ఒకటి చాలా పెద్దది. 🔢",
+     "b": [
+      "19 · 91"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bm4",
+   "t": "30 + 40 – why is it as easy as 3 + 4?",
+   "t_te": "30 + 40 – ఇది 3 + 4 అంత సులువు ఎందుకు?",
+   "kw": "adding tens bundles of ten mental maths class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "30 + 40? Do I count forty times? 😰",
+     "te": "30 + 40? నలభై సార్లు లెక్కపెట్టాలా? 😰",
+     "b": [
+      "30 + 40 = ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Tie sticks in bundles of 10. 30 is 3 bundles, 40 is 4 bundles.",
+     "te": "పుల్లల్ని 10 చొప్పున కట్టలు కట్టు. 30 అంటే 3 కట్టలు, 40 అంటే 4 కట్టలు.",
+     "b": [
+      "📦📦📦 + 📦📦📦📦"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now count bundles: 3 and 4 make 7 bundles.",
+     "te": "ఇప్పుడు కట్టలు లెక్కపెట్టు: 3, 4 కలిస్తే 7 కట్టలు.",
+     "b": [
+      "3 + 4 = 7"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "7 bundles of ten is 70! So 30 + 40 = 70. 🎉",
+     "te": "పదేసి ఉన్న 7 కట్టలు అంటే 70! 30 + 40 = 70. 🎉",
+     "b": [
+      "30 + 40 = 70"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *add the front digits, then put back the zero.* 0️⃣",
+     "te": "ట్రిక్: *ముందు అంకెలు కలిపి, తర్వాత సున్నా పెట్టు.* 0️⃣",
+     "b": [
+      "3+4 → 7 → 70"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "20 + 50 = __",
+     "o": [
+      "70",
+      "7",
+      "25"
+     ],
+     "a": 0,
+     "re": "Change both into bundles of ten first.",
+     "q_te": "20 + 50 = __",
+     "o_te": [
+      "70",
+      "7",
+      "25"
+     ],
+     "re_te": "ముందు రెండింటినీ పది కట్టలుగా మార్చు."
+    },
+    {
+     "q": "60 + 30 = __",
+     "o": [
+      "90",
+      "9",
+      "63"
+     ],
+     "a": 0,
+     "re": "Count bundles, then remember each one holds ten.",
+     "q_te": "60 + 30 = __",
+     "o_te": [
+      "90",
+      "9",
+      "63"
+     ],
+     "re_te": "కట్టలు లెక్కపెట్టి, ఒక్కో కట్టలో పది ఉన్నాయని గుర్తుంచుకో."
+    },
+    {
+     "q": "How many bundles of ten are in 40?",
+     "o": [
+      "4",
+      "40",
+      "10"
+     ],
+     "a": 0,
+     "re": "Count in tens on your fingers until you reach 40.",
+     "q_te": "40 లో పది కట్టలు ఎన్ని?",
+     "o_te": [
+      "4",
+      "40",
+      "10"
+     ],
+     "re_te": "40 వచ్చేదాకా వేళ్ళ మీద పదులు లెక్కపెట్టు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "It works for taking away too: 70 − 20 is 7 bundles less 2. ➖",
+     "te": "తీసేయడానికీ ఇదే: 70 − 20 అంటే 7 కట్టల్లోంచి 2 తీసేయడం. ➖",
+     "b": [
+      "📦 −"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bm5",
+   "t": "14 − 6 – stop at 10 on the way down!",
+   "t_te": "14 − 6 – దిగేటప్పుడు 10 దగ్గర ఆగు!",
+   "kw": "subtract through ten split the number class 1 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "14 take away 6. My fingers are not enough! 🖐️",
+     "te": "14 లోంచి 6 తీసేయాలి. నా వేళ్ళు సరిపోవట్లేదు! 🖐️",
+     "b": [
+      "14 − 6 = ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "First go down to 10. From 14 that is 4 steps.",
+     "te": "ముందు 10 దాకా దిగు. 14 నుంచి అది 4 అడుగులు.",
+     "b": [
+      "14 − 4 = 10"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "You had to take 6. You took 4, so 2 more are left.",
+     "te": "మొత్తం 6 తీయాలి. 4 తీశావు, ఇంకా 2 మిగిలాయి.",
+     "b": [
+      "6 = 4 + 2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "10 take away 2 is 8. So 14 − 6 = 8! ✅",
+     "te": "10 లోంచి 2 తీస్తే 8. అంటే 14 − 6 = 8! ✅",
+     "b": [
+      "10 − 2 = 8"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *down to 10, then the rest.* 🔟",
+     "te": "ట్రిక్: *ముందు 10 దాకా, తర్వాత మిగిలింది.* 🔟",
+     "b": [
+      "→ 10 →"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "13 − 5 = __",
+     "o": [
+      "8",
+      "7",
+      "18"
+     ],
+     "a": 0,
+     "re": "How many steps take 13 to 10? Then finish the rest of the 5.",
+     "q_te": "13 − 5 = __",
+     "o_te": [
+      "8",
+      "7",
+      "18"
+     ],
+     "re_te": "13 నుంచి 10కి ఎన్ని అడుగులు? తర్వాత 5లో మిగిలింది తీసెయ్యి."
+    },
+    {
+     "q": "To do 15 − 7, how do you split the 7?",
+     "o": [
+      "5 and 2",
+      "6 and 1",
+      "4 and 3"
+     ],
+     "a": 0,
+     "re": "The first part must land you exactly on ten.",
+     "q_te": "15 − 7 చేయడానికి 7ని ఎలా విడగొట్టాలి?",
+     "o_te": [
+      "5, 2",
+      "6, 1",
+      "4, 3"
+     ],
+     "re_te": "మొదటి భాగం నిన్ను సరిగ్గా పదికి చేర్చాలి."
+    },
+    {
+     "q": "Why stop at 10?",
+     "o": [
+      "taking from 10 is easy",
+      "10 is the last number",
+      "we cannot go below 10"
+     ],
+     "a": 0,
+     "re": "Think which number your two hands know best.",
+     "q_te": "10 దగ్గర ఎందుకు ఆగుతాం?",
+     "o_te": [
+      "10 లోంచి తీయడం సులువు",
+      "10 చివరి అంకె",
+      "10 కన్నా కిందికి వెళ్ళలేం"
+     ],
+     "re_te": "నీ రెండు చేతులకు బాగా తెలిసిన అంకె ఏదో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Check by adding back: 8 + 6 is 14 again. 🔁",
+     "te": "మళ్ళీ కలిపి చూడు: 8 + 6 అంటే మళ్ళీ 14. 🔁",
+     "b": [
+      "8 + 6 = 14"
+     ]
+    }
+   ]
+  }
+ ]
+}

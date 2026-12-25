@@ -1,0 +1,586 @@
+{
+ "id": "c1-eng-r14-1b",
+ "ls": [
+  {
+   "id": "c1-r141be1",
+   "t": "on Monday, in June, at 7 – which tiny time word?",
+   "t_te": "on Monday, in June, at 7 – ఏ చిన్న మాట పెట్టాలి?",
+   "kw": "prepositions of time on in at day month clock class 1 english grammar",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My dance class is *in* Monday. Is that right? 🤔",
+     "te": "My dance class is *in* Monday. ఇది కరెక్టేనా? 🤔",
+     "b": [
+      "in Monday ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For a *day* we say *on*: on Monday, on Sunday.",
+     "te": "*రోజు* పేరుకి *on* పెడతాం: on Monday, on Sunday.",
+     "b": [
+      "📅 on Monday"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For a *month* we say *in*: in June, in May.",
+     "te": "*నెల* పేరుకి *in*: in June, in May.",
+     "b": [
+      "🗓️ in June"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For a *clock time* we say *at*: at 7 o'clock.",
+     "te": "*గడియారం టైమ్*కి *at*: at 7 o'clock.",
+     "b": [
+      "🕖 at 7"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So my dance class is *on* Monday, *at* 5 o'clock! 💃",
+     "te": "అంటే my dance class is *on* Monday, *at* 5 o'clock! 💃",
+     "b": [
+      "on Monday · at 5"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *clock – at, day – on, month – in.* 🕖📅🗓️",
+     "te": "ట్రిక్: *గడియారానికి at, రోజుకి on, నెలకి in.* 🕖📅🗓️",
+     "b": [
+      "at · on · in"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "We play ___ Sunday.",
+     "o": [
+      "on",
+      "in",
+      "at"
+     ],
+     "a": 0,
+     "re": "Is Sunday a day, a month or a clock time?",
+     "q_te": "We play ___ Sunday. ఖాళీలో ఏది?",
+     "o_te": [
+      "on",
+      "in",
+      "at"
+     ],
+     "re_te": "Sunday అనేది రోజా, నెలా, గడియారం టైమా?"
+    },
+    {
+     "q": "School starts ___ 9 o'clock.",
+     "o": [
+      "at",
+      "on",
+      "in"
+     ],
+     "a": 0,
+     "re": "Look for the word o'clock. What kind of time is it?",
+     "q_te": "School starts ___ 9 o'clock. ఖాళీలో ఏది?",
+     "o_te": [
+      "at",
+      "on",
+      "in"
+     ],
+     "re_te": "o'clock అనే మాట చూడు. అది ఏ రకం టైమ్?"
+    },
+    {
+     "q": "Mangoes come ___ May.",
+     "o": [
+      "in",
+      "at",
+      "on"
+     ],
+     "a": 0,
+     "re": "First decide what May is: day, month or time.",
+     "q_te": "Mangoes come ___ May. ఖాళీలో ఏది?",
+     "o_te": [
+      "in",
+      "at",
+      "on"
+     ],
+     "re_te": "ముందు May ఏంటో చెప్పు: రోజా, నెలా, టైమా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "We also say *in the morning*, but *at night*. 🌙",
+     "te": "*in the morning* అంటాం, కానీ *at night* అంటాం. 🌙",
+     "b": [
+      "🌅 in · 🌙 at"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141be2",
+   "t": "'Close the door!' – who is being told?",
+   "t_te": "'Close the door!' – ఎవరికి చెప్తున్నారు?",
+   "kw": "imperative order request hidden you sentence please class 1 english grammar",
+   "steps": [
+    {
+     "w": "g",
+     "en": "'Close the door.' There is no name in it. Who must close it? 🚪",
+     "te": "'Close the door.' ఇందులో ఎవరి పేరూ లేదు. మరి తలుపు ఎవరు వేయాలి? 🚪",
+     "b": [
+      "❓ → 🚪"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The person *listening* must do it. The word *you* is hiding!",
+     "te": "*వింటున్న* వాళ్ళే చేయాలి. *you* అనే మాట దాక్కుంది!",
+     "b": [
+      "(you) close the door"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Such sentences start with a *doing word*: sit, come, open.",
+     "te": "ఇలాంటి వాక్యాలు *పని చెప్పే మాట*తో మొదలవుతాయి: sit, come, open.",
+     "b": [
+      "sit · come · open"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And *please* makes it kind: Please sit here. 😊",
+     "te": "*please* పెడితే మర్యాదగా ఉంటుంది: Please sit here. 😊",
+     "b": [
+      "🙏 please sit"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *no name? Put 'you' in front and check.* 🔍",
+     "te": "ట్రిక్: *పేరు లేదా? ముందు 'you' పెట్టి చూడు.* 🔍",
+     "b": [
+      "(you) + 🏃"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "'Open your book.' Who is told to open it?",
+     "o": [
+      "the one who is listening",
+      "the book",
+      "nobody at all"
+     ],
+     "a": 0,
+     "re": "Picture your teacher saying it. Who moves their hands?",
+     "q_te": "'Open your book.' పుస్తకం ఎవరిని తెరవమంటున్నారు?",
+     "o_te": [
+      "వింటున్న వాళ్ళని",
+      "పుస్తకాన్ని",
+      "ఎవరినీ కాదు"
+     ],
+     "re_te": "టీచర్ క్లాస్‌లో ఈ మాట చెప్పడం ఊహించు. ఎవరి చేతులు కదులుతాయి?"
+    },
+    {
+     "q": "Which one tells someone to do something?",
+     "o": [
+      "Wash your hands.",
+      "My hands are small.",
+      "I have two hands."
+     ],
+     "a": 0,
+     "re": "Look at the first word. Is it a job you can do?",
+     "q_te": "ఒక పని చేయమని చెప్పే వాక్యం ఏది?",
+     "o_te": [
+      "Wash your hands.",
+      "My hands are small.",
+      "I have two hands."
+     ],
+     "re_te": "మొదటి మాట చూడు. అది చేయగలిగే పనేనా?"
+    },
+    {
+     "q": "Which one is the kindest way to ask?",
+     "o": [
+      "Please give me water.",
+      "Give me water.",
+      "Water! Now!"
+     ],
+     "a": 0,
+     "re": "Say all three aloud. Which one sounds gentle?",
+     "q_te": "అడగడంలో అన్నిటికన్నా మర్యాదైన పద్ధతి ఏది?",
+     "o_te": [
+      "Please give me water.",
+      "Give me water.",
+      "Water! Now!"
+     ],
+     "re_te": "మూడూ గట్టిగా పలుకు. ఏది మెత్తగా వినిపిస్తుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*Don't* in front says stop: Don't run. 🚫",
+     "te": "ముందు *Don't* పెడితే వద్దు అని అర్థం: Don't run. 🚫",
+     "b": [
+      "🚫🏃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141be3",
+   "t": "'This is a bag.' How do you turn it into a question?",
+   "t_te": "'This is a bag.' దీన్ని ప్రశ్నగా ఎలా మార్చాలి?",
+   "kw": "question sentence swap words is this question mark class 1 english grammar",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I want to *ask* if it is a bag. What do I change? 🎒",
+     "te": "అది బ్యాగ్ అవునా కాదా అని *అడగాలి*. ఏం మార్చాలి? 🎒",
+     "b": [
+      "This is a bag."
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at the first two words: *This* and *is*.",
+     "te": "మొదటి రెండు మాటలు చూడు: *This*, *is*.",
+     "b": [
+      "This · is"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Make them change places: *Is this* a bag?",
+     "te": "ఆ రెండూ చోట్లు మార్చుకుంటే: *Is this* a bag?",
+     "b": [
+      "This is → Is this"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A question ends with *?*, not with a full stop.",
+     "te": "ప్రశ్న చివర full stop కాదు, *?* వస్తుంది.",
+     "b": [
+      ". → ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "'He is tall.' becomes 'Is he tall?' Fun! 🔄",
+     "te": "'He is tall.' అయితే 'Is he tall?' భలే! 🔄",
+     "b": [
+      "He is → Is he"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *swap the first two, add a hook (?).* 🔄",
+     "te": "ట్రిక్: *మొదటి రెండు మాటలు మార్చు, చివర ? పెట్టు.* 🔄",
+     "b": [
+      "🔄 + ?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Ask it: 'That is a cat.'",
+     "o": [
+      "Is that a cat?",
+      "That a cat is?",
+      "That is a cat."
+     ],
+     "a": 0,
+     "re": "Which two words at the start change places?",
+     "q_te": "ప్రశ్నగా మార్చు: 'That is a cat.'",
+     "o_te": [
+      "Is that a cat?",
+      "That a cat is?",
+      "That is a cat."
+     ],
+     "re_te": "మొదట్లో ఉన్న ఏ రెండు మాటలు చోట్లు మార్చుకోవాలి?"
+    },
+    {
+     "q": "What comes at the end of a question?",
+     "o": [
+      "?",
+      ".",
+      ","
+     ],
+     "a": 0,
+     "re": "Open a storybook, find a line where someone asks something, and look at its end.",
+     "q_te": "ప్రశ్న చివర ఏం పెడతాం?",
+     "o_te": [
+      "?",
+      ".",
+      ","
+     ],
+     "re_te": "కథల పుస్తకంలో ఎవరైనా అడిగిన లైన్ వెతికి, దాని చివర చూడు."
+    },
+    {
+     "q": "Ask it: 'She is happy.'",
+     "o": [
+      "Is she happy?",
+      "She happy is?",
+      "Happy she is."
+     ],
+     "a": 0,
+     "re": "Swap the first two words and see.",
+     "q_te": "ప్రశ్నగా మార్చు: 'She is happy.'",
+     "o_te": [
+      "Is she happy?",
+      "She happy is?",
+      "Happy she is."
+     ],
+     "re_te": "మొదటి రెండు మాటలు మార్చి చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*Can* jumps to the front too: I can go → Can I go? 🚶",
+     "te": "*can* కూడా ముందుకి దూకుతుంది: I can go → Can I go? 🚶",
+     "b": [
+      "I can → Can I"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141be4",
+   "t": "'a dog' or 'the dog'? – new friend or old friend",
+   "t_te": "'a dog' అనాలా, 'the dog' అనాలా? – కొత్తదా, ముందే చెప్పిందా",
+   "kw": "articles a the first mention same one class 1 english grammar",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I saw *a* dog. *The* dog was brown. Why two different words? 🐶",
+     "te": "I saw *a* dog. *The* dog was brown. రెండు వేరే మాటలు ఎందుకు? 🐶",
+     "b": [
+      "a 🐶 → the 🐶"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "First time, you do not know which dog. So we say *a dog*.",
+     "te": "మొదటిసారి అది ఏ కుక్కో తెలియదు. అందుకే *a dog* అంటాం.",
+     "b": [
+      "🆕 a dog"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Next time, you know it is *that same* dog. So we say *the dog*.",
+     "te": "రెండోసారి అది *అదే* కుక్క అని తెలుసు. అందుకే *the dog*.",
+     "b": [
+      "🔁 the dog"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Only one in our sky? Then it is *the* Sun! ☀️",
+     "te": "ఆకాశంలో ఒక్కటే ఉంటే *the* Sun అంటాం! ☀️",
+     "b": [
+      "the ☀️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *new one – a, known one – the.* 🔍",
+     "te": "ట్రిక్: *కొత్తదైతే a, తెలిసినదైతే the.* 🔍",
+     "b": [
+      "🆕 a · 🔁 the"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "I have a ball. ___ ball is red.",
+     "o": [
+      "The",
+      "A",
+      "An"
+     ],
+     "a": 0,
+     "re": "Have we already heard about this ball?",
+     "q_te": "I have a ball. ___ ball is red. ఖాళీలో ఏది?",
+     "o_te": [
+      "The",
+      "A",
+      "An"
+     ],
+     "re_te": "ఈ బంతి గురించి ముందే విన్నామా?"
+    },
+    {
+     "q": "Look! There is ___ bird. (first time)",
+     "o": [
+      "a",
+      "the",
+      "an"
+     ],
+     "a": 0,
+     "re": "Do we know which bird it is yet? Also check its first sound.",
+     "q_te": "Look! There is ___ bird. (మొదటిసారి) ఖాళీలో ఏది?",
+     "o_te": [
+      "a",
+      "the",
+      "an"
+     ],
+     "re_te": "అది ఏ పిట్టో ఇంకా తెలుసా? దాని మొదటి శబ్దం కూడా చూడు."
+    },
+    {
+     "q": "___ Moon is bright tonight.",
+     "o": [
+      "The",
+      "A",
+      "An"
+     ],
+     "a": 0,
+     "re": "How many of these do we see in our sky?",
+     "q_te": "___ Moon is bright tonight. ఖాళీలో ఏది?",
+     "o_te": [
+      "The",
+      "A",
+      "An"
+     ],
+     "re_te": "మన ఆకాశంలో ఇలాంటివి ఎన్ని కనిపిస్తాయి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Stories often start like this: there was *a* king. *The* king had a horse. 📖",
+     "te": "కథలు ఇలాగే మొదలవుతాయి: there was *a* king. *The* king had a horse. 📖",
+     "b": [
+      "a 👑 → the 👑"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141be5",
+   "t": "Why not 'a water'? – things we cannot count",
+   "t_te": "'a water' అని ఎందుకు అనం? – లెక్కపెట్టలేనివి",
+   "kw": "uncountable nouns glass of water slice of bread class 1 english grammar",
+   "steps": [
+    {
+     "w": "g",
+     "en": "One apple, two apples. So one water, two waters? 💧",
+     "te": "One apple, two apples. అలాగే one water, two waters అనొచ్చా? 💧",
+     "b": [
+      "🍎🍎 · 💧 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Apples can be counted one by one. Water just *flows*. You cannot count it.",
+     "te": "ఆపిల్స్‌ని ఒక్కొక్కటిగా లెక్కపెట్టొచ్చు. నీళ్ళు *పారుతాయి*, లెక్కపెట్టలేం.",
+     "b": [
+      "🍎 ✔️ · 💧 ✖️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So we count the *holder*: a glass of water, two glasses of water.",
+     "te": "అందుకే *పట్టుకునేదాన్ని* లెక్కపెడతాం: a glass of water, two glasses of water.",
+     "b": [
+      "🥛🥛"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And bread? A *slice* of bread! Milk? A *cup* of milk! 🍞",
+     "te": "మరి బ్రెడ్? A *slice* of bread! పాలు? A *cup* of milk! 🍞",
+     "b": [
+      "🍞 slice · ☕ cup"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *cannot count it? Count what holds it.* 🥛",
+     "te": "ట్రిక్: *లెక్కపెట్టలేవా? అది ఉన్న గ్లాసు, కప్పుల్ని లెక్కపెట్టు.* 🥛",
+     "b": [
+      "🥛 = 1"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which one is right?",
+     "o": [
+      "a glass of milk",
+      "a milk glass of",
+      "two milks"
+     ],
+     "a": 0,
+     "re": "Say the holder first, then what is inside it.",
+     "q_te": "ఏది కరెక్ట్?",
+     "o_te": [
+      "a glass of milk",
+      "a milk glass of",
+      "two milks"
+     ],
+     "re_te": "ముందు పట్టుకునేది చెప్పు, తర్వాత లోపల ఉన్నది."
+    },
+    {
+     "q": "Which can you count one by one?",
+     "o": [
+      "pencils",
+      "water",
+      "milk"
+     ],
+     "a": 0,
+     "re": "Try 'one, two, three' with each word. Which one sounds right?",
+     "q_te": "ఒక్కొక్కటిగా లెక్కపెట్టగలిగేది ఏది?",
+     "o_te": [
+      "pencils",
+      "water",
+      "milk"
+     ],
+     "re_te": "ప్రతి మాటని 'one, two, three'తో పలికి చూడు. ఏది సరిగ్గా వినిపిస్తుంది?"
+    },
+    {
+     "q": "Two ___ of water, please.",
+     "o": [
+      "glasses",
+      "waters",
+      "slices"
+     ],
+     "a": 0,
+     "re": "Read each word in the gap. Which one can hold something inside?",
+     "q_te": "Two ___ of water, please. ఖాళీలో ఏది?",
+     "o_te": [
+      "glasses",
+      "waters",
+      "slices"
+     ],
+     "re_te": "ఒక్కో మాటని ఖాళీలో పెట్టి చదువు. ఏది తన లోపల ఏదైనా పట్టుకోగలదు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Rice is like this too: we say *a bowl of rice*. 🍚",
+     "te": "అన్నం కూడా అంతే: *a bowl of rice* అంటాం. 🍚",
+     "b": [
+      "🥣 rice"
+     ]
+    }
+   ]
+  }
+ ]
+}

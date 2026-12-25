@@ -1,0 +1,570 @@
+{
+ "id": "c1-puz-r14-1b",
+ "ls": [
+  {
+   "id": "c1-r141bp1",
+   "t": "Who am I? – catch the secret number with 3 clues",
+   "t_te": "నేను ఎవరు? – 3 ఆధారాలతో దాచిన అంకెని పట్టుకో",
+   "kw": "secret number clues more than less than cross out who am i puzzle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I am more than 3 and less than 8. I am not 4, not 5, not 7. Who am I? 🕵️",
+     "te": "నేను 3 కన్నా పెద్ద, 8 కన్నా చిన్న. 4 కాదు, 5 కాదు, 7 కాదు. నేను ఎవరు? 🕵️",
+     "b": [
+      "❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "First clue: more than 3 and less than 8. Write them all: 4, 5, 6, 7.",
+     "te": "మొదటి ఆధారం: 3 కన్నా పెద్ద, 8 కన్నా చిన్న. అవన్నీ రాయి: 4, 5, 6, 7.",
+     "b": [
+      "4 5 6 7"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now cross out what I am *not*: 4, 5 and 7. ✖️",
+     "te": "ఇప్పుడు నేను *కాని* వాటిని కొట్టేయి: 4, 5, 7. ✖️",
+     "b": [
+      "✖️4 ✖️5 6 ✖️7"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Only 6 is left. You are 6! 🎉",
+     "te": "ఒక్క 6 మాత్రమే మిగిలింది. నువ్వు 6! 🎉",
+     "b": [
+      "6 ✔️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *write the choices, then cross out one by one.* ✖️",
+     "te": "ట్రిక్: *ఉండొచ్చేవన్నీ రాసి, ఒక్కొక్కటి కొట్టేయి.* ✖️",
+     "b": [
+      "✏️ → ✖️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "More than 6, less than 9, not 7. Who am I?",
+     "o": [
+      "8",
+      "7",
+      "9"
+     ],
+     "a": 0,
+     "re": "Write the numbers between the two first. Then cross out.",
+     "q_te": "6 కన్నా పెద్ద, 9 కన్నా చిన్న, 7 కాదు. నేను ఎవరు?",
+     "o_te": [
+      "8",
+      "7",
+      "9"
+     ],
+     "re_te": "ముందు ఆ రెండిటి మధ్య ఉన్నవి రాయి. తర్వాత కొట్టేయి."
+    },
+    {
+     "q": "Less than 5, more than 2, not 3. Who am I?",
+     "o": [
+      "4",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "re": "Use one clue at a time and cross out what does not fit.",
+     "q_te": "5 కన్నా చిన్న, 2 కన్నా పెద్ద, 3 కాదు. నేను ఎవరు?",
+     "o_te": [
+      "4",
+      "3",
+      "5"
+     ],
+     "re_te": "ఒక్కో ఆధారం వాడి, సరిపోనివి కొట్టేయి."
+    },
+    {
+     "q": "Which number is more than 7?",
+     "o": [
+      "9",
+      "7",
+      "2"
+     ],
+     "a": 0,
+     "re": "Count up and see which one comes after it.",
+     "q_te": "7 కన్నా పెద్ద అంకె ఏది?",
+     "o_te": [
+      "9",
+      "7",
+      "2"
+     ],
+     "re_te": "లెక్కపెడుతూ దాని తర్వాత ఏది వస్తుందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Now you hide a number and give a friend three clues! 🤫",
+     "te": "ఇప్పుడు నువ్వు ఒక అంకె మనసులో పెట్టుకుని, ఫ్రెండ్‌కి మూడు ఆధారాలు చెప్పు! 🤫",
+     "b": [
+      "🤫 ➡️ 🕵️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bp2",
+   "t": "5 candles, you blow out 2 – how many candles are on the cake?",
+   "t_te": "5 కొవ్వొత్తుల్లో 2 ఆర్పేశావు – కేక్ మీద ఎన్ని కొవ్వొత్తులున్నాయి?",
+   "kw": "candles blown out still there trick question class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "5 take away 2 is 3. So there are 3 candles! 🎂",
+     "te": "5 లోంచి 2 తీసేస్తే 3. అంటే 3 కొవ్వొత్తులు! 🎂",
+     "b": [
+      "5 − 2 = 3 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait. Did anyone *remove* a candle from the cake?",
+     "te": "ఆగు. కేక్ మీంచి ఎవరైనా కొవ్వొత్తి *తీసేశారా*?",
+     "b": [
+      "🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Blowing only puts out the *flame*. The candle stays there.",
+     "te": "ఊదితే *మంట* మాత్రమే ఆరుతుంది. కొవ్వొత్తి అక్కడే ఉంటుంది.",
+     "b": [
+      "🔥 ✖️ · 🕯️ ✔️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the answer is *5*, not 3 and not 2: 5 are on the cake, 3 burning, 2 put out!",
+     "te": "అంటే జవాబు *5*, 3 కాదు, 2 కూడా కాదు: కేక్ మీద ఉన్నవి 5, వెలుగుతున్నవి 3, ఆరినవి 2!",
+     "b": [
+      "🕯️×5 · 🔥×3"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *read the last line: what are they counting?* 🔍",
+     "te": "ట్రిక్: *చివరి ప్రశ్న జాగ్రత్తగా విను: దేన్ని లెక్కపెట్టమంటున్నారు?* 🔍",
+     "b": [
+      "❓ → 🔍"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "6 lamps, 1 is switched off. How many lamps are there?",
+     "o": [
+      "6",
+      "5",
+      "1"
+     ],
+     "a": 0,
+     "re": "Look up at the room in your mind and count what is still fixed there.",
+     "q_te": "6 లైట్లలో 1 ఆపేశాం. మొత్తం ఎన్ని లైట్లు ఉన్నాయి?",
+     "o_te": [
+      "6",
+      "5",
+      "1"
+     ],
+     "re_te": "గదిలో పైన ఊహించు. అక్కడ ఇంకా బిగించి ఉన్నవి లెక్కపెట్టు."
+    },
+    {
+     "q": "4 candles, 4 blown out. How many are burning?",
+     "o": [
+      "0",
+      "4",
+      "8"
+     ],
+     "a": 0,
+     "re": "This time we count flames. Picture the cake.",
+     "q_te": "4 కొవ్వొత్తులు, 4 ఆర్పేశాం. ఎన్ని వెలుగుతున్నాయి?",
+     "o_te": [
+      "0",
+      "4",
+      "8"
+     ],
+     "re_te": "ఈసారి మంటల్ని లెక్కపెడుతున్నాం. కేక్‌ని ఊహించు."
+    },
+    {
+     "q": "What does blowing do to a candle?",
+     "o": [
+      "puts out the flame",
+      "removes the candle",
+      "makes a new candle"
+     ],
+     "a": 0,
+     "re": "Think of your last birthday cake after you blew.",
+     "q_te": "కొవ్వొత్తిని ఊదితే ఏమవుతుంది?",
+     "o_te": [
+      "మంట ఆరిపోతుంది",
+      "కొవ్వొత్తి మాయమవుతుంది",
+      "కొత్త కొవ్వొత్తి వస్తుంది"
+     ],
+     "re_te": "పుట్టినరోజున ఊదాక కేక్ ఎలా ఉందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Only a grown-up lights candles. 🕯️",
+     "te": "కొవ్వొత్తులు పెద్దవాళ్ళు మాత్రమే వెలిగిస్తారు. 🕯️",
+     "b": [
+      "🔥 🧑"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bp3",
+   "t": "A cat in each of 4 corners, each sees 3 cats – how many cats?",
+   "t_te": "4 మూలల్లో 4 పిల్లులు, ప్రతి పిల్లికీ 3 పిల్లులు కనిపిస్తాయి – మొత్తం ఎన్ని?",
+   "kw": "cats four corners each sees three same cats counted again puzzle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Each cat sees 3 cats. So 3, 3, 3, 3 – so many cats! 🐱",
+     "te": "ప్రతి పిల్లికీ 3 పిల్లులు కనిపిస్తాయి. 3, 3, 3, 3 – అబ్బో ఎన్ని పిల్లులో! 🐱",
+     "b": [
+      "3+3+3+3 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Draw the room. Put one cat in each corner.",
+     "te": "గది బొమ్మ గీయి. ఒక్కో మూలలో ఒక్కో పిల్లిని పెట్టు.",
+     "b": [
+      "🐱⬜🐱"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Pick one cat. The 3 it sees are the *other* corner cats.",
+     "te": "ఒక పిల్లిని తీసుకో. దానికి కనిపించే 3 *మిగతా* మూలల్లో ఉన్నవే.",
+     "b": [
+      "👀 → 🐱🐱🐱"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No new cats at all! Just 4 cats in the room. 😄",
+     "te": "కొత్త పిల్లులేవీ లేవు! గదిలో ఉన్నవి 4 పిల్లులే. 😄",
+     "b": [
+      "🐱🐱🐱🐱 = 4"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *mark each one once, then count the marks.* ✔️",
+     "te": "ట్రిక్: *ఒక్కొక్కరికి ఒక్కసారే గుర్తు పెట్టి, గుర్తులు లెక్కపెట్టు.* ✔️",
+     "b": [
+      "✔️✔️✔️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A cat sits in each of 5 corners of a room. Each sees 4 cats. How many cats?",
+     "o": [
+      "5",
+      "20",
+      "4"
+     ],
+     "a": 0,
+     "re": "Are the cats that are seen new ones? Draw and check.",
+     "q_te": "ఒక గదికి 5 మూలలు, ఒక్కో మూలలో ఒక పిల్లి. ప్రతి పిల్లికీ 4 పిల్లులు కనిపిస్తాయి. మొత్తం ఎన్ని?",
+     "o_te": [
+      "5",
+      "20",
+      "4"
+     ],
+     "re_te": "కనిపించే పిల్లులు కొత్తవా? బొమ్మ గీసి చూడు."
+    },
+    {
+     "q": "3 friends sit in a circle. Each sees 2 friends. How many friends?",
+     "o": [
+      "3",
+      "6",
+      "2"
+     ],
+     "a": 0,
+     "re": "Give each friend one mark only.",
+     "q_te": "3 ఫ్రెండ్స్ గుండ్రంగా కూర్చున్నారు. ప్రతి ఒక్కరికీ 2 కనిపిస్తారు. మొత్తం ఎంతమంది?",
+     "o_te": [
+      "3",
+      "6",
+      "2"
+     ],
+     "re_te": "ఒక్కో ఫ్రెండ్‌కి ఒక్క గుర్తే పెట్టు."
+    },
+    {
+     "q": "Why should we not add all that each cat sees?",
+     "o": [
+      "the same cats get counted again",
+      "cats cannot see",
+      "the room has no corners"
+     ],
+     "a": 0,
+     "re": "Draw one cat with two others looking at it. Count your drawing.",
+     "q_te": "ప్రతి పిల్లి చూసేవాటిని ఎందుకు కలపకూడదు?",
+     "o_te": [
+      "అవే పిల్లులు మళ్ళీ మళ్ళీ లెక్కలోకి వస్తాయి",
+      "పిల్లులకు కళ్ళు కనిపించవు",
+      "గదికి మూలలు లేవు"
+     ],
+     "re_te": "ఒక పిల్లిని, దాన్ని చూస్తున్న ఇంకో రెండు పిల్లుల్ని గీయి. బొమ్మలో లెక్కపెట్టు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The same idea helps to count children in a game: touch each only once. 🙋",
+     "te": "ఆటలో పిల్లల్ని లెక్కపెట్టేటప్పుడూ అంతే: ఒక్కొక్కరిని ఒక్కసారే. 🙋",
+     "b": [
+      "🙋 = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bp4",
+   "t": "One line down a triangle – how many triangles?",
+   "t_te": "త్రిభుజం మధ్యలో ఒక గీత – ఎన్ని త్రిభుజాలు?",
+   "kw": "count triangles one line small and big shapes puzzle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I drew a line from the top of a triangle to the bottom. 2 triangles! 🔺",
+     "te": "త్రిభుజం పై మూల నుంచి కిందికి ఒక గీత గీశా. 2 త్రిభుజాలు! 🔺",
+     "b": [
+      "◣◢ = 2 ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count the small ones: one on the left, one on the right.",
+     "te": "చిన్నవి లెక్కపెట్టు: ఎడమ వైపు ఒకటి, కుడి వైపు ఒకటి.",
+     "b": [
+      "◣ · ◢"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now look at the outside edge. The *big* triangle is still there!",
+     "te": "ఇప్పుడు బయటి అంచు చూడు. *పెద్ద* త్రిభుజం ఇంకా అక్కడే ఉంది!",
+     "b": [
+      "🔺"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "2 small and 1 big. So 3 triangles! 😮",
+     "te": "చిన్నవి 2, పెద్దది 1. మొత్తం 3 త్రిభుజాలు! 😮",
+     "b": [
+      "2 + 1 = 3"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *count small ones first, then joined ones.* 🔺",
+     "te": "ట్రిక్: *ముందు చిన్నవి, తర్వాత కలిసి ఏర్పడేవి లెక్కపెట్టు.* 🔺",
+     "b": [
+      "◣ ◢ → 🔺"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A triangle has one line from the top to the bottom. Triangles?",
+     "o": [
+      "3",
+      "2",
+      "1"
+     ],
+     "a": 0,
+     "re": "After the small ones, trace the outside edge with a finger.",
+     "q_te": "త్రిభుజంలో పై మూల నుంచి కిందికి ఒక గీత. ఎన్ని త్రిభుజాలు?",
+     "o_te": [
+      "3",
+      "2",
+      "1"
+     ],
+     "re_te": "చిన్నవి అయ్యాక బయటి అంచుని వేలితో గీసి చూడు."
+    },
+    {
+     "q": "Which triangle do people often miss?",
+     "o": [
+      "the big one outside",
+      "the left one",
+      "the right one"
+     ],
+     "a": 0,
+     "re": "Draw it again and go round every triangle you find with a finger.",
+     "q_te": "చాలామంది ఏ త్రిభుజాన్ని మర్చిపోతారు?",
+     "o_te": [
+      "బయటి పెద్దది",
+      "ఎడమ వైపుది",
+      "కుడి వైపుది"
+     ],
+     "re_te": "బొమ్మ మళ్ళీ గీసి, కనిపించే ప్రతి త్రిభుజం చుట్టూ వేలు తిప్పు."
+    },
+    {
+     "q": "A square has one line down the middle. How many rectangles or squares?",
+     "o": [
+      "3",
+      "2",
+      "4"
+     ],
+     "a": 0,
+     "re": "Use the same order: parts first, then the whole.",
+     "q_te": "చతురస్రం మధ్యలో ఒక నిలువు గీత. దీర్ఘచతురస్రాలు, చతురస్రాలు కలిపి ఎన్ని?",
+     "o_te": [
+      "3",
+      "2",
+      "4"
+     ],
+     "re_te": "అదే పద్ధతి: ముందు భాగాలు, తర్వాత మొత్తం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Look at a window with bars. Big shapes hide around small ones. 🪟",
+     "te": "ఊచలున్న కిటికీ చూడు. చిన్న ఆకారాల చుట్టూ పెద్దవి దాక్కుంటాయి. 🪟",
+     "b": [
+      "🪟"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bp5",
+   "t": "Anu's mother has 3 children: Pinky, Chintu and …?",
+   "t_te": "అను వాళ్ళ అమ్మకి ముగ్గురు పిల్లలు: పింకీ, చింటూ, ఇంకా …?",
+   "kw": "mother three children third name listen carefully riddle class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anu's mother has 3 children. Two are Pinky and Chintu. Who is third? 🤔",
+     "te": "అను వాళ్ళ అమ్మకి ముగ్గురు పిల్లలు. ఇద్దరు పింకీ, చింటూ. మూడో వాళ్ళు ఎవరు? 🤔",
+     "b": [
+      "Pinky · Chintu · ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Don't guess a new name. Read the *first words* again.",
+     "te": "కొత్త పేరు ఊహించకు. *మొదటి మాటలు* మళ్ళీ చదువు.",
+     "b": [
+      "🔁 👀"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It says *Anu's* mother. So whose mum is she?",
+     "te": "*అను వాళ్ళ* అమ్మ అని ఉంది. అంటే ఆవిడ ఎవరి అమ్మ?",
+     "b": [
+      "👩 → ❓"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Oh! Anu is her child. The third one is Anu! 😄",
+     "te": "ఓహ్! అను ఆవిడ బిడ్డే. మూడోది మన అనూ! 😄",
+     "b": [
+      "Pinky · Chintu · Anu"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *the answer often hides in the first line.* 🔍",
+     "te": "ట్రిక్: *జవాబు చాలాసార్లు మొదటి లైన్‌లోనే దాక్కుంటుంది.* 🔍",
+     "b": [
+      "1️⃣ 🔍"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Ravi's father has 2 sons. One is Kiran. Who is the other?",
+     "o": [
+      "Ravi",
+      "Kiran's friend",
+      "nobody"
+     ],
+     "a": 0,
+     "re": "Read the first two words again. Whose father is he?",
+     "q_te": "రవి వాళ్ళ నాన్నకి ఇద్దరు కొడుకులు. ఒకడు కిరణ్. రెండోవాడు ఎవరు?",
+     "o_te": [
+      "రవి",
+      "కిరణ్ ఫ్రెండ్",
+      "ఎవరూ లేరు"
+     ],
+     "re_te": "మొదటి మాటలు మళ్ళీ చదువు. ఆయన ఎవరి నాన్న?"
+    },
+    {
+     "q": "Where should you look for the hidden name?",
+     "o": [
+      "at the start of the riddle",
+      "in a new book",
+      "on the ceiling"
+     ],
+     "a": 0,
+     "re": "Think where Anu's name was said.",
+     "q_te": "దాక్కున్న పేరు కోసం ఎక్కడ చూడాలి?",
+     "o_te": [
+      "పొడుపు కథ మొదట్లో",
+      "కొత్త పుస్తకంలో",
+      "సీలింగ్ మీద"
+     ],
+     "re_te": "అను పేరు ఎక్కడ వినిపించిందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Sita's mother has 3 children: Gopi, Radha and …?",
+     "o": [
+      "Sita",
+      "Amma",
+      "a new baby name"
+     ],
+     "a": 0,
+     "re": "Whose mother is in the question?",
+     "q_te": "సీత వాళ్ళ అమ్మకి ముగ్గురు పిల్లలు: గోపి, రాధ, ఇంకా …?",
+     "o_te": [
+      "సీత",
+      "అమ్మ",
+      "ఏదో కొత్త పేరు"
+     ],
+     "re_te": "ప్రశ్నలో ఉన్నది ఎవరి అమ్మ?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Ask this riddle at home and watch who listens well! 👂",
+     "te": "ఈ పొడుపు ఇంట్లో అడిగి, ఎవరు బాగా వింటారో చూడు! 👂",
+     "b": [
+      "👂"
+     ]
+    }
+   ]
+  }
+ ]
+}

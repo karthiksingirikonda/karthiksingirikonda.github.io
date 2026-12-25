@@ -1,0 +1,570 @@
+{
+ "id": "c1-evs-r14-1b",
+ "ls": [
+  {
+   "id": "c1-r141bv1",
+   "t": "Why does a farmer plough before sowing seeds?",
+   "t_te": "విత్తనాలు వేసే ముందు రైతు పొలం ఎందుకు దున్నుతాడు?",
+   "kw": "plough field soil soft loose air water roots sowing farmer evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The farmer has seeds. Why not just drop them on the hard ground? 🌾",
+     "te": "రైతు దగ్గర విత్తనాలు ఉన్నాయి. గట్టి నేల మీద అలాగే చల్లేయొచ్చుగా? 🌾",
+     "b": [
+      "🌰 → 🟫❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A plough *digs and turns* the soil. It becomes soft and loose.",
+     "te": "నాగలి మట్టిని *తవ్వి తిరగేస్తుంది*. అప్పుడు మట్టి మెత్తగా, వదులుగా అవుతుంది.",
+     "b": [
+      "🚜 → 🟫"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Water and air can get into soft soil easily.",
+     "te": "మెత్తటి మట్టిలోకి నీళ్ళు, air సులువుగా వెళ్తాయి.",
+     "b": [
+      "💧 + 🌬️ ⬇️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And baby roots can push down and spread! 🌱",
+     "te": "చిన్న వేర్లు కూడా సులువుగా కిందికి పాకుతాయి! 🌱",
+     "b": [
+      "🌱 ⬇️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *soft bed first, then the seed.* 🌱",
+     "te": "ట్రిక్: *ముందు మెత్తటి మట్టి, తర్వాత విత్తనం.* 🌱",
+     "b": [
+      "🚜 → 🌰"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What does ploughing do to the soil?",
+     "o": [
+      "makes it soft and loose",
+      "makes it hard like a road",
+      "paints it green"
+     ],
+     "a": 0,
+     "re": "Picture the field before and after the plough passes.",
+     "q_te": "దున్నితే మట్టి ఎలా అవుతుంది?",
+     "o_te": [
+      "మెత్తగా, వదులుగా",
+      "రోడ్డులా గట్టిగా",
+      "ఆకుపచ్చగా"
+     ],
+     "re_te": "నాగలి వెళ్ళక ముందు, వెళ్ళాక పొలం ఎలా ఉంటుందో ఊహించు."
+    },
+    {
+     "q": "Which part of a new plant pushes down into the soil?",
+     "o": [
+      "the root",
+      "the flower",
+      "the fruit"
+     ],
+     "a": 0,
+     "re": "Think which part of a plant you cannot see from above.",
+     "q_te": "కొత్త మొక్కలో ఏ భాగం మట్టిలో కిందికి వెళ్తుంది?",
+     "o_te": [
+      "వేరు",
+      "పువ్వు",
+      "పండు"
+     ],
+     "re_te": "మొక్కలో పై నుంచి కనిపించని భాగం ఏదో ఆలోచించు."
+    },
+    {
+     "q": "Which can a farmer use to plough?",
+     "o": [
+      "a tractor",
+      "a boat",
+      "a school bus"
+     ],
+     "a": 0,
+     "re": "Which of these is made to work in a field?",
+     "q_te": "రైతు పొలం దున్నడానికి ఏది వాడతాడు?",
+     "o_te": [
+      "ట్రాక్టర్",
+      "పడవ",
+      "స్కూల్ బస్సు"
+     ],
+     "re_te": "వీటిలో పొలంలో పని చేయడానికి తయారైంది ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Earthworms also make soil loose. They are the farmer's little helpers. 🪱",
+     "te": "వానపాములు కూడా మట్టిని వదులు చేస్తాయి. అవి రైతుకి చిన్న సహాయకులు. 🪱",
+     "b": [
+      "🪱"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bv2",
+   "t": "Why does the vegetable seller sprinkle water on greens?",
+   "t_te": "కూరగాయలమ్మే వాళ్ళు ఆకుకూరల మీద నీళ్ళు ఎందుకు చల్లుతారు?",
+   "kw": "vegetable seller sprinkle water leafy greens stay fresh wilt market evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "She washed those greens in the morning. Why is she sprinkling water again? 🥬",
+     "te": "ఆవిడ పొద్దున్నే ఆకుకూరలు కడిగింది. మళ్ళీ నీళ్ళు ఎందుకు చల్లుతోంది? 🥬",
+     "b": [
+      "🥬 + 💧❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Leaves have water inside. In warm air, that water slowly goes away.",
+     "te": "ఆకుల లోపల నీళ్ళు ఉంటాయి. వేడి గాలిలో ఆ నీళ్ళు మెల్లగా ఆవిరైపోతాయి.",
+     "b": [
+      "🍃 💧 ⬆️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When too much water goes, the leaves droop and become limp.",
+     "te": "నీళ్ళు బాగా పోతే ఆకులు వాడిపోయి వేలాడతాయి.",
+     "b": [
+      "🥀"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Sprinkled water helps them stay fresh longer! 💧",
+     "te": "నీళ్ళు చల్లితే అవి ఎక్కువసేపు తాజాగా ఉంటాయి! 💧",
+     "b": [
+      "💧 → 🥬✨"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *leaves stay happy when they stay a bit wet.* 🍃",
+     "te": "ట్రిక్: *ఆకులు కొంచెం తడిగా ఉంటే తాజాగా ఉంటాయి.* 🍃",
+     "b": [
+      "🍃💧"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why are greens sprinkled with water?",
+     "o": [
+      "to keep them fresh",
+      "to make them sweet",
+      "to turn them red"
+     ],
+     "a": 0,
+     "re": "Think how leaves look on a hot day without water.",
+     "q_te": "ఆకుకూరల మీద నీళ్ళు ఎందుకు చల్లుతారు?",
+     "o_te": [
+      "తాజాగా ఉంచడానికి",
+      "తీపిగా చేయడానికి",
+      "ఎర్రగా మార్చడానికి"
+     ],
+     "re_te": "ఎండ రోజు నీళ్ళు లేకపోతే ఆకులు ఎలా ఉంటాయో ఆలోచించు."
+    },
+    {
+     "q": "What happens to leaves that lose too much water?",
+     "o": [
+      "they droop",
+      "they become stones",
+      "they start to fly"
+     ],
+     "a": 0,
+     "re": "Remember a plant nobody watered for many days.",
+     "q_te": "ఆకుల్లో నీళ్ళు బాగా పోతే ఏమవుతుంది?",
+     "o_te": [
+      "వాడిపోతాయి",
+      "రాళ్ళవుతాయి",
+      "ఎగిరిపోతాయి"
+     ],
+     "re_te": "చాలా రోజులు ఎవరూ నీళ్ళు పోయని మొక్కని గుర్తు చేసుకో."
+    },
+    {
+     "q": "Which of these is a leafy green?",
+     "o": [
+      "palak",
+      "potato",
+      "onion"
+     ],
+     "a": 0,
+     "re": "Which one do we cook mostly for its leaves?",
+     "q_te": "వీటిలో ఆకుకూర ఏది?",
+     "o_te": [
+      "పాలకూర",
+      "బంగాళదుంప",
+      "ఉల్లిపాయ"
+     ],
+     "re_te": "వేటిని ముఖ్యంగా ఆకుల కోసం వండుతాం?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Wash greens well at home before cooking. 🚰",
+     "te": "వండే ముందు ఇంట్లో ఆకుకూరల్ని బాగా కడగాలి. 🚰",
+     "b": [
+      "🚰 🥬"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bv3",
+   "t": "An ambulance siren – why does everyone move aside?",
+   "t_te": "అంబులెన్స్ సైరన్ – అందరూ ఎందుకు పక్కకి జరుగుతారు?",
+   "kw": "ambulance siren give way road help emergency evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "That van is making a loud sound and everyone moves! Why? 🚑",
+     "te": "ఆ బండి పెద్దగా మోగుతోంది, అందరూ పక్కకి జరుగుతున్నారు! ఎందుకు? 🚑",
+     "b": [
+      "🚑 🔊"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is an *ambulance*. Inside may be someone very sick or hurt.",
+     "te": "అది *అంబులెన్స్*. లోపల బాగా జబ్బుగా ఉన్నవాళ్ళో, దెబ్బ తగిలినవాళ్ళో ఉండొచ్చు.",
+     "b": [
+      "🤒 🚑 🏥"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Every minute helps. So the siren says: please give way!",
+     "te": "ప్రతి నిమిషం ముఖ్యమే. అందుకే సైరన్ అంటుంది: దారి ఇవ్వండి!",
+     "b": [
+      "⬅️ 🚑 ➡️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "If I am walking, I will wait at the side and let it pass. 🤝",
+     "te": "నేను నడుస్తుంటే పక్కన ఆగి, దాన్ని వెళ్ళనిస్తా. 🤝",
+     "b": [
+      "🧒 ✋"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *siren on? Side and wait.* 🚑",
+     "te": "ట్రిక్: *సైరన్ వినిపిస్తే, పక్కన ఆగు.* 🚑",
+     "b": [
+      "🔊 → ✋"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You are about to cross and you hear an ambulance. What do you do?",
+     "o": [
+      "wait on the side",
+      "run across in front of it",
+      "stand in the middle to see"
+     ],
+     "a": 0,
+     "re": "Which choice keeps the road open and keeps you safe?",
+     "q_te": "రోడ్డు దాటబోతున్నావు, అంబులెన్స్ సైరన్ వినిపించింది. ఏం చేస్తావు?",
+     "o_te": [
+      "పక్కన ఆగుతా",
+      "దాని ముందు నుంచి పరిగెత్తుతా",
+      "చూడ్డానికి మధ్యలో నిలబడతా"
+     ],
+     "re_te": "దారి ఖాళీగా ఉండి, నువ్వూ భద్రంగా ఉండేది ఏది?"
+    },
+    {
+     "q": "Why is the siren so loud?",
+     "o": [
+      "so people give way quickly",
+      "to play music",
+      "to call children to play"
+     ],
+     "a": 0,
+     "re": "Think what the people inside need most.",
+     "q_te": "సైరన్ అంత పెద్దగా ఎందుకు మోగుతుంది?",
+     "o_te": [
+      "అందరూ త్వరగా దారి ఇవ్వాలని",
+      "పాటలు వినిపించడానికి",
+      "పిల్లల్ని ఆటకి పిలవడానికి"
+     ],
+     "re_te": "లోపల ఉన్నవాళ్ళకి ఇప్పుడు ఏం కావాలో ఆలోచించు."
+    },
+    {
+     "q": "Where is an ambulance usually hurrying to?",
+     "o": [
+      "a hospital",
+      "a cinema",
+      "a toy shop"
+     ],
+     "a": 0,
+     "re": "Think who can help a sick person, and where they work.",
+     "q_te": "అంబులెన్స్ సాధారణంగా ఎక్కడికి హడావిడిగా వెళ్తుంది?",
+     "o_te": [
+      "హాస్పిటల్",
+      "సినిమా హాల్",
+      "బొమ్మల షాప్"
+     ],
+     "re_te": "జబ్బుగా ఉన్నవాళ్ళకి ఎవరు సాయం చేస్తారు, వాళ్ళు ఎక్కడ పని చేస్తారు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Fire engines use sirens too. Stay away from the road and tell a grown-up if someone is hurt. 🚒",
+     "te": "ఫైర్ ఇంజిన్లకీ సైరన్ ఉంటుంది. ఎవరికైనా దెబ్బ తగిలితే రోడ్డు మీదకి వెళ్ళకుండా పెద్దవాళ్ళకి చెప్పు. 🚒",
+     "b": [
+      "🚒 🔊"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bv4",
+   "t": "Why is paddy spread in the sun before it goes into sacks?",
+   "t_te": "వడ్లని బస్తాల్లో నింపే ముందు ఎండలో ఎందుకు ఆరబోస్తారు?",
+   "kw": "paddy grain dry in sun before storing sacks damp mould farmer evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The paddy is cut. Why not fill the sacks right away? 🌾",
+     "te": "వరి కోశారు. వెంటనే బస్తాల్లో నింపేయొచ్చుగా? 🌾",
+     "b": [
+      "🌾 → 🛍️❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Fresh grain still has some water in it. It is *damp*.",
+     "te": "కొత్త గింజల్లో ఇంకా కొంచెం తడి ఉంటుంది. అంటే *తేమ*.",
+     "b": [
+      "🌾💧"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Damp grain in a closed sack can grow *mould* and get spoiled.",
+     "te": "తడి గింజలు మూసిన బస్తాలో ఉంటే *బూజు* పట్టి పాడవుతాయి.",
+     "b": [
+      "🛍️ → 🤢"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the Sun dries them first, and they keep for long! ☀️",
+     "te": "అందుకే ముందు ఎండలో ఆరబెడతారు, అప్పుడు చాలా రోజులు నిల్వ ఉంటాయి! ☀️",
+     "b": [
+      "☀️ → 🌾✔️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *dry first, store later.* ☀️",
+     "te": "ట్రిక్: *ముందు ఆరబెట్టు, తర్వాత దాచు.* ☀️",
+     "b": [
+      "☀️ → 🛍️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is paddy dried before storing?",
+     "o": [
+      "so it does not spoil",
+      "so it turns into fruit",
+      "so it becomes heavier"
+     ],
+     "a": 0,
+     "re": "Think what happens to wet food kept closed for days.",
+     "q_te": "వడ్లని నిల్వ చేసే ముందు ఎందుకు ఆరబెడతారు?",
+     "o_te": [
+      "పాడవకుండా ఉండాలని",
+      "పండుగా మారాలని",
+      "బరువు పెరగాలని"
+     ],
+     "re_te": "తడి తిండిని రోజుల తరబడి మూసి ఉంచితే ఏమవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "What dries the spread paddy?",
+     "o": [
+      "sunlight",
+      "moonlight",
+      "a torch"
+     ],
+     "a": 0,
+     "re": "Look up at noon. What makes things warm?",
+     "q_te": "ఆరబోసిన వడ్లని ఏది ఆరబెడుతుంది?",
+     "o_te": [
+      "ఎండ",
+      "వెన్నెల",
+      "టార్చ్ లైట్"
+     ],
+     "re_te": "మధ్యాహ్నం పైకి చూడు. వస్తువుల్ని వేడెక్కించేది ఏది?"
+    },
+    {
+     "q": "Which food do we get from paddy?",
+     "o": [
+      "rice",
+      "wheat flour",
+      "jaggery"
+     ],
+     "a": 0,
+     "re": "Think what is left when the husk comes off.",
+     "q_te": "వడ్ల నుంచి మనకి ఏం వస్తుంది?",
+     "o_te": [
+      "బియ్యం",
+      "గోధుమపిండి",
+      "బెల్లం"
+     ],
+     "re_te": "పొట్టు తీసేస్తే లోపల ఏం మిగులుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "At home too, a damp spoon should not go into the rice tin. 🥄",
+     "te": "ఇంట్లో కూడా తడి చెంచా బియ్యం డబ్బాలో పెట్టకూడదు. 🥄",
+     "b": [
+      "🥄💧 🚫"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1-r141bv5",
+   "t": "Why does a room feel airy with two windows open?",
+   "t_te": "రెండు కిటికీలు తెరిస్తే గదిలోకి గాలి ఎందుకు బాగా వస్తుంది?",
+   "kw": "two windows open air flows in and out breeze room evs class 1",
+   "steps": [
+    {
+     "w": "g",
+     "en": "One window open: a little air. Two open: whoosh! Why? 🪟",
+     "te": "ఒక కిటికీ తెరిస్తే కొంచెం గాలి. రెండు తెరిస్తే హాయిగా గాలి! ఎందుకు? 🪟",
+     "b": [
+      "🪟 vs 🪟🪟"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Moving air is wind. It needs a way *in* and a way *out*.",
+     "te": "కదిలే గాలినే wind అంటాం. దానికి *లోపలికి* ఒక దారి, *బయటికి* ఒక దారి కావాలి.",
+     "b": [
+      "➡️ 🏠 ➡️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With two openings, air comes in from one and leaves from the other.",
+     "te": "రెండు దారులుంటే గాలి ఒకదాన్లోంచి వచ్చి, ఇంకోదాన్లోంచి వెళ్తుంది.",
+     "b": [
+      "🌬️ → 🪟 → 🪟"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So stuffy air goes out and fresh air keeps coming! 😌",
+     "te": "అంటే ఉక్కగా ఉన్న గాలి బయటికి పోయి, కొత్త గాలి వస్తూ ఉంటుంది! 😌",
+     "b": [
+      "😓 → 😌"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *one way in, one way out.* 🌬️",
+     "te": "ట్రిక్: *రావడానికో దారి, పోవడానికో దారి.* 🌬️",
+     "b": [
+      "➡️ ➡️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which room gets more breeze?",
+     "o": [
+      "windows open on two sides",
+      "all windows shut",
+      "only a cupboard open"
+     ],
+     "a": 0,
+     "re": "Where can air both enter and leave?",
+     "q_te": "ఏ గదికి ఎక్కువ గాలి వస్తుంది?",
+     "o_te": [
+      "రెండు వైపులా కిటికీలు తెరిచిన గది",
+      "కిటికీలన్నీ మూసిన గది",
+      "బీరువా మాత్రమే తెరిచిన గది"
+     ],
+     "re_te": "గాలి లోపలికి రావడం, బయటికి పోవడం రెండూ ఎక్కడ కుదురుతాయి?"
+    },
+    {
+     "q": "What is moving air called?",
+     "o": [
+      "wind",
+      "smoke",
+      "shade"
+     ],
+     "a": 0,
+     "re": "Think what makes a kite fly and leaves shake.",
+     "q_te": "బయట కదులుతూ, వీస్తూ ఉండే air ని ఏమంటాం?",
+     "o_te": [
+      "wind (వీచే గాలి)",
+      "పొగ",
+      "నీడ"
+     ],
+     "re_te": "గాలిపటం ఎగిరేలా, ఆకులు కదిలేలా చేసేది ఏదో ఆలోచించు."
+    },
+    {
+     "q": "Why open windows in a stuffy room?",
+     "o": [
+      "to let fresh air move through",
+      "to make the room smaller",
+      "to stop the clock"
+     ],
+     "a": 0,
+     "re": "What does a stuffy room need?",
+     "q_te": "ఉక్కగా ఉన్న గదిలో కిటికీలు ఎందుకు తెరవాలి?",
+     "o_te": [
+      "కొత్త గాలి లోపలంతా ఆడాలని",
+      "గది చిన్నదవ్వాలని",
+      "గడియారం ఆగాలని"
+     ],
+     "re_te": "ఉక్కగా ఉన్న గదికి ఏం కావాలి?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Never lean out of a window; ask a grown-up to open high ones. 🪟",
+     "te": "కిటికీలోంచి బయటికి వంగకు; ఎత్తులో ఉన్నవి పెద్దవాళ్ళని తెరవమను. 🪟",
+     "b": [
+      "🚫 🪟"
+     ]
+    }
+   ]
+  }
+ ]
+}
