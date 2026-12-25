@@ -1,0 +1,610 @@
+{
+ "id": "c5-r165belec",
+ "ls": [
+  {
+   "id": "c5-r165b11",
+   "t": "Seat belt: slow pull, it comes – yank it, it locks!",
+   "t_te": "సీట్ బెల్ట్: మెల్లగా లాగితే వస్తుంది, ఝట్కాతో లాగితే ఆగుతుంది!",
+   "kw": "seat belt reel lock sudden jerk mechanism class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I pulled the car's seat belt slowly and it came. I yanked it and it got stuck! 🚗",
+     "te": "కారు సీట్ బెల్ట్ మెల్లగా లాగితే వచ్చింది. ఝట్కాతో లాగితే ఇరుక్కుంది! 🚗",
+     "b": [
+      "slow ✅ yank ⛔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is not broken. The belt is wound on a *reel* inside, with a catch beside it.",
+     "te": "పాడవలేదు. లోపల బెల్ట్ ఒక *రీలు* మీద చుట్టి ఉంటుంది, పక్కన ఒక చిన్న లాక్ ఉంటుంది.",
+     "b": [
+      "reel + catch ⚙️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How does the catch know?",
+     "te": "ఆ లాక్‌కి ఎలా తెలుస్తుంది?",
+     "b": [
+      "catch ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When the reel spins too fast, or the car stops sharply, a small part swings out and catches the teeth.",
+     "te": "రీలు మరీ వేగంగా తిరిగినా, కారు ఒక్కసారిగా ఆగినా, లోపలి చిన్న భాగం కదిలి పళ్ళలో పట్టుకుంటుంది.",
+     "b": [
+      "fast spin → lock 🔒"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So you can lean slowly, but in a sudden stop the belt holds you to the seat.",
+     "te": "అందుకే మెల్లగా వంగొచ్చు, కానీ సడన్ బ్రేక్‌లో బెల్ట్ నిన్ను సీటుకు పట్టి ఉంచుతుంది.",
+     "b": [
+      "safe 💺"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Gentle = free. Sudden = lock. 🔒",
+     "te": "మెల్లగా = వదులు. ఒక్కసారిగా = లాక్. 🔒",
+     "b": [
+      "gentle 🆓 sudden 🔒"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "When does the belt lock?",
+     "o": [
+      "at a sudden jerk",
+      "at a gentle pull",
+      "only at night"
+     ],
+     "a": 0,
+     "re": "Think of hard braking.",
+     "q_te": "బెల్ట్ ఎప్పుడు లాక్ అవుతుంది?",
+     "o_te": [
+      "ఒక్కసారిగా ఝట్కా తగిలినప్పుడు",
+      "మెల్లగా లాగినప్పుడు",
+      "రాత్రిపూట మాత్రమే"
+     ],
+     "re_te": "గట్టి బ్రేక్ గురించి ఆలోచించు."
+    },
+    {
+     "q": "The belt is stuck after a yank. What helps?",
+     "o": [
+      "let it go back, then pull slowly",
+      "pull with all your strength at once",
+      "cut the stuck belt with big scissors"
+     ],
+     "a": 0,
+     "re": "Give the catch time to let go.",
+     "q_te": "ఝట్కాతో ఇరుక్కుంది. ఏం చేయాలి?",
+     "o_te": [
+      "కొంచెం వెనక్కి వదిలి మెల్లగా లాగాలి",
+      "బలమంతా పెట్టి ఒక్కసారిగా లాగాలి",
+      "పెద్ద కత్తెరతో బెల్ట్‌ను కోసేయాలి"
+     ],
+     "re_te": "లాక్ విడవడానికి అవకాశం ఇవ్వు."
+    },
+    {
+     "q": "The belt is wound on a…",
+     "o": [
+      "reel",
+      "balloon",
+      "magnet bar"
+     ],
+     "a": 0,
+     "re": "Look back at the step about what is inside.",
+     "q_te": "బెల్ట్ దేని మీద చుట్టి ఉంటుంది?",
+     "o_te": [
+      "రీలు",
+      "బెలూన్",
+      "అయస్కాంతం కడ్డీ"
+     ],
+     "re_te": "లోపల ఏముందో చెప్పిన మాట మళ్ళీ చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Wear it on every ride, snug across the shoulder and hips, never under the arm. 🙂",
+     "te": "ప్రతి ప్రయాణంలో పెట్టుకో: భుజం, తుంటి మీదుగా బిగుతుగా; చంక కింద నుంచి కాదు. 🙂",
+     "b": [
+      "shoulder + hips ✅"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b12",
+   "t": "Petrol pump goes 'click' and stops! – who told it the tank is full?",
+   "t_te": "పెట్రోల్ పంప్ 'క్లిక్' అని ఆగింది! – ట్యాంక్ నిండిందని ఎవరు చెప్పారు?",
+   "kw": "petrol nozzle automatic stop sensing hole air tank full class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The attendant was not even looking, yet the nozzle clicked off. ⛽",
+     "te": "పంప్ అబ్బాయి చూడనే లేదు, అయినా నాజిల్ క్లిక్ అని ఆగిపోయింది. ⛽",
+     "b": [
+      "click! ⛽"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Near its tip there is a tiny hole, joined to a thin tube inside.",
+     "te": "దాని మొన దగ్గర ఒక చిన్న రంధ్రం ఉంటుంది. లోపల అది సన్నని గొట్టానికి కలిసి ఉంటుంది.",
+     "b": [
+      "tiny hole + tube 🕳️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What does the hole do?",
+     "te": "ఆ రంధ్రం ఏం చేస్తుంది?",
+     "b": [
+      "hole ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "While filling, air is sucked in through it. When petrol rises and covers it, air cannot get in.",
+     "te": "పోస్తున్నంతసేపు అందులోంచి గాలి లోపలికి లాగబడుతుంది. పెట్రోల్ పైకొచ్చి దాన్ని మూస్తే గాలి వెళ్ళదు.",
+     "b": [
+      "air ✅ → air ⛔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That change pulls a small catch inside and the flow shuts. No battery is needed for this part.",
+     "te": "ఆ మార్పుతో లోపలి చిన్న లాక్ కదిలి పెట్రోల్ ఆగుతుంది. ఈ పనికి బ్యాటరీ అక్కర్లేదు.",
+     "b": [
+      "catch → stop 🛑"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Hole covered = tank full. 🕳️🛑",
+     "te": "రంధ్రం మూసుకుంటే = నిండినట్టే. 🕳️🛑",
+     "b": [
+      "covered → click"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What makes the nozzle stop?",
+     "o": [
+      "petrol covering the little hole",
+      "the driver sounding the horn",
+      "the sun getting hot"
+     ],
+     "a": 0,
+     "re": "Think what reaches the tip.",
+     "q_te": "నాజిల్ ఎందుకు ఆగుతుంది?",
+     "o_te": [
+      "చిన్న రంధ్రాన్ని పెట్రోల్ మూయడం",
+      "డ్రైవర్ హారన్ కొట్టడం",
+      "ఎండ పెరగడం"
+     ],
+     "re_te": "మొన దాకా ఏం వస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "While petrol is flowing, the hole takes in…",
+     "o": [
+      "air",
+      "sand",
+      "light"
+     ],
+     "a": 0,
+     "re": "Look back at the step about the little hole.",
+     "q_te": "పెట్రోల్ పడుతున్నప్పుడు రంధ్రం లోపలికి ఏం లాగుతుంది?",
+     "o_te": [
+      "గాలి",
+      "ఇసుక",
+      "వెలుతురు"
+     ],
+     "re_te": "చిన్న రంధ్రం గురించిన మాట మళ్ళీ చూడు."
+    },
+    {
+     "q": "Who should hold the petrol nozzle?",
+     "o": [
+      "the trained grown-up at the pump",
+      "a child waiting nearby",
+      "anyone passing by"
+     ],
+     "a": 0,
+     "re": "Petrol catches fire easily.",
+     "q_te": "పెట్రోల్ నాజిల్ ఎవరు పట్టుకోవాలి?",
+     "o_te": [
+      "పంప్ దగ్గరి శిక్షణ ఉన్న పెద్దవారు",
+      "పక్కన ఆగి ఉన్న పిల్లలు",
+      "దారిన పోయే ఎవరైనా"
+     ],
+     "re_te": "పెట్రోల్‌కు త్వరగా మంట అంటుకుంటుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Petrol is dangerous to sniff or touch. Stay back and let grown-ups handle it. ⛽",
+     "te": "పెట్రోల్ వాసన పీల్చడం, తాకడం ప్రమాదం. దూరంగా ఉండు, పెద్దవాళ్ళే చూసుకుంటారు. ⛽",
+     "b": [
+      "stay back 🚸"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b13",
+   "t": "A standing fan shakes its head 'no'! – one motor, two moves?",
+   "t_te": "స్టాండ్ ఫ్యాన్ తల అటూ ఇటూ! – ఒక్క మోటార్, రెండు పనులా?",
+   "kw": "pedestal table fan oscillation gears crank swing knob class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our standing fan spins AND turns side to side. Are there two motors? 🌀",
+     "te": "మన స్టాండ్ ఫ్యాన్ తిరుగుతుంది, పైగా అటూ ఇటూ కూడా కదులుతుంది. రెండు మోటార్లున్నాయా? 🌀",
+     "b": [
+      "spin + swing"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In most such fans, one motor does both. Behind it sits a small box of *gears*.",
+     "te": "చాలా ఫ్యాన్లలో ఒక్క మోటారే రెండూ చేస్తుంది. దాని వెనక *గేర్ల* చిన్న పెట్టె ఉంటుంది.",
+     "b": [
+      "1 motor + gears ⚙️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The motor spins so fast. The head moves slowly!",
+     "te": "మోటార్ చాలా వేగం. తల మాత్రం మెల్లగా కదులుతుంది!",
+     "b": [
+      "fast → slow"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The gears slow it down a lot. The last gear turns a short arm joined to a rod.",
+     "te": "గేర్లు వేగాన్ని బాగా తగ్గిస్తాయి. చివరి గేర్ ఒక చిన్న చేతిని తిప్పుతుంది, దానికి ఒక కడ్డీ ఉంటుంది.",
+     "b": [
+      "gear → arm → rod"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "As the arm goes round, the rod pushes the head one way, then pulls it back.",
+     "te": "ఆ చేయి గుండ్రంగా తిరుగుతుంటే కడ్డీ తలను ఒకవైపు తోసి, మళ్ళీ వెనక్కి లాగుతుంది.",
+     "b": [
+      "round → left-right ↔️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Round and round becomes to and fro. 🔄↔️",
+     "te": "గుండ్రంగా తిరగడం అటూ ఇటూ కదలికగా మారుతుంది. 🔄↔️",
+     "b": [
+      "round → to and fro"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What slows the motor's speed for the swing?",
+     "o": [
+      "gears",
+      "curtains",
+      "the plug"
+     ],
+     "a": 0,
+     "re": "Look back at what sits in the small box behind the motor.",
+     "q_te": "తల కదలిక కోసం వేగాన్ని తగ్గించేవి ఏవి?",
+     "o_te": [
+      "గేర్లు",
+      "కర్టెన్లు",
+      "ప్లగ్"
+     ],
+     "re_te": "మోటార్ వెనక చిన్న పెట్టెలో ఏముందో మళ్ళీ చూడు."
+    },
+    {
+     "q": "The rod changes a round motion into…",
+     "o": [
+      "a to-and-fro motion",
+      "a bright light",
+      "a loud song"
+     ],
+     "a": 0,
+     "re": "Watch the fan's head.",
+     "q_te": "కడ్డీ గుండ్రటి కదలికను దేనిగా మారుస్తుంది?",
+     "o_te": [
+      "అటూ ఇటూ కదలికగా",
+      "ప్రకాశమైన వెలుతురుగా",
+      "పెద్ద పాటగా"
+     ],
+     "re_te": "ఫ్యాన్ తలను గమనించు."
+    },
+    {
+     "q": "Is it safe to push fingers through the fan's cage?",
+     "o": [
+      "no, never",
+      "yes, if it is slow",
+      "yes, from the back"
+     ],
+     "a": 0,
+     "re": "Think what is moving inside the cage.",
+     "q_te": "ఫ్యాన్ జాలీలో వేళ్ళు పెట్టొచ్చా?",
+     "o_te": [
+      "వద్దు, ఎప్పుడూ వద్దు",
+      "మెల్లగా తిరుగుతుంటే పెట్టొచ్చు",
+      "వెనక నుంచి పెట్టొచ్చు"
+     ],
+     "re_te": "జాలీ లోపల ఏం కదులుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Many fans have a knob on top: one position joins the swing gears, the other frees them. Ask a grown-up to show you with the fan switched off. 🔘",
+     "te": "చాలా ఫ్యాన్లకు పైన ఒక బొడిపె ఉంటుంది: ఒక స్థానంలో గేర్లు కలుస్తాయి, ఇంకోదానిలో విడిపోతాయి. ఫ్యాన్ ఆపి చూపించమని పెద్దవాళ్ళను అడుగు. 🔘",
+     "b": [
+      "knob: swing on / off"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b14",
+   "t": "The USB plug won't go in! – why only one way?",
+   "t_te": "USB ప్లగ్ దూరడం లేదు! – ఒక్క వైపే ఎందుకు?",
+   "kw": "usb plug one way shape contacts type c reversible class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I tried to push the USB plug in and it would not go. I turned it over and it went! 🔌",
+     "te": "USB ప్లగ్ పెడితే దూరలేదు. తిప్పి పెడితే దూరింది! 🔌",
+     "b": [
+      "❌ → turn → ✅"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look inside the flat plug. A small plastic strip fills one half. The socket has its strip in the other half.",
+     "te": "చదునైన ప్లగ్ లోపల చూడు. ఒక సగంలో చిన్న ప్లాస్టిక్ పలక ఉంటుంది. సాకెట్‌లో పలక మిగతా సగంలో ఉంటుంది.",
+     "b": [
+      "plug ▀ + socket ▄"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why make it so fussy?",
+     "te": "అంత పట్టింపు ఎందుకు?",
+     "b": [
+      "why one way?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Thin metal strips must touch their right partners. The shape stops you joining them the wrong way.",
+     "te": "సన్నని లోహపు పట్టీలు సరైన జోడీలనే తాకాలి. తప్పుగా కలవకుండా ఆ ఆకారం ఆపుతుంది.",
+     "b": [
+      "right strip ↔ right strip"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The newer oval *Type-C* plug has contacts on both faces, so either way up works.",
+     "te": "కొత్త గుడ్రటి అంచుల *Type-C* ప్లగ్‌లో రెండు వైపులా పట్టీలు ఉంటాయి, ఎటు పెట్టినా పనిచేస్తుంది.",
+     "b": [
+      "Type-C ✅ both ways"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Don't push hard. Look, turn, then plug. 👀",
+     "te": "బలంగా తోయకు. చూడు, తిప్పు, తర్వాత పెట్టు. 👀",
+     "b": [
+      "look → turn → plug"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does the flat USB plug fit only one way?",
+     "o": [
+      "its inside strip must pass the one in the socket",
+      "one side of it is heavier",
+      "electricity pushes it back"
+     ],
+     "a": 0,
+     "re": "Look at the shapes inside both.",
+     "q_te": "చదునైన USB ప్లగ్ ఒక్క వైపే ఎందుకు దూరుతుంది?",
+     "o_te": [
+      "లోపలి పలక సాకెట్ పలకను తప్పించుకోవాలి",
+      "ఒక వైపు బరువు ఎక్కువ",
+      "కరెంటు వెనక్కి తోస్తుంది"
+     ],
+     "re_te": "రెండింటి లోపలి ఆకారాలు చూడు."
+    },
+    {
+     "q": "Which plug works either way up?",
+     "o": [
+      "Type-C",
+      "the flat rectangle one",
+      "neither of them"
+     ],
+     "a": 0,
+     "re": "Think of the newer shape.",
+     "q_te": "ఏ ప్లగ్ ఎటు పెట్టినా పనిచేస్తుంది?",
+     "o_te": [
+      "Type-C",
+      "చదునైన దీర్ఘచతురస్రం ప్లగ్",
+      "రెండూ కావు"
+     ],
+     "re_te": "కొత్త ఆకారం గుర్తుతెచ్చుకో."
+    },
+    {
+     "q": "The plug will not go in. What should you do?",
+     "o": [
+      "check which way up it is",
+      "hit it in with something",
+      "put a pin in the socket"
+     ],
+     "a": 0,
+     "re": "Forcing can break it.",
+     "q_te": "ప్లగ్ దూరడం లేదు. ఏం చేయాలి?",
+     "o_te": [
+      "ఎటు తిప్పి పెట్టాలో చూడాలి",
+      "దేనితోనైనా కొట్టి దూర్చాలి",
+      "సాకెట్‌లో పిన్ను పెట్టాలి"
+     ],
+     "re_te": "బలవంతం చేస్తే విరగొచ్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A memory card and a SIM card also have a cut corner that shows the right way. 🧩",
+     "te": "మెమరీ కార్డు, SIM కూడా సరైన వైపే పెట్టేలా ఆకారంలో ఉంటాయి. 🧩",
+     "b": [
+      "shape = guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b15",
+   "t": "Two cells look the same – can both be charged?",
+   "t_te": "రెండు సెల్స్ ఒకేలా ఉన్నాయి – రెండింటినీ చార్జ్ చేయొచ్చా?",
+   "kw": "rechargeable and ordinary cell label never charge safety class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Both cells are the same size. One is used up. I'll put it in the charger! 🔋",
+     "te": "రెండు సెల్స్ ఒకే సైజు. ఒకటి అయిపోయింది. చార్జర్‌లో పెట్టేస్తా! 🔋",
+     "b": [
+      "🔋 = 🔋 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Stop! Same size does not mean same kind. Read the label first.",
+     "te": "ఆగు! ఒకే సైజు అంటే ఒకే రకం కాదు. ముందు లేబుల్ చదువు.",
+     "b": [
+      "read the label 👀"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What should the label say?",
+     "te": "లేబుల్ మీద ఏముండాలి?",
+     "b": [
+      "label = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Only a cell marked *rechargeable* may be charged. Its chemicals can be turned back again and again.",
+     "te": "*rechargeable* అని రాసి ఉన్న సెల్‌నే చార్జ్ చేయాలి. దానిలోని రసాయనాలు మళ్ళీ మళ్ళీ మొదటి స్థితికి రాగలవు.",
+     "b": [
+      "rechargeable ✅"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "An ordinary cell is not made for that. Charging it can make it leak or burst. A grown-up does the charging.",
+     "te": "మామూలు సెల్ అందుకు తయారైంది కాదు. చార్జ్ చేస్తే లీక్ అవ్వొచ్చు, పేలొచ్చు. చార్జింగ్ పెద్దవాళ్ళే చేయాలి.",
+     "b": [
+      "ordinary ⛔ 💥"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "No 'rechargeable' word, no charger. ⛔",
+     "te": "'rechargeable' అని లేకపోతే చార్జర్ వద్దు. ⛔",
+     "b": [
+      "no word → no charge"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which cell may go into a charger?",
+     "o": [
+      "one marked 'rechargeable'",
+      "any cell of the same size",
+      "any cell that looks shiny"
+     ],
+     "a": 0,
+     "re": "Which tells the kind: size, shine or words?",
+     "q_te": "ఏ సెల్‌ను చార్జర్‌లో పెట్టొచ్చు?",
+     "o_te": [
+      "'rechargeable' అని ఉన్నది",
+      "అదే సైజు ఉన్న ఏదైనా",
+      "మెరుస్తున్న ఏదైనా"
+     ],
+     "re_te": "రకం చెప్పేది ఏది: సైజా, మెరుపా, రాతా?"
+    },
+    {
+     "q": "Charging an ordinary cell can make it…",
+     "o": [
+      "leak or burst",
+      "work forever",
+      "grow bigger and stronger"
+     ],
+     "a": 0,
+     "re": "Think why it is a safety rule.",
+     "q_te": "మామూలు సెల్‌ను చార్జ్ చేస్తే అది…",
+     "o_te": [
+      "లీక్ అవ్వొచ్చు లేదా పేలొచ్చు",
+      "ఎప్పటికీ పనిచేస్తుంది",
+      "పెద్దదై బలపడుతుంది"
+     ],
+     "re_te": "ఇది భద్రత నియమం ఎందుకో ఆలోచించు."
+    },
+    {
+     "q": "Who should charge cells at home?",
+     "o": [
+      "a grown-up",
+      "a small child, alone",
+      "nobody needs to check the label"
+     ],
+     "a": 0,
+     "re": "Who can check for danger?",
+     "q_te": "ఇంట్లో సెల్స్ ఎవరు చార్జ్ చేయాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళు",
+      "చిన్న పిల్లలు, ఒంటరిగా",
+      "లేబుల్ ఎవరూ చూడక్కర్లేదు"
+     ],
+     "re_te": "ప్రమాదాన్ని గమనించగలిగేది ఎవరు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Old cells do not go in the fire or the toy box. Give them to a grown-up for battery waste. ♻️",
+     "te": "పాత సెల్స్‌ను మంటలో, బొమ్మల పెట్టెలో వేయకు. బ్యాటరీ చెత్త కోసం పెద్దవాళ్ళకు ఇవ్వు. ♻️",
+     "b": [
+      "old cell ♻️"
+     ]
+    }
+   ]
+  }
+ ]
+}

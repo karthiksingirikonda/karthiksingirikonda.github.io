@@ -1,0 +1,610 @@
+{
+ "id": "c5-r165beng",
+ "ls": [
+  {
+   "id": "c5-r165b01",
+   "t": "'I stopped to drink' or 'I stopped drinking'? – did I drink or not?",
+   "t_te": "'stopped to drink' ఆ, 'stopped drinking' ఆ? – తాగానా లేదా?",
+   "kw": "stop to drink stop drinking infinitive gerund meaning class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I wrote 'I stopped to drink water.' Ravi says I gave up water! 😄",
+     "te": "నేను 'I stopped to drink water' అని రాశాను. నేను నీళ్ళు మానేశానని రవి అంటున్నాడు! 😄",
+     "b": [
+      "stop + ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No, he has it wrong. *stopped to drink* means you paused something else, in order to drink.",
+     "te": "కాదు, వాడు పొరబడ్డాడు. *stopped to drink* అంటే తాగడం కోసం వేరే పని ఆపావు.",
+     "b": [
+      "stopped to drink → drank 💧"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And *stopped drinking*?",
+     "te": "మరి *stopped drinking* అంటే?",
+     "b": [
+      "stopped drinking → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then the drinking itself ended. You were drinking, and you put the glass down.",
+     "te": "అప్పుడు తాగడమే ఆగింది. తాగుతూ ఉన్నావు, గ్లాసు కింద పెట్టేశావు.",
+     "b": [
+      "stopped drinking → no more 🚫"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Same with talking. 'We stopped to talk' – we began a chat. 'We stopped talking' – we became quiet.",
+     "te": "మాట్లాడటం కూడా అంతే. 'We stopped to talk' – మాటలు మొదలుపెట్టాం. 'We stopped talking' – మౌనంగా అయ్యాం.",
+     "b": [
+      "to talk 💬 / talking 🤐"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "*to* = why I stopped. *-ing* = what I stopped. ✋",
+     "te": "*to* = ఎందుకు ఆగానో. *-ing* = ఏం ఆపానో. ✋",
+     "b": [
+      "to → why, ing → what"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "'She stopped to tie her lace.' What did she do next?",
+     "o": [
+      "tied the lace",
+      "left the lace open",
+      "stopped tying"
+     ],
+     "a": 0,
+     "re": "Look at the word 'to'.",
+     "q_te": "'She stopped to tie her lace.' తర్వాత ఏం చేసింది?",
+     "o_te": [
+      "లేస్ కట్టుకుంది",
+      "లేస్ విప్పి వదిలేసింది",
+      "కట్టడం ఆపేసింది"
+     ],
+     "re_te": "'to' అనే పదం చూడు."
+    },
+    {
+     "q": "The teacher came in, so the noisy class…",
+     "o": [
+      "stopped shouting",
+      "stopped to shout",
+      "stopped for shout"
+     ],
+     "a": 0,
+     "re": "Which one ends the noise?",
+     "q_te": "టీచర్ వచ్చారు, కాబట్టి అల్లరి క్లాసు…",
+     "o_te": [
+      "stopped shouting",
+      "stopped to shout",
+      "stopped for shout"
+     ],
+     "re_te": "ఏది అల్లరిని ఆపుతుంది?"
+    },
+    {
+     "q": "'He stopped to read the board.' Was he reading before he stopped?",
+     "o": [
+      "no, he began after stopping",
+      "yes, and then he gave it up",
+      "he never read the board at all"
+     ],
+     "a": 0,
+     "re": "'to' tells the reason for stopping.",
+     "q_te": "'He stopped to read the board.' ఆగకముందు చదువుతున్నాడా?",
+     "o_te": [
+      "లేదు, ఆగాక మొదలుపెట్టాడు",
+      "అవును, తర్వాత మానేశాడు",
+      "బోర్డు అసలు చదవనే లేదు"
+     ],
+     "re_te": "'to' ఆగడానికి కారణం చెబుతుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*remember* does this too: 'remember to lock' is still to be done, 'remember locking' is already done. 🔐",
+     "te": "*remember* కూడా ఇలాగే: 'remember to lock' ఇంకా చేయాలి, 'remember locking' ఇప్పటికే చేశావు. 🔐",
+     "b": [
+      "remember to / -ing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b02",
+   "t": "'Amma has gone to the market' or 'been to'? – is she back?",
+   "t_te": "'gone to' ఆ, 'been to' ఆ? – అమ్మ తిరిగొచ్చిందా?",
+   "kw": "has gone to has been to difference present perfect class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Amma is in the kitchen. I said, 'Amma has gone to the market.' 🛒",
+     "te": "అమ్మ వంటింట్లో ఉంది. నేను 'Amma has gone to the market' అన్నాను. 🛒",
+     "b": [
+      "gone? but she is here!"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "If she is back, say *Amma has been to the market*. She went and returned.",
+     "te": "తిరిగొచ్చేస్తే *Amma has been to the market* అనాలి. వెళ్ళి వచ్చింది.",
+     "b": [
+      "been = went + came back 🔁"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then when do I use *gone*?",
+     "te": "అయితే *gone* ఎప్పుడు?",
+     "b": [
+      "gone = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When she is still away: on the way, or at the market now.",
+     "te": "ఇంకా ఇంటికి రానప్పుడు: దారిలో ఉన్నా, మార్కెట్లోనే ఉన్నా.",
+     "b": [
+      "gone = not back yet ➡️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So a visit you made last summer is *I have been to the zoo*.",
+     "te": "కాబట్టి పోయిన వేసవిలో చూసొచ్చిన దాని గురించి *I have been to the zoo*.",
+     "b": [
+      "I have been to… ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "*been* = back again. *gone* = still gone. 🔁",
+     "te": "*been* = వెళ్ళొచ్చారు. *gone* = ఇంకా రాలేదు. 🔁",
+     "b": [
+      "been 🔁 gone ➡️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Nanna is at the bank right now. He has…",
+     "o": [
+      "gone to the bank",
+      "been to the bank",
+      "being to the bank"
+     ],
+     "a": 0,
+     "re": "Is he home again?",
+     "q_te": "నాన్న ఇప్పుడు బ్యాంకులో ఉన్నారు. He has…",
+     "o_te": [
+      "gone to the bank",
+      "been to the bank",
+      "being to the bank"
+     ],
+     "re_te": "ఆయన ఇంటికి వచ్చారా?"
+    },
+    {
+     "q": "You saw the sea last year and want to tell a friend.",
+     "o": [
+      "I have been to the sea.",
+      "I have gone to the sea.",
+      "I am gone to the sea."
+     ],
+     "a": 0,
+     "re": "You are here, telling the story.",
+     "q_te": "పోయిన ఏడాది సముద్రం చూశావు, స్నేహితుడికి చెప్పాలి.",
+     "o_te": [
+      "I have been to the sea.",
+      "I have gone to the sea.",
+      "I am gone to the sea."
+     ],
+     "re_te": "నువ్వు ఇక్కడే ఉండి చెబుతున్నావు."
+    },
+    {
+     "q": "'Sita has gone to her uncle's.' Can you play with her at your house now?",
+     "o": [
+      "no, she is away",
+      "yes, she is back",
+      "yes, she never left"
+     ],
+     "a": 0,
+     "re": "Think what 'gone' says.",
+     "q_te": "'Sita has gone to her uncle's.' ఇప్పుడు మీ ఇంట్లో ఆమెతో ఆడగలవా?",
+     "o_te": [
+      "లేదు, ఆమె ఊళ్ళో లేదు",
+      "అవును, తిరిగొచ్చింది",
+      "అవును, వెళ్ళనే లేదు"
+     ],
+     "re_te": "'gone' ఏం చెబుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "To ask about a visit, say *Have you ever been to…?* It is a friendly way to start a chat. 🗺️",
+     "te": "ఎక్కడికైనా వెళ్ళారా అని అడగడానికి *Have you ever been to…?* అనాలి. మాటలు కలపడానికి బాగుంటుంది. 🗺️",
+     "b": [
+      "Have you ever been to…?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b03",
+   "t": "'In time' or 'on time'? – two buses, two meanings",
+   "t_te": "'in time' ఆ, 'on time' ఆ? – తేడా ఏమిటి?",
+   "kw": "in time on time difference prepositions punctual class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "School bus comes at 8. I reached the stop at 8 sharp. In time or on time? 🚌",
+     "te": "స్కూల్ బస్సు 8 గంటలకు వస్తుంది. నేను సరిగ్గా 8కి స్టాప్‌కి చేరాను. in time ఆ, on time ఆ? 🚌",
+     "b": [
+      "8:00 bus"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*On time* means exactly as the timetable says. Not late.",
+     "te": "*On time* అంటే అనుకున్న టైమ్‌కే. ఆలస్యం కాలేదు.",
+     "b": [
+      "on time = at the fixed time 🕗"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And *in time*?",
+     "te": "మరి *in time*?",
+     "b": [
+      "in time = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*In time* means before it is too late, often with a little to spare.",
+     "te": "*In time* అంటే మించిపోకముందే, తరచూ కొంచెం ముందుగానే.",
+     "b": [
+      "in time = not too late ⏳"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "'The train left on time, and we got there in time to get seats.'",
+     "te": "'రైలు on time బయలుదేరింది, మేం సీట్లు దొరికేలా in time చేరాం.'",
+     "b": [
+      "on time 🚆 + in time 💺"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "*on* the dot, *in* before the door shuts. 🚪",
+     "te": "*on* = గడియారం ప్రకారం, *in* = తలుపు మూయకముందే. 🚪",
+     "b": [
+      "on = clock, in = not too late"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The show is fixed for 6 and it starts at 6. It started…",
+     "o": [
+      "on time",
+      "in time",
+      "at times"
+     ],
+     "a": 0,
+     "re": "Compare with the fixed hour.",
+     "q_te": "షో 6కి అని ఉంది, 6కే మొదలైంది. It started…",
+     "o_te": [
+      "on time",
+      "in time",
+      "at times"
+     ],
+     "re_te": "అనుకున్న గంటతో పోల్చు."
+    },
+    {
+     "q": "I caught the milk just before it boiled over. I came…",
+     "o": [
+      "in time",
+      "on time",
+      "some time"
+     ],
+     "a": 0,
+     "re": "Was there a timetable, or a danger?",
+     "q_te": "పాలు పొంగకముందే పట్టుకున్నాను. I came…",
+     "o_te": [
+      "in time",
+      "on time",
+      "some time"
+     ],
+     "re_te": "ఇక్కడ టైమ్‌టేబుల్ ఉందా, ప్రమాదం ఉందా?"
+    },
+    {
+     "q": "Which tells us the bus was not late by the timetable?",
+     "o": [
+      "The bus came on time.",
+      "The bus came in a time.",
+      "The bus came by time."
+     ],
+     "a": 0,
+     "re": "One small word goes with timetables.",
+     "q_te": "బస్సు టైమ్‌టేబుల్ ప్రకారం ఆలస్యం కాలేదని ఏది చెబుతుంది?",
+     "o_te": [
+      "The bus came on time.",
+      "The bus came in a time.",
+      "The bus came by time."
+     ],
+     "re_te": "టైమ్‌టేబుల్‌తో ఒక చిన్న పదం వస్తుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*Just in time* means at the very last moment. Stories love it! 📖",
+     "te": "*Just in time* అంటే ఆఖరి క్షణంలో. కథల్లో తరచూ వస్తుంది! 📖",
+     "b": [
+      "just in time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b04",
+   "t": "'Last page' or 'latest news'? – is there more to come?",
+   "t_te": "'last' ఆ, 'latest' ఆ? – ఇంకా వస్తాయా?",
+   "kw": "last latest difference superlative newest final class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I told my friend, 'This is my last drawing.' She looked sad! 🎨",
+     "te": "నేను స్నేహితురాలితో 'This is my last drawing' అన్నాను. తను బాధపడింది! 🎨",
+     "b": [
+      "last drawing 😟"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "She thought you would never draw again! *last* can mean the final one.",
+     "te": "నువ్వు ఇక ఎప్పుడూ బొమ్మ వేయవని అనుకుంది! *last* అంటే చివరిది అని అర్థం రావచ్చు.",
+     "b": [
+      "last = final 🏁"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I meant my newest one.",
+     "te": "నా ఉద్దేశం కొత్తగా వేసినది.",
+     "b": [
+      "newest = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then say *latest*. It is the newest so far, and more may come.",
+     "te": "అయితే *latest* అను. ఇప్పటిదాకా కొత్తది, ఇంకా రావచ్చు.",
+     "b": [
+      "latest = newest so far ✨"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A book has a *last* page. The radio gives the *latest* news.",
+     "te": "పుస్తకానికి *last* page ఉంటుంది. రేడియో *latest* news ఇస్తుంది.",
+     "b": [
+      "last page 📕 latest news 📻"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "*latest* = more may follow. *last* can shut the door. 🚪",
+     "te": "*latest* = ఇంకా రావచ్చు. *last* = అదే చివరిది కావచ్చు. 🚪",
+     "b": [
+      "latest ➕ last 🏁"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Z is the … letter of the English alphabet.",
+     "o": [
+      "last",
+      "latest",
+      "later"
+     ],
+     "a": 0,
+     "re": "Does any letter follow Z?",
+     "q_te": "Z ఇంగ్లీష్ అక్షరాల్లో … అక్షరం.",
+     "o_te": [
+      "last",
+      "latest",
+      "later"
+     ],
+     "re_te": "Z తర్వాత అక్షరం ఉందా?"
+    },
+    {
+     "q": "A writer is alive and writing. Her newest book is her…",
+     "o": [
+      "latest book",
+      "latter book",
+      "lately book"
+     ],
+     "a": 0,
+     "re": "She may write again.",
+     "q_te": "రచయిత్రి ఇంకా రాస్తోంది. ఆమె కొత్త పుస్తకం…",
+     "o_te": [
+      "latest book",
+      "latter book",
+      "lately book"
+     ],
+     "re_te": "ఆమె మళ్ళీ రాయవచ్చు."
+    },
+    {
+     "q": "Which sentence says no more sweets will be left after this one?",
+     "o": [
+      "This is the last sweet.",
+      "This is the latest sweet.",
+      "This is a lasting sweet."
+     ],
+     "a": 0,
+     "re": "Think of the end of the box.",
+     "q_te": "దీని తర్వాత స్వీట్లు మిగలవని ఏది చెబుతుంది?",
+     "o_te": [
+      "This is the last sweet.",
+      "This is the latest sweet.",
+      "This is a lasting sweet."
+     ],
+     "re_te": "డబ్బా అడుగు గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*last week* is different: it means the week just before this one. 📅",
+     "te": "*last week* వేరు: దాని అర్థం ఈ వారానికి ముందు వారం. 📅",
+     "b": [
+      "last week = the one before"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b05",
+   "t": "'Mustn't' or 'don't have to'? – forbidden, or just not needed?",
+   "t_te": "'mustn't' ఆ, 'don't have to' ఆ? – వద్దా, అక్కర్లేదా?",
+   "kw": "must not do not have to modal difference rule need class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Tomorrow is a holiday. I said, 'I mustn't wake up early!' 😴",
+     "te": "రేపు సెలవు. నేను 'I mustn't wake up early!' అన్నాను. 😴",
+     "b": [
+      "holiday 🎉"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That means early waking is forbidden! Is there a rule against it?",
+     "te": "అంటే పొద్దున్నే లేవడం నిషేధం అని! అలాంటి రూల్ ఉందా?",
+     "b": [
+      "mustn't = not allowed ⛔"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No. I only mean there is no need.",
+     "te": "లేదు. అవసరం లేదని మాత్రమే నా ఉద్దేశం.",
+     "b": [
+      "no need = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then say *I don't have to wake up early*. You may, if you like.",
+     "te": "అయితే *I don't have to wake up early* అను. కావాలంటే లేవొచ్చు.",
+     "b": [
+      "don't have to = free to choose 🙂"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "'You mustn't touch a switch with wet hands.' Here there is no choice.",
+     "te": "'You mustn't touch a switch with wet hands.' ఇక్కడ ఎంపిక లేదు.",
+     "b": [
+      "mustn't ⚡✋"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "*mustn't* = STOP. *don't have to* = your wish. 🚦",
+     "te": "*mustn't* = ఆగు. *don't have to* = నీ ఇష్టం. 🚦",
+     "b": [
+      "mustn't ⛔ / don't have to 🆗"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Entry is free. You … pay.",
+     "o": [
+      "don't have to",
+      "mustn't",
+      "haven't to be"
+     ],
+     "a": 0,
+     "re": "Is paying banned, or just not needed?",
+     "q_te": "ప్రవేశం ఉచితం. You … pay.",
+     "o_te": [
+      "don't have to",
+      "mustn't",
+      "haven't to be"
+     ],
+     "re_te": "డబ్బు కట్టడం నిషేధమా, అవసరం లేదా?"
+    },
+    {
+     "q": "In the library you … shout.",
+     "o": [
+      "mustn't",
+      "don't have to",
+      "ought to"
+     ],
+     "a": 0,
+     "re": "Is shouting your choice there?",
+     "q_te": "లైబ్రరీలో You … shout.",
+     "o_te": [
+      "mustn't",
+      "don't have to",
+      "ought to"
+     ],
+     "re_te": "అక్కడ అరవడం నీ ఇష్టమా?"
+    },
+    {
+     "q": "'You don't have to finish it today.' What may you do?",
+     "o": [
+      "finish today or later",
+      "never finish it today",
+      "only finish it today"
+     ],
+     "a": 0,
+     "re": "No need is not a ban.",
+     "q_te": "'You don't have to finish it today.' నువ్వు ఏం చేయొచ్చు?",
+     "o_te": [
+      "ఇవాళైనా, తర్వాతైనా పూర్తిచేయొచ్చు",
+      "ఇవాళ అస్సలు పూర్తిచేయకూడదు",
+      "ఇవాళే పూర్తిచేయాలి"
+     ],
+     "re_te": "అవసరం లేదు అంటే నిషేధం కాదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*needn't* means the same as *don't have to*: 'You needn't hurry.' 🐢",
+     "te": "*needn't* కూడా *don't have to* లాంటిదే: 'You needn't hurry.' 🐢",
+     "b": [
+      "needn't = no need"
+     ]
+    }
+   ]
+  }
+ ]
+}

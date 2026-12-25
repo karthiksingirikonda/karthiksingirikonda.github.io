@@ -1,0 +1,610 @@
+{
+ "id": "c5-r165bgk",
+ "ls": [
+  {
+   "id": "c5-r165b06",
+   "t": "Why is there a little picture beside each name on a ballot?",
+   "t_te": "ఓటు యంత్రంలో ప్రతి పేరు పక్కన బొమ్మ ఎందుకు?",
+   "kw": "election symbols ballot first general election voters civics class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I saw a sample voting machine. Every name had a tiny picture next to it. 🗳️",
+     "te": "నేను నమూనా ఓటింగ్ యంత్రం చూశాను. ప్రతి పేరు పక్కన చిన్న బొమ్మ ఉంది. 🗳️",
+     "b": [
+      "name + 🖼️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is called an *election symbol*. A voter can find a choice just by looking.",
+     "te": "దాన్ని *ఎన్నికల గుర్తు* (election symbol) అంటారు. చూసి తమకు కావలసింది పట్టుకోవచ్చు.",
+     "b": [
+      "symbol = easy to spot 👀"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why not names alone?",
+     "te": "పేర్లు మాత్రమే ఉంటే ఏం?",
+     "b": [
+      "names only?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "At India's first general election, in 1951–52, a great many voters could not read. Pictures helped them.",
+     "te": "భారతదేశ తొలి సాధారణ ఎన్నికల్లో (1951–52) చాలామంది ఓటర్లకు చదవడం రాదు. బొమ్మలు సాయపడ్డాయి.",
+     "b": [
+      "1951–52 📜"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Today the Election Commission gives the symbols. Two candidates in one area do not get the same one.",
+     "te": "ఇప్పుడు ఎన్నికల సంఘం (Election Commission) గుర్తులు ఇస్తుంది. ఒకే నియోజకవర్గంలో ఇద్దరికి ఒకే గుర్తు ఉండదు.",
+     "b": [
+      "one area → different symbols ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "A picture speaks to everyone. 🖼️",
+     "te": "బొమ్మ అందరికీ అర్థమవుతుంది. 🖼️",
+     "b": [
+      "picture → everyone can choose"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who did symbols help most at the first general election?",
+     "o": [
+      "voters who could not read",
+      "children under ten",
+      "people who counted money"
+     ],
+     "a": 0,
+     "re": "Who finds a picture easier than a word?",
+     "q_te": "తొలి ఎన్నికల్లో గుర్తులు ఎక్కువగా ఎవరికి సాయపడ్డాయి?",
+     "o_te": [
+      "చదవడం రాని ఓటర్లకు",
+      "పదేళ్ళలోపు పిల్లలకు",
+      "డబ్బు లెక్కించేవారికి"
+     ],
+     "re_te": "పదం కంటే బొమ్మ ఎవరికి సులువు?"
+    },
+    {
+     "q": "Who gives the election symbols?",
+     "o": [
+      "the Election Commission",
+      "the school principal",
+      "the candidate's neighbour"
+     ],
+     "a": 0,
+     "re": "It runs the elections.",
+     "q_te": "ఎన్నికల గుర్తులు ఎవరు ఇస్తారు?",
+     "o_te": [
+      "ఎన్నికల సంఘం",
+      "స్కూల్ ప్రిన్సిపాల్",
+      "అభ్యర్థి పొరుగింటివారు"
+     ],
+     "re_te": "ఎన్నికలు నడిపేది వారే."
+    },
+    {
+     "q": "In one area, two candidates get…",
+     "o": [
+      "two different symbols",
+      "one shared symbol",
+      "no symbols at all"
+     ],
+     "a": 0,
+     "re": "A voter must not mix them up.",
+     "q_te": "ఒకే ప్రాంతంలో ఇద్దరు అభ్యర్థులకు…",
+     "o_te": [
+      "వేర్వేరు గుర్తులు",
+      "ఒకే ఉమ్మడి గుర్తు",
+      "ఏ గుర్తూ ఉండదు"
+     ],
+     "re_te": "ఓటరు పొరబడకూడదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Try a class vote with drawn pictures: a snail, a snowman, a dinosaur. Keep it secret and count together. 🐌",
+     "te": "నత్త, మంచు బొమ్మ, డైనోసార్ లాంటి బొమ్మలతో క్లాసులో ఓటింగ్ ఆడు. రహస్యంగా వేసి, కలిసి లెక్కించండి. 🐌",
+     "b": [
+      "🐌 ⛄ 🦕"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b07",
+   "t": "A tiny number painted on an old pot! – why spoil it?",
+   "t_te": "పాత కుండ మీద చిన్న నంబర్! – ఎందుకు రాశారు?",
+   "kw": "museum object number register record history evidence class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "At the museum, an old pot had a tiny number painted near its bottom. 🏺",
+     "te": "మ్యూజియంలో పాత కుండ అడుగు దగ్గర చిన్న నంబర్ రాసి ఉంది. 🏺",
+     "b": [
+      "🏺 + 57.12 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That number is the pot's *ID*. It matches one entry in the museum's register or computer.",
+     "te": "ఆ నంబర్ కుండకు *గుర్తింపు* లాంటిది. మ్యూజియం రిజిస్టర్ లేదా కంప్యూటర్‌లో ఒక వివరానికి అది సరిపోతుంది.",
+     "b": [
+      "number → record 📒"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What does the record say?",
+     "te": "ఆ వివరంలో ఏముంటుంది?",
+     "b": [
+      "record = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Where it was found, when it came to the museum, and who gave or dug it up.",
+     "te": "ఎక్కడ దొరికింది, మ్యూజియానికి ఎప్పుడు వచ్చింది, ఎవరు ఇచ్చారు లేదా తవ్వి తీశారు.",
+     "b": [
+      "where? when? who?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Without that link, it is just an old pot. With it, it can tell us about a place and its people.",
+     "te": "ఆ లంకె లేకపోతే అది ఉత్త పాత కుండే. ఉంటే ఒక ఊరు, అక్కడి మనుషుల గురించి చెబుతుంది.",
+     "b": [
+      "pot + record = history 📜"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Object + its story = evidence. 🔎",
+     "te": "వస్తువు + దాని వివరం = ఆధారం. 🔎",
+     "b": [
+      "thing + note = evidence"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The painted number helps the museum to…",
+     "o": [
+      "find the object's record",
+      "sell it at a higher price",
+      "make the clay stronger"
+     ],
+     "a": 0,
+     "re": "Think of a roll number.",
+     "q_te": "ఆ నంబర్ మ్యూజియానికి దేనికి సాయపడుతుంది?",
+     "o_te": [
+      "దాని వివరాలు వెతకడానికి",
+      "ఎక్కువ ధరకు అమ్మడానికి",
+      "మట్టిని గట్టిపరచడానికి"
+     ],
+     "re_te": "రోల్ నంబర్ గురించి ఆలోచించు."
+    },
+    {
+     "q": "Which fact would a record keep?",
+     "o": [
+      "the place where it was found",
+      "the colour of the museum gate",
+      "the guard's lunch time"
+     ],
+     "a": 0,
+     "re": "It is about the object.",
+     "q_te": "ఆ రికార్డులో ఏది ఉంటుంది?",
+     "o_te": [
+      "అది దొరికిన చోటు",
+      "మ్యూజియం గేటు రంగు",
+      "కాపలాదారు భోజన సమయం"
+     ],
+     "re_te": "అది వస్తువు గురించిన విషయం."
+    },
+    {
+     "q": "You find an old coin in a field. What helps history most?",
+     "o": [
+      "tell a grown-up where it lay",
+      "scrub it till it shines",
+      "hide it in your pocket"
+     ],
+     "a": 0,
+     "re": "Look back at what the museum record keeps.",
+     "q_te": "పొలంలో పాత నాణెం దొరికింది. చరిత్రకు ఏది ఎక్కువ సాయం?",
+     "o_te": [
+      "ఎక్కడ దొరికిందో పెద్దవాళ్ళకు చెప్పడం",
+      "మెరిసేలా గట్టిగా రుద్దడం",
+      "జేబులో దాచుకోవడం"
+     ],
+     "re_te": "మ్యూజియం రికార్డులో ఏం రాస్తారో మళ్ళీ చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Make a home museum: number three old family things and write one card for each. 🗃️",
+     "te": "ఇంట్లో చిన్న మ్యూజియం చేయి: మూడు పాత వస్తువులకు నంబర్లు ఇచ్చి, ఒక్కోదానికి ఒక కార్డు రాయి. 🗃️",
+     "b": [
+      "1️⃣ 2️⃣ 3️⃣ cards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b08",
+   "t": "A place and a date before the news! – why?",
+   "t_te": "వార్త మొదట్లో ఊరు, తేదీ! – ఎందుకు?",
+   "kw": "newspaper dateline place date news report evidence class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The news in the paper began with 'Hyderabad, March 3'. Is that the headline? 📰",
+     "te": "పేపర్‌లో ఒక వార్త 'Hyderabad, March 3' అని మొదలైంది. అది హెడ్‌లైనా? 📰",
+     "b": [
+      "Hyderabad, March 3 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. It is called a *dateline*. It tells where and when the news was written or sent.",
+     "te": "కాదు. దాన్ని *dateline* అంటారు. ఆ వార్తను ఎక్కడ, ఎప్పుడు రాశారో లేదా పంపారో చెబుతుంది.",
+     "b": [
+      "dateline = where + when"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The report says 'yesterday it rained'. Which day is that?",
+     "te": "వార్తలో 'నిన్న వాన పడింది' అని ఉంది. ఏ రోజు అది?",
+     "b": [
+      "yesterday = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count from the dateline. If it says March 3, yesterday means March 2, even if you read it a month later.",
+     "te": "dateline నుంచి లెక్కపెట్టు. March 3 అని ఉంటే నిన్న అంటే March 2. నువ్వు నెల తర్వాత చదివినా అంతే.",
+     "b": [
+      "March 3 → yesterday = March 2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The place helps too: 'our city' in that report may not be your city.",
+     "te": "ఊరి పేరూ సాయపడుతుంది: ఆ వార్తలో 'మన నగరం' అంటే నీ నగరం కాకపోవచ్చు.",
+     "b": [
+      "our city = which city?"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Read the dateline first: where? when? 📍📅",
+     "te": "ముందు dateline చదువు: ఎక్కడ? ఎప్పుడు? 📍📅",
+     "b": [
+      "where? when?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A dateline tells…",
+     "o": [
+      "where and when the report was written",
+      "the price of the paper",
+      "how many pages the paper has"
+     ],
+     "a": 0,
+     "re": "Look at what the two parts are.",
+     "q_te": "dateline ఏం చెబుతుంది?",
+     "o_te": [
+      "వార్త ఎక్కడ, ఎప్పుడు రాశారో",
+      "పేపర్ ధర",
+      "పేపర్‌లో ఎన్ని పేజీలు"
+     ],
+     "re_te": "దానిలోని రెండు భాగాలు చూడు."
+    },
+    {
+     "q": "Dateline: June 10. The report says 'tomorrow the school opens'. Which day is that?",
+     "o": [
+      "June 11",
+      "June 9",
+      "June 10"
+     ],
+     "a": 0,
+     "re": "Count from the dateline, not from today.",
+     "q_te": "dateline: June 10. 'రేపు బడి తెరుస్తారు' అని ఉంది. ఏ రోజు?",
+     "o_te": [
+      "June 11",
+      "June 9",
+      "June 10"
+     ],
+     "re_te": "ఈ రోజు నుంచి కాదు, dateline నుంచి లెక్కపెట్టు."
+    },
+    {
+     "q": "You find an old newspaper cutting. Why is its date useful?",
+     "o": [
+      "it shows when 'today' in it was",
+      "it shows who tore the paper",
+      "it makes the paper stronger"
+     ],
+     "a": 0,
+     "re": "Think of words like 'today' and 'last week'.",
+     "q_te": "పాత పేపర్ ముక్క దొరికింది. దాని తేదీ ఎందుకు ఉపయోగం?",
+     "o_te": [
+      "అందులోని 'ఈ రోజు' ఏ రోజో తెలుస్తుంది",
+      "పేపర్ ఎవరు చించారో తెలుస్తుంది",
+      "పేపర్ గట్టిపడుతుంది"
+     ],
+     "re_te": "'ఈ రోజు', 'పోయిన వారం' లాంటి మాటలు గుర్తుతెచ్చుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Write a tiny home news report and start it with your town and the date. 🗞️",
+     "te": "ఇంటి వార్త ఒకటి చిన్నగా రాసి, మీ ఊరు, తేదీతో మొదలుపెట్టు. 🗞️",
+     "b": [
+      "town, date: news"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b09",
+   "t": "A year carved on an old building! – what happened then?",
+   "t_te": "పాత భవనం మీద చెక్కిన సంవత్సరం! – అప్పుడు ఏం జరిగింది?",
+   "kw": "year carved on old building inscription evidence history class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "An old school has '1932' carved over its door. So every wall was built in 1932! 🏫",
+     "te": "పాత బడి తలుపు పైన '1932' అని చెక్కి ఉంది. అంటే ప్రతి గోడా 1932లోనే కట్టారు! 🏫",
+     "b": [
+      "🏫 1932"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not so fast. A carved year is a clue, but read the words near it.",
+     "te": "తొందరపడకు. చెక్కిన సంవత్సరం ఒక ఆధారం, కానీ పక్కన ఉన్న మాటలు చదువు.",
+     "b": [
+      "year + words"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What can the words say?",
+     "te": "ఆ మాటల్లో ఏముండొచ్చు?",
+     "b": [
+      "words = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "'Founded' means the school began. 'Built' or 'opened' is about the building. 'Repaired' means it stood there earlier.",
+     "te": "'Founded' అంటే బడి మొదలైంది. 'Built', 'opened' భవనం గురించి. 'Repaired' అంటే అది అంతకు ముందే ఉంది.",
+     "b": [
+      "founded / built / repaired"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A new block may also come later. Old records and elders can help you check.",
+     "te": "కొత్త గదులు తర్వాత కట్టి ఉండొచ్చు. పాత రికార్డులు, పెద్దవాళ్ళ మాటలతో సరిచూడొచ్చు.",
+     "b": [
+      "check 📒👵"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "A year tells 'when'. The word beside it tells 'what'. 🔎",
+     "te": "సంవత్సరం 'ఎప్పుడు' చెబుతుంది. పక్కన మాట 'ఏమిటి' చెబుతుంది. 🔎",
+     "b": [
+      "year + what?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "'Repaired 1960' is carved on a temple tank wall. The tank is…",
+     "o": [
+      "older than that repair",
+      "made new in 1960",
+      "younger than 1960"
+     ],
+     "a": 0,
+     "re": "Can you mend a thing that is not there yet?",
+     "q_te": "ఒక కోనేరు గోడపై 'Repaired 1960' అని ఉంది. ఆ కోనేరు…",
+     "o_te": [
+      "ఆ మరమ్మతు కంటే పాతది",
+      "1960లోనే కొత్తగా కట్టింది",
+      "1960 తర్వాతది"
+     ],
+     "re_te": "ఇంకా లేని దానికి మరమ్మతు చేయగలమా?"
+    },
+    {
+     "q": "A board says 'School founded 1932'. What began in 1932?",
+     "o": [
+      "the school",
+      "the newest classroom",
+      "the road outside"
+     ],
+     "a": 0,
+     "re": "Read the word just before the year.",
+     "q_te": "బోర్డు మీద 'School founded 1932' అని ఉంది. 1932లో ఏం మొదలైంది?",
+     "o_te": [
+      "బడి",
+      "కొత్త తరగతి గది",
+      "బయటి రోడ్డు"
+     ],
+     "re_te": "సంవత్సరం ముందు ఉన్న మాటలు చదువు."
+    },
+    {
+     "q": "How can you check what a carved year means?",
+     "o": [
+      "compare it with old records",
+      "paint over it",
+      "guess from the colour of the gate"
+     ],
+     "a": 0,
+     "re": "Look for a second clue.",
+     "q_te": "చెక్కిన సంవత్సరం అర్థం ఎలా సరిచూస్తావు?",
+     "o_te": [
+      "పాత రికార్డులతో పోల్చి",
+      "దాని మీద రంగు వేసి",
+      "గేటు రంగు చూసి ఊహించి"
+     ],
+     "re_te": "ఇంకో ఆధారం కోసం చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Look for a year on a bridge or building near you. Copy it with the words beside it. ✍️",
+     "te": "మీ దగ్గర వంతెన లేదా భవనంపై సంవత్సరం వెతుకు. పక్కన మాటలతో సహా రాసుకో. ✍️",
+     "b": [
+      "copy year + words"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b10",
+   "t": "Why must a judge write reasons, not just 'you win'?",
+   "t_te": "'నువ్వే గెలిచావు' చాలదా? – జడ్జి కారణాలు ఎందుకు రాస్తారు?",
+   "kw": "court judgment written reasons appeal fairness civics class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In a game the umpire just says 'out'. Why does a judge write pages? ⚖️",
+     "te": "ఆటలో అంపైర్ 'అవుట్' అంటే చాలు. జడ్జి మరి పేజీలు ఎందుకు రాస్తారు? ⚖️",
+     "b": [
+      "judgment 📄"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A written *judgment* explains what was decided and *why*.",
+     "te": "రాతపూర్వక *తీర్పు* (judgment) ఏం నిర్ణయించారో, *ఎందుకో* వివరిస్తుంది.",
+     "b": [
+      "what + why"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Who needs the why?",
+     "te": "ఆ 'ఎందుకు' ఎవరికి కావాలి?",
+     "b": [
+      "why → who?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The side that lost. It can see that its points were heard, and where they fell short.",
+     "te": "ఓడిన పక్షానికి. తమ మాటలు విన్నారని, ఎక్కడ సరిపోలేదో వాళ్ళకు తెలుస్తుంది.",
+     "b": [
+      "heard 👂"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "If they think it is wrong, a higher court can check those reasons. Later judges can read them too.",
+     "te": "తప్పని అనిపిస్తే పై కోర్టు ఆ కారణాలను పరిశీలించగలదు. తర్వాతి జడ్జిలూ చదవగలరు.",
+     "b": [
+      "appeal ⬆️ 🏛️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Fair means: decide AND explain. ✍️",
+     "te": "న్యాయం అంటే: తేల్చడం, ఇంకా ఎందుకో చెప్పడం. ✍️",
+     "b": [
+      "decide + explain"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Written reasons let a higher court…",
+     "o": [
+      "check the decision",
+      "skip the whole case",
+      "choose the winner by a toss"
+     ],
+     "a": 0,
+     "re": "It reads what was written.",
+     "q_te": "రాసిన కారణాల వల్ల పై కోర్టు ఏం చేయగలదు?",
+     "o_te": [
+      "తీర్పును పరిశీలించగలదు",
+      "కేసునే వదిలేయగలదు",
+      "బొమ్మాబొరుసుతో తేల్చగలదు"
+     ],
+     "re_te": "రాసింది అది చదువుతుంది."
+    },
+    {
+     "q": "For the side that lost, reasons show…",
+     "o": [
+      "why their points did not win",
+      "how to hide the facts",
+      "what the judge ate"
+     ],
+     "a": 0,
+     "re": "Think about understanding.",
+     "q_te": "ఓడిన పక్షానికి కారణాలు ఏం చూపిస్తాయి?",
+     "o_te": [
+      "తమ వాదన ఎందుకు నిలవలేదో",
+      "నిజాలు ఎలా దాచాలో",
+      "జడ్జి ఏం తిన్నారో"
+     ],
+     "re_te": "అర్థం చేసుకోవడం గురించి ఆలోచించు."
+    },
+    {
+     "q": "At home, a fair way to settle a quarrel is to…",
+     "o": [
+      "hear both and say why",
+      "pick the louder child",
+      "decide without listening"
+     ],
+     "a": 0,
+     "re": "Copy the good habit of a court.",
+     "q_te": "ఇంట్లో గొడవ తీర్చడానికి న్యాయమైన పద్ధతి…",
+     "o_te": [
+      "ఇద్దరి మాట విని కారణం చెప్పడం",
+      "గట్టిగా అరిచినవారిని గెలిపించడం",
+      "వినకుండా తేల్చడం"
+     ],
+     "re_te": "కోర్టు మంచి అలవాటు పాటించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Try it: next time you say 'that's not fair', add 'because…'. Your point gets much stronger. 💬",
+     "te": "ఈసారి 'ఇది అన్యాయం' అన్నప్పుడు 'ఎందుకంటే…' కూడా చెప్పు. నీ మాటకు బలం పెరుగుతుంది. 💬",
+     "b": [
+      "because… 💪"
+     ]
+    }
+   ]
+  }
+ ]
+}

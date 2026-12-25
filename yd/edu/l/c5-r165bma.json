@@ -1,0 +1,610 @@
+{
+ "id": "c5-r165bma",
+ "ls": [
+  {
+   "id": "c5-r165b16",
+   "t": "Divides by 4 and by 6 – so by 24 too?",
+   "t_te": "4తో, 6తో భాగించబడితే 24తో కూడానా?",
+   "kw": "divisibility by 4 and 6 LCM 12 trap factors class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A number divides by 4 and by 6. 4 × 6 = 24, so it divides by 24! 😎",
+     "te": "ఒక సంఖ్య 4తో, 6తో భాగించబడుతుంది. 4 × 6 = 24, కాబట్టి 24తో కూడా! 😎",
+     "b": [
+      "4 × 6 = 24 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Test it with 12. 12 ÷ 4 = 3 and 12 ÷ 6 = 2. Does 24 divide 12?",
+     "te": "12తో పరీక్షించు. 12 ÷ 4 = 3, 12 ÷ 6 = 2. 12ని 24 భాగిస్తుందా?",
+     "b": [
+      "12: ÷4 ✅ ÷6 ✅"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No! Why did my rule break?",
+     "te": "లేదు! నా రూల్ ఎందుకు తప్పింది?",
+     "b": [
+      "÷24 ❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "4 is 2 × 2 and 6 is 2 × 3. They share a 2, so you counted that 2 twice.",
+     "te": "4 అంటే 2 × 2, 6 అంటే 2 × 3. రెండింటిలో ఒక 2 ఉమ్మడి, నువ్వు దాన్ని రెండుసార్లు లెక్కించావు.",
+     "b": [
+      "2×2 and 2×3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The sure answer is the *LCM*: 2 × 2 × 3 = 12. Such numbers always divide by 12.",
+     "te": "ఖాయమైన జవాబు *క.సా.గు. (LCM)*: 2 × 2 × 3 = 12. అలాంటి సంఖ్యలు ఎప్పుడూ 12తో భాగించబడతాయి.",
+     "b": [
+      "LCM = 12 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Two tests together → use the LCM, not the product. 🎯",
+     "te": "రెండు పరీక్షలు కలిస్తే → లబ్ధం కాదు, LCM వాడు. 🎯",
+     "b": [
+      "LCM, not ×"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A number divides by 4 and by 6. It surely divides by…",
+     "o": [
+      "12",
+      "24",
+      "10"
+     ],
+     "a": 0,
+     "re": "Find the smallest number in both tables.",
+     "q_te": "ఒక సంఖ్య 4తో, 6తో భాగించబడుతుంది. ఖాయంగా దేనితో?",
+     "o_te": [
+      "12",
+      "24",
+      "10"
+     ],
+     "re_te": "రెండు ఎక్కాల్లో ఉన్న అతి చిన్నది వెతుకు."
+    },
+    {
+     "q": "Which number shows the 24 idea is wrong?",
+     "o": [
+      "36",
+      "48",
+      "72"
+     ],
+     "a": 0,
+     "re": "Divide each number by 24 and look for a leftover.",
+     "q_te": "24 ఆలోచన తప్పని ఏ సంఖ్య చూపిస్తుంది?",
+     "o_te": [
+      "36",
+      "48",
+      "72"
+     ],
+     "re_te": "ప్రతి సంఖ్యను 24తో భాగించి, శేషం ఉందేమో చూడు."
+    },
+    {
+     "q": "Divides by 3 and by 5. It surely divides by…",
+     "o": [
+      "15",
+      "8",
+      "30"
+     ],
+     "a": 0,
+     "re": "3 and 5 share nothing.",
+     "q_te": "3తో, 5తో భాగించబడితే ఖాయంగా దేనితో?",
+     "o_te": [
+      "15",
+      "8",
+      "30"
+     ],
+     "re_te": "3కు, 5కు ఉమ్మడి ఏమీ లేదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "When two numbers share no factor, like 4 and 9, their LCM IS the product: 36. 🧠",
+     "te": "4, 9 లాగా ఉమ్మడి భాజకం లేకపోతే, LCM అంటే లబ్ధమే: 36. 🧠",
+     "b": [
+      "4, 9 → 36"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b17",
+   "t": "Painting a wall – do we paint the door too?",
+   "t_te": "గోడకు రంగు – తలుపుకూ లెక్క వేయాలా?",
+   "kw": "area subtract door window painting square metres class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My wall is 5 m long and 3 m high. So I need paint for 15 m². 🎨",
+     "te": "నా గోడ 5 మీ. పొడవు, 3 మీ. ఎత్తు. కాబట్టి 15 చ.మీ.కు రంగు కావాలి. 🎨",
+     "b": [
+      "5 × 3 = 15 m²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look again. There is a door, 1 m wide and 2 m high. Will you paint over the open space?",
+     "te": "మళ్ళీ చూడు. 1 మీ. వెడల్పు, 2 మీ. ఎత్తు తలుపు ఉంది. అక్కడా గోడ రంగు వేస్తావా?",
+     "b": [
+      "door = 1 × 2 = 2 m²"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No. And there is a window too.",
+     "te": "లేదు. కిటికీ కూడా ఉంది.",
+     "b": [
+      "window 1.5 m × 1 m"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Window: 1.5 × 1 = 1.5 m². Door and window together: 2 + 1.5 = 3.5 m².",
+     "te": "కిటికీ: 1.5 × 1 = 1.5 చ.మీ. తలుపు, కిటికీ కలిపి: 2 + 1.5 = 3.5 చ.మీ.",
+     "b": [
+      "2 + 1.5 = 3.5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now take them away: 15 − 3.5 = 11.5 m² of wall to paint.",
+     "te": "ఇప్పుడు తీసేయ్: 15 − 3.5 = 11.5 చ.మీ. గోడకు రంగు వేయాలి.",
+     "b": [
+      "15 − 3.5 = 11.5 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Whole wall first, then cut out the holes. ✂️",
+     "te": "ముందు మొత్తం గోడ, తర్వాత ఖాళీలు తీసేయ్. ✂️",
+     "b": [
+      "whole − openings"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Wall 4 m by 3 m, door of 2 m². Area to paint?",
+     "o": [
+      "10 m²",
+      "12 m²",
+      "14 m²"
+     ],
+     "a": 0,
+     "re": "Find the whole, then remove the door.",
+     "q_te": "4 మీ. × 3 మీ. గోడ, 2 చ.మీ. తలుపు. రంగు వేయాల్సింది?",
+     "o_te": [
+      "10 చ.మీ.",
+      "12 చ.మీ.",
+      "14 చ.మీ."
+     ],
+     "re_te": "మొత్తం కనుక్కొని తలుపు తీసేయ్."
+    },
+    {
+     "q": "A window is 2 m by 1 m. Its area is…",
+     "o": [
+      "2 m²",
+      "3 m²",
+      "6 m²"
+     ],
+     "a": 0,
+     "re": "Multiply, don't add.",
+     "q_te": "కిటికీ 2 మీ. × 1 మీ. దాని వైశాల్యం?",
+     "o_te": [
+      "2 చ.మీ.",
+      "3 చ.మీ.",
+      "6 చ.మీ."
+     ],
+     "re_te": "కూడకు, గుణించు."
+    },
+    {
+     "q": "Why subtract the door?",
+     "o": [
+      "that part is not wall",
+      "doors are never coloured",
+      "paint will not stick to any wood"
+     ],
+     "a": 0,
+     "re": "What are we buying this paint for?",
+     "q_te": "తలుపు ఎందుకు తీసేయాలి?",
+     "o_te": [
+      "ఆ భాగం గోడ కాదు",
+      "తలుపులకు ఎప్పుడూ రంగు వేయరు",
+      "చెక్కకు ఏ రంగూ అంటదు"
+     ],
+     "re_te": "ఈ రంగు దేనికోసం కొంటున్నాం?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Two coats of paint mean twice the area: 11.5 × 2 = 23 m². 🖌️",
+     "te": "రెండు కోట్లు అంటే రెట్టింపు వైశాల్యం: 11.5 × 2 = 23 చ.మీ. 🖌️",
+     "b": [
+      "2 coats → 23 m²"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b18",
+   "t": "45 km on one litre! – how much petrol for the trip?",
+   "t_te": "లీటరుకు 45 కి.మీ.! – ప్రయాణానికి ఎంత పెట్రోల్?",
+   "kw": "mileage km per litre division trip fuel class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our scooter goes 45 km on 1 litre. The village is 90 km away. 🛵",
+     "te": "మన స్కూటర్ 1 లీటరుకు 45 కి.మీ. వెళ్తుంది. ఊరు 90 కి.మీ. దూరం. 🛵",
+     "b": [
+      "1 L → 45 km"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count in jumps: 1 litre takes you 45 km, 2 litres take you 90 km.",
+     "te": "అంగలుగా లెక్కించు: 1 లీటరుతో 45 కి.మీ., 2 లీటర్లతో 90 కి.మీ.",
+     "b": [
+      "90 ÷ 45 = 2 L"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 2 litres for the trip!",
+     "te": "అయితే ప్రయాణానికి 2 లీటర్లు!",
+     "b": [
+      "2 L ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For going, yes. Coming back is another 90 km. Total 180 km.",
+     "te": "వెళ్ళడానికి అవును. తిరిగి రావడానికి ఇంకో 90 కి.మీ. మొత్తం 180 కి.మీ.",
+     "b": [
+      "90 + 90 = 180"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "180 ÷ 45 = 4 litres. Keep a little extra, as traffic and hills use more.",
+     "te": "180 ÷ 45 = 4 లీటర్లు. ట్రాఫిక్, ఎత్తుల్లో ఎక్కువ ఖర్చవుతుంది కాబట్టి కొంచెం అదనంగా ఉంచుకోవాలి.",
+     "b": [
+      "180 ÷ 45 = 4 L ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Litres = distance ÷ km per litre. Don't forget the way back! 🔁",
+     "te": "లీటర్లు = దూరం ÷ లీటరు దూరం. తిరుగు ప్రయాణం మర్చిపోకు! 🔁",
+     "b": [
+      "km ÷ 45"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "At 45 km per litre, 3 litres take you…",
+     "o": [
+      "135 km",
+      "48 km",
+      "15 km"
+     ],
+     "a": 0,
+     "re": "Three jumps of 45.",
+     "q_te": "లీటరుకు 45 కి.మీ. అయితే 3 లీటర్లతో?",
+     "o_te": [
+      "135 కి.మీ.",
+      "48 కి.మీ.",
+      "15 కి.మీ."
+     ],
+     "re_te": "45 అంగలు మూడు."
+    },
+    {
+     "q": "A bike gives 50 km per litre. For 200 km you need…",
+     "o": [
+      "4 litres",
+      "150 litres",
+      "250 litres"
+     ],
+     "a": 0,
+     "re": "How many 50s are in 200?",
+     "q_te": "బైక్ లీటరుకు 50 కి.మీ. 200 కి.మీ.కు ఎంత?",
+     "o_te": [
+      "4 లీటర్లు",
+      "150 లీటర్లు",
+      "250 లీటర్లు"
+     ],
+     "re_te": "200లో ఎన్ని 50లు?"
+    },
+    {
+     "q": "School is 6 km away. Going and coming for 5 days is…",
+     "o": [
+      "60 km",
+      "30 km",
+      "11 km"
+     ],
+     "a": 0,
+     "re": "Each day has two trips.",
+     "q_te": "బడి 6 కి.మీ. దూరం. 5 రోజులు రానూపోనూ ఎంత?",
+     "o_te": [
+      "60 కి.మీ.",
+      "30 కి.మీ.",
+      "11 కి.మీ."
+     ],
+     "re_te": "రోజుకు రెండు ప్రయాణాలు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "People call this the *mileage* of a vehicle. A higher number means less fuel for the same road. ⛽",
+     "te": "దీన్నే బండి *మైలేజ్* అంటారు. సంఖ్య ఎక్కువైతే అదే దూరానికి తక్కువ ఇంధనం. ⛽",
+     "b": [
+      "more km/L = less fuel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b19",
+   "t": "The electric meter says 4368 – did we use 4368 this month?",
+   "t_te": "కరెంట్ మీటర్‌లో 4368 – ఈ నెల అంతా వాడామా?",
+   "kw": "electric meter reading units subtraction previous current bill class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our meter shows 4368. Did we use 4368 units this month? 😮",
+     "te": "మన మీటర్ 4368 చూపిస్తోంది. ఈ నెల 4368 యూనిట్లు వాడామా? 😮",
+     "b": [
+      "meter: 4368"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. The meter keeps adding and does not start from zero each month.",
+     "te": "లేదు. మీటర్ కలుపుకుంటూ పోతుంది; ప్రతి నెలా సున్నా నుంచి మొదలవదు.",
+     "b": [
+      "keeps adding ➕"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then how do we find this month's?",
+     "te": "అయితే ఈ నెలది ఎలా తెలుస్తుంది?",
+     "b": [
+      "this month ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Note the reading a month ago. It was 4250. Take the old from the new.",
+     "te": "నెల కిందటి రీడింగ్ చూడు. అది 4250. కొత్తదాని నుంచి పాతది తీసేయ్.",
+     "b": [
+      "new − old"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "4368 − 4250 = 118 units. That is what the month used.",
+     "te": "4368 − 4250 = 118 యూనిట్లు. ఈ నెల వాడకం అదే.",
+     "b": [
+      "4368 − 4250 = 118 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Used = new reading − old reading. ➖",
+     "te": "వాడకం = కొత్త రీడింగ్ − పాత రీడింగ్. ➖",
+     "b": [
+      "new − old"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Old reading 500, new reading 560. Units used?",
+     "o": [
+      "60",
+      "500",
+      "1000"
+     ],
+     "a": 0,
+     "re": "Find the gap.",
+     "q_te": "పాత రీడింగ్ 500, కొత్తది 560. వాడిన యూనిట్లు?",
+     "o_te": [
+      "60",
+      "500",
+      "1000"
+     ],
+     "re_te": "మధ్య తేడా కనుక్కో."
+    },
+    {
+     "q": "Old 980, new 1015. Units used?",
+     "o": [
+      "35",
+      "45",
+      "125"
+     ],
+     "a": 0,
+     "re": "Jump to 1000 first, then on.",
+     "q_te": "పాత 980, కొత్త 1015. వాడినవి?",
+     "o_te": [
+      "35",
+      "45",
+      "125"
+     ],
+     "re_te": "ముందు 1000కి దూకు, తర్వాత ముందుకు."
+    },
+    {
+     "q": "A meter reading usually…",
+     "o": [
+      "goes up or stays",
+      "falls every night",
+      "starts again daily"
+     ],
+     "a": 0,
+     "re": "It keeps a running total.",
+     "q_te": "మీటర్ రీడింగ్ సాధారణంగా…",
+     "o_te": [
+      "పెరుగుతుంది లేదా అలాగే ఉంటుంది",
+      "ప్రతి రాత్రి తగ్గుతుంది",
+      "రోజూ మళ్ళీ మొదలవుతుంది"
+     ],
+     "re_te": "అది కూడుతూ పోయే మొత్తం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A vehicle's km counter works the same way: subtract to find one trip's distance. 🚗",
+     "te": "బండి కిలోమీటర్ల మీటర్ కూడా ఇంతే: ఒక ప్రయాణం దూరానికి తీసివేయాలి. 🚗",
+     "b": [
+      "end km − start km"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r165b20",
+   "t": "Average 10 laddus – can all three friends have fewer than 10?",
+   "t_te": "సగటు 10 లడ్డూలు – ముగ్గురికీ 10 కంటే తక్కువ ఉండొచ్చా?",
+   "kw": "average total reasoning three numbers below mean class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Three friends have an average of 10 laddus. Can every one have less than 10? 🟡",
+     "te": "ముగ్గురు స్నేహితుల సగటు 10 లడ్డూలు. ప్రతి ఒక్కరికీ 10 కంటే తక్కువ ఉండొచ్చా? 🟡",
+     "b": [
+      "average = 10"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Turn the average into a total: 10 × 3 = 30 laddus.",
+     "te": "సగటును మొత్తంగా మార్చు: 10 × 3 = 30 లడ్డూలు.",
+     "b": [
+      "total = 30"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Suppose each has 9.",
+     "te": "ప్రతి ఒక్కరికీ 9 అనుకుందాం.",
+     "b": [
+      "9 + 9 + 9"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That makes only 27. Three numbers under 10 can never reach 30. So it is impossible!",
+     "te": "అది 27 మాత్రమే. 10 లోపు మూడు సంఖ్యలు 30కి చేరలేవు. కాబట్టి అసాధ్యం!",
+     "b": [
+      "27 < 30 ❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So if one has less than 10, someone else must have more. Like 4, 10 and 16.",
+     "te": "ఒకరికి 10 కంటే తక్కువ ఉంటే, ఇంకొకరికి ఎక్కువ ఉండాలి. ఉదాహరణకు 4, 10, 16.",
+     "b": [
+      "4 + 10 + 16 = 30 ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Below the average needs a partner above it. ⚖️",
+     "te": "సగటు కంటే తక్కువ ఒకటుంటే, ఎక్కువ ఇంకొకటి ఉంటుంది. ⚖️",
+     "b": [
+      "low ↔ high"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Average of 2 numbers is 8. One is 5. The other is…",
+     "o": [
+      "11",
+      "8",
+      "3"
+     ],
+     "a": 0,
+     "re": "First find the total.",
+     "q_te": "2 సంఖ్యల సగటు 8. ఒకటి 5. రెండోది?",
+     "o_te": [
+      "11",
+      "8",
+      "3"
+     ],
+     "re_te": "ముందు మొత్తం కనుక్కో."
+    },
+    {
+     "q": "Average of 4 numbers is 5. Their total is…",
+     "o": [
+      "20",
+      "9",
+      "5"
+     ],
+     "a": 0,
+     "re": "Average times how many.",
+     "q_te": "4 సంఖ్యల సగటు 5. మొత్తం?",
+     "o_te": [
+      "20",
+      "9",
+      "5"
+     ],
+     "re_te": "సగటును ఎన్నింటితో గుణించాలి?"
+    },
+    {
+     "q": "Average marks of a team is 7. Which must be true?",
+     "o": [
+      "someone has 7 or more",
+      "everyone has exactly 7",
+      "nobody has below 7"
+     ],
+     "a": 0,
+     "re": "Could all be under it?",
+     "q_te": "జట్టు సగటు మార్కులు 7. ఏది ఖాయంగా నిజం?",
+     "o_te": [
+      "ఒకరికైనా 7 లేదా ఎక్కువ",
+      "అందరికీ సరిగ్గా 7",
+      "ఎవరికీ 7 కంటే తక్కువ లేవు"
+     ],
+     "re_te": "అందరూ దానికంటే తక్కువ ఉండగలరా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The average is like the level of a see-saw: the gaps below and above balance. Here 4 is 6 below, 16 is 6 above. ⚖️",
+     "te": "సగటు ఊగుడుబల్ల మధ్య లాంటిది: కింది తేడా, పై తేడా సమానం. 4 అంటే 6 తక్కువ, 16 అంటే 6 ఎక్కువ. ⚖️",
+     "b": [
+      "−6 and +6"
+     ]
+    }
+   ]
+  }
+ ]
+}
