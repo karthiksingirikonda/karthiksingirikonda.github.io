@@ -1,0 +1,650 @@
+{
+ "id": "c5-ma-r16a",
+ "ls": [
+  {
+   "id": "c5-r16a01",
+   "t": "A bus every 12 minutes – how long will I wait?",
+   "t_te": "ప్రతి 12 నిమిషాలకు ఒక బస్సు – నేను ఎంతసేపు ఆగాలి?",
+   "kw": "bus every 12 minutes waiting time next multiple timetable class 5 maths multiples",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The first bus comes at *7:00*, then one every *12 minutes*. I reach the stop at *7:40*. I will wait 12 minutes! 🚌",
+     "te": "మొదటి బస్సు *7:00* కి, తర్వాత ప్రతి *12 నిమిషాలకు* ఒకటి. నేను *7:40* కి స్టాప్‌కి వెళ్తాను. 12 నిమిషాలు ఆగాలి! 🚌",
+     "b": [
+      "7:00 · every 12 min"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Does the bus start counting when *you* arrive?",
+     "te": "*నువ్వు* వచ్చినప్పటి నుంచి బస్సు లెక్క మొదలుపెడుతుందా?",
+     "b": [
+      "me: 7:40 🧍"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No. It keeps its own timing.",
+     "te": "లేదు. దాని టైమింగ్ దానిదే.",
+     "b": [
+      "own timing 🕖"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So list the bus times: *7:00, 7:12, 7:24, 7:36, 7:48*.",
+     "te": "అయితే బస్సు టైములు రాద్దాం: *7:00, 7:12, 7:24, 7:36, 7:48*.",
+     "b": [
+      "7:00 7:12 7:24 7:36 7:48"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "7:36 has gone. The next one is 7:48. I wait only *8 minutes*!",
+     "te": "7:36 వెళ్ళిపోయింది. తర్వాతది 7:48. నేను *8 నిమిషాలే* ఆగాలి!",
+     "b": [
+      "7:48 − 7:40 = 8 min"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The wait is never more than 12 minutes. It depends on *when* you reach.",
+     "te": "ఆగాల్సింది 12 నిమిషాలకు మించదు. నువ్వు *ఎప్పుడు* చేరతావో దాన్ని బట్టి ఉంటుంది.",
+     "b": [
+      "wait ≤ 12 min"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *count in jumps from the first bus, stop just after your time!* 🚌",
+     "te": "ట్రిక్: *మొదటి బస్సు నుంచి గెంతుతూ లెక్కపెట్టు, నీ టైము దాటగానే ఆగు!* 🚌",
+     "b": [
+      "jump · jump · stop"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Buses come at 8:00 and then every 15 minutes. You reach at 8:35. How long do you wait?",
+     "o": [
+      "10 minutes",
+      "15 minutes",
+      "8 minutes"
+     ],
+     "a": 0,
+     "re": "Write the bus times one by one from the start.",
+     "q_te": "8:00 కి, తర్వాత ప్రతి 15 నిమిషాలకు బస్సు. నువ్వు 8:35 కి వచ్చావు. ఎంతసేపు ఆగాలి?",
+     "o_te": [
+      "10 నిమిషాలు",
+      "15 నిమిషాలు",
+      "8 నిమిషాలు"
+     ],
+     "re_te": "మొదటి నుంచి బస్సు టైములు ఒక్కొక్కటి రాయి."
+    },
+    {
+     "q": "Trains leave at 6:00 and every 20 minutes. Which is a train time?",
+     "o": [
+      "6:40",
+      "6:30",
+      "6:50"
+     ],
+     "a": 0,
+     "re": "Keep adding the same gap to the start time.",
+     "q_te": "6:00 కి, తర్వాత ప్రతి 20 నిమిషాలకు రైలు. వీటిలో రైలు టైము ఏది?",
+     "o_te": [
+      "6:40",
+      "6:30",
+      "6:50"
+     ],
+     "re_te": "మొదలైన టైముకి అదే గ్యాప్ కలుపుతూ వెళ్ళు."
+    },
+    {
+     "q": "What must you know to find your wait?",
+     "o": [
+      "the bus times and when I arrive",
+      "only the gap between buses",
+      "the colour of the bus"
+     ],
+     "a": 0,
+     "re": "Think about what changed the answer in our story.",
+     "q_te": "నీ ఎదురుచూపు ఎంతో తెలియాలంటే ఏం తెలియాలి?",
+     "o_te": [
+      "బస్సు టైములు, నేను వచ్చే టైము",
+      "బస్సుల మధ్య గ్యాప్ ఒక్కటే",
+      "బస్సు రంగు"
+     ],
+     "re_te": "మన కథలో జవాబుని మార్చింది ఏమిటో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Two buses that come every 12 and every 18 minutes meet at the stop every *36 minutes*: the first number in both lists. 🤝",
+     "te": "ప్రతి 12, ప్రతి 18 నిమిషాలకు వచ్చే రెండు బస్సులు ప్రతి *36 నిమిషాలకు* కలిసి వస్తాయి: రెండు లిస్టుల్లోనూ ఉన్న మొదటి సంఖ్య. 🤝",
+     "b": [
+      "12, 24, 36 · 18, 36"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a02",
+   "t": "Auto fare: ₹30 first, then ₹12 a km – what for 7 km?",
+   "t_te": "ఆటో ఛార్జీ: మొదట ₹30, తర్వాత కిమీకి ₹12 – 7 కిమీకి ఎంత?",
+   "kw": "auto fare first 2 km then per km multi step word problem class 5 maths money",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The auto board says *₹30 for the first 2 km*, then *₹12 for each km*. For 7 km: 7 × 12 = ₹84? 🛺",
+     "te": "ఆటో బోర్డు మీద *మొదటి 2 కిమీకి ₹30*, తర్వాత *ప్రతి కిమీకి ₹12* అని ఉంది. 7 కిమీకి 7 × 12 = ₹84 ఆ? 🛺",
+     "b": [
+      "₹30 (2 km) + ₹12 each"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Do the first 2 km cost ₹12 each?",
+     "te": "మొదటి 2 కిమీకి కూడా కిమీకి ₹12 ఆ?",
+     "b": [
+      "first 2 km = ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, they come together for ₹30.",
+     "te": "కాదు, ఆ రెండూ కలిపి ₹30.",
+     "b": [
+      "2 km → ₹30"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So *split* the trip. How many km are left after the first 2?",
+     "te": "అయితే ప్రయాణాన్ని *రెండు భాగాలు* చెయ్యి. మొదటి 2 పోతే ఎన్ని కిమీ మిగిలాయి?",
+     "b": [
+      "7 = 2 + 5"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "*5 km*. They cost 5 × 12 = ₹60.",
+     "te": "*5 కిమీ*. వాటికి 5 × 12 = ₹60.",
+     "b": [
+      "5 × 12 = 60"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now join the parts: 30 + 60 = *₹90*.",
+     "te": "ఇప్పుడు రెండు భాగాలు కలుపు: 30 + 60 = *₹90*.",
+     "b": [
+      "30 + 60 = 90"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *First part apart, then the rest!* ✂️",
+     "te": "ట్రిక్: *మొదటి భాగం వేరు, మిగతాది వేరు!* ✂️",
+     "b": [
+      "first + rest"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "₹30 for the first 2 km, then ₹10 a km. Fare for 4 km?",
+     "o": [
+      "₹50",
+      "₹70",
+      "₹40"
+     ],
+     "a": 0,
+     "re": "Take away the part that has its own price before multiplying.",
+     "q_te": "మొదటి 2 కిమీకి ₹30, తర్వాత కిమీకి ₹10. 4 కిమీకి ఎంత?",
+     "o_te": [
+      "₹50",
+      "₹70",
+      "₹40"
+     ],
+     "re_te": "గుణించే ముందు, సొంత ధర ఉన్న భాగాన్ని తీసేయ్."
+    },
+    {
+     "q": "With ₹30 for the first 2 km, what do you pay for exactly 2 km?",
+     "o": [
+      "₹30",
+      "₹54",
+      "₹24"
+     ],
+     "a": 0,
+     "re": "Is any distance left over after the first part?",
+     "q_te": "మొదటి 2 కిమీకి ₹30 అయితే, సరిగ్గా 2 కిమీకి ఎంత కడతావు?",
+     "o_te": [
+      "₹30",
+      "₹54",
+      "₹24"
+     ],
+     "re_te": "మొదటి భాగం తర్వాత ఇంకా దూరం మిగిలిందా?"
+    },
+    {
+     "q": "₹30 for the first 2 km, then ₹12 a km. You paid ₹66. How far did you go?",
+     "o": [
+      "5 km",
+      "3 km",
+      "6 km"
+     ],
+     "a": 0,
+     "re": "Work backwards: remove the starting amount first.",
+     "q_te": "మొదటి 2 కిమీకి ₹30, తర్వాత కిమీకి ₹12. నువ్వు ₹66 కట్టావు. ఎంత దూరం వెళ్ళావు?",
+     "o_te": [
+      "5 కిమీ",
+      "3 కిమీ",
+      "6 కిమీ"
+     ],
+     "re_te": "వెనక్కి లెక్కించు: ముందు మొదటి మొత్తం తీసేయ్."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Phone bills, parking and courier charges often work this way too: one price to *start*, another for *each extra*. 📦",
+     "te": "ఫోన్ బిల్లులు, పార్కింగ్, కొరియర్ ఛార్జీలు కూడా చాలాసార్లు ఇలాగే ఉంటాయి: *మొదలు* ఒక ధర, *అదనపు* దానికి ఇంకో ధర. 📦",
+     "b": [
+      "start price + extra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a03",
+   "t": "45 runs from 30 balls – how many in each over?",
+   "t_te": "30 బంతుల్లో 45 పరుగులు – ఒక్కో ఓవర్‌కి ఎన్ని?",
+   "kw": "cricket run rate overs balls divide by six class 5 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "We need *45 runs* from *30 balls*. That is 45 − 30 = *15* an over? 🏏",
+     "te": "*30 బంతుల్లో 45 పరుగులు* కావాలి. అంటే ఓవర్‌కి 45 − 30 = *15* ఆ? 🏏",
+     "b": [
+      "45 runs · 30 balls"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "How many balls make one over?",
+     "te": "ఒక ఓవర్‌లో ఎన్ని బంతులు?",
+     "b": [
+      "1 over = ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "*6* balls.",
+     "te": "*6* బంతులు.",
+     "b": [
+      "1 over = 6 balls"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So first find the *overs* left: 30 ÷ 6.",
+     "te": "అయితే ముందు మిగిలిన *ఓవర్లు* కనుక్కో: 30 ÷ 6.",
+     "b": [
+      "30 ÷ 6 = 5 overs"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "*5 overs*. Then 45 ÷ 5 = *9 runs an over*!",
+     "te": "*5 ఓవర్లు*. అప్పుడు 45 ÷ 5 = *ఓవర్‌కి 9 పరుగులు*!",
+     "b": [
+      "45 ÷ 5 = 9"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It changes as you play. Score 12 in two overs and you need 33 in 3: *11* an over.",
+     "te": "ఆడేకొద్దీ ఇది మారుతుంది. రెండు ఓవర్లలో 12 చేస్తే, 3 ఓవర్లలో 33 కావాలి: ఓవర్‌కి *11*.",
+     "b": [
+      "33 ÷ 3 = 11"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Balls into overs first, then share the runs!* 🏏",
+     "te": "ట్రిక్: *ముందు బంతులని ఓవర్లు చెయ్యి, తర్వాత పరుగులు పంచు!* 🏏",
+     "b": [
+      "balls ÷ 6, runs ÷ overs"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "32 runs are needed from 24 balls. How many an over?",
+     "o": [
+      "8",
+      "6",
+      "4"
+     ],
+     "a": 0,
+     "re": "Change the balls into overs before sharing the runs.",
+     "q_te": "24 బంతుల్లో 32 పరుగులు కావాలి. ఓవర్‌కి ఎన్ని?",
+     "o_te": [
+      "8",
+      "6",
+      "4"
+     ],
+     "re_te": "పరుగులు పంచే ముందు బంతులని ఓవర్లుగా మార్చు."
+    },
+    {
+     "q": "How many balls are there in 7 overs?",
+     "o": [
+      "42",
+      "13",
+      "70"
+     ],
+     "a": 0,
+     "re": "Each over is an equal group. Count the groups.",
+     "q_te": "7 ఓవర్లలో ఎన్ని బంతులు?",
+     "o_te": [
+      "42",
+      "13",
+      "70"
+     ],
+     "re_te": "ప్రతి ఓవర్ ఒక సమానమైన గుంపు. గుంపులు లెక్కించు."
+    },
+    {
+     "q": "You score very few runs in one over. The runs needed in each later over …",
+     "o": [
+      "go up",
+      "go down",
+      "stay the same"
+     ],
+     "a": 0,
+     "re": "Fewer overs remain, but what happened to the pile of runs?",
+     "q_te": "ఒక ఓవర్‌లో చాలా తక్కువ పరుగులు వచ్చాయి. తర్వాతి ప్రతి ఓవర్‌లో కావాల్సినవి …",
+     "o_te": [
+      "పెరుగుతాయి",
+      "తగ్గుతాయి",
+      "అలాగే ఉంటాయి"
+     ],
+     "re_te": "ఓవర్లు తగ్గాయి, మరి కావాల్సిన పరుగుల కుప్ప ఎంత తగ్గింది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "This number is called the *required run rate*. TV screens often show it in a chase. 📺",
+     "te": "ఈ సంఖ్యని *required run rate* (కావాల్సిన పరుగుల వేగం) అంటారు. ఛేజింగ్‌లో టీవీ తెర మీద తరచూ కనిపిస్తుంది. 📺",
+     "b": [
+      "required run rate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a04",
+   "t": "12 pages in 20 minutes – when will I finish a 90-page book?",
+   "t_te": "20 నిమిషాల్లో 12 పేజీలు – 90 పేజీల పుస్తకం ఎప్పుడు పూర్తవుతుంది?",
+   "kw": "reading speed unitary method equal groups time for pages class 5 maths ratio",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I read *12 pages* in *20 minutes*. My book has *90 pages*. 90 × 20… that is so long! 📖",
+     "te": "నేను *20 నిమిషాల్లో 12 పేజీలు* చదువుతా. నా పుస్తకంలో *90 పేజీలు*. 90 × 20… చాలా ఎక్కువ! 📖",
+     "b": [
+      "12 pages ↔ 20 min"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "90 × 20 would mean *one page* takes 20 minutes. Does it?",
+     "te": "90 × 20 అంటే *ఒక్కో పేజీకి* 20 నిమిషాలని అర్థం. అంతేనా?",
+     "b": [
+      "1 page = 20 min? ✖"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, 20 minutes is for 12 pages.",
+     "te": "కాదు, 20 నిమిషాలు 12 పేజీలకి.",
+     "b": [
+      "12 pages together"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Find an easy small group. Half of both: *6 pages in 10 minutes*.",
+     "te": "సులువైన చిన్న గుంపు చూడు. రెండింటినీ సగం చెయ్యి: *10 నిమిషాల్లో 6 పేజీలు*.",
+     "b": [
+      "6 pages ↔ 10 min"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "90 pages is *15* groups of 6. So 15 × 10 = *150 minutes*.",
+     "te": "90 పేజీలు అంటే 6 పేజీల గుంపులు *15*. అంటే 15 × 10 = *150 నిమిషాలు*.",
+     "b": [
+      "90 ÷ 6 = 15 · 15 × 10 = 150"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is *2 hours 30 minutes*, if you read at the same speed.",
+     "te": "అంటే *2 గంటల 30 నిమిషాలు*, అదే వేగంతో చదివితే.",
+     "b": [
+      "150 min = 2 h 30 min"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *shrink to a small friendly group, then count the groups!* 📚",
+     "te": "ట్రిక్: *చిన్న సులువైన గుంపుగా చెయ్యి, తర్వాత గుంపులు లెక్కించు!* 📚",
+     "b": [
+      "group → how many groups?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You read 8 pages in 10 minutes. How long for 40 pages?",
+     "o": [
+      "50 minutes",
+      "400 minutes",
+      "32 minutes"
+     ],
+     "a": 0,
+     "re": "How many times does the small group fit in the book?",
+     "q_te": "10 నిమిషాల్లో 8 పేజీలు చదివితే, 40 పేజీలకి ఎంతసేపు?",
+     "o_te": [
+      "50 నిమిషాలు",
+      "400 నిమిషాలు",
+      "32 నిమిషాలు"
+     ],
+     "re_te": "చిన్న గుంపు పుస్తకంలో ఎన్నిసార్లు పడుతుంది?"
+    },
+    {
+     "q": "15 idlis are steamed in 3 equal batches. How many idlis in 5 batches?",
+     "o": [
+      "25",
+      "17",
+      "75"
+     ],
+     "a": 0,
+     "re": "Find what one batch holds first.",
+     "q_te": "3 సమానమైన వాయిల్లో 15 ఇడ్లీలు. 5 వాయిల్లో ఎన్ని?",
+     "o_te": [
+      "25",
+      "17",
+      "75"
+     ],
+     "re_te": "ముందు ఒక్క వాయిలో ఎన్నో కనుక్కో."
+    },
+    {
+     "q": "Why is it only an estimate for a real book?",
+     "o": [
+      "my speed can change",
+      "books have no page numbers",
+      "minutes change their length"
+     ],
+     "a": 0,
+     "re": "Think about a page full of pictures and a page full of hard words.",
+     "q_te": "నిజమైన పుస్తకానికి ఇది అంచనా మాత్రమే ఎందుకు?",
+     "o_te": [
+      "నా వేగం మారొచ్చు",
+      "పుస్తకాలకి పేజీ నంబర్లు ఉండవు",
+      "నిమిషం నిడివి మారుతుంది"
+     ],
+     "re_te": "బొమ్మలున్న పేజీ, కష్టమైన పదాలున్న పేజీ తలచుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Grown-ups use the same idea to guess how long a journey or a job will take. 🗺️",
+     "te": "ప్రయాణమో పనో ఎంతసేపు పడుతుందో అంచనా వేయడానికి పెద్దవాళ్ళు ఇదే పద్ధతి వాడతారు. 🗺️",
+     "b": [
+      "same idea: journeys, jobs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a05",
+   "t": "6 tickets cost ₹220 – how many were adults?",
+   "t_te": "6 టికెట్లకి ₹220 – వాటిలో పెద్దవాళ్ళవి ఎన్ని?",
+   "kw": "adult child tickets suppose all children method guess and fix class 5 maths word problem",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Adult ticket *₹50*, child ticket *₹30*. We bought *6* tickets for *₹220*. How many adults? 🎟️",
+     "te": "పెద్దవాళ్ళ టికెట్ *₹50*, పిల్లల టికెట్ *₹30*. *₹220* కి *6* టికెట్లు కొన్నాం. పెద్దవాళ్ళు ఎంతమంది? 🎟️",
+     "b": [
+      "₹50 · ₹30 · 6 tickets"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Pretend *all six* are children. What would you pay?",
+     "te": "*ఆరుగురూ* పిల్లలే అనుకో. ఎంత కడతావు?",
+     "b": [
+      "6 × 30 = 180"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "₹180. But we paid ₹220, that is *₹40 more*.",
+     "te": "₹180. కానీ కట్టింది ₹220, అంటే *₹40 ఎక్కువ*.",
+     "b": [
+      "220 − 180 = 40"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Change one child into an adult. How much does the bill grow?",
+     "te": "ఒక పిల్లాడిని పెద్దవాడిగా మార్చు. బిల్లు ఎంత పెరుగుతుంది?",
+     "b": [
+      "50 − 30 = 20"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "By ₹20. For ₹40 I change *two*. So *2 adults* and *4 children*!",
+     "te": "₹20. ₹40 కి *ఇద్దరిని* మార్చాలి. అంటే *2 పెద్దవాళ్ళు*, *4 పిల్లలు*!",
+     "b": [
+      "40 ÷ 20 = 2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Check: 2 × 50 + 4 × 30 = 100 + 120 = *220* ✔",
+     "te": "సరిచూడు: 2 × 50 + 4 × 30 = 100 + 120 = *220* ✔",
+     "b": [
+      "100 + 120 = 220"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *pretend all are the cheap one, then swap!* 🔁",
+     "te": "ట్రిక్: *అన్నీ తక్కువ ధరవే అనుకో, తర్వాత మార్చు!* 🔁",
+     "b": [
+      "all cheap → extra ÷ difference"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Pens cost ₹10 and ₹5. You buy 4 pens for ₹30. How many ₹10 pens?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "a": 0,
+     "re": "Start as if every pen is the cheaper kind.",
+     "q_te": "పెన్నులు ₹10, ₹5 రకాలు. ₹30 కి 4 పెన్నులు కొన్నావు. ₹10 పెన్నులు ఎన్ని?",
+     "o_te": [
+      "2",
+      "3",
+      "1"
+     ],
+     "re_te": "ప్రతి పెన్నూ తక్కువ ధరదే అనుకుని మొదలుపెట్టు."
+    },
+    {
+     "q": "Each swap from the cheap kind to the costly kind adds …",
+     "o": [
+      "the gap between the two prices",
+      "the full costly price",
+      "the two prices added"
+     ],
+     "a": 0,
+     "re": "One goes out while another comes in.",
+     "q_te": "తక్కువ ధరది తీసి ఎక్కువ ధరది పెడితే ప్రతిసారీ పెరిగేది …",
+     "o_te": [
+      "రెండు ధరల మధ్య తేడా",
+      "ఎక్కువ ధర మొత్తం",
+      "రెండు ధరల కూడిక"
+     ],
+     "re_te": "ఒకటి బయటికి పోతుంది, ఒకటి లోపలికి వస్తుంది."
+    },
+    {
+     "q": "What is a good last step?",
+     "o": [
+      "multiply out and see if the total matches",
+      "rub out the working",
+      "change the prices"
+     ],
+     "a": 0,
+     "re": "How can you be sure without asking anyone?",
+     "q_te": "చివర్లో చేయాల్సిన మంచి పని ఏమిటి?",
+     "o_te": [
+      "గుణించి మొత్తం సరిపోతుందో చూడటం",
+      "చేసిన లెక్క చెరిపేయడం",
+      "ధరలు మార్చడం"
+     ],
+     "re_te": "ఎవరినీ అడగకుండా నమ్మకం ఎలా వస్తుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The same trick finds how many cycles and autos are in a stand just from the *wheels*. 🛺🚲",
+     "te": "స్టాండ్‌లో ఎన్ని సైకిళ్ళు, ఎన్ని ఆటోలు ఉన్నాయో *చక్రాల* లెక్కతో కూడా ఇదే ట్రిక్‌తో కనుక్కోవచ్చు. 🛺🚲",
+     "b": [
+      "wheels → cycles & autos"
+     ]
+    }
+   ]
+  }
+ ]
+}

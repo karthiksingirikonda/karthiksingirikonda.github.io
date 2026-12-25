@@ -1,0 +1,653 @@
+{
+ "id": "c5-evs-r16a",
+ "ls": [
+  {
+   "id": "c5-r16a06",
+   "t": "Why do my ears feel blocked on a hill road?",
+   "t_te": "కొండ రోడ్డు ఎక్కుతుంటే నా చెవులు ఎందుకు మూసుకుపోయినట్టు ఉంటాయి?",
+   "kw": "ears pop hill ghat road air pressure eardrum swallow yawn class 5 science body air",
+   "steps": [
+    {
+     "w": "g",
+     "en": "On the ghat road my ears felt *blocked*. Did some dust go in? 🚗⛰️",
+     "te": "ఘాట్ రోడ్డులో నా చెవులు *మూసుకుపోయినట్టు* అనిపించాయి. దుమ్ము లోపలికి వెళ్ళిందా? 🚗⛰️",
+     "b": [
+      "ears blocked 👂"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Behind your *eardrum*, a thin skin, is a tiny room full of air.",
+     "te": "కాదు. చెవిలోని *కర్ణభేరి* (eardrum) అనే పలచని పొర వెనక గాలి నిండిన చిన్న గది ఉంది.",
+     "b": [
+      "eardrum | air room"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What does a hill do to that room?",
+     "te": "కొండ ఎక్కితే ఆ గదికి ఏమవుతుంది?",
+     "b": [
+      "hill → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Higher up, the air outside *presses less*. The air inside still presses as before, so the eardrum is *pushed outwards*.",
+     "te": "పైకి వెళ్ళేకొద్దీ బయటి గాలి *ఒత్తిడి తగ్గుతుంది*. లోపలి గాలి మాత్రం ముందులాగే నొక్కుతుంది, అందుకే కర్ణభేరి *బయటికి ఉబ్బుతుంది*.",
+     "b": [
+      "outside: less push",
+      "inside: old push →"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the pop?",
+     "te": "మరి 'టప్' అనే శబ్దం?",
+     "b": [
+      "pop! ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A thin tube joins that room to your throat. *Swallowing or yawning* opens it, air moves, and the two sides become equal. *Pop!*",
+     "te": "ఆ గది నుంచి గొంతుకి ఒక సన్నని గొట్టం ఉంది. *మింగినా, ఆవలించినా* అది తెరుచుకుంటుంది, గాలి కదిలి రెండు వైపులా సమానమవుతుంది. *టప్!*",
+     "b": [
+      "swallow → tube opens → equal ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Swallow to balance!* 😮👂",
+     "te": "ట్రిక్: *మింగు, సమానం చెయ్యి!* 😮👂",
+     "b": [
+      "swallow / yawn"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "High on a hill, the outside air …",
+     "o": [
+      "presses less",
+      "presses much more",
+      "stops pressing at all"
+     ],
+     "a": 0,
+     "re": "Think of the whole blanket of air around the Earth, and how high you have climbed in it.",
+     "q_te": "కొండ పైన బయటి గాలి …",
+     "o_te": [
+      "తక్కువ నొక్కుతుంది",
+      "చాలా ఎక్కువ నొక్కుతుంది",
+      "అసలు నొక్కడమే ఆగిపోతుంది"
+     ],
+     "re_te": "భూమి చుట్టూ ఉన్న గాలి దుప్పటిలో నువ్వు ఎంత పైకి వెళ్ళావో ఊహించు."
+    },
+    {
+     "q": "What can open the ear tube?",
+     "o": [
+      "swallowing",
+      "closing your eyes",
+      "clapping your hands"
+     ],
+     "a": 0,
+     "re": "Remember what the thin tube is joined to.",
+     "q_te": "చెవి గొట్టాన్ని తెరిచేది ఏది?",
+     "o_te": [
+      "మింగడం",
+      "కళ్ళు మూసుకోవడం",
+      "చప్పట్లు కొట్టడం"
+     ],
+     "re_te": "ఆ సన్నని గొట్టం దేనికి కలిసి ఉందో గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Your ear stays blocked and hurts. What is right?",
+     "o": [
+      "tell a grown-up",
+      "poke inside with a stick",
+      "push in a hairpin"
+     ],
+     "a": 0,
+     "re": "The eardrum is very thin.",
+     "q_te": "చెవి మూసుకుపోయే ఉండి నొప్పెడుతోంది. ఏం చేయడం సరైనది?",
+     "o_te": [
+      "పెద్దవాళ్ళకి చెప్పడం",
+      "పుల్లతో లోపల కెలకడం",
+      "లోపలికి పిన్ను పెట్టడం"
+     ],
+     "re_te": "కర్ణభేరి చాలా పలచనిది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Ear pain that stays, or ears blocked with a bad cold, need a grown-up and a doctor. 👩‍⚕️",
+     "te": "చెవి నొప్పి తగ్గకపోయినా, జలుబుతో చెవి మూసుకుపోయినా పెద్దవాళ్ళకి చెప్పి డాక్టర్‌కి చూపించాలి. 👩‍⚕️",
+     "b": [
+      "pain → tell a grown-up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a07",
+   "t": "Heavy bucket in one hand – why do I lean the other way?",
+   "t_te": "ఒక చేతిలో బరువైన బకెట్ – నేను రెండో వైపుకి ఎందుకు వంగుతాను?",
+   "kw": "lean carrying bucket balance centre of weight over feet class 5 science forces body",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I carried a full bucket in my *right* hand and my body bent to the *left*. Funny! 🪣",
+     "te": "*కుడి* చేతిలో నిండు బకెట్ పట్టుకుంటే నా ఒళ్ళు *ఎడమ* వైపుకి వంగింది. భలే! 🪣",
+     "b": [
+      "bucket → · body ←"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "You stand steady only while your weight stays *above your feet*.",
+     "te": "నీ బరువు *పాదాల పైన* ఉన్నంతవరకే నువ్వు నిలకడగా నిలబడతావు.",
+     "b": [
+      "weight over feet ✔"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the bucket adds weight on one side.",
+     "te": "బకెట్ ఒక వైపు బరువు పెంచుతుంది కదా.",
+     "b": [
+      "right side heavy"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, so the middle of the *total* weight shifts towards it. Leaning away, often with the free arm out, *brings it back*.",
+     "te": "అవును, అందుకే *మొత్తం* బరువు మధ్య బిందువు అటు జరుగుతుంది. ఎదురు వైపు వంగి, ఖాళీ చెయ్యి చాపితే అది *వెనక్కి వస్తుంది*.",
+     "b": [
+      "lean away → balance ⚖️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So two half-full buckets would be easier?",
+     "te": "అయితే సగం నీళ్ళున్న రెండు బకెట్లు సులువా?",
+     "b": [
+      "½ + ½ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Much easier to keep straight: one on each side *balances* the other. Never lift more than you can manage; ask a grown-up.",
+     "te": "నిటారుగా ఉండటం చాలా సులువు: రెండు వైపులా ఉంటే ఒకటి ఇంకొకదాన్ని *సమం* చేస్తుంది. మోయలేనంత బరువు ఎత్తొద్దు; పెద్దవాళ్ళని అడుగు.",
+     "b": [
+      "🪣 🧍 🪣"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Load on one side, lean to the other!* ⚖️",
+     "te": "ట్రిక్: *బరువు ఒక వైపు, వంగడం ఇంకో వైపు!* ⚖️",
+     "b": [
+      "load → · lean ←"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A heavy bag hangs on your back. Which way do you bend?",
+     "o": [
+      "forward",
+      "backward",
+      "towards the sky"
+     ],
+     "a": 0,
+     "re": "Picture where your weight has to stay for you not to topple.",
+     "q_te": "వీపున బరువైన బ్యాగ్ ఉంది. నువ్వు ఎటు వంగుతావు?",
+     "o_te": [
+      "ముందుకి",
+      "వెనక్కి",
+      "ఆకాశం వైపు"
+     ],
+     "re_te": "పడిపోకుండా ఉండాలంటే నీ బరువు ఎక్కడ ఉండాలో ఊహించు."
+    },
+    {
+     "q": "Why does the free arm stick out?",
+     "o": [
+      "it helps balance the load",
+      "it makes the bucket lighter",
+      "it keeps the water cold"
+     ],
+     "a": 0,
+     "re": "It works like one side of a see-saw.",
+     "q_te": "ఖాళీ చెయ్యి ఎందుకు చాపుకుంటుంది?",
+     "o_te": [
+      "బరువుని సమం చేయడానికి",
+      "బకెట్ బరువు తగ్గించడానికి",
+      "నీళ్ళు చల్లగా ఉంచడానికి"
+     ],
+     "re_te": "అది సీసా బల్లలో ఒక వైపులా పనిచేస్తుంది."
+    },
+    {
+     "q": "Which is easier to carry straight?",
+     "o": [
+      "a small load in each hand",
+      "everything in one hand",
+      "everything on one shoulder"
+     ],
+     "a": 0,
+     "re": "Think about which way the load pulls your body in each case.",
+     "q_te": "నిటారుగా నడుస్తూ మోయడానికి ఏది సులువు?",
+     "o_te": [
+      "రెండు చేతుల్లో చెరి కొంత",
+      "అంతా ఒకే చేతిలో",
+      "అంతా ఒకే భుజం మీద"
+     ],
+     "re_te": "ప్రతి సందర్భంలో బరువు నీ ఒంటిని ఎటు లాగుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "People carrying a pot on the *head* keep the load right above their feet, so they need not lean. 🏺",
+     "te": "*తల* మీద కుండ మోసేవాళ్ళకి బరువు సరిగ్గా పాదాల పైనే ఉంటుంది, అందుకే వంగక్కర్లేదు. 🏺",
+     "b": [
+      "load over feet 🏺"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a08",
+   "t": "Why do my shoes feel tighter in the evening?",
+   "t_te": "సాయంత్రం నా బూట్లు ఎందుకు బిగుతుగా అనిపిస్తాయి?",
+   "kw": "feet swell evening fluid gravity calf muscles shoes class 5 science body",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In the morning my shoes fit well. By evening they feel *tight*. Did the shoes shrink? 👟",
+     "te": "పొద్దున బూట్లు సరిగ్గా సరిపోతాయి. సాయంత్రానికి *బిగుతుగా* ఉంటాయి. బూట్లు చిన్నవయ్యాయా? 👟",
+     "b": [
+      "morning ✔ · evening tight"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The shoes are the same. Your *feet* changed, a little.",
+     "te": "బూట్లు అవే. నీ *పాదాలే* కొంచెం మారాయి.",
+     "b": [
+      "feet changed 🦶"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "My feet grew in one day?",
+     "te": "ఒక్క రోజులో నా పాదాలు పెరిగాయా?",
+     "b": [
+      "grew? 🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not grew, *swelled*. All day you sit and stand, and some watery fluid slowly *collects down* in the feet.",
+     "te": "పెరగలేదు, కొంచెం *ఉబ్బాయి*. రోజంతా కూర్చుని, నిలబడి ఉంటావు, కొంత నీటిలాంటి ద్రవం మెల్లగా *కిందికి చేరుతుంది*.",
+     "b": [
+      "day → fluid moves down ⬇️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And at night?",
+     "te": "మరి రాత్రి?",
+     "b": [
+      "night → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When you lie flat, it spreads back. *Walking* helps too: leg muscles squeeze it upward.",
+     "te": "పడుకుంటే అది మళ్ళీ సర్దుకుంటుంది. *నడిచినా* సాయం: కాలి కండరాలు దాన్ని పైకి నెడతాయి.",
+     "b": [
+      "lie flat ✔",
+      "walk → muscles push ⬆️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Buy shoes in the evening, when feet are at their biggest!* 👟🌆",
+     "te": "ట్రిక్: *పాదాలు కాస్త పెద్దగా ఉండే సాయంత్రం బూట్లు కొను!* 👟🌆",
+     "b": [
+      "shop: evening 🌆"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Feet are usually a little bigger …",
+     "o": [
+      "in the evening",
+      "right after waking",
+      "only on Sundays"
+     ],
+     "a": 0,
+     "re": "After many hours of being upright …",
+     "q_te": "పాదాలు సాధారణంగా కొంచెం పెద్దగా ఉండేది …",
+     "o_te": [
+      "సాయంత్రం",
+      "లేవగానే",
+      "ఆదివారాల్లో మాత్రమే"
+     ],
+     "re_te": "చాలా గంటలు నిలువుగా ఉన్న తర్వాత …"
+    },
+    {
+     "q": "What helps move the fluid up from the legs?",
+     "o": [
+      "walking about",
+      "sitting very still",
+      "wearing tighter shoes"
+     ],
+     "a": 0,
+     "re": "Which one makes your leg muscles work?",
+     "q_te": "కాళ్ళలోని ద్రవం పైకి వెళ్ళడానికి సాయపడేది ఏది?",
+     "o_te": [
+      "అటూఇటూ నడవడం",
+      "కదలకుండా కూర్చోవడం",
+      "ఇంకా బిగుతు బూట్లు వేయడం"
+     ],
+     "re_te": "ఏది కాలి కండరాలకి పని చెబుతుంది?"
+    },
+    {
+     "q": "A foot swells a lot or hurts. What should you do?",
+     "o": [
+      "tell a grown-up",
+      "hide it in a sock",
+      "run a race on it"
+     ],
+     "a": 0,
+     "re": "A big change is different from the tiny daily one.",
+     "q_te": "పాదం బాగా ఉబ్బినా, నొప్పెట్టినా ఏం చేయాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళకి చెప్పాలి",
+      "సాక్స్‌లో దాచాలి",
+      "దానితో పరుగు పందెం పెట్టాలి"
+     ],
+     "re_te": "పెద్ద మార్పు, రోజూ జరిగే చిన్న మార్పు ఒకటి కాదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "On long bus or train rides, moving your ankles up and down helps your legs. 🚆",
+     "te": "బస్సు, రైలులో ఎక్కువసేపు ప్రయాణిస్తే చీలమండలు పైకీ కిందికీ కదిపితే కాళ్ళకి మంచిది. 🚆",
+     "b": [
+      "ankles up-down 🦶"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a09",
+   "t": "Left outside, papad turns soft but bread turns hard – why?",
+   "t_te": "బయట పెడితే అప్పడం మెత్తబడుతుంది, బ్రెడ్ గట్టిపడుతుంది – ఎందుకు?",
+   "kw": "papad soft bread hard moisture water vapour in air airtight box class 5 science materials food",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I left a fried *papad* and a slice of *bread* out. The papad went soft, the bread went hard. Opposite! 🍞",
+     "te": "వేయించిన *అప్పడం*, ఒక *బ్రెడ్* ముక్క బయట పెట్టా. అప్పడం మెత్తబడింది, బ్రెడ్ గట్టిపడింది. ఉల్టా! 🍞",
+     "b": [
+      "papad → soft · bread → hard"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Which of the two has more water at the start?",
+     "te": "మొదట్లో ఈ రెండింటిలో దేనిలో నీరు ఎక్కువ?",
+     "b": [
+      "water inside?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Bread is soft, so bread. The papad is very dry.",
+     "te": "బ్రెడ్ మెత్తగా ఉంది, కాబట్టి బ్రెడ్‌లో. అప్పడం చాలా పొడిగా ఉంది.",
+     "b": [
+      "bread: more 💧",
+      "papad: very less"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Air carries unseen *water vapour*. The dry papad *takes in* water from the air.",
+     "te": "గాలిలో కనిపించని *నీటి ఆవిరి* ఉంటుంది. పొడి అప్పడం గాలి నుంచి నీటిని *పీల్చుకుంటుంది*.",
+     "b": [
+      "air 💧 → papad"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the bread *gives* water to the air!",
+     "te": "బ్రెడ్ మాత్రం నీటిని గాలికి *ఇచ్చేస్తుంది*!",
+     "b": [
+      "bread 💧 → air"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Right. So a *tight lid* helps both. In the rainy season the air is wetter and papad softens faster.",
+     "te": "అదే. అందుకే *గట్టి మూత* రెండింటికీ మంచిది. వానాకాలంలో గాలి తడిగా ఉంటుంది, అప్పడం ఇంకా త్వరగా మెత్తబడుతుంది.",
+     "b": [
+      "tight lid ✔ · rains 🌧️ faster"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Dry things drink, moist things lose!* 💧",
+     "te": "ట్రిక్: *పొడివి పీల్చుకుంటాయి, తడివి వదులుతాయి!* 💧",
+     "b": [
+      "dry ⬅ 💧 · moist 💧 ➡"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A crisp biscuit is left open on a rainy day. It will mostly …",
+     "o": [
+      "turn soft",
+      "turn crisper",
+      "turn into flour"
+     ],
+     "a": 0,
+     "re": "Which way will water travel, into it or out of it?",
+     "q_te": "వాన రోజున కరకరలాడే బిస్కెట్ బయట పెడితే, ఎక్కువగా …",
+     "o_te": [
+      "మెత్తబడుతుంది",
+      "ఇంకా కరకరలాడుతుంది",
+      "పిండి అయిపోతుంది"
+     ],
+     "re_te": "నీరు ఎటు వెళ్తుంది, లోపలికా బయటికా?"
+    },
+    {
+     "q": "Why does a tight lid help?",
+     "o": [
+      "it stops water passing to or from the outside air",
+      "it makes the box cold",
+      "it adds salt to the food"
+     ],
+     "a": 0,
+     "re": "What travels with the air?",
+     "q_te": "గట్టి మూత ఎందుకు సాయపడుతుంది?",
+     "o_te": [
+      "బయటి గాలికీ ఆహారానికీ మధ్య నీరు వెళ్ళకుండా ఆపుతుంది",
+      "డబ్బాని చల్లగా చేస్తుంది",
+      "ఆహారంలో ఉప్పు కలుపుతుంది"
+     ],
+     "re_te": "గాలితో పాటు వచ్చిపోయేది ఏమిటి?"
+    },
+    {
+     "q": "A cut slice of fruit left open for hours feels dry because …",
+     "o": [
+      "its water goes into the air",
+      "air sucks out its colour",
+      "it grows a new skin of stone"
+     ],
+     "a": 0,
+     "re": "Is fruit more like the bread or the papad?",
+     "q_te": "కోసిన పండు ముక్క గంటల తరబడి బయట ఉంటే ఎండినట్టు అవుతుంది, ఎందుకంటే …",
+     "o_te": [
+      "దాని నీరు గాలిలోకి పోతుంది",
+      "గాలి దాని రంగు లాగేస్తుంది",
+      "దానికి రాతి తొక్క వస్తుంది"
+     ],
+     "re_te": "పండు బ్రెడ్ లాంటిదా, అప్పడం లాంటిదా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The tiny packet in some new shoe boxes *drinks up* water from the air. Never eat or open it. 📦",
+     "te": "కొత్త బూట్ల డబ్బాల్లో ఉండే చిన్న ప్యాకెట్ గాలిలోని తేమని *పీల్చేస్తుంది*. దాన్ని తినకూడదు, తెరవకూడదు. 📦",
+     "b": [
+      "packet drinks 💧 · do not open"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a10",
+   "t": "Off the train – why does the floor still seem to sway?",
+   "t_te": "రైలు దిగాక కూడా నేల ఊగుతున్నట్టు ఎందుకు అనిపిస్తుంది?",
+   "kw": "floor sways after train boat ride brain gets used to motion balance class 5 science body",
+   "steps": [
+    {
+     "w": "g",
+     "en": "We got off after a long train ride, but the floor still *seemed to sway*! Is the platform moving? 🚆",
+     "te": "చాలాసేపు రైల్లో వెళ్ళి దిగాం, అయినా నేల *ఊగుతున్నట్టే* అనిపించింది! ప్లాట్‌ఫాం కదులుతోందా? 🚆",
+     "b": [
+      "off the train · still sway?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Think: what did your body do on the train all those hours?",
+     "te": "లేదు. ఆలోచించు: అన్ని గంటలు రైల్లో నీ ఒళ్ళు ఏం చేసింది?",
+     "b": [
+      "hours of rocking"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "It kept balancing against the *rocking*.",
+     "te": "*ఊగే* కుదుపులకి తగ్గట్టు నిలదొక్కుకుంటూనే ఉంది.",
+     "b": [
+      "rock → balance"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Your *brain* does that job, using your inner ears, eyes and muscles. After a while it *expects* the rocking.",
+     "te": "ఆ పని నీ *మెదడు* చేస్తుంది, లోపలి చెవి, కళ్ళు, కండరాల సాయంతో. కొంతసేపటికి అది ఊగుడుని *ముందే ఊహిస్తుంది*.",
+     "b": [
+      "ears + eyes + muscles → brain"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So when the rocking stops, it is still expecting it!",
+     "te": "అందుకే ఊగుడు ఆగినా, అది ఇంకా ఉంటుందనుకుంటుంది!",
+     "b": [
+      "stop → still expects"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. It usually gets used to still ground again, and the feeling *fades*.",
+     "te": "అవును. మామూలుగా అది మళ్ళీ కదలని నేలకి అలవాటు పడుతుంది, ఆ భావన *తగ్గిపోతుంది*.",
+     "b": [
+      "brain adjusts → fades"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *The ride stops first, the brain catches up later!* 🧠",
+     "te": "ట్రిక్: *ప్రయాణం ముందు ఆగుతుంది, మెదడు తర్వాత అందుకుంటుంది!* 🧠",
+     "b": [
+      "ride stops → brain later"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is still 'expecting' the rocking after you get down?",
+     "o": [
+      "your brain",
+      "your shoes",
+      "the platform"
+     ],
+     "a": 0,
+     "re": "Which part of you manages your balance?",
+     "q_te": "దిగాక కూడా ఊగుడు ఉంటుందని 'అనుకునేది' ఏది?",
+     "o_te": [
+      "నీ మెదడు",
+      "నీ బూట్లు",
+      "ప్లాట్‌ఫాం"
+     ],
+     "re_te": "నీ నిలకడని చూసుకునేది నీలో ఏ భాగం?"
+    },
+    {
+     "q": "Which of these also helps you keep your balance?",
+     "o": [
+      "your inner ears",
+      "your hair",
+      "your teeth"
+     ],
+     "a": 0,
+     "re": "Think of the helpers named in our talk.",
+     "q_te": "నిలకడగా ఉండటానికి వీటిలో ఏది సాయపడుతుంది?",
+     "o_te": [
+      "లోపలి చెవి",
+      "జుట్టు",
+      "పళ్ళు"
+     ],
+     "re_te": "మన మాటల్లో చెప్పిన సహాయకులని గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "The swaying feeling stays for long, or you feel unwell. What is right?",
+     "o": [
+      "tell a grown-up",
+      "spin round and round",
+      "keep it a secret"
+     ],
+     "a": 0,
+     "re": "Who can look after you?",
+     "q_te": "ఊగుతున్నట్టు చాలాసేపు ఉంటే, లేదా ఒంట్లో బాగోకపోతే, ఏం చేయాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళకి చెప్పాలి",
+      "గిరగిరా తిరగాలి",
+      "రహస్యంగా ఉంచాలి"
+     ],
+     "re_te": "నిన్ను చూసుకోగలిగేది ఎవరు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "People coming off a ship often notice the same thing; some call it getting their *land legs* back. ⛵",
+     "te": "ఓడ దిగినవాళ్ళకీ తరచూ ఇలాగే అనిపిస్తుంది; నేలకి మళ్ళీ అలవాటు పడటాన్ని ఇంగ్లీష్‌లో *land legs* అంటారు. ⛵",
+     "b": [
+      "land legs ⛵"
+     ]
+    }
+   ]
+  }
+ ]
+}

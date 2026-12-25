@@ -1,0 +1,651 @@
+{
+ "id": "c5-comp-r16a",
+ "ls": [
+  {
+   "id": "c5-r16a16",
+   "t": "2 GB is free – how many 4 MB photos will fit?",
+   "t_te": "2 GB ఖాళీ ఉంది – 4 MB ఫోటోలు ఎన్ని పడతాయి?",
+   "kw": "phone storage how many photos fit GB MB divide estimate class 5 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The phone says *2 GB* free. Each photo is about *4 MB*. 2 ÷ 4 = half a photo?! 📱",
+     "te": "ఫోన్‌లో *2 GB* ఖాళీ అని ఉంది. ఒక్కో ఫోటో సుమారు *4 MB*. 2 ÷ 4 = సగం ఫోటోనా?! 📱",
+     "b": [
+      "2 GB · 4 MB"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Are GB and MB the same size?",
+     "te": "GB, MB ఒకే సైజా?",
+     "b": [
+      "GB ≠ MB"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, a GB is much bigger. *1 GB is about 1000 MB*.",
+     "te": "కాదు, GB చాలా పెద్దది. *1 GB అంటే సుమారు 1000 MB*.",
+     "b": [
+      "1 GB ≈ 1000 MB"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So first speak *one language*. 2 GB = ?",
+     "te": "అయితే ముందు *ఒకే కొలతలోకి* మార్చు. 2 GB = ?",
+     "b": [
+      "change to MB first"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "About *2000 MB*. Then 2000 ÷ 4 = *500 photos*!",
+     "te": "సుమారు *2000 MB*. అప్పుడు 2000 ÷ 4 = *500 ఫోటోలు*!",
+     "b": [
+      "2000 ÷ 4 = 500"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Videos are far bigger, so a few long ones can eat the space of hundreds of photos.",
+     "te": "వీడియోలు చాలా పెద్దవి, కొన్ని పొడవైనవే వందల ఫోటోల చోటు తినేస్తాయి.",
+     "b": [
+      "🎥 ≫ 🖼️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Same unit first, then divide!* 📏",
+     "te": "ట్రిక్: *ముందు ఒకే కొలత, తర్వాత భాగహారం!* 📏",
+     "b": [
+      "GB → MB → ÷"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "1 GB free and songs of 5 MB each. About how many songs?",
+     "o": [
+      "200",
+      "5",
+      "5000"
+     ],
+     "a": 0,
+     "re": "Change the free space into the smaller unit first.",
+     "q_te": "1 GB ఖాళీ, ఒక్కో పాట 5 MB. సుమారు ఎన్ని పాటలు?",
+     "o_te": [
+      "200",
+      "5",
+      "5000"
+     ],
+     "re_te": "ముందు ఖాళీ చోటుని చిన్న కొలతలోకి మార్చు."
+    },
+    {
+     "q": "Which usually takes the most space?",
+     "o": [
+      "a ten-minute video",
+      "one photo",
+      "a short text message"
+     ],
+     "a": 0,
+     "re": "Which one holds thousands of pictures and sound too?",
+     "q_te": "సాధారణంగా ఎక్కువ చోటు తీసుకునేది ఏది?",
+     "o_te": [
+      "పది నిమిషాల వీడియో",
+      "ఒక ఫోటో",
+      "చిన్న మెసేజ్"
+     ],
+     "re_te": "దేనిలో వేల బొమ్మలు, శబ్దం కూడా ఉంటాయి?"
+    },
+    {
+     "q": "Space is nearly full. What is the safe thing to do?",
+     "o": [
+      "ask a grown-up before deleting",
+      "delete everything quickly",
+      "drop the phone"
+     ],
+     "a": 0,
+     "re": "Some things on the phone may be precious to someone.",
+     "q_te": "చోటు నిండిపోవస్తోంది. సురక్షితమైన పని ఏది?",
+     "o_te": [
+      "డిలీట్ చేసే ముందు పెద్దవాళ్ళని అడగడం",
+      "అన్నీ గబగబా డిలీట్ చేయడం",
+      "ఫోన్ కింద పడేయడం"
+     ],
+     "re_te": "ఫోన్‌లో కొన్ని ఎవరికైనా ముఖ్యమైనవి కావచ్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A free-space number on a new phone is less than the box says: the phone's own programs already sit inside. 📦",
+     "te": "కొత్త ఫోన్‌లో ఖాళీ చోటు డబ్బా మీద చెప్పిన దానికంటే తక్కువ: ఫోన్ సొంత ప్రోగ్రాములు ముందే లోపల ఉంటాయి. 📦",
+     "b": [
+      "box number > free number"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a17",
+   "t": "'5 minutes left' – why did it become 20?",
+   "t_te": "'ఇంకా 5 నిమిషాలు' అంది – 20 ఎందుకు అయింది?",
+   "kw": "download time left estimate changes speed remaining divide class 5 computer internet",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The download said *5 minutes left*. Now it says *20*! Is the phone lying? ⏳",
+     "te": "డౌన్‌లోడ్ *ఇంకా 5 నిమిషాలు* అంది. ఇప్పుడు *20* అంటోంది! ఫోన్ అబద్ధం చెప్తోందా? ⏳",
+     "b": [
+      "5 min → 20 min ?!"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is only *guessing*: what is left, divided by the speed *right now*.",
+     "te": "అది *అంచనా* మాత్రమే: మిగిలింది ÷ *ఇప్పటి* వేగం.",
+     "b": [
+      "time = left ÷ speed"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Say *600 MB* is left and *2 MB* comes each second.",
+     "te": "*600 MB* మిగిలి, సెకనుకి *2 MB* వస్తోందనుకో.",
+     "b": [
+      "600 ÷ 2 = 300 s"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is 300 seconds, *5 minutes*. Now the net slows to *half an MB* a second.",
+     "te": "అంటే 300 సెకన్లు, *5 నిమిషాలు*. ఇప్పుడు నెట్ సెకనుకి *అర MB* కి తగ్గింది.",
+     "b": [
+      "speed: 2 → ½"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The speed became 4 times less, so the time is 4 times more: *20 minutes*!",
+     "te": "వేగం 4 రెట్లు తగ్గింది, కాబట్టి టైము 4 రెట్లు పెరిగింది: *20 నిమిషాలు*!",
+     "b": [
+      "5 × 4 = 20 min"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Weak signal or many people using the net can slow it. The guess keeps updating.",
+     "te": "సిగ్నల్ బలహీనంగా ఉన్నా, చాలామంది నెట్ వాడినా వేగం తగ్గొచ్చు. అంచనా మారుతూనే ఉంటుంది.",
+     "b": [
+      "guess → updates 🔁"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Half the speed, double the wait!* 🐢",
+     "te": "ట్రిక్: *వేగం సగం అయితే, ఎదురుచూపు రెండింతలు!* 🐢",
+     "b": [
+      "speed ½ → time × 2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "100 MB is left, and 1 MB comes each second. Time left?",
+     "o": [
+      "100 seconds",
+      "1 second",
+      "100 minutes"
+     ],
+     "a": 0,
+     "re": "Divide what is left by what arrives each second.",
+     "q_te": "100 MB మిగిలింది, సెకనుకి 1 MB వస్తోంది. ఇంకా ఎంత టైము?",
+     "o_te": [
+      "100 సెకన్లు",
+      "1 సెకను",
+      "100 నిమిషాలు"
+     ],
+     "re_te": "మిగిలినదాన్ని సెకనుకి వచ్చేదానితో భాగించు."
+    },
+    {
+     "q": "The speed doubles. The time left becomes …",
+     "o": [
+      "half",
+      "double",
+      "the same"
+     ],
+     "a": 0,
+     "re": "A faster carrier finishes the same pile sooner or later?",
+     "q_te": "వేగం రెండింతలైతే, మిగిలిన టైము …",
+     "o_te": [
+      "సగం",
+      "రెండింతలు",
+      "అంతే"
+     ],
+     "re_te": "వేగంగా మోసేవాడు అదే కుప్పని ముందే ముగిస్తాడా, ఆలస్యంగానా?"
+    },
+    {
+     "q": "Why does the number jump about?",
+     "o": [
+      "the speed keeps changing",
+      "the file picks a new name",
+      "the clock runs backwards"
+     ],
+     "a": 0,
+     "re": "Which part of the sum is not steady?",
+     "q_te": "ఆ నంబర్ ఎందుకు అటూఇటూ మారుతుంది?",
+     "o_te": [
+      "వేగం మారుతూ ఉంటుంది",
+      "ఫైల్ కొత్త పేరు పెట్టుకుంటుంది",
+      "గడియారం వెనక్కి తిరుగుతుంది"
+     ],
+     "re_te": "ఆ లెక్కలో స్థిరంగా లేని భాగం ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Map apps guess your arrival time in much the same way, and change it when the road gets slow. 🗺️",
+     "te": "మ్యాప్ యాప్ కూడా ఎప్పుడు చేరతామో దాదాపు ఇలాగే అంచనా వేస్తుంది, రోడ్డు నెమ్మదిస్తే మారుస్తుంది. 🗺️",
+     "b": [
+      "arrival time = guess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a18",
+   "t": "No internet – can the map still find me?",
+   "t_te": "ఇంటర్నెట్ లేకపోయినా మ్యాప్ నేను ఎక్కడున్నానో కనుక్కుంటుందా?",
+   "kw": "blue dot GPS satellites without internet offline map download class 5 computer phone",
+   "steps": [
+    {
+     "w": "g",
+     "en": "We are on a village road with *no internet*. So the map cannot know where we are, right? 🗺️",
+     "te": "ఊరి రోడ్డులో *ఇంటర్నెట్ లేదు*. అంటే మనం ఎక్కడున్నామో మ్యాప్‌కి తెలియదు కదా? 🗺️",
+     "b": [
+      "no internet ✖"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "There are two different jobs: finding *your spot*, and getting the *picture of the map*.",
+     "te": "ఇక్కడ రెండు వేరు పనులు: *నీ చోటు* కనుక్కోవడం, *మ్యాప్ బొమ్మ* తెచ్చుకోవడం.",
+     "b": [
+      "job 1: where am I",
+      "job 2: map picture"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Who finds the spot?",
+     "te": "చోటు ఎవరు కనుక్కుంటారు?",
+     "b": [
+      "spot → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*GPS* and similar satellites high above send time signals. The phone *only listens* and works out its place. No internet needed.",
+     "te": "ఆకాశంలోని *GPS* లాంటి ఉపగ్రహాలు టైము సిగ్నల్స్ పంపుతాయి. ఫోన్ *విని* తన చోటు లెక్కిస్తుంది. ఇంటర్నెట్ అక్కర్లేదు.",
+     "b": [
+      "🛰️ → 📱 → ●"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then why is the screen blank grey with just a dot?",
+     "te": "మరి స్క్రీన్ మీద చుక్క తప్ప అంతా ఖాళీగా ఎందుకు?",
+     "b": [
+      "dot on blank"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The *map picture* usually comes by internet. A grown-up can *save the area* before the trip.",
+     "te": "*మ్యాప్ బొమ్మ* సాధారణంగా ఇంటర్నెట్ ద్వారా వస్తుంది. ప్రయాణానికి ముందే పెద్దవాళ్ళు ఆ *ప్రాంతాన్ని సేవ్ చేయొచ్చు*.",
+     "b": [
+      "save map at home ⬇️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Dot from the sky, picture from the net!* 🛰️🌐",
+     "te": "ట్రిక్: *చుక్క ఆకాశం నుంచి, బొమ్మ నెట్ నుంచి!* 🛰️🌐",
+     "b": [
+      "● 🛰️ · map 🌐"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What mainly tells the phone its place outdoors?",
+     "o": [
+      "satellite signals",
+      "the phone's camera flash",
+      "the colour of the road"
+     ],
+     "a": 0,
+     "re": "Recall the two different jobs in our talk.",
+     "q_te": "ఆరుబయట ఫోన్‌కి దాని చోటు ముఖ్యంగా ఎవరు చెబుతారు?",
+     "o_te": [
+      "ఉపగ్రహ సిగ్నల్స్",
+      "కెమెరా ఫ్లాష్",
+      "రోడ్డు రంగు"
+     ],
+     "re_te": "మన మాటల్లోని రెండు వేరు పనులను గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "What should be done before going where there is no net?",
+     "o": [
+      "save the map of that area",
+      "empty the battery",
+      "switch the phone off for a week"
+     ],
+     "a": 0,
+     "re": "Which part of the job needs the internet?",
+     "q_te": "నెట్ లేని చోటికి వెళ్ళే ముందు ఏం చేయాలి?",
+     "o_te": [
+      "ఆ ప్రాంతం మ్యాప్ సేవ్ చేయాలి",
+      "బ్యాటరీ ఖాళీ చేయాలి",
+      "వారం రోజులు ఫోన్ ఆపేయాలి"
+     ],
+     "re_te": "ఏ పనికి ఇంటర్నెట్ కావాలి?"
+    },
+    {
+     "q": "Where may the satellite signal be weak?",
+     "o": [
+      "inside a tunnel",
+      "in an open field",
+      "on a flat terrace"
+     ],
+     "a": 0,
+     "re": "Where is the sky hidden?",
+     "q_te": "ఉపగ్రహ సిగ్నల్ ఎక్కడ బలహీనంగా ఉండొచ్చు?",
+     "o_te": [
+      "సొరంగం లోపల",
+      "ఖాళీ పొలంలో",
+      "ఆరుబయట డాబా మీద"
+     ],
+     "re_te": "ఆకాశం ఎక్కడ కనిపించదు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "India has its own set of navigation satellites too, called *NavIC*. 🇮🇳🛰️",
+     "te": "భారతదేశానికి సొంత దారి చూపే ఉపగ్రహాలు కూడా ఉన్నాయి, వాటి పేరు *NavIC*. 🇮🇳🛰️",
+     "b": [
+      "NavIC 🛰️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a19",
+   "t": "Pairing two devices – why check that both numbers match?",
+   "t_te": "ఫోన్లు జత చేసేటప్పుడు – రెండింట్లో నంబర్ ఒకటేనా అని ఎందుకు చూడాలి?",
+   "kw": "bluetooth pairing code same number on both devices right device safety class 5 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Dad paired two phones. Both showed *482913*. Why show me a number I never use? 📶",
+     "te": "నాన్న రెండు ఫోన్లు జత చేశారు. రెండింట్లో *482913* కనిపించింది. నేను వాడని నంబర్ ఎందుకు చూపిస్తుంది? 📶",
+     "b": [
+      "482913 = 482913"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Bluetooth is radio. Can it see *which* phone you are looking at?",
+     "te": "Bluetooth అంటే రేడియో. నువ్వు *ఏ* ఫోన్ వైపు చూస్తున్నావో దానికి కనిపిస్తుందా?",
+     "b": [
+      "radio has no eyes"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No. A neighbour's phone may be in range too.",
+     "te": "లేదు. పక్కింటి ఫోన్ కూడా పరిధిలో ఉండొచ్చు.",
+     "b": [
+      "many phones nearby"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the two devices make a number together, *fresh for that link*. *You* compare the two screens.",
+     "te": "అందుకే రెండు పరికరాలూ కలిసి *ఆ కనెక్షన్ కోసమే* ఒక నంబర్ తయారుచేస్తాయి. రెండు స్క్రీన్లూ పోల్చేది *నువ్వే*.",
+     "b": [
+      "screen 1 = screen 2 ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Same number means I joined the right one!",
+     "te": "నంబర్ ఒకటే అయితే సరైనదానితోనే కలిశానన్నమాట!",
+     "b": [
+      "match → right one ✔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Different, or a request you did not start? Press *No* and tell a grown-up. Many speakers show no number; a grown-up picks the right name.",
+     "te": "నంబర్ వేరైనా, నువ్వు మొదలుపెట్టని రిక్వెస్ట్ వచ్చినా *No* నొక్కి పెద్దవాళ్ళకి చెప్పు. చాలా స్పీకర్లు నంబర్ చూపవు; సరైన పేరు పెద్దవాళ్ళు ఎంచుతారు.",
+     "b": [
+      "not sure → No ✋"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Match before you tap Yes!* 👀",
+     "te": "ట్రిక్: *సరిపోల్చాకే Yes!* 👀",
+     "b": [
+      "look · look · tap"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The two screens show different numbers. You should …",
+     "o": [
+      "say no and ask a grown-up",
+      "say yes to finish fast",
+      "type both numbers together"
+     ],
+     "a": 0,
+     "re": "A mismatch means something is not as expected.",
+     "q_te": "రెండు స్క్రీన్లలో వేర్వేరు నంబర్లు ఉన్నాయి. నువ్వు …",
+     "o_te": [
+      "No అని పెద్దవాళ్ళని అడగాలి",
+      "త్వరగా అవ్వాలని Yes నొక్కాలి",
+      "రెండు నంబర్లూ కలిపి టైప్ చేయాలి"
+     ],
+     "re_te": "సరిపోలలేదంటే ఏదో తేడా ఉంది."
+    },
+    {
+     "q": "A stranger's device asks to connect. What is safe?",
+     "o": [
+      "refuse it",
+      "accept and see",
+      "send it a photo"
+     ],
+     "a": 0,
+     "re": "Did you start this yourself?",
+     "q_te": "తెలియని పరికరం కనెక్ట్ అవుతానని అడుగుతోంది. సురక్షితం ఏది?",
+     "o_te": [
+      "తిరస్కరించడం",
+      "ఒప్పుకుని చూడటం",
+      "దానికి ఫోటో పంపడం"
+     ],
+     "re_te": "దీన్ని నువ్వు మొదలుపెట్టావా?"
+    },
+    {
+     "q": "Who compares the numbers?",
+     "o": [
+      "the person holding the devices",
+      "the charger",
+      "the wall"
+     ],
+     "a": 0,
+     "re": "Who has eyes on both screens?",
+     "q_te": "నంబర్లు పోల్చేది ఎవరు?",
+     "o_te": [
+      "పరికరాలు పట్టుకున్న మనిషి",
+      "చార్జర్",
+      "గోడ"
+     ],
+     "re_te": "రెండు స్క్రీన్లూ చూడగలిగేది ఎవరు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Switching Bluetooth *off* when not needed saves a little battery and stops surprise requests. 🔕",
+     "te": "అవసరం లేనప్పుడు Bluetooth *ఆపేస్తే* కొంచెం బ్యాటరీ మిగులుతుంది, అనుకోని రిక్వెస్టులు రావు. 🔕",
+     "b": [
+      "off when not needed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a20",
+   "t": "Video call: the picture freezes but the voice goes on – why?",
+   "t_te": "వీడియో కాల్‌లో బొమ్మ ఆగిపోతుంది, గొంతు మాత్రం వినిపిస్తుంది – ఎందుకు?",
+   "kw": "video call freeze voice continues video needs more data than audio weak network class 5 computer internet",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Thatayya's face *froze* with his mouth open, but I could still hear him! 😲",
+     "te": "తాతయ్య ముఖం నోరు తెరిచి *అలాగే ఆగిపోయింది*, కానీ మాట వినిపిస్తూనే ఉంది! 😲",
+     "b": [
+      "face ⏸ · voice ▶"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A call sends two things: *sound* and *pictures*. Which is heavier?",
+     "te": "కాల్ రెండు పంపుతుంది: *శబ్దం*, *బొమ్మలు*. ఏది బరువైనది?",
+     "b": [
+      "🔊 vs 🖼️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A picture has lots of tiny dots. And video is many pictures every second!",
+     "te": "బొమ్మలో బోలెడు చిన్న చుక్కలు. వీడియో అంటే ప్రతి సెకనుకీ చాలా బొమ్మలు!",
+     "b": [
+      "many dots × many pictures"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So video needs *much more data* than voice.",
+     "te": "అందుకే వీడియోకి గొంతు కంటే *చాలా ఎక్కువ డేటా* కావాలి.",
+     "b": [
+      "video ≫ voice"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "When the net is weak, the small one still gets through.",
+     "te": "నెట్ బలహీనపడినప్పుడు చిన్నది ఎలాగో చేరుతుంది.",
+     "b": [
+      "narrow road: 🚲 ✔ 🚛 ✖"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, and calling apps usually *protect the voice first*. Turning video off can make a poor call clear.",
+     "te": "అవును, కాల్ యాప్‌లు సాధారణంగా *గొంతుకే ముందు* ప్రాధాన్యం ఇస్తాయి. వీడియో ఆపేస్తే బలహీనమైన కాల్ స్పష్టమవ్వొచ్చు.",
+     "b": [
+      "video off → clearer 🔊"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Weak net? Drop the picture, keep the voice!* 🔊",
+     "te": "ట్రిక్: *నెట్ వీక్‌గా ఉందా? బొమ్మ ఆపు, మాట ఉంచు!* 🔊",
+     "b": [
+      "video off"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which needs more data each second?",
+     "o": [
+      "video",
+      "voice",
+      "both need none"
+     ],
+     "a": 0,
+     "re": "Think about what each one has to send every second.",
+     "q_te": "ప్రతి సెకనుకీ ఎక్కువ డేటా కావాల్సింది దేనికి?",
+     "o_te": [
+      "వీడియో",
+      "గొంతు",
+      "రెండింటికీ అక్కర్లేదు"
+     ],
+     "re_te": "ప్రతి సెకనుకీ ఒక్కోటి ఏమేం పంపాలో ఆలోచించు."
+    },
+    {
+     "q": "The call keeps breaking. What may help?",
+     "o": [
+      "switching the camera off",
+      "shouting louder",
+      "holding the phone upside down"
+     ],
+     "a": 0,
+     "re": "Send less through a weak link.",
+     "q_te": "కాల్ తెగుతూ ఉంది. ఏది సాయపడొచ్చు?",
+     "o_te": [
+      "కెమెరా ఆపేయడం",
+      "గట్టిగా అరవడం",
+      "ఫోన్ తలకిందులుగా పట్టుకోవడం"
+     ],
+     "re_te": "బలహీనమైన కనెక్షన్‌లో తక్కువ పంపు."
+    },
+    {
+     "q": "Where is the net often better?",
+     "o": [
+      "near the router or a window",
+      "inside a lift",
+      "down in a cellar"
+     ],
+     "a": 0,
+     "re": "Signals get weaker through thick walls.",
+     "q_te": "నెట్ తరచుగా ఎక్కడ బాగుంటుంది?",
+     "o_te": [
+      "రౌటర్ లేదా కిటికీ దగ్గర",
+      "లిఫ్ట్ లోపల",
+      "సెల్లార్‌లో"
+     ],
+     "re_te": "మందమైన గోడల్లోంచి సిగ్నల్ బలహీనమవుతుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The frozen face is simply the *last picture that arrived*. The app waits for the next one. 🖼️",
+     "te": "ఆగిపోయిన ముఖం అంటే *చివరగా చేరిన బొమ్మ* అంతే. యాప్ తర్వాతి దానికోసం ఎదురుచూస్తుంది. 🖼️",
+     "b": [
+      "last picture stays"
+     ]
+    }
+   ]
+  }
+ ]
+}

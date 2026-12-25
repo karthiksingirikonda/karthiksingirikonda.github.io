@@ -1,0 +1,651 @@
+{
+ "id": "c5-puz-r16a",
+ "ls": [
+  {
+   "id": "c5-r16a11",
+   "t": "Five boxes, a small lift – what is the fewest trips?",
+   "t_te": "ఐదు పెట్టెలు, చిన్న లిఫ్ట్ – కనీసం ఎన్ని ట్రిప్పులు?",
+   "kw": "lift weight limit boxes fewest trips pair heavy with light lower bound class 5 puzzle",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Boxes of *90, 80, 70, 60, 50 kg*. A goods lift takes at most *150 kg*. Five boxes, five trips! 📦",
+     "te": "*90, 80, 70, 60, 50 కిలోల* పెట్టెలు. సరుకుల లిఫ్ట్ *150 కిలోల* వరకే. ఐదు పెట్టెలు, ఐదు ట్రిప్పులు! 📦",
+     "b": [
+      "limit 150 kg"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "First find the *least possible*. What is the total weight?",
+     "te": "ముందు *కనీసం* ఎంతో కనుక్కో. మొత్తం బరువెంత?",
+     "b": [
+      "90+80+70+60+50 = 350"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "350 kg. Two trips carry only 300. So at least *3 trips*.",
+     "te": "350 కిలోలు. రెండు ట్రిప్పులు 300 మాత్రమే. అంటే కనీసం *3 ట్రిప్పులు*.",
+     "b": [
+      "2 × 150 = 300 < 350"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now can we really do it in 3? Start with the heavy ones and find partners.",
+     "te": "మరి నిజంగా 3 లో అవుతుందా? బరువైన వాటితో మొదలుపెట్టి జతలు వెతుకు.",
+     "b": [
+      "heavy + partner"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "*90 + 60* = 150. *80 + 70* = 150. Then *50* alone. Three trips! 🎉",
+     "te": "*90 + 60* = 150. *80 + 70* = 150. చివర *50* ఒక్కటే. మూడు ట్రిప్పులు! 🎉",
+     "b": [
+      "90+60 · 80+70 · 50",
+      "3 trips ✔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In real life, boxes go in goods lifts with a grown-up, never a child.",
+     "te": "నిజ జీవితంలో సరుకుల లిఫ్ట్ పని పెద్దవాళ్ళదే, పిల్లలది కాదు.",
+     "b": [
+      "grown-up's job 🙏"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Total first, then fill each trip to the brim!* 🧮",
+     "te": "ట్రిక్: *ముందు మొత్తం, తర్వాత ప్రతి ట్రిప్పూ నిండుగా!* 🧮",
+     "b": [
+      "total ÷ limit → pair"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Total load is 500 kg and the limit is 200 kg. At least how many trips?",
+     "o": [
+      "3",
+      "2",
+      "5"
+     ],
+     "a": 0,
+     "re": "Can a part-filled trip be left out?",
+     "q_te": "మొత్తం బరువు 500 కిలోలు, పరిమితి 200 కిలోలు. కనీసం ఎన్ని ట్రిప్పులు?",
+     "o_te": [
+      "3",
+      "2",
+      "5"
+     ],
+     "re_te": "సగం నిండిన ట్రిప్పుని వదిలేయగలమా?"
+    },
+    {
+     "q": "Limit 100 kg; bags of 60, 40, 70 and 30 kg. Fewest trips?",
+     "o": [
+      "2",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "re": "Look for partners that fill the lift exactly.",
+     "q_te": "పరిమితి 100 కిలోలు; 60, 40, 70, 30 కిలోల మూటలు. కనీస ట్రిప్పులు?",
+     "o_te": [
+      "2",
+      "4",
+      "3"
+     ],
+     "re_te": "లిఫ్ట్‌ని సరిగ్గా నింపే జతలు వెతుకు."
+    },
+    {
+     "q": "Why find the total before pairing?",
+     "o": [
+      "it shows the number of trips we cannot go below",
+      "it makes the boxes lighter",
+      "it raises the lift's limit"
+     ],
+     "a": 0,
+     "re": "How did we know two trips were impossible?",
+     "q_te": "జతలు చేసే ముందు మొత్తం ఎందుకు కనుక్కోవాలి?",
+     "o_te": [
+      "ఇంతకంటే తక్కువ ట్రిప్పులు కుదరవని తెలుస్తుంది",
+      "పెట్టెలు తేలికవుతాయి",
+      "లిఫ్ట్ పరిమితి పెరుగుతుంది"
+     ],
+     "re_te": "రెండు ట్రిప్పులు కుదరవని ఎలా తెలిసింది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Lorry loaders and even computers solve this kind of *packing* puzzle every day. With many boxes it gets very hard! 🚚",
+     "te": "లారీ లోడ్ చేసేవాళ్ళు, కంప్యూటర్లు కూడా రోజూ ఇలాంటి *సర్దే* పజిళ్ళు చేస్తారు. పెట్టెలు ఎక్కువైతే చాలా కష్టం! 🚚",
+     "b": [
+      "packing puzzle 📦"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a12",
+   "t": "3 dosas, a pan for 2 – can they be done in 3 minutes?",
+   "t_te": "3 దోసెలు, పెనం మీద 2 మాత్రమే – 3 నిమిషాల్లో అవుతాయా?",
+   "kw": "three dosas two on pan both sides one minute each three minutes puzzle class 5 scheduling",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A big pan holds *2* small dosas. Each side takes *1 minute*. For *3* dosas: 2 minutes, then 2 more. *4 minutes!* 🥞",
+     "te": "పెద్ద పెనం మీద *2* చిన్న దోసెలు పడతాయి. ఒక్కో వైపు *1 నిమిషం*. *3* దోసెలకి 2 నిమిషాలు, మళ్ళీ 2. *4 నిమిషాలు!* 🥞",
+     "b": [
+      "2 + 2 = 4 min?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at your last two minutes. Is the pan *full*?",
+     "te": "చివరి రెండు నిమిషాల్లో పెనం *నిండుగా* ఉందా?",
+     "b": [
+      "1 dosa → half empty"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, one place is wasted. But there are *6 sides*, and 2 per minute.",
+     "te": "లేదు, ఒక చోటు ఖాళీ. కానీ మొత్తం *6 వైపులు*, నిమిషానికి 2.",
+     "b": [
+      "6 sides ÷ 2 = 3 min"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Call them A, B, C. Minute 1: *A and B*, first side.",
+     "te": "వాటిని A, B, C అందాం. 1వ నిమిషం: *A, B* మొదటి వైపు.",
+     "b": [
+      "1: A1 B1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Minute 2: flip A, take B *off* for a while, put C. So *A second side, C first side*.",
+     "te": "2వ నిమిషం: A తిప్పు, B ని కాసేపు *తీసి* పక్కన పెట్టు, C వెయ్యి. అంటే *A రెండో వైపు, C మొదటి వైపు*.",
+     "b": [
+      "2: A2 C1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Minute 3: *B and C*, second side. All done in *3*! The grown-up does the pan. 👩‍🍳",
+     "te": "3వ నిమిషం: *B, C* రెండో వైపు. *3* లోనే అన్నీ అయిపోయాయి! పెనం పని పెద్దవాళ్ళదే. 👩‍🍳",
+     "b": [
+      "3: B2 C2 ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Never let a place on the pan sit empty!* 🍳",
+     "te": "ట్రిక్: *పెనం మీద చోటు ఖాళీగా ఉంచకు!* 🍳",
+     "b": [
+      "full every minute"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many sides do 3 dosas have to cook?",
+     "o": [
+      "6",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "re": "Each one has a top and a bottom.",
+     "q_te": "3 దోసెల్లో కాల్చాల్సిన వైపులు ఎన్ని?",
+     "o_te": [
+      "6",
+      "3",
+      "5"
+     ],
+     "re_te": "ప్రతి దానికీ పైనా కిందా ఉంటాయి."
+    },
+    {
+     "q": "In minute 2, what happens to dosa B?",
+     "o": [
+      "it waits off the pan",
+      "it cooks its second side",
+      "it is eaten"
+     ],
+     "a": 0,
+     "re": "Which two were on the pan then?",
+     "q_te": "2వ నిమిషంలో B దోసెకి ఏమవుతుంది?",
+     "o_te": [
+      "పెనం బయట ఆగుతుంది",
+      "రెండో వైపు కాలుతుంది",
+      "తినేస్తాం"
+     ],
+     "re_te": "అప్పుడు పెనం మీద ఉన్న రెండు ఏవి?"
+    },
+    {
+     "q": "The same pan, 5 dosas. Fewest minutes?",
+     "o": [
+      "5",
+      "6",
+      "10"
+     ],
+     "a": 0,
+     "re": "Count all the sides, then see how many cook together.",
+     "q_te": "అదే పెనం, 5 దోసెలు. కనీసం ఎన్ని నిమిషాలు?",
+     "o_te": [
+      "5",
+      "6",
+      "10"
+     ],
+     "re_te": "అన్ని వైపులూ లెక్కించి, ఒకేసారి ఎన్ని కాలతాయో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Factories and kitchens plan work like this, so that costly machines do not sit idle. 🏭",
+     "te": "ఖరీదైన యంత్రాలు ఖాళీగా ఉండకుండా ఫ్యాక్టరీల్లో, పెద్ద వంటశాలల్లో పనిని ఇలాగే ప్లాన్ చేస్తారు. 🏭",
+     "b": [
+      "no idle machine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a13",
+   "t": "The clock shows 1:11 – when are all the digits same again?",
+   "t_te": "గడియారంలో 1:11 – మళ్ళీ అన్ని అంకెలూ ఒకేలా ఎప్పుడు?",
+   "kw": "digital clock same digits 1:11 2:22 elapsed time puzzle class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The digital clock shows *1:11*. All digits same! The next time is after *1 hour 11 minutes*, at… 2:22? ⏰",
+     "te": "డిజిటల్ గడియారంలో *1:11*. అన్ని అంకెలూ ఒకటే! మళ్ళీ ఇలా ఎప్పుడు? *2:22* కా? ⏰",
+     "b": [
+      "1:11 → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Check first: could it happen sooner, like 1:66?",
+     "te": "ముందు సరిచూడు: అంతకంటే ముందే, 1:66 లాంటిది రావచ్చా?",
+     "b": [
+      "1:66 ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, minutes stop at *59*. After 1:11 the hour must change.",
+     "te": "రాదు, నిమిషాలు *59* దగ్గర ఆగుతాయి. 1:11 తర్వాత గంట మారాల్సిందే.",
+     "b": [
+      "minutes: 00 – 59"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the next one is 2:22. How long is the wait? Jump to 2:11 first.",
+     "te": "అయితే తర్వాతది 2:22. ఎంతసేపు ఆగాలి? ముందు 2:11 కి గెంతు.",
+     "b": [
+      "1:11 → 2:11 = 60 min"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "One hour, then 11 minutes more: *71 minutes*.",
+     "te": "ఒక గంట, ఇంకా 11 నిమిషాలు: *71 నిమిషాలు*.",
+     "b": [
+      "60 + 11 = 71"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "But after *5:55* there is no 6:66. The next is *11:11*, a very long wait!",
+     "te": "కానీ *5:55* తర్వాత 6:66 ఉండదు. తర్వాతది *11:11*, చాలా పెద్ద ఎదురుచూపు!",
+     "b": [
+      "5:55 → 11:11"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Minutes above 59 do not exist!* 🚫",
+     "te": "ట్రిక్: *59 దాటిన నిమిషాలు ఉండవు!* 🚫",
+     "b": [
+      "max minutes = 59"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many minutes from 2:22 to 3:33?",
+     "o": [
+      "71",
+      "111",
+      "61"
+     ],
+     "a": 0,
+     "re": "Go one full hour first, then count the rest.",
+     "q_te": "2:22 నుంచి 3:33 వరకు ఎన్ని నిమిషాలు?",
+     "o_te": [
+      "71",
+      "111",
+      "61"
+     ],
+     "re_te": "ముందు ఒక పూర్తి గంట వెళ్ళు, తర్వాత మిగతాది లెక్కించు."
+    },
+    {
+     "q": "On a 12-hour clock, what is the next all-same time after 5:55?",
+     "o": [
+      "11:11",
+      "6:66",
+      "6:06"
+     ],
+     "a": 0,
+     "re": "Test each hour: can its minutes really be shown?",
+     "q_te": "12 గంటల గడియారంలో 5:55 తర్వాత అన్ని అంకెలూ ఒకేలా ఉండే సమయం ఏది?",
+     "o_te": [
+      "11:11",
+      "6:66",
+      "6:06"
+     ],
+     "re_te": "ఒక్కో గంటకీ చూడు: ఆ నిమిషాలు నిజంగా ఉంటాయా?"
+    },
+    {
+     "q": "What is the biggest number of minutes a clock shows?",
+     "o": [
+      "59",
+      "60",
+      "99"
+     ],
+     "a": 0,
+     "re": "What happens just when one more hour is complete?",
+     "q_te": "గడియారం చూపించే అతి పెద్ద నిమిషాల సంఖ్య ఏది?",
+     "o_te": [
+      "59",
+      "60",
+      "99"
+     ],
+     "re_te": "ఇంకో గంట పూర్తయిన క్షణంలో ఏమవుతుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*11:11* is the only time on a 12-hour digital clock with *four* matching digits. ✨",
+     "te": "12 గంటల డిజిటల్ గడియారంలో *నాలుగు* అంకెలూ ఒకేలా ఉండే సమయం *11:11* ఒక్కటే. ✨",
+     "b": [
+      "11:11 ✨"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a14",
+   "t": "A clock gains 5 minutes every hour – what will it show at 12?",
+   "t_te": "గంటకి 5 నిమిషాలు ముందుకి పోయే గడియారం – 12 కి ఎంత చూపిస్తుంది?",
+   "kw": "fast clock gains minutes every hour puzzle class 5 time",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our old clock runs *5 minutes fast every hour*. We set it right at *8:00*. At the real 12:00 it shows 12:05! 🕰️",
+     "te": "మా పాత గడియారం *ప్రతి గంటకీ 5 నిమిషాలు ముందుకి* పోతుంది. *8:00* కి సరిచేశాం. నిజంగా 12:00 అయినప్పుడు అది 12:05 చూపిస్తుంది! 🕰️",
+     "b": [
+      "set right at 8:00"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Does it gain 5 minutes only once?",
+     "te": "5 నిమిషాలు ఒక్కసారే ముందుకి పోతుందా?",
+     "b": [
+      "once? 🤔"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, again in *every* hour.",
+     "te": "కాదు, *ప్రతి* గంటలోనూ.",
+     "b": [
+      "every hour +5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So count the real hours from 8:00 to 12:00.",
+     "te": "అయితే 8:00 నుంచి 12:00 వరకు నిజమైన గంటలు లెక్కించు.",
+     "b": [
+      "8 → 12"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "*4 hours*. The extra is 4 × 5 = *20 minutes*.",
+     "te": "*4 గంటలు*. అదనంగా 4 × 5 = *20 నిమిషాలు*.",
+     "b": [
+      "4 × 5 = 20"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Fast means *ahead*, so add: the clock shows *12:20*.",
+     "te": "ముందుకి పోతోంది కాబట్టి కలపాలి: గడియారం *12:20* చూపిస్తుంది.",
+     "b": [
+      "12:00 + 20 min = 12:20"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fast clock: add. Slow clock: take away!* ➕➖",
+     "te": "ట్రిక్: *ముందుకి పోతే కలుపు, వెనకబడితే తీసేయ్!* ➕➖",
+     "b": [
+      "fast + · slow −"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A clock loses 2 minutes every hour. Set right at 6:00, what does it show at the real 9:00?",
+     "o": [
+      "8:54",
+      "9:06",
+      "8:58"
+     ],
+     "a": 0,
+     "re": "Count the hours first, and decide whether it is ahead or behind.",
+     "q_te": "ఒక గడియారం ప్రతి గంటకీ 2 నిమిషాలు వెనకబడుతుంది. 6:00 కి సరిచేస్తే, నిజంగా 9:00 కి ఎంత చూపిస్తుంది?",
+     "o_te": [
+      "8:54",
+      "9:06",
+      "8:58"
+     ],
+     "re_te": "ముందు గంటలు లెక్కించు, అది ముందుందా వెనకుందా చూడు."
+    },
+    {
+     "q": "A clock gains 10 minutes every hour. How far ahead is it after 3 hours?",
+     "o": [
+      "30 minutes",
+      "10 minutes",
+      "13 minutes"
+     ],
+     "a": 0,
+     "re": "The same gain comes again and again.",
+     "q_te": "ఒక గడియారం ప్రతి గంటకీ 10 నిమిషాలు ముందుకి పోతుంది. 3 గంటల తర్వాత ఎంత ముందుంటుంది?",
+     "o_te": [
+      "30 నిమిషాలు",
+      "10 నిమిషాలు",
+      "13 నిమిషాలు"
+     ],
+     "re_te": "అదే పెరుగుదల మళ్ళీ మళ్ళీ వస్తుంది."
+    },
+    {
+     "q": "A clock is 15 minutes ahead and shows 10:15. What is the real time?",
+     "o": [
+      "10:00",
+      "10:30",
+      "10:15"
+     ],
+     "a": 0,
+     "re": "Undo the extra that the clock added.",
+     "q_te": "ఒక గడియారం 15 నిమిషాలు ముందుంది, 10:15 చూపిస్తోంది. అసలు సమయం ఎంత?",
+     "o_te": [
+      "10:00",
+      "10:30",
+      "10:15"
+     ],
+     "re_te": "గడియారం అదనంగా కలిపినదాన్ని వెనక్కి తీయి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Sailors once needed very *steady* clocks to work out how far east or west their ship was. ⛵",
+     "te": "తమ ఓడ తూర్పుకో పడమరకో ఎంత దూరం వచ్చిందో లెక్కించడానికి నావికులకి ఒకప్పుడు చాలా *సరిగ్గా నడిచే* గడియారాలు కావాల్సి వచ్చేవి. ⛵",
+     "b": [
+      "steady clock ⛵"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5-r16a15",
+   "t": "My mama's only sister – who is she to me?",
+   "t_te": "మా అమ్మ సోదరుడికి సోదరి ఒక్కతే – ఆమె నాకు ఏమవుతుంది?",
+   "kw": "family relation riddle mother's brother only sister draw family tree logic class 5",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A riddle! *My mama has only one sister.* Who is she to me? Some aunt I never met? 🤔",
+     "te": "ఒక పొడుపు కథ! *మా మామయ్యకి (అమ్మ సోదరుడు) సోదరి ఒక్కతే.* ఆమె నాకు ఏమవుతుంది? నేను చూడని అత్తయ్యా? 🤔",
+     "b": [
+      "mama → only 1 sister"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Go one link at a time. Who is your *mama*?",
+     "te": "ఒక్కో లింక్ చూద్దాం. *మామయ్య* అంటే ఎవరు?",
+     "b": [
+      "mama = ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "My mother's brother.",
+     "te": "మా అమ్మ అన్నో తమ్ముడో.",
+     "b": [
+      "mama = Amma's brother"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So does your mama have a sister that you know very well?",
+     "te": "అయితే మామయ్యకి నీకు బాగా తెలిసిన సోదరి ఉందా?",
+     "b": [
+      "his sister = ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "*Amma!* She is his sister. And he has only one. So she is *my mother*!",
+     "te": "*అమ్మే!* ఆమె ఆయన సోదరి. ఆయనకి ఒక్కతే. కాబట్టి ఆమె *మా అమ్మ*!",
+     "b": [
+      "she = Amma ✔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The word *only* did the trick. With two sisters, she could be your aunt.",
+     "te": "*ఒక్కతే* అన్న మాటే కీలకం. ఇద్దరుంటే ఆమె పెద్దమ్మో పిన్నో కావచ్చు.",
+     "b": [
+      "'only' matters"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One link at a time, and put yourself in the picture!* 🌳",
+     "te": "ట్రిక్: *ఒక్కో లింక్, బొమ్మలో నిన్ను నువ్వు పెట్టుకో!* 🌳",
+     "b": [
+      "draw: me → Amma → mama"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Your father's mother is your …",
+     "o": [
+      "nanamma",
+      "ammamma",
+      "peddamma"
+     ],
+     "a": 0,
+     "re": "Start from your father and go one step up.",
+     "q_te": "మీ నాన్న వాళ్ళ అమ్మ నీకు …",
+     "o_te": [
+      "నానమ్మ",
+      "అమ్మమ్మ",
+      "పెద్దమ్మ"
+     ],
+     "re_te": "నాన్న నుంచి ఒక మెట్టు పైకి వెళ్ళు."
+    },
+    {
+     "q": "Your mother's mother has only one daughter. That daughter is …",
+     "o": [
+      "your mother",
+      "your cousin",
+      "your grandmother"
+     ],
+     "a": 0,
+     "re": "Work out how each choice is related to Amma's mother.",
+     "q_te": "మీ అమ్మమ్మకి కూతురు ఒక్కతే. ఆ కూతురు …",
+     "o_te": [
+      "మీ అమ్మ",
+      "మీ కజిన్",
+      "మీ నానమ్మ"
+     ],
+     "re_te": "ప్రతి ఎంపిక అమ్మమ్మకి ఏమవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "Which word made the answer certain?",
+     "o": [
+      "only",
+      "my",
+      "who"
+     ],
+     "a": 0,
+     "re": "Drop each word in turn and see when a second answer becomes possible.",
+     "q_te": "జవాబుని ఖాయం చేసిన మాట ఏది?",
+     "o_te": [
+      "ఒక్కతే",
+      "నాకు",
+      "ఏమవుతుంది"
+     ],
+     "re_te": "ఒక్కో మాటని తీసేసి చూడు, ఎప్పుడు ఇంకో జవాబు కూడా సాధ్యమవుతుందో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A *family tree* puts such links on paper: elders above, children below. Try yours with Amma! 🌳",
+     "te": "*వంశవృక్షం* ఇలాంటి బంధాలని కాగితంపై చూపిస్తుంది: పెద్దలు పైన, పిల్లలు కింద. అమ్మతో కలిసి మీది గీయి! 🌳",
+     "b": [
+      "family tree 🌳"
+     ]
+    }
+   ]
+  }
+ ]
+}
