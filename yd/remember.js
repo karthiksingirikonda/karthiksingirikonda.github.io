@@ -4,7 +4,7 @@
 'use strict';
 const T=(te,en)=>stT(te,en),GAP=[1,3,7,16,35,70],N=5;
 const day=()=>Math.floor((Date.now()+198e5)/864e5),key=()=>'ydRem_'+CHILD.id;
-const get=()=>{try{const o=JSON.parse(localStorage.getItem(key())||'null');if(o&&o.b)return o}catch(e){}return {b:{},h:[],t:0}};
+const get=()=>{try{const o=JSON.parse(localStorage.getItem(key())||'null');if(o&&o.b&&typeof o.b==='object'&&Array.isArray(o.h))return o}catch(e){}return {b:{},h:[],t:0}};
 const put=o=>{o.t=Date.now();o.h=o.h.slice(-90);const s=JSON.stringify(o);try{localStorage.setItem(key(),s)}catch(e){}try{Promise.resolve(api('gameSave',CHILD.id,'gearrem',s)).catch(()=>{})}catch(e){}};
 let sy={};async function sync(){const id=CHILD.id;if(sy[id])return;sy[id]=1;try{const d=await Promise.race([api('gameLoad',id),new Promise(z=>setTimeout(()=>z(null),3000))]),s=d&&d.gearrem?JSON.parse(d.gearrem):null;if(s&&(+s.t||0)>(+get().t||0))localStorage.setItem('ydRem_'+id,JSON.stringify(s))}catch(e){}}
 /* books that are due today: the longest waiting first */

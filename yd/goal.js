@@ -4,7 +4,7 @@
 'use strict';
 const T=(te,en)=>stT(te,en),L=(x)=>LLANG==='te'?x[0]:x[1];
 let G=null,IX=null;const JC={};
-const key=()=>'ydGoal_'+CHILD.id,get=()=>{try{return JSON.parse(localStorage.getItem(key())||'{}')}catch(e){return {}}},put=o=>{try{localStorage.setItem(key(),JSON.stringify(o));api('gameSave',CHILD.id,'geargoal',JSON.stringify(o)).catch(()=>{})}catch(e){}};
+const GM={},key=()=>'ydGoal_'+CHILD.id,get=()=>{let o=GM[CHILD.id];if(!o)try{o=JSON.parse(localStorage.getItem(key())||'{}')}catch(e){}o=o&&typeof o==='object'&&!Array.isArray(o)?o:{};if(!o.j||typeof o.j!=='object')o.j={};return o},put=o=>{try{localStorage.setItem(key(),JSON.stringify(o));delete GM[CHILD.id]}catch(e){GM[CHILD.id]=o}try{Promise.resolve(api('gameSave',CHILD.id,'geargoal',JSON.stringify(o))).catch(()=>{})}catch(e){}};
 const jo=o=>{o.j=o.j||{};return o.j[G.id]=o.j[G.id]||{}};
 const gj=u=>fetch('learn/goal/'+u+'.json').then(r=>{if(!r.ok)throw 0;return r.json()});
 let syn={};async function sync(){const id=CHILD.id;if(syn[id])return;syn[id]=1;if(get().g)return;try{const d=await Promise.race([api('gameLoad',id),new Promise(z=>setTimeout(()=>z({}),2500))])||{};const v=d.geargoal,o=typeof v==='string'?JSON.parse(v):v;if(o&&o.g)localStorage.setItem('ydGoal_'+id,JSON.stringify(o))}catch(e){}}
@@ -12,7 +12,7 @@ const fail=()=>render(`<div class="card" style="text-align:center;margin-top:20p
 /* the list: what do you want to become? */
 async function list(){if(RESTING[CHILD.id])return showRest();++NAVSEQ;const S=NAVSEQ;Voice.stop();setNav({v:'goalp',id:CHILD.id});await sync();if(!IX)try{IX=await gj('index')}catch(e){if(S===NAVSEQ)fail();return}if(S!==NAVSEQ)return;const o=get();
  render(`<b style="font-size:22px">🎯 ${T('పెద్దయ్యాక ఏమవుతావు?','What do you want to become?')}</b>`+lLangSeg('YDGoal.list()')+`<div class="muted" style="margin-top:6px">${T('ఏదైనా నొక్కి చూడు. నచ్చితే "ఇదే నా లక్ష్యం" నొక్కు. ఎప్పుడైనా మార్చుకోవచ్చు.','Tap any one and look. If you like it, tap "This is my goal". You can change it any time.')}</div>`+
- IX.map(g=>`<div style="font-weight:800;font-size:18px;margin:16px 0 8px">${esc(L(g[0]))}</div><div class="kgrid ygrid hubg">${g[1].map(x=>`<button class="kt" style="background:${o.g===x[0]?'#DDF5E3':'#EEF3FF'}" onclick="YDGoal.show('${x[0]}')"><span>${x[1]}</span>${esc(T(x[2],x[3]))}${o.g===x[0]?`<small style="display:block;color:#1E7F57">⭐ ${T('నా లక్ష్యం','my goal')}</small>`:''}</button>`).join('')}</div>`).join(''),true)}
+ IX.map(g=>`<div style="font-weight:800;font-size:18px;margin:16px 0 8px">${esc(L(g[0]))}</div><div class="kgrid ygrid hubg">${g[1].map(x=>`<button class="kt" style="background:${o.g===x[0]?'#DDF5E3':'#EEF3FF'};overflow-wrap:anywhere;font-size:14px;line-height:1.25" onclick="YDGoal.show('${x[0]}')"><span>${x[1]}</span>${esc(T(x[2],x[3]))}${o.g===x[0]?`<small style="display:block;color:#1E7F57">⭐ ${T('నా లక్ష్యం','my goal')}</small>`:''}</button>`).join('')}</div>`).join(''),true)}
 async function load(id){if(!JC[id])JC[id]=await gj(id);return JC[id]}
 async function show(id){if(RESTING[CHILD.id])return showRest();++NAVSEQ;const S=NAVSEQ;Voice.stop();try{const d=await load(id);if(S!==NAVSEQ)return;G=d}catch(e){if(S===NAVSEQ)fail();return}page()}
 function pickGoal(){const o=get();o.g=G.id;o.at=o.at||Date.now();put(o);say(T('ఇదే నా లక్ష్యం!','This is my goal!'));page(1)}
