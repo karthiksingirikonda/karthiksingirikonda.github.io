@@ -1,0 +1,610 @@
+{
+ "id": "c2-evs-r14-2b",
+ "ls": [
+  {
+   "id": "c2-r142bv01",
+   "t": "Cooked rice spoils fast – why not raw rice?",
+   "t_te": "అన్నం త్వరగా పాడవుతుంది – బియ్యం ఎందుకు కాదు?",
+   "kw": "cooked rice spoils raw rice dry water germs food",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Rice is rice. So why does only cooked rice smell bad by next day?",
+     "te": "రెండూ బియ్యమే కదా. మరి అన్నం మాత్రమే మర్నాటికి ఎందుకు వాసన వస్తుంది?",
+     "b": [
+      "🍚 vs 🌾"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Feel raw rice. It is hard and dry.",
+     "te": "బియ్యం పట్టుకుని చూడు. గట్టిగా, పొడిగా ఉంటుంది.",
+     "b": [
+      "raw = dry"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Cooked rice has soaked up lots of water. It is soft and wet.",
+     "te": "అన్నం చాలా నీళ్ళు పీల్చుకుంది. మెత్తగా, తడిగా ఉంటుంది.",
+     "b": [
+      "cooked = wet"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Who likes wet food?",
+     "te": "తడి తిండి ఎవరికి ఇష్టం?",
+     "b": [
+      "?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Germs, too tiny to see! In wet, warm food they grow fast.",
+     "te": "కంటికి కనబడని సూక్ష్మక్రిములకి! తడిగా, వెచ్చగా ఉన్న తిండిలో అవి త్వరగా పెరుగుతాయి.",
+     "b": [
+      "wet + warm → germs"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: dry keeps long, wet spoils soon.",
+     "te": "ట్రిక్: పొడివి ఎక్కువ రోజులు ఉంటాయి, తడివి త్వరగా పాడవుతాయి.",
+     "b": [
+      "dry ✔ wet ✘"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which will stay good the longest?",
+     "q_te": "ఏది ఎక్కువ రోజులు బాగుంటుంది?",
+     "o": [
+      "dry dal",
+      "cooked dal",
+      "cut mango"
+     ],
+     "o_te": [
+      "పొడి పప్పు",
+      "వండిన పప్పు",
+      "కోసిన మామిడి"
+     ],
+     "a": 0,
+     "re": "Which one has the least water in it?",
+     "re_te": "దేనిలో నీళ్ళు అన్నిటికంటే తక్కువ?"
+    },
+    {
+     "q": "Why does cooked rice spoil fast?",
+     "q_te": "అన్నం ఎందుకు త్వరగా పాడవుతుంది?",
+     "o": [
+      "it is wet, so germs grow",
+      "it is white",
+      "it is small"
+     ],
+     "o_te": [
+      "తడిగా ఉండి క్రిములు పెరుగుతాయి",
+      "తెల్లగా ఉంటుంది",
+      "చిన్నగా ఉంటుంది"
+     ],
+     "a": 0,
+     "re": "What did rice take in while cooking?",
+     "re_te": "ఉడికేటప్పుడు బియ్యం ఏం పీల్చుకుంది?"
+    },
+    {
+     "q": "Food smells bad. What should you do?",
+     "q_te": "తిండి వాసన వస్తోంది. ఏం చేయాలి?",
+     "o": [
+      "do not eat it, tell a grown-up",
+      "taste a little",
+      "add salt and eat"
+     ],
+     "o_te": [
+      "తినకుండా పెద్దవాళ్ళకి చెప్పాలి",
+      "కొంచెం రుచి చూడాలి",
+      "ఉప్పు వేసి తినాలి"
+     ],
+     "a": 0,
+     "re": "Think what keeps your tummy safe.",
+     "re_te": "పొట్టకి ఏది మంచిదో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Cold slows germs down, so a fridge keeps food longer, but not for ever.",
+     "te": "చల్లదనంలో క్రిములు నెమ్మదిగా పెరుగుతాయి, అందుకే fridge లో తిండి ఎక్కువసేపు ఉంటుంది, కానీ ఎప్పటికీ కాదు.",
+     "b": [
+      "❄️ slow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bv02",
+   "t": "A ball bounces on the floor – why not on sand?",
+   "t_te": "బంతి నేల మీద బౌన్స్ అవుతుంది – ఇసుకలో ఎందుకు కాదు?",
+   "kw": "ball bounce hard floor sand soft spring back",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Same ball, same drop. On sand it just goes 'plop'!",
+     "te": "అదే బంతి, అలాగే వదిలాను. ఇసుకలో 'ధప్' అని ఆగిపోయింది!",
+     "b": [
+      "floor ↑ · sand ✘"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "On a hard floor, the ball gets squashed a little.",
+     "te": "గట్టి నేలకి తగిలినప్పుడు బంతి కొంచెం నొక్కుకుంటుంది.",
+     "b": [
+      "squash"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then it quickly turns round again. That pushes it up!",
+     "te": "వెంటనే మళ్ళీ గుండ్రంగా అవుతుంది. అదే దాన్ని పైకి తోస్తుంది!",
+     "b": [
+      "spring back ↑"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And on sand?",
+     "te": "మరి ఇసుకలో?",
+     "b": [
+      "sand ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Sand moves out of the way. The hit is used up in pushing sand.",
+     "te": "ఇసుక పక్కకి జరుగుతుంది. బంతి దెబ్బ బలం ఇసుకని జరపడంలోనే అయిపోతుంది.",
+     "b": [
+      "sand moves"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: hard ground gives a bounce, loose ground eats it.",
+     "te": "ట్రిక్: గట్టి నేల అయితే బౌన్స్, వదులు ఇసుక అయితే బౌన్స్ పోతుంది.",
+     "b": [
+      "hard ↑ · loose ✘"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Where will a rubber ball bounce highest?",
+     "q_te": "రబ్బరు బంతి ఎక్కడ ఎక్కువ ఎత్తు లేస్తుంది?",
+     "o": [
+      "a hard floor",
+      "loose sand",
+      "a thick pillow"
+     ],
+     "o_te": [
+      "గట్టి నేల",
+      "వదులు ఇసుక",
+      "లావు దిండు"
+     ],
+     "a": 0,
+     "re": "Which place does not give way?",
+     "re_te": "ఏ చోటు నొక్కినా లొంగదు?"
+    },
+    {
+     "q": "What does loose sand do when the ball lands?",
+     "q_te": "బంతి పడినప్పుడు వదులు ఇసుక ఏం చేస్తుంది?",
+     "o": [
+      "moves away",
+      "turns into water",
+      "throws the ball very high"
+     ],
+     "o_te": [
+      "పక్కకి జరుగుతుంది",
+      "నీళ్ళుగా మారుతుంది",
+      "బంతిని చాలా ఎత్తుకి విసురుతుంది"
+     ],
+     "a": 0,
+     "re": "Think of the mark you see afterwards.",
+     "re_te": "తర్వాత అక్కడ కనిపించే గుర్తుని తలుచుకో."
+    },
+    {
+     "q": "A ball with very little air will …",
+     "q_te": "గాలి చాలా తక్కువ ఉన్న బంతి …",
+     "o": [
+      "bounce less",
+      "bounce more",
+      "float up in the sky"
+     ],
+     "o_te": [
+      "తక్కువ లేస్తుంది",
+      "ఎక్కువ లేస్తుంది",
+      "ఆకాశంలోకి తేలిపోతుంది"
+     ],
+     "a": 0,
+     "re": "Press it in your mind. Does it spring back fast?",
+     "re_te": "దాన్ని నొక్కినట్టు ఊహించు. వెంటనే మళ్ళీ గుండ్రంగా అవుతుందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A game ball is pumped with air so that it can spring back well.",
+     "te": "ఆట బంతి బాగా లేవాలని దానిలో గాలి కొడతారు.",
+     "b": [
+      "air → bounce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bv03",
+   "t": "A plant under a box turns pale – why?",
+   "t_te": "పెట్టె కింద మొక్క పాలిపోతుంది – ఎందుకు?",
+   "kw": "plant no light pale yellow green food sunlight",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I put a box on a small plant to keep it safe. I will water it!",
+     "te": "చిన్న మొక్కని కాపాడాలని పెట్టె బోర్లించాను. నీళ్ళు పోస్తానులే!",
+     "b": [
+      "📦 + 💧"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "After many days it may turn pale and yellow.",
+     "te": "చాలా రోజుల తర్వాత అది పాలిపోయి, పసుపు రంగులోకి మారొచ్చు.",
+     "b": [
+      "green → yellow"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But it got water!",
+     "te": "నీళ్ళు పోశాను కదా!",
+     "b": [
+      "water ✔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A plant also needs light. Its green leaves use light to make food.",
+     "te": "మొక్కకి వెలుతురు కూడా కావాలి. పచ్చని ఆకులు వెలుతురుతో ఆహారం తయారుచేస్తాయి.",
+     "b": [
+      "☀️ → food"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With no light, the green colour fades and the plant gets weak.",
+     "te": "వెలుతురు లేకపోతే పచ్చరంగు తగ్గి, మొక్క నీరసిస్తుంది.",
+     "b": [
+      "no light → weak"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: a plant needs water, air and light – all of them.",
+     "te": "ట్రిక్: మొక్కకి నీళ్ళు, గాలి, వెలుతురు – అన్నీ కావాలి.",
+     "b": [
+      "💧 🌬️ ☀️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What was missing under the box?",
+     "q_te": "పెట్టె కింద ఏది లేకపోయింది?",
+     "o": [
+      "light",
+      "water",
+      "soil"
+     ],
+     "o_te": [
+      "వెలుతురు",
+      "నీళ్ళు",
+      "మట్టి"
+     ],
+     "a": 0,
+     "re": "What can a closed box keep out, even when you water?",
+     "re_te": "నీళ్ళు పోసినా మూసిన పెట్టె దేన్ని ఆపుతుంది?"
+    },
+    {
+     "q": "Where do leaves of a plant make food best?",
+     "q_te": "మొక్క ఆకులు ఆహారం బాగా ఎక్కడ తయారుచేస్తాయి?",
+     "o": [
+      "in a bright place",
+      "in a dark cupboard",
+      "under a bucket"
+     ],
+     "o_te": [
+      "వెలుతురు ఉన్న చోట",
+      "చీకటి అల్మారాలో",
+      "బకెట్ కింద"
+     ],
+     "a": 0,
+     "re": "Think of what the green leaves use.",
+     "re_te": "పచ్చని ఆకులు దేన్ని వాడతాయో ఆలోచించు."
+    },
+    {
+     "q": "Grass under a brick for many days looks …",
+     "q_te": "చాలా రోజులు ఇటుక కింద ఉన్న గడ్డి ఎలా ఉంటుంది?",
+     "o": [
+      "pale yellow",
+      "dark green",
+      "bright red"
+     ],
+     "o_te": [
+      "పాలిపోయిన పసుపు",
+      "ముదురు ఆకుపచ్చ",
+      "ఎర్రగా"
+     ],
+     "a": 0,
+     "re": "It is like the plant in the box.",
+     "re_te": "అది పెట్టెలో మొక్క లాంటిదే."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A plant near a window often bends towards the light.",
+     "te": "కిటికీ దగ్గరి మొక్క తరచూ వెలుతురు వైపు వంగుతుంది.",
+     "b": [
+      "🪟 ↗"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bv04",
+   "t": "A green twig bends, a dry twig snaps – why?",
+   "t_te": "పచ్చి పుల్ల వంగుతుంది, ఎండు పుల్ల విరుగుతుంది – ఎందుకు?",
+   "kw": "green twig dry stick bend break water inside",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Both are twigs from one tree. One bends, one goes 'snap'!",
+     "te": "రెండూ ఒకే చెట్టు పుల్లలు. ఒకటి వంగుతోంది, ఇంకొకటి 'టక్' మంటోంది!",
+     "b": [
+      "bend · snap"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A fresh green twig was on the plant not long ago. It still has water inside.",
+     "te": "పచ్చి పుల్ల కొద్దిసేపటి ముందే చెట్టు మీద ఉంది. దాని లోపల ఇంకా నీరు ఉంది.",
+     "b": [
+      "green = water"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With water, the tiny parts inside can stretch and bend.",
+     "te": "నీరు ఉంటే లోపలి సన్నని భాగాలు సాగుతాయి, వంగుతాయి.",
+     "b": [
+      "water → bends"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the dry one?",
+     "te": "మరి ఎండు పుల్ల?",
+     "b": [
+      "dry ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Its water has gone, so it is stiff and breaks. Try only with fallen twigs, away from your eyes.",
+     "te": "దానిలో నీరు ఆరిపోయింది, అందుకే బిరుసుగా ఉండి విరిగిపోతుంది. కింద పడిన పుల్లలతోనే, కళ్ళకు దూరంగా పెట్టి చూడు.",
+     "b": [
+      "dry → snaps"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: water inside, it bends. Dried up, it snaps.",
+     "te": "ట్రిక్: లోపల నీరు ఉంటే వంగుతుంది, ఎండిపోతే విరుగుతుంది.",
+     "b": [
+      "wet bends · dry snaps"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which twig will bend more easily?",
+     "q_te": "ఏ పుల్ల సులువుగా వంగుతుంది?",
+     "o": [
+      "a fresh green one",
+      "a very dry one",
+      "one left in the Sun for weeks"
+     ],
+     "o_te": [
+      "పచ్చి పుల్ల",
+      "బాగా ఎండిన పుల్ల",
+      "వారాల తరబడి ఎండలో ఉన్న పుల్ల"
+     ],
+     "a": 0,
+     "re": "Which one still has something wet inside?",
+     "re_te": "ఏ పుల్ల లోపల ఇంకా తడి ఉంటుంది?"
+    },
+    {
+     "q": "What has a dry twig lost?",
+     "q_te": "ఎండు పుల్ల ఏం కోల్పోయింది?",
+     "o": [
+      "water",
+      "its roots",
+      "its fruit"
+     ],
+     "o_te": [
+      "నీరు",
+      "వేళ్ళు",
+      "పండ్లు"
+     ],
+     "a": 0,
+     "re": "What goes away when wet clothes hang in the Sun?",
+     "re_te": "తడి బట్టలు ఎండలో ఆరేస్తే ఏం పోతుంది?"
+    },
+    {
+     "q": "You squeeze a very dry leaf in your hand. It will …",
+     "q_te": "బాగా ఎండిన ఆకుని చేతిలో నలిపితే …",
+     "o": [
+      "break into bits",
+      "open flat again",
+      "drip water"
+     ],
+     "o_te": [
+      "ముక్కలు ముక్కలవుతుంది",
+      "మళ్ళీ మామూలుగా విచ్చుకుంటుంది",
+      "నీళ్ళు కారుస్తుంది"
+     ],
+     "a": 0,
+     "re": "Think of what the dry twig did.",
+     "re_te": "ఎండు పుల్ల ఏమైందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A fresh leaf only folds, but a dry leaf crackles and crumbles.",
+     "te": "పచ్చి ఆకు మడత పడుతుంది, ఎండు ఆకు కరకరమని పొడి అవుతుంది.",
+     "b": [
+      "🍃 · 🍂"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bv05",
+   "t": "Why do we slip on a banana peel?",
+   "t_te": "అరటి తొక్క మీద ఎందుకు జారతాం?",
+   "kw": "banana peel slip slippery inside grip bin",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A peel is so thin. How can it make a big man slip?",
+     "te": "తొక్క ఎంతో పలుచగా ఉంటుంది. అంత పెద్ద మనిషిని ఎలా జారుస్తుంది?",
+     "b": [
+      "🍌 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Touch the inside of a peel. It is soft and slimy.",
+     "te": "తొక్క లోపలి వైపు ముట్టుకుని చూడు. మెత్తగా, జిగటగా ఉంటుంది.",
+     "b": [
+      "inside = slimy"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A shoe holds on to a dry, rough floor. That hold is called grip.",
+     "te": "పొడిగా, గరుకుగా ఉన్న నేలని చెప్పు పట్టుకుంటుంది. ఆ పట్టుని grip అంటారు.",
+     "b": [
+      "dry floor → grip"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "On a peel, the soft inside squashes and the foot slides away.",
+     "te": "తొక్క మీద కాలు పెడితే లోపలి మెత్తని భాగం నలిగి, కాలు జర్రున జారుతుంది.",
+     "b": [
+      "peel → slide"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So my peel goes straight into the bin!",
+     "te": "అయితే నా తొక్క నేరుగా చెత్తబుట్టలోకే!",
+     "b": [
+      "peel → bin"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: eat the banana, bin the peel at once.",
+     "te": "ట్రిక్: పండు తిను, తొక్క వెంటనే బుట్టలో వెయ్.",
+     "b": [
+      "eat → bin"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why can a foot slide on a banana peel?",
+     "q_te": "అరటి తొక్క మీద కాలు ఎందుకు జారుతుంది?",
+     "o": [
+      "its inside is slimy",
+      "it is yellow",
+      "it is long"
+     ],
+     "o_te": [
+      "లోపలి వైపు జిగటగా ఉంటుంది",
+      "పసుపు రంగులో ఉంటుంది",
+      "పొడవుగా ఉంటుంది"
+     ],
+     "a": 0,
+     "re": "Think how the inside feels to touch.",
+     "re_te": "లోపలి వైపు ముట్టుకుంటే ఎలా ఉంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Where should a peel go?",
+     "q_te": "తొక్క ఎక్కడ వెయ్యాలి?",
+     "o": [
+      "in the bin",
+      "on the stairs",
+      "on the road"
+     ],
+     "o_te": [
+      "చెత్తబుట్టలో",
+      "మెట్ల మీద",
+      "రోడ్డు మీద"
+     ],
+     "a": 0,
+     "re": "Choose the place where no foot will step on it.",
+     "re_te": "ఎవరి కాలూ పడని చోటు ఎంచుకో."
+    },
+    {
+     "q": "Which floor is the easiest to slip on?",
+     "q_te": "ఏ నేల మీద సులువుగా జారతాం?",
+     "o": [
+      "a wet, soapy floor",
+      "a rough, dry road",
+      "a dry mat"
+     ],
+     "o_te": [
+      "తడి, సబ్బు ఉన్న నేల",
+      "గరుకుగా ఉన్న పొడి రోడ్డు",
+      "పొడి చాప"
+     ],
+     "a": 0,
+     "re": "Where can your foot not hold on?",
+     "re_te": "నీ కాలికి ఎక్కడ పట్టు దొరకదు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Spilt water or oil on the floor can make us slip too. Tell a grown-up to wipe it.",
+     "te": "నేల మీద ఒలికిన నీళ్ళు, నూనె కూడా జారేలా చేస్తాయి. తుడవమని పెద్దవాళ్ళకి చెప్పు.",
+     "b": [
+      "wipe it"
+     ]
+    }
+   ]
+  }
+ ]
+}

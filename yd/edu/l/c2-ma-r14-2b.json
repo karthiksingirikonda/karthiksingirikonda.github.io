@@ -1,0 +1,610 @@
+{
+ "id": "c2-ma-r14-2b",
+ "ls": [
+  {
+   "id": "c2-r142bm01",
+   "t": "5, 5 and 4 – can we write 3 × 5?",
+   "t_te": "5, 5, 4 – దీన్ని 3 × 5 అని రాయొచ్చా?",
+   "kw": "equal groups multiplication not equal add",
+   "steps": [
+    {
+     "w": "g",
+     "en": "3 plates of laddus: 5, 5 and 4. That is 3 × 5!",
+     "te": "3 ప్లేట్లలో లడ్డూలు: 5, 5, 4. అంటే 3 × 5!",
+     "b": [
+      "5 · 5 · 4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "3 × 5 means 3 groups with 5 in EVERY group.",
+     "te": "3 × 5 అంటే 3 గుంపులు, ప్రతి గుంపులో 5.",
+     "b": [
+      "3 × 5 = 5+5+5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count ours: 5 + 5 + 4 = 14. But 3 × 5 = 15.",
+     "te": "మనవి లెక్కిద్దాం: 5 + 5 + 4 = 14. కానీ 3 × 5 = 15.",
+     "b": [
+      "14 ≠ 15"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The last plate is one short.",
+     "te": "చివరి ప్లేటులో ఒకటి తక్కువ.",
+     "b": [
+      "4 < 5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Right. So say 2 × 5 and 4 more.",
+     "te": "అవును. అందుకే 2 × 5, ఇంకా 4 అనాలి.",
+     "b": [
+      "2 × 5 + 4 = 14"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: multiply only when every group is the same.",
+     "te": "ట్రిక్: అన్ని గుంపులూ సమానంగా ఉంటేనే గుణించు.",
+     "b": [
+      "same ? → ×"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which can be written as 4 × 2?",
+     "q_te": "ఏది 4 × 2 అని రాయొచ్చు?",
+     "o": [
+      "2 + 2 + 2 + 2",
+      "2 + 2 + 2 + 1",
+      "4 + 2"
+     ],
+     "o_te": [
+      "2 + 2 + 2 + 2",
+      "2 + 2 + 2 + 1",
+      "4 + 2"
+     ],
+     "a": 0,
+     "re": "Count the groups and look inside each.",
+     "re_te": "గుంపులు లెక్కపెట్టి, ఒక్కోదాని లోపల చూడు."
+    },
+    {
+     "q": "Bags have 3, 3 and 2 balls. How many in all?",
+     "q_te": "సంచుల్లో 3, 3, 2 బంతులు. మొత్తం ఎన్ని?",
+     "o": [
+      "8",
+      "9",
+      "6"
+     ],
+     "o_te": [
+      "8",
+      "9",
+      "6"
+     ],
+     "a": 0,
+     "re": "Are the bags all the same? Add if not.",
+     "re_te": "సంచులన్నీ సమానమా? కాకపోతే కలుపు."
+    },
+    {
+     "q": "10 + 10 + 10 is the same as …",
+     "q_te": "10 + 10 + 10 దేనికి సమానం?",
+     "o": [
+      "3 × 10",
+      "10 × 10",
+      "3 + 10"
+     ],
+     "o_te": [
+      "3 × 10",
+      "10 × 10",
+      "3 + 10"
+     ],
+     "a": 0,
+     "re": "First say how many groups there are.",
+     "re_te": "ముందు ఎన్ని గుంపులో చెప్పు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "You can also take one full 3 × 5 and remove 1: 15 − 1 = 14.",
+     "te": "3 × 5 తీసుకుని 1 తీసేసినా వస్తుంది: 15 − 1 = 14.",
+     "b": [
+      "15 − 1 = 14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bm02",
+   "t": "How many ₹20 notes make ₹100?",
+   "t_te": "₹100 కి ఎన్ని ₹20 నోట్లు?",
+   "kw": "money twenty rupee notes hundred count by 20",
+   "steps": [
+    {
+     "w": "g",
+     "en": "100 and 20… I think 80 notes!",
+     "te": "100, 20… 80 నోట్లు అనుకుంటా!",
+     "b": [
+      "100 − 20 = 80 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "80 is rupees left after one note. We want the number of notes.",
+     "te": "80 అంటే ఒక నోటు తర్వాత ఇంకా కావాల్సిన రూపాయలు. మనకి కావాల్సింది నోట్ల సంఖ్య.",
+     "b": [
+      "notes ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count by 20 and put one finger up each time.",
+     "te": "20 చొప్పున లెక్కిస్తూ, ప్రతిసారీ ఒక వేలు ఎత్తు.",
+     "b": [
+      "☝️ each 20"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "20, 40, 60, 80, 100.",
+     "te": "20, 40, 60, 80, 100.",
+     "b": [
+      "20 40 60 80 100"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Five fingers are up. So 5 notes!",
+     "te": "ఐదు వేళ్ళు లేచాయి. అంటే 5 నోట్లు!",
+     "b": [
+      "5 × 20 = 100"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: count the jumps, not the rupees.",
+     "te": "ట్రిక్: రూపాయలు కాదు, ఎన్ని గెంతులో లెక్కించు.",
+     "b": [
+      "jumps"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many ₹20 notes make ₹60?",
+     "q_te": "₹60 కి ఎన్ని ₹20 నోట్లు?",
+     "o": [
+      "3",
+      "40",
+      "6"
+     ],
+     "o_te": [
+      "3",
+      "40",
+      "6"
+     ],
+     "a": 0,
+     "re": "Say 20, 40… and count your fingers.",
+     "re_te": "20, 40… అంటూ వేళ్ళు లెక్కించు."
+    },
+    {
+     "q": "How many ₹50 notes make ₹100?",
+     "q_te": "₹100 కి ఎన్ని ₹50 నోట్లు?",
+     "o": [
+      "2",
+      "50",
+      "5"
+     ],
+     "o_te": [
+      "2",
+      "50",
+      "5"
+     ],
+     "a": 0,
+     "re": "How many jumps of this note reach the total?",
+     "re_te": "ఈ నోటుతో మొత్తం చేరడానికి ఎన్ని గెంతులు?"
+    },
+    {
+     "q": "You have four ₹20 notes. How much money is that?",
+     "q_te": "నీ దగ్గర నాలుగు ₹20 నోట్లు ఉన్నాయి. మొత్తం ఎంత?",
+     "o": [
+      "₹80",
+      "₹24",
+      "₹60"
+     ],
+     "o_te": [
+      "₹80",
+      "₹24",
+      "₹60"
+     ],
+     "a": 0,
+     "re": "Jump once for every note.",
+     "re_te": "ప్రతి నోటుకి ఒక గెంతు వెయ్."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The same total can be made in many ways: ten ₹10 coins also make ₹100.",
+     "te": "అదే మొత్తం చాలా రకాలుగా చేయొచ్చు: పది ₹10 నాణేలు కూడా ₹100.",
+     "b": [
+      "10 × 10 = 100"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bm03",
+   "t": "3 autos and 2 cycles – how many wheels?",
+   "t_te": "3 ఆటోలు, 2 సైకిళ్ళు – చక్రాలు ఎన్ని?",
+   "kw": "wheels autos cycles multiply then add",
+   "steps": [
+    {
+     "w": "g",
+     "en": "3 and 2 is 5. So 5 wheels!",
+     "te": "3, 2 కలిపితే 5. కాబట్టి 5 చక్రాలు!",
+     "b": [
+      "3 + 2 = 5 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "5 is the number of vehicles. We want wheels.",
+     "te": "5 అనేది బళ్ళ సంఖ్య. మనకి కావాల్సింది చక్రాలు.",
+     "b": [
+      "5 vehicles"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "An auto has 3 wheels. 3 autos: 3 + 3 + 3 = 9.",
+     "te": "ఒక ఆటోకి 3 చక్రాలు. 3 ఆటోలకి: 3 + 3 + 3 = 9.",
+     "b": [
+      "3 × 3 = 9"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "A cycle has 2. So 2 cycles have 4.",
+     "te": "సైకిల్‌కి 2. అంటే 2 సైకిళ్ళకి 4.",
+     "b": [
+      "2 × 2 = 4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now join them: 9 + 4 = 13 wheels.",
+     "te": "ఇప్పుడు కలుపు: 9 + 4 = 13 చక్రాలు.",
+     "b": [
+      "9 + 4 = 13"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: find each kind first, then add.",
+     "te": "ట్రిక్: ముందు ఒక్కో రకం విడిగా, తర్వాత కలుపు.",
+     "b": [
+      "kind → add"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "2 autos have how many wheels?",
+     "q_te": "2 ఆటోలకి ఎన్ని చక్రాలు?",
+     "o": [
+      "6",
+      "2",
+      "5"
+     ],
+     "o_te": [
+      "6",
+      "2",
+      "5"
+     ],
+     "a": 0,
+     "re": "Think of one auto, then take it twice.",
+     "re_te": "ఒక ఆటోని తలుచుకుని, రెండుసార్లు తీసుకో."
+    },
+    {
+     "q": "1 auto and 3 cycles have how many wheels?",
+     "q_te": "1 ఆటో, 3 సైకిళ్ళకి ఎన్ని చక్రాలు?",
+     "o": [
+      "9",
+      "4",
+      "12"
+     ],
+     "o_te": [
+      "9",
+      "4",
+      "12"
+     ],
+     "a": 0,
+     "re": "Do the auto and the cycles apart.",
+     "re_te": "ఆటోని, సైకిళ్ళని విడిగా లెక్కించు."
+    },
+    {
+     "q": "2 cows and 3 hens: how many legs?",
+     "q_te": "2 ఆవులు, 3 కోళ్ళు: కాళ్ళు ఎన్ని?",
+     "o": [
+      "14",
+      "5",
+      "20"
+     ],
+     "o_te": [
+      "14",
+      "5",
+      "20"
+     ],
+     "a": 0,
+     "re": "How many legs does each animal have?",
+     "re_te": "ఒక్కో దానికి ఎన్ని కాళ్ళు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A small table with 'how many' and 'wheels in each' keeps big sums neat.",
+     "te": "'ఎన్ని బళ్ళు', 'ఒక్కోదానికి ఎన్ని చక్రాలు' అని చిన్న పట్టిక రాస్తే పెద్ద లెక్కలూ సులువు.",
+     "b": [
+      "3×3 · 2×2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bm04",
+   "t": "2 weeks and 3 days – is it 23 days?",
+   "t_te": "2 వారాల 3 రోజులు – అంటే 23 రోజులా?",
+   "kw": "weeks days change seven",
+   "steps": [
+    {
+     "w": "g",
+     "en": "2 weeks 3 days. Put 2 and 3 together: 23 days!",
+     "te": "2 వారాల 3 రోజులు. 2, 3 పక్కన పెడితే: 23 రోజులు!",
+     "b": [
+      "23 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A week is not 10 days. How many days are in a week?",
+     "te": "వారం అంటే 10 రోజులు కాదు. వారానికి ఎన్ని రోజులు?",
+     "b": [
+      "1 week = ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Seven! Sunday to Saturday.",
+     "te": "ఏడు! ఆదివారం నుంచి శనివారం.",
+     "b": [
+      "1 week = 7"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So 2 weeks are 7 + 7 = 14 days.",
+     "te": "అంటే 2 వారాలు 7 + 7 = 14 రోజులు.",
+     "b": [
+      "7 + 7 = 14"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then add the extra 3: 14 + 3 = 17 days.",
+     "te": "తర్వాత మిగతా 3 కలుపు: 14 + 3 = 17 రోజులు.",
+     "b": [
+      "14 + 3 = 17"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: open each week into 7 days.",
+     "te": "ట్రిక్: ప్రతి వారాన్ని 7 రోజులుగా విప్పు.",
+     "b": [
+      "week → 7"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "1 week and 2 days are …",
+     "q_te": "1 వారం 2 రోజులు అంటే …",
+     "o": [
+      "9 days",
+      "12 days",
+      "3 days"
+     ],
+     "o_te": [
+      "9 రోజులు",
+      "12 రోజులు",
+      "3 రోజులు"
+     ],
+     "a": 0,
+     "re": "Open the week first, then add.",
+     "re_te": "ముందు వారాన్ని విప్పి, తర్వాత కలుపు."
+    },
+    {
+     "q": "3 weeks are how many days?",
+     "q_te": "3 వారాలంటే ఎన్ని రోజులు?",
+     "o": [
+      "21",
+      "30",
+      "10"
+     ],
+     "o_te": [
+      "21",
+      "30",
+      "10"
+     ],
+     "a": 0,
+     "re": "Count the days of one week three times.",
+     "re_te": "ఒక వారం రోజులని మూడుసార్లు లెక్కించు."
+    },
+    {
+     "q": "Which is longer: 10 days or 1 week?",
+     "q_te": "ఏది ఎక్కువ: 10 రోజులా, 1 వారమా?",
+     "o": [
+      "10 days",
+      "1 week",
+      "both same"
+     ],
+     "o_te": [
+      "10 రోజులు",
+      "1 వారం",
+      "రెండూ సమానం"
+     ],
+     "a": 0,
+     "re": "Open up the week first, then compare.",
+     "re_te": "వారాన్ని రోజుల్లోకి మార్చి పోల్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Weeks and days go in sevens, but tens and ones go in tens. Watch which one it is!",
+     "te": "వారాలు 7 చొప్పున, పదులు 10 చొప్పున. ఏది ఏదో చూసుకో!",
+     "b": [
+      "7 ≠ 10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bm05",
+   "t": "Cut 30 cm from a 1 m ribbon – what is left?",
+   "t_te": "1 మీటర్ రిబ్బన్‌లో 30 సెం.మీ. కత్తిరిస్తే – ఎంత మిగులుతుంది?",
+   "kw": "metre centimetre ribbon cut left subtract change units",
+   "steps": [
+    {
+     "w": "g",
+     "en": "1 take away 30? I cannot do that!",
+     "te": "1 లోంచి 30 తీయాలా? అది కుదరదు!",
+     "b": [
+      "1 − 30 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Those are two different units: metre and centimetre.",
+     "te": "అవి రెండు వేర్వేరు కొలతలు: మీటర్, సెంటీమీటర్.",
+     "b": [
+      "m ≠ cm"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Make them the same first. 1 m = 100 cm.",
+     "te": "ముందు రెండూ ఒకే కొలతలోకి మార్చు. 1 మీ. = 100 సెం.మీ.",
+     "b": [
+      "1 m = 100 cm"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Now 100 take away 30 is 70.",
+     "te": "ఇప్పుడు 100 లో 30 తీస్తే 70.",
+     "b": [
+      "100 − 30 = 70"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes! 70 cm of ribbon is left. A grown-up does the cutting.",
+     "te": "అవును! 70 సెం.మీ. రిబ్బన్ మిగులుతుంది. కత్తిరించే పని పెద్దవాళ్ళది.",
+     "b": [
+      "70 cm"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: same unit first, then subtract.",
+     "te": "ట్రిక్: ముందు ఒకే కొలత, తర్వాత తీసివేత.",
+     "b": [
+      "unit → −"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "From a 1 m string, 40 cm is used. Left?",
+     "q_te": "1 మీ. దారంలో 40 సెం.మీ. వాడారు. మిగిలింది?",
+     "o": [
+      "60 cm",
+      "39 cm",
+      "40 m"
+     ],
+     "o_te": [
+      "60 సెం.మీ.",
+      "39 సెం.మీ.",
+      "40 మీ."
+     ],
+     "a": 0,
+     "re": "Change the metre before you take away.",
+     "re_te": "తీసేసే ముందు మీటర్‌ని మార్చు."
+    },
+    {
+     "q": "1 m is the same as …",
+     "q_te": "1 మీ. దేనికి సమానం?",
+     "o": [
+      "100 cm",
+      "10 cm",
+      "1000 cm"
+     ],
+     "o_te": [
+      "100 సెం.మీ.",
+      "10 సెం.మీ.",
+      "1000 సెం.మీ."
+     ],
+     "a": 0,
+     "re": "Think how the long metre scale is marked.",
+     "re_te": "పొడవైన మీటర్ స్కేలు మీద గుర్తులు ఎలా ఉంటాయో తలుచుకో."
+    },
+    {
+     "q": "50 cm and 50 cm joined end to end make …",
+     "q_te": "50 సెం.మీ., 50 సెం.మీ. చివర్లు కలిపితే ఎంత?",
+     "o": [
+      "1 m",
+      "50 m",
+      "10 cm"
+     ],
+     "o_te": [
+      "1 మీ.",
+      "50 మీ.",
+      "10 సెం.మీ."
+     ],
+     "a": 0,
+     "re": "Add, then see if a bigger unit fits.",
+     "re_te": "కలిపి, పెద్ద కొలతలోకి మారుతుందేమో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Half a metre is 50 cm, so two halves make one whole metre.",
+     "te": "అర మీటర్ అంటే 50 సెం.మీ., రెండు అరలు కలిపితే ఒక మీటర్.",
+     "b": [
+      "½ m = 50 cm"
+     ]
+    }
+   ]
+  }
+ ]
+}

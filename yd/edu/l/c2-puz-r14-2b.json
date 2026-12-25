@@ -1,0 +1,610 @@
+{
+ "id": "c2-puz-r14-2b",
+ "ls": [
+  {
+   "id": "c2-r142bp01",
+   "t": "10 sheep, all but 3 run away – how many stay?",
+   "t_te": "10 గొర్రెలు, 3 తప్ప అన్నీ పారిపోయాయి – ఎన్ని మిగిలాయి?",
+   "kw": "all but three sheep trick riddle",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Easy! 10 take away 3 is 7!",
+     "te": "సులువే! 10 లో 3 తీస్తే 7!",
+     "b": [
+      "10 − 3 = 7 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Read again. It says 'all but 3'.",
+     "te": "మళ్ళీ చదువు. '3 తప్ప అన్నీ' అని ఉంది.",
+     "b": [
+      "all but 3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "'all but 3' means everyone runs, only 3 do not.",
+     "te": "అంటే అన్నీ పారిపోయాయి, 3 మాత్రం పారిపోలేదు.",
+     "b": [
+      "3 stay"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the 7 are the ones that ran!",
+     "te": "అయితే 7 అనేది పారిపోయినవి!",
+     "b": [
+      "7 ran"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes! And 3 are still with the farmer.",
+     "te": "అవును! రైతు దగ్గర ఇంకా 3 ఉన్నాయి.",
+     "b": [
+      "left = 3"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: find who did NOT move.",
+     "te": "ట్రిక్: ఎవరు కదలలేదో కనిపెట్టు.",
+     "b": [
+      "stayed ?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "8 birds sit. All but 2 fly off. How many are still sitting?",
+     "q_te": "8 పక్షులు కూర్చున్నాయి. 2 తప్ప అన్నీ ఎగిరిపోయాయి. ఇంకా ఎన్ని కూర్చున్నాయి?",
+     "o": [
+      "2",
+      "6",
+      "8"
+     ],
+     "o_te": [
+      "2",
+      "6",
+      "8"
+     ],
+     "a": 0,
+     "re": "Who did not fly? Read the words again.",
+     "re_te": "ఏవి ఎగరలేదు? మాటలు మళ్ళీ చదువు."
+    },
+    {
+     "q": "In that story, how many birds flew off?",
+     "q_te": "ఆ కథలో ఎన్ని పక్షులు ఎగిరిపోయాయి?",
+     "o": [
+      "6",
+      "2",
+      "10"
+     ],
+     "o_te": [
+      "6",
+      "2",
+      "10"
+     ],
+     "a": 0,
+     "re": "Take the ones sitting away from all.",
+     "re_te": "మొత్తంలోంచి కూర్చున్నవి తీసెయ్."
+    },
+    {
+     "q": "'All but one child stood up.' How many children stayed sitting?",
+     "q_te": "'ఒక్కరు తప్ప అందరూ నిలబడ్డారు.' ఎంతమంది కూర్చునే ఉన్నారు?",
+     "o": [
+      "1",
+      "0",
+      "all of them"
+     ],
+     "o_te": [
+      "1",
+      "0",
+      "అందరూ"
+     ],
+     "a": 0,
+     "re": "'but' points to the ones left out.",
+     "re_te": "'తప్ప' ఎవరిని వేరు చేస్తోందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Draw dots and cross out the ones that ran. Drawing beats guessing!",
+     "te": "చుక్కలు గీసి, పారిపోయినవి కొట్టెయ్. ఊహించడం కంటే గీయడం మేలు!",
+     "b": [
+      "● ● ● ✘"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bp02",
+   "t": "Press the switch 7 times – is the light on?",
+   "t_te": "స్విచ్ 7 సార్లు నొక్కితే – లైట్ వెలుగుతుందా?",
+   "kw": "switch seven times on off odd even pattern",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The light is off. I will count 7 presses in my head. Hmm, I am lost!",
+     "te": "లైట్ ఆఫ్‌లో ఉంది. 7 నొక్కులు మనసులో లెక్కేస్తే... తికమకగా ఉంది!",
+     "b": [
+      "OFF → 7 presses"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Solve it on paper, not on a real switch. Press 1: on. Press 2: off.",
+     "te": "నిజం స్విచ్‌తో కాదు, కాగితం మీద రాసి చూడు. 1వ నొక్కు: on. 2వ నొక్కు: off.",
+     "b": [
+      "1 on · 2 off"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Press 3 is on. Press 4 is off. It keeps taking turns.",
+     "te": "3వది on. 4వది off. వంతుల వారీగా మారుతూనే ఉంటుంది.",
+     "b": [
+      "3 on · 4 off"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 5 is on, 6 is off…",
+     "te": "అయితే 5 on, 6 off…",
+     "b": [
+      "5 on · 6 off"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "And 7 is on! The light is shining.",
+     "te": "7వది on! లైట్ వెలుగుతుంది.",
+     "b": [
+      "7 = ON"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: pairs of presses change nothing.",
+     "te": "ట్రిక్: రెండేసి నొక్కులు జంటైతే ఏమీ మారదు.",
+     "b": [
+      "2 presses = same"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The light is off. You press 4 times. Now it is …",
+     "q_te": "లైట్ ఆఫ్‌లో ఉంది. 4 సార్లు నొక్కావు. ఇప్పుడు?",
+     "o": [
+      "off",
+      "on",
+      "blinking"
+     ],
+     "o_te": [
+      "ఆఫ్",
+      "ఆన్",
+      "మిణుకుమంటూ"
+     ],
+     "a": 0,
+     "re": "Make pairs of the presses.",
+     "re_te": "నొక్కులని జంటలుగా చెయ్."
+    },
+    {
+     "q": "The light is off. You press 9 times. Now it is …",
+     "q_te": "లైట్ ఆఫ్‌లో ఉంది. 9 సార్లు నొక్కావు. ఇప్పుడు?",
+     "o": [
+      "on",
+      "off",
+      "blinking"
+     ],
+     "o_te": [
+      "ఆన్",
+      "ఆఫ్",
+      "మిణుకుమంటూ"
+     ],
+     "a": 0,
+     "re": "Pair them up and see if one is alone.",
+     "re_te": "జంటలు చేసి, ఒకటి ఒంటరిగా మిగిలిందేమో చూడు."
+    },
+    {
+     "q": "The light is ON. You press 2 times. Now it is …",
+     "q_te": "లైట్ ఆన్‌లో ఉంది. 2 సార్లు నొక్కావు. ఇప్పుడు?",
+     "o": [
+      "on",
+      "off",
+      "broken"
+     ],
+     "o_te": [
+      "ఆన్",
+      "ఆఫ్",
+      "పాడైంది"
+     ],
+     "a": 0,
+     "re": "Do the two steps one by one.",
+     "re_te": "రెండు నొక్కులూ ఒక్కొక్కటిగా చేసి చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Numbers that pair up fully are even; one left over means odd.",
+     "te": "పూర్తిగా జంటలయ్యేవి సరి సంఖ్యలు, ఒకటి మిగిలితే బేసి సంఖ్య.",
+     "b": [
+      "even · odd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bp03",
+   "t": "5 games, each friend wins 3 – how?",
+   "t_te": "5 ఆటలు, ఇద్దరూ 3 సార్లు గెలిచారు – ఎలా?",
+   "kw": "chess games each won three riddle",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Meena and Ravi played 5 games. Each won 3. But 3 and 3 is 6!",
+     "te": "మీనా, రవి 5 ఆటలు ఆడారు. ఇద్దరూ 3 గెలిచారు. కానీ 3, 3 కలిపితే 6!",
+     "b": [
+      "3 + 3 = 6 > 5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Good checking. So they cannot be playing against each other.",
+     "te": "బాగా సరిచూశావు. అంటే వాళ్ళు ఒకరితో ఒకరు ఆడట్లేదు.",
+     "b": [
+      "not vs each other"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Did I ever say they did?",
+     "te": "ఒకరితో ఒకరు ఆడారని ఎవరూ అనలేదు కదా?",
+     "b": [
+      "? vs ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No! We only thought it. Meena played Sita. Ravi played Anil.",
+     "te": "లేదు! మనమే అలా అనుకున్నాం. మీనా సీతతో ఆడింది. రవి అనిల్‌తో ఆడాడు.",
+     "b": [
+      "Meena-Sita · Ravi-Anil"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then each can win 3 out of 5.",
+     "te": "అప్పుడు ఇద్దరూ 5 లో 3 గెలవొచ్చు.",
+     "b": [
+      "3 of 5 ✔"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: check what the question never said.",
+     "te": "ట్రిక్: ప్రశ్న చెప్పని విషయం ఏంటో చూడు.",
+     "b": [
+      "said ? not said ?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Two friends play each other 5 times, no draws. Can both win 3?",
+     "q_te": "ఇద్దరు ఒకరితో ఒకరు 5 సార్లు ఆడారు, డ్రా లేదు. ఇద్దరూ 3 గెలవగలరా?",
+     "o": [
+      "No",
+      "Yes",
+      "Only on Sunday"
+     ],
+     "o_te": [
+      "గెలవలేరు",
+      "గెలవగలరు",
+      "ఆదివారం మాత్రమే"
+     ],
+     "a": 0,
+     "re": "Add the two wins and compare with the games.",
+     "re_te": "ఇద్దరి గెలుపులు కలిపి, ఆటల సంఖ్యతో పోల్చు."
+    },
+    {
+     "q": "Why could Meena and Ravi both win 3?",
+     "q_te": "మీనా, రవి ఇద్దరూ 3 ఎలా గెలిచారు?",
+     "o": [
+      "They played other people",
+      "One game counts twice",
+      "5 is bigger than 6"
+     ],
+     "o_te": [
+      "వేరేవాళ్ళతో ఆడారు",
+      "ఒక ఆట రెండుసార్లు లెక్క",
+      "6 కంటే 5 పెద్దది"
+     ],
+     "a": 0,
+     "re": "Think who sat across from each of them.",
+     "re_te": "ఎదురుగా ఎవరు కూర్చున్నారో ఆలోచించు."
+    },
+    {
+     "q": "Two friends play each other 4 times, no draws. One wins 3. The other wins …",
+     "q_te": "ఇద్దరు ఒకరితో ఒకరు 4 సార్లు ఆడారు, డ్రా లేదు. ఒకరు 3 గెలిచారు. ఇంకొకరు?",
+     "o": [
+      "1",
+      "3",
+      "4"
+     ],
+     "o_te": [
+      "1",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "re": "Every game has just one winner.",
+     "re_te": "ప్రతి ఆటకి ఒక్కరే గెలుస్తారు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Puzzle makers love the things we guess without noticing.",
+     "te": "మనకు తెలియకుండానే అనుకునే విషయాలతో పజిల్స్ ఆట ఆడతాయి.",
+     "b": [
+      "🤔"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bp04",
+   "t": "10 fingers on your hands – how many on 10 hands?",
+   "t_te": "నీ చేతులకి 10 వేళ్ళు – మరి 10 చేతులకి ఎన్ని?",
+   "kw": "fingers ten hands trick count one hand first",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My hands have 10 fingers. So 10 hands have 100 fingers!",
+     "te": "నా చేతులకి 10 వేళ్ళు. కాబట్టి 10 చేతులకి 100 వేళ్ళు!",
+     "b": [
+      "10 hands = 100 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wait. Those 10 fingers are on how many hands?",
+     "te": "ఆగు. ఆ 10 వేళ్ళు ఎన్ని చేతుల మీద ఉన్నాయి?",
+     "b": [
+      "10 fingers → ? hands"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Two hands. So one hand has only 5!",
+     "te": "రెండు చేతుల మీద. అంటే ఒక చేతికి 5 మాత్రమే!",
+     "b": [
+      "1 hand = 5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now count in fives, once for each of the 10 hands.",
+     "te": "ఇప్పుడు 10 చేతులకీ, ఒక్కో చేతికి 5 చొప్పున లెక్కించు.",
+     "b": [
+      "5 10 15 … 50"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "50 fingers, not 100!",
+     "te": "50 వేళ్ళు, 100 కాదు!",
+     "b": [
+      "10 × 5 = 50"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: first find how many are in ONE.",
+     "te": "ట్రిక్: ముందు ఒక్కదానిలో ఎన్నో కనిపెట్టు.",
+     "b": [
+      "1 → ?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many fingers are on 4 hands?",
+     "q_te": "4 చేతులకి ఎన్ని వేళ్ళు?",
+     "o": [
+      "20",
+      "40",
+      "9"
+     ],
+     "o_te": [
+      "20",
+      "40",
+      "9"
+     ],
+     "a": 0,
+     "re": "Start with just one hand.",
+     "re_te": "ముందు ఒక్క చేతితో మొదలుపెట్టు."
+    },
+    {
+     "q": "Two feet have 10 toes. How many toes do 6 feet have?",
+     "q_te": "రెండు పాదాలకి 10 వేళ్ళు. మరి 6 పాదాలకి?",
+     "o": [
+      "30",
+      "60",
+      "16"
+     ],
+     "o_te": [
+      "30",
+      "60",
+      "16"
+     ],
+     "a": 0,
+     "re": "Think of one foot first.",
+     "re_te": "ముందు ఒక్క పాదం గురించి ఆలోచించు."
+    },
+    {
+     "q": "2 boxes have 6 bangles, the same in each. 4 boxes have …",
+     "q_te": "2 డబ్బాల్లో సమానంగా మొత్తం 6 గాజులు. 4 డబ్బాల్లో ఎన్ని?",
+     "o": [
+      "12",
+      "24",
+      "10"
+     ],
+     "o_te": [
+      "12",
+      "24",
+      "10"
+     ],
+     "a": 0,
+     "re": "Find what is inside one box.",
+     "re_te": "ఒక డబ్బాలో ఎన్ని ఉన్నాయో కనిపెట్టు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "10 hands belong to 5 children, so you can count 10 for each child too.",
+     "te": "10 చేతులు అంటే ఐదుగురు పిల్లల చేతులు. ఒక్కొక్కరికి 10 చొప్పున లెక్కించినా అంతే వస్తుంది.",
+     "b": [
+      "5 × 10 = 50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142bp05",
+   "t": "What gets bigger when you take from it?",
+   "t_te": "తీసేకొద్దీ పెద్దదయ్యేది ఏంటి?",
+   "kw": "hole bigger take away riddle",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Take something away, and it gets smaller. Always!",
+     "te": "ఏదైనా తీసేస్తే అది చిన్నదవుతుంది. ఎప్పుడూ అంతే!",
+     "b": [
+      "take → small ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Think of sand. Dig some out with your hands.",
+     "te": "ఇసుక తలుచుకో. చేతులతో కొంచెం తవ్వి తీయి.",
+     "b": [
+      "🏖️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The heap gets smaller. See?",
+     "te": "ఇసుక కుప్ప చిన్నదవుతుంది. చూశావా?",
+     "b": [
+      "heap ↓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "But look where you dug. What is growing there?",
+     "te": "కానీ నువ్వు తవ్విన చోట చూడు. అక్కడ ఏది పెరుగుతోంది?",
+     "b": [
+      "? ↑"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The hole! More sand out, bigger hole!",
+     "te": "గుంత! ఇసుక తీసేకొద్దీ గుంత పెద్దది!",
+     "b": [
+      "hole ↑"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: look at what is left behind, not only what you took.",
+     "te": "ట్రిక్: తీసినదే కాదు, వెనక మిగిలినదీ చూడు.",
+     "b": [
+      "look behind"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which gets bigger when you take from it?",
+     "q_te": "తీసేకొద్దీ ఏది పెద్దదవుతుంది?",
+     "o": [
+      "a pit",
+      "a laddu",
+      "a pile of books"
+     ],
+     "o_te": [
+      "గుంత",
+      "లడ్డు",
+      "పుస్తకాల దొంతర"
+     ],
+     "a": 0,
+     "re": "Picture taking a bit from each.",
+     "re_te": "ఒక్కోదాన్నుంచి కొంచెం తీసినట్టు ఊహించు."
+    },
+    {
+     "q": "You eat rice from a full plate. What gets bigger?",
+     "q_te": "నిండు కంచంలోంచి అన్నం తింటున్నావు. ఏది పెరుగుతుంది?",
+     "o": [
+      "the empty space",
+      "the rice",
+      "the plate"
+     ],
+     "o_te": [
+      "ఖాళీ చోటు",
+      "అన్నం",
+      "కంచం"
+     ],
+     "a": 0,
+     "re": "Look at the plate after each bite.",
+     "re_te": "ప్రతి ముద్ద తర్వాత కంచం చూడు."
+    },
+    {
+     "q": "You pour water out of a jug. The space for air inside the jug …",
+     "q_te": "జగ్గులోంచి నీళ్ళు పోసేశావు. జగ్గు లోపల గాలికి దొరికే చోటు …",
+     "o": [
+      "gets bigger",
+      "gets smaller",
+      "stays the same"
+     ],
+     "o_te": [
+      "పెద్దదవుతుంది",
+      "చిన్నదవుతుంది",
+      "అలాగే ఉంటుంది"
+     ],
+     "a": 0,
+     "re": "Who moves in where the water was?",
+     "re_te": "నీళ్ళు ఉన్న చోటికి ఏం వస్తుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A riddle often hides its answer in the thing we forget to look at.",
+     "te": "మనం చూడటం మర్చిపోయే చోటే పొడుపు కథ జవాబు దాగుంటుంది.",
+     "b": [
+      "🕳️"
+     ]
+    }
+   ]
+  }
+ ]
+}

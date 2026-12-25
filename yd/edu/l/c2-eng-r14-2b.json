@@ -1,0 +1,610 @@
+{
+ "id": "c2-eng-r14-2b",
+ "ls": [
+  {
+   "id": "c2-r142be01",
+   "t": "\"Three peoples\" – is that right?",
+   "t_te": "\"Three peoples\" – ఇది సరైనదేనా?",
+   "kw": "people peoples person one many plural",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Look! Three peoples are at the door.",
+     "te": "చూడు! Three peoples are at the door.",
+     "b": [
+      "three peoples ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Start with one. One man or one woman is 'one person'.",
+     "te": "ఒకరితో మొదలుపెడదాం. ఒక్కరు ఉంటే 'one person' అంటాం.",
+     "b": [
+      "1 person"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And for three I add s: peoples!",
+     "te": "మరి ముగ్గురికి s కలుపుతా: peoples!",
+     "b": [
+      "people + s ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No s here. 'people' already means more than one.",
+     "te": "ఇక్కడ s అక్కర్లేదు. 'people' అంటేనే ఒకరి కన్నా ఎక్కువ మంది.",
+     "b": [
+      "people = many"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So: three people are at the door.",
+     "te": "అయితే: three people are at the door.",
+     "b": [
+      "three people"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: one person, many people, no s.",
+     "te": "ట్రిక్: ఒకరు person, చాలా మంది people, s లేదు.",
+     "b": [
+      "person → people"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Five ___ are in the auto.",
+     "q_te": "Five ___ are in the auto.",
+     "o": [
+      "people",
+      "peoples",
+      "person"
+     ],
+     "o_te": [
+      "people",
+      "peoples",
+      "person"
+     ],
+     "a": 0,
+     "re": "Which word means many all by itself?",
+     "re_te": "ఏ పదం దానంతట అదే చాలా మందిని చెబుతుంది?"
+    },
+    {
+     "q": "Only one ___ is at the gate.",
+     "q_te": "Only one ___ is at the gate.",
+     "o": [
+      "person",
+      "people",
+      "peoples"
+     ],
+     "o_te": [
+      "person",
+      "people",
+      "peoples"
+     ],
+     "a": 0,
+     "re": "Count who is at the gate first.",
+     "re_te": "గేటు దగ్గర ఎంతమంది ఉన్నారో ముందు చూడు."
+    },
+    {
+     "q": "Which one is right?",
+     "q_te": "ఏది సరైనది?",
+     "o": [
+      "Many people are here.",
+      "Many peoples are here.",
+      "Many person are here."
+     ],
+     "o_te": [
+      "Many people are here.",
+      "Many peoples are here.",
+      "Many person are here."
+     ],
+     "a": 0,
+     "re": "Check the naming word in each one.",
+     "re_te": "ప్రతి వాక్యంలో మనుషులను చెప్పే పదం చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "'people' goes with 'are': People are waiting.",
+     "te": "'people' తో 'are' వస్తుంది: People are waiting.",
+     "b": [
+      "people are"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142be02",
+   "t": "\"I like very much mango\" – where does it sit?",
+   "t_te": "\"I like very much mango\" – 'very much' ఎక్కడ ఉండాలి?",
+   "kw": "very much word order like",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I like very much mango!",
+     "te": "I like very much mango!",
+     "b": [
+      "like very much mango ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "You mean it well. But in English, 'like' and the thing you like stay together.",
+     "te": "నీ భావం బాగానే ఉంది. కానీ English లో 'like', నీకు నచ్చిన వస్తువు పక్కపక్కనే ఉంటాయి.",
+     "b": [
+      "like + mango"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So first say: I like mango.",
+     "te": "అందుకే ముందు I like mango అను.",
+     "b": [
+      "I like mango"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then where do I put 'very much'?",
+     "te": "మరి 'very much' ఎక్కడ పెట్టాలి?",
+     "b": [
+      "very much ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put it at the end: I like mango very much.",
+     "te": "చివర పెట్టు: I like mango very much.",
+     "b": [
+      "mango very much"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: who, likes, what – then how much.",
+     "te": "ట్రిక్: ఎవరు, like, ఏంటి – ఆ తర్వాతే ఎంత.",
+     "b": [
+      "I · like · mango · very much"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which one is right?",
+     "q_te": "ఏది సరైనది?",
+     "o": [
+      "I love my school very much.",
+      "I love very much my school.",
+      "Very much I love school my."
+     ],
+     "o_te": [
+      "I love my school very much.",
+      "I love very much my school.",
+      "Very much I love school my."
+     ],
+     "a": 0,
+     "re": "Keep the action word next to the thing.",
+     "re_te": "పని పదాన్ని, వస్తువుని పక్కపక్కన ఉంచు."
+    },
+    {
+     "q": "Put in order: cricket · very much · I like",
+     "q_te": "వరుసలో పెట్టు: cricket · very much · I like",
+     "o": [
+      "I like cricket very much.",
+      "I like very much cricket.",
+      "I very much cricket like."
+     ],
+     "o_te": [
+      "I like cricket very much.",
+      "I like very much cricket.",
+      "I very much cricket like."
+     ],
+     "a": 0,
+     "re": "Who, likes, what comes first.",
+     "re_te": "ముందు ఎవరు, like, ఏంటి చెప్పు."
+    },
+    {
+     "q": "'How much' you like it usually goes …",
+     "q_te": "ఎంత ఇష్టమో చెప్పే మాట మామూలుగా ఎక్కడ వస్తుంది?",
+     "o": [
+      "at the end",
+      "between like and mango",
+      "before I"
+     ],
+     "o_te": [
+      "చివర్లో",
+      "like కి mango కి మధ్యలో",
+      "I కంటే ముందు"
+     ],
+     "a": 0,
+     "re": "Look at the last sentence Yuvaan made.",
+     "re_te": "యువాన్ చేసిన చివరి వాక్యం చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "'a lot' sits in the same place: I like mango a lot.",
+     "te": "'a lot' కూడా అదే చోట ఉంటుంది: I like mango a lot.",
+     "b": [
+      "mango a lot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142be03",
+   "t": "\"Let's go!\" – who is going?",
+   "t_te": "\"Let's go!\" – ఎవరెవరు వెళ్తున్నారు?",
+   "kw": "let's let us let me you and me",
+   "steps": [
+    {
+     "w": "g",
+     "en": "You said 'Let's play'. So you will play alone?",
+     "te": "'Let's play' అన్నావు. అంటే నువ్వొక్కడివే ఆడతావా?",
+     "b": [
+      "Let's play ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No! 'Let's' is short for 'let us'.",
+     "te": "కాదు! 'Let's' అనేది 'let us' కి పొట్టి రూపం.",
+     "b": [
+      "let's = let us"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Here 'us' means you and me. I am asking you to join.",
+     "te": "ఇక్కడ 'us' అంటే నువ్వూ, నేనూ. నిన్నూ రమ్మని పిలుస్తున్నాను.",
+     "b": [
+      "us = you + me"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And 'Let me play'?",
+     "te": "మరి 'Let me play' అంటే?",
+     "b": [
+      "let me ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is only about me. I am asking: please allow me.",
+     "te": "అది నా ఒక్కడి గురించే. నన్ను ఆడనివ్వు అని అడుగుతున్నాను.",
+     "b": [
+      "me = only I"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: let's = we together; let me = only I.",
+     "te": "ట్రిక్: let's అంటే మనం కలిసి, let me అంటే నేను ఒక్కడినే.",
+     "b": [
+      "let's ≠ let me"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You want your friend to read with you. You say …",
+     "q_te": "నీ స్నేహితుడు నీతో కలిసి చదవాలి. ఏమంటావు?",
+     "o": [
+      "Let's read.",
+      "Let me read.",
+      "I read."
+     ],
+     "o_te": [
+      "Let's read.",
+      "Let me read.",
+      "I read."
+     ],
+     "a": 0,
+     "re": "Which one calls the friend in too?",
+     "re_te": "స్నేహితుడిని కూడా కలుపుకునేది ఏది?"
+    },
+    {
+     "q": "You alone want to hold the puppy. You say …",
+     "q_te": "కుక్కపిల్లని నువ్వొక్కడివే పట్టుకోవాలి. ఏమంటావు?",
+     "o": [
+      "Let me hold it.",
+      "Let's hold it.",
+      "Let them hold it."
+     ],
+     "o_te": [
+      "Let me hold it.",
+      "Let's hold it.",
+      "Let them hold it."
+     ],
+     "a": 0,
+     "re": "Think: is it for one person or two?",
+     "re_te": "అది ఒకరి కోసమా, ఇద్దరి కోసమా ఆలోచించు."
+    },
+    {
+     "q": "'Let's' is short for …",
+     "q_te": "'Let's' దేనికి పొట్టి రూపం?",
+     "o": [
+      "let us",
+      "let is",
+      "lets me"
+     ],
+     "o_te": [
+      "let us",
+      "let is",
+      "lets me"
+     ],
+     "a": 0,
+     "re": "The little mark hides one letter.",
+     "re_te": "ఆ చిన్న గుర్తు ఒక అక్షరాన్ని దాచింది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "'Let's not fight' means we both should not fight.",
+     "te": "'Let's not fight' అంటే మనిద్దరం పోట్లాడకూడదు అని.",
+     "b": [
+      "Let's not"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142be04",
+   "t": "\"Everyone are happy\" – is that right?",
+   "t_te": "\"Everyone are happy\" – ఇది సరైనదేనా?",
+   "kw": "everyone everybody is are",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Everyone means many people. So: Everyone are happy!",
+     "te": "Everyone అంటే చాలా మంది. కాబట్టి Everyone are happy!",
+     "b": [
+      "everyone are ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The meaning is many. But look inside the word: every + one.",
+     "te": "అర్థం చాలా మందే. కానీ పదం లోపల చూడు: every + one.",
+     "b": [
+      "every + one"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It counts people one by one. So it takes 'is'.",
+     "te": "ఇది ఒక్కొక్కరినీ విడిగా లెక్కిస్తుంది. అందుకే 'is' వస్తుంది.",
+     "b": [
+      "everyone is"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then what about 'all the children'?",
+     "te": "మరి 'all the children' అంటే?",
+     "b": [
+      "all children ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "'children' is many, so: All the children are happy.",
+     "te": "'children' అంటే చాలా మంది, కాబట్టి All the children are happy.",
+     "b": [
+      "children are"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: hear 'one' inside everyone, say 'is'.",
+     "te": "ట్రిక్: everyone లో 'one' వినిపిస్తే 'is' అను.",
+     "b": [
+      "one → is"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Everyone ___ here.",
+     "q_te": "Everyone ___ here.",
+     "o": [
+      "is",
+      "are",
+      "am"
+     ],
+     "o_te": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": 0,
+     "re": "Look for the small number word inside.",
+     "re_te": "పదం లోపల దాగిన చిన్న సంఖ్య పదం చూడు."
+    },
+    {
+     "q": "All the boys ___ ready.",
+     "q_te": "All the boys ___ ready.",
+     "o": [
+      "are",
+      "is",
+      "am"
+     ],
+     "o_te": [
+      "are",
+      "is",
+      "am"
+     ],
+     "a": 0,
+     "re": "How many does 'boys' show?",
+     "re_te": "'boys' ఎంతమందిని చూపిస్తుంది?"
+    },
+    {
+     "q": "Which one is right?",
+     "q_te": "ఏది సరైనది?",
+     "o": [
+      "Everybody likes ice cream.",
+      "Everybody like ice cream.",
+      "Everybody are like ice cream."
+     ],
+     "o_te": [
+      "Everybody likes ice cream.",
+      "Everybody like ice cream.",
+      "Everybody are like ice cream."
+     ],
+     "a": 0,
+     "re": "Treat this word just like 'he'.",
+     "re_te": "ఈ పదాన్ని 'he' లాగే అనుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "'nobody' works the same way: Nobody is late.",
+     "te": "'nobody' కూడా అంతే: Nobody is late.",
+     "b": [
+      "nobody is"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-r142be05",
+   "t": "someone, something or somewhere?",
+   "t_te": "someone, something, somewhere – తేడా ఏంటి?",
+   "kw": "someone something somewhere person thing place",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I hear a sound. Something is singing – it is Amma!",
+     "te": "ఏదో వినిపిస్తోంది. Something పాడుతోంది – అది అమ్మ!",
+     "b": [
+      "something → Amma ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Amma is a person. For a person we say 'someone'.",
+     "te": "అమ్మ మనిషి కదా. మనిషికి 'someone' అంటాం.",
+     "b": [
+      "someone = person"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For a thing we say 'something': There is something in my bag.",
+     "te": "వస్తువుకి 'something': There is something in my bag.",
+     "b": [
+      "something = thing"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And if I do not know the place?",
+     "te": "మరి చోటు తెలియకపోతే?",
+     "b": [
+      "place ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then 'somewhere': My pencil is somewhere in the room.",
+     "te": "అప్పుడు 'somewhere': My pencil is somewhere in the room.",
+     "b": [
+      "somewhere = place"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: one = person, thing = thing, where = place.",
+     "te": "ట్రిక్: చివర one అంటే మనిషి, thing అంటే వస్తువు, where అంటే చోటు.",
+     "b": [
+      "one · thing · where"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "___ is knocking. I think it is a person.",
+     "q_te": "___ is knocking. తలుపు తట్టేది ఒక మనిషి.",
+     "o": [
+      "Someone",
+      "Something",
+      "Somewhere"
+     ],
+     "o_te": [
+      "Someone",
+      "Something",
+      "Somewhere"
+     ],
+     "a": 0,
+     "re": "Look at the last part of each word.",
+     "re_te": "ప్రతి పదం చివరి భాగం చూడు."
+    },
+    {
+     "q": "I want to eat ___.",
+     "q_te": "I want to eat ___.",
+     "o": [
+      "something",
+      "someone",
+      "somewhere"
+     ],
+     "o_te": [
+      "something",
+      "someone",
+      "somewhere"
+     ],
+     "a": 0,
+     "re": "Do we eat a person, a thing or a place?",
+     "re_te": "మనం తినేది మనిషినా, వస్తువునా, చోటునా?"
+    },
+    {
+     "q": "I kept my shoe ___.",
+     "q_te": "I kept my shoe ___.",
+     "o": [
+      "somewhere",
+      "someone",
+      "something"
+     ],
+     "o_te": [
+      "somewhere",
+      "someone",
+      "something"
+     ],
+     "a": 0,
+     "re": "The sentence asks: in which spot?",
+     "re_te": "ఈ వాక్యం ఏ చోట అని అడుగుతోంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "'anyone', 'anything' and 'anywhere' are their cousins.",
+     "te": "'anyone', 'anything', 'anywhere' వీటికి చుట్టాలు.",
+     "b": [
+      "any + one"
+     ]
+    }
+   ]
+  }
+ ]
+}
