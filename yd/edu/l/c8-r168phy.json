@@ -1,0 +1,570 @@
+{
+ "id": "c8-r168phy",
+ "ls": [
+  {
+   "id": "c8-r168phy1",
+   "t": "How much water is in one drop?",
+   "t_te": "ఒక్క నీటి చుక్కలో ఎంత నీరు?",
+   "kw": "measurement volume drop millilitre counting method physics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "One drop is too tiny for my measuring cylinder. Can we still measure it? 💧",
+     "te": "ఒక్క చుక్క కొలజాడీకి చాలా చిన్నది. అయినా కొలవగలమా? 💧",
+     "b": [
+      "one drop = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes: measure *many* drops together. Count the drops from a dropper until the water reaches 5 mL.",
+     "te": "అవును: *చాలా* చుక్కలు కలిపి కొలువు. 5 mL అయ్యేవరకు డ్రాపర్ చుక్కలు లెక్కపెట్టు.",
+     "a": [
+      "many drops → 5 mL"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I counted 100 drops for 5 mL!",
+     "te": "5 mL కి 100 చుక్కలు అయ్యాయి!",
+     "b": [
+      "100 drops = 5 mL"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So one drop is 5 ÷ 100 = *0.05 mL*. *Volume* (ఘనపరిమాణం) of one = total ÷ number.",
+     "te": "అంటే ఒక చుక్క 5 ÷ 100 = *0.05 mL*. ఒక్కదాని *ఘనపరిమాణం* (volume) = మొత్తం ÷ సంఖ్య.",
+     "a": [
+      "5 ÷ 100 = 0.05 mL"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Too small to measure? Measure many, then divide.*",
+     "te": "ట్రిక్: *కొలవలేనంత చిన్నదా? చాలా కలిపి కొలిచి, భాగించు.*",
+     "b": [
+      "total ÷ count"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "40 drops make 2 mL. One drop is?",
+     "o": [
+      "0.05 mL",
+      "20 mL",
+      "0.5 mL"
+     ],
+     "a": 0,
+     "re": "Share the total among all the drops.",
+     "q_te": "40 చుక్కలు 2 mL. ఒక చుక్క?",
+     "o_te": [
+      "0.05 mL",
+      "20 mL",
+      "0.5 mL"
+     ],
+     "re_te": "మొత్తాన్ని అన్ని చుక్కలకు పంచు."
+    },
+    {
+     "q": "Why count many drops?",
+     "o": [
+      "The error becomes small",
+      "The drops grow bigger",
+      "Water gets heavier"
+     ],
+     "a": 0,
+     "re": "Think how well a cylinder can read a tiny amount.",
+     "q_te": "చాలా చుక్కలు ఎందుకు లెక్కిస్తాం?",
+     "o_te": [
+      "పొరపాటు తగ్గుతుంది",
+      "చుక్కలు పెద్దవవుతాయి",
+      "నీరు బరువెక్కుతుంది"
+     ],
+     "re_te": "అతి చిన్న పరిమాణాన్ని జాడీ ఎంత బాగా చూపగలదో ఆలోచించు."
+    },
+    {
+     "q": "How can you find the thickness of one coin with a ruler?",
+     "o": [
+      "Stack ten and divide",
+      "Guess by looking",
+      "Weigh the ruler"
+     ],
+     "a": 0,
+     "re": "Use the same idea as with the drops.",
+     "q_te": "స్కేలుతో ఒక నాణెం మందం ఎలా కనుక్కుంటావు?",
+     "o_te": [
+      "పది పేర్చి భాగించు",
+      "చూసి ఊహించు",
+      "స్కేలును తూచు"
+     ],
+     "re_te": "చుక్కలకు వాడిన పద్ధతే వాడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: drop size changes with the dropper, so 0.05 mL is only about right for many droppers.",
+     "te": "పుస్తకం దాటి: డ్రాపర్‌ను బట్టి చుక్క సైజు మారుతుంది, కాబట్టి 0.05 mL సుమారు లెక్క మాత్రమే.",
+     "b": [
+      "about 20 drops = 1 mL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168phy2",
+   "t": "A falling ruler can time your reaction: how?",
+   "t_te": "పడే స్కేలు నీ స్పందన సమయాన్ని ఎలా కొలుస్తుంది?",
+   "kw": "reaction time falling ruler gravity measurement physics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My friend drops a ruler between my fingers. I never catch it at zero! 📏",
+     "te": "స్నేహితుడు నా వేళ్ళ మధ్య స్కేలు వదులుతాడు. సున్నా దగ్గరే ఎప్పుడూ పట్టలేను! 📏",
+     "b": [
+      "missed zero"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Your eyes must see, your brain decide, your fingers move. That delay is *reaction time* (స్పందన సమయం).",
+     "te": "కన్ను చూడాలి, మెదడు నిర్ణయించాలి, వేళ్ళు కదలాలి. ఆ ఆలస్యమే *స్పందన సమయం* (reaction time).",
+     "a": [
+      "see → decide → move"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the ruler tells the time?",
+     "te": "మరి స్కేలు సమయం చెప్తుందా?",
+     "b": [
+      "a clock?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. It keeps falling while you react. More centimetres means more time. A fall of 20 cm takes about 0.2 s.",
+     "te": "అవును. నువ్వు స్పందించేలోపు అది పడుతూనే ఉంటుంది. ఎక్కువ సెంటీమీటర్లు అంటే ఎక్కువ సమయం. 20 cm పడటానికి సుమారు 0.2 s.",
+     "a": [
+      "20 cm ≈ 0.2 s"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Smaller mark, quicker you.*",
+     "te": "ట్రిక్: *తక్కువ గుర్తు, వేగమైన స్పందన.*",
+     "b": [
+      "less cm = less time"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Ravi catches at 12 cm, Sita at 20 cm. Who reacted faster?",
+     "o": [
+      "Ravi",
+      "Sita",
+      "Both the same"
+     ],
+     "a": 0,
+     "re": "Compare how long each ruler had to fall.",
+     "q_te": "రవి 12 cm దగ్గర, సీత 20 cm దగ్గర పట్టారు. ఎవరు వేగంగా స్పందించారు?",
+     "o_te": [
+      "రవి",
+      "సీత",
+      "ఇద్దరూ సమానం"
+     ],
+     "re_te": "ఎవరి స్కేలు ఎంతసేపు పడిందో పోల్చు."
+    },
+    {
+     "q": "Why try it five times and take the average?",
+     "o": [
+      "One try can be unusually good or bad",
+      "The ruler grows longer",
+      "Gravity stops after one try"
+     ],
+     "a": 0,
+     "re": "Think how alike your own tries are.",
+     "q_te": "ఐదుసార్లు చేసి సగటు ఎందుకు తీయాలి?",
+     "o_te": [
+      "ఒక్కసారి అనుకోకుండా బాగా లేదా చెడుగా రావచ్చు",
+      "స్కేలు పొడవు పెరుగుతుంది",
+      "ఒక్కసారి తర్వాత గురుత్వం ఆగుతుంది"
+     ],
+     "re_te": "నీ ప్రయత్నాలు ఒకదానికొకటి ఎంత దగ్గరగా ఉంటాయో ఆలోచించు."
+    },
+    {
+     "q": "What pulls the ruler down?",
+     "o": [
+      "Gravity",
+      "Magnetism",
+      "Friction"
+     ],
+     "a": 0,
+     "re": "It acts on everything you let go.",
+     "q_te": "స్కేలును కిందికి లాగేది?",
+     "o_te": [
+      "గురుత్వాకర్షణ",
+      "అయస్కాంతత్వం",
+      "ఘర్షణ"
+     ],
+     "re_te": "వదిలిన ప్రతి వస్తువు మీదా అది పనిచేస్తుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: drivers need this time too, so a vehicle travels some distance before the brake is even pressed.",
+     "te": "పుస్తకం దాటి: డ్రైవర్లకూ ఈ సమయం పడుతుంది, బ్రేక్ నొక్కేలోపే బండి కొంత దూరం వెళ్తుంది.",
+     "b": [
+      "react first, brake next"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168phy3",
+   "t": "What is one small line on the jar worth?",
+   "t_te": "కొలజాడీ మీద ఒక్క చిన్న గీత విలువ ఎంత?",
+   "kw": "least count smallest division scale reading measurement physics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My jar shows 10 and 20 mL, with small lines between. Water stands 3 lines above 10. Is it 13 mL? 🧪",
+     "te": "నా జాడీ మీద 10, 20 mL ఉన్నాయి, మధ్యలో చిన్న గీతలు. నీరు 10 పైన 3వ గీత దగ్గర ఉంది. 13 mL ఏనా? 🧪",
+     "b": [
+      "13 mL?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count the *gaps* from 10 to 20. There are 5.",
+     "te": "10 నుంచి 20 వరకు *ఖాళీలు* లెక్కపెట్టు. అవి 5.",
+     "a": [
+      "5 gaps"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So each gap is not 1 mL!",
+     "te": "అంటే ఒక్కో ఖాళీ 1 mL కాదు!",
+     "b": [
+      "not 1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Right: (20 − 10) ÷ 5 = *2 mL*. This smallest step is the *least count* (కనీస కొలత). So the water is 10 + 3 × 2 = *16 mL*.",
+     "te": "అవును: (20 − 10) ÷ 5 = *2 mL*. ఈ అతి చిన్న అడుగే *కనీస కొలత* (least count). నీరు 10 + 3 × 2 = *16 mL*.",
+     "a": [
+      "10 + 3 × 2 = 16 mL"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Find one gap's value before you read.*",
+     "te": "ట్రిక్: *చదివే ముందు ఒక్క ఖాళీ విలువ కనుక్కో.*",
+     "b": [
+      "difference ÷ gaps"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Marks 30 and 50 mL have 4 equal gaps. One gap is?",
+     "o": [
+      "5 mL",
+      "4 mL",
+      "20 mL"
+     ],
+     "a": 0,
+     "re": "Share the difference among the gaps.",
+     "q_te": "30, 50 mL గుర్తుల మధ్య 4 సమాన ఖాళీలు. ఒక ఖాళీ?",
+     "o_te": [
+      "5 mL",
+      "4 mL",
+      "20 mL"
+     ],
+     "re_te": "తేడాను ఖాళీలకు పంచు."
+    },
+    {
+     "q": "On that jar, water is 2 gaps above 30. The volume is?",
+     "o": [
+      "40 mL",
+      "32 mL",
+      "50 mL"
+     ],
+     "a": 0,
+     "re": "First find one gap, then start from the lower mark.",
+     "q_te": "ఆ జాడీలో నీరు 30 పైన 2 ఖాళీలు. ఘనపరిమాణం?",
+     "o_te": [
+      "40 mL",
+      "32 mL",
+      "50 mL"
+     ],
+     "re_te": "ముందు ఒక ఖాళీ విలువ, తర్వాత కింది గుర్తు నుంచి లెక్కించు."
+    },
+    {
+     "q": "Which can show a finer difference?",
+     "o": [
+      "A scale with smaller gaps",
+      "A scale with bigger gaps",
+      "A scale painted brighter"
+     ],
+     "a": 0,
+     "re": "Finer means it notices a smaller change.",
+     "q_te": "ఏది మరింత చిన్న తేడాను చూపగలదు?",
+     "o_te": [
+      "చిన్న ఖాళీలు ఉన్న స్కేలు",
+      "పెద్ద ఖాళీలు ఉన్న స్కేలు",
+      "మెరిసే రంగు స్కేలు"
+     ],
+     "re_te": "ఎంత చిన్న మార్పు కనిపిస్తుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a common school ruler has a least count of 1 mm.",
+     "te": "పుస్తకం దాటి: మామూలు స్కూల్ స్కేలు కనీస కొలత 1 mm.",
+     "b": [
+      "ruler: 1 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168phy4",
+   "t": "A leaf has no straight sides: how do you find its area?",
+   "t_te": "ఆకుకు సరళ భుజాలు లేవు: దాని వైశాల్యం ఎలా?",
+   "kw": "area irregular shape graph paper counting squares measurement physics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Length × breadth works for my book. But what about a leaf? 🍃",
+     "te": "పుస్తకానికి పొడవు × వెడల్పు సరిపోతుంది. మరి ఆకుకు? 🍃",
+     "b": [
+      "leaf area?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Trace a fallen leaf on *graph paper* with 1 cm squares. Each square is 1 cm².",
+     "te": "రాలిన ఆకును 1 cm గడుల *గ్రాఫ్ కాగితం* మీద పెట్టి అంచు గీయి. ఒక్కో గడి 1 cm².",
+     "a": [
+      "1 square = 1 cm²"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Some squares are cut by the edge!",
+     "te": "కొన్ని గడులను అంచు కోసేస్తోంది!",
+     "b": [
+      "half squares?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count a part that is half or more as 1, and leave the smaller ones. I got 30 full and 8 such: about *38 cm²*. This is *area* (వైశాల్యం).",
+     "te": "సగం లేదా ఎక్కువ ఉన్న భాగాన్ని 1 గా లెక్కించు, చిన్నవి వదిలేయి. నాకు 30 పూర్తి, 8 అలాంటివి: సుమారు *38 cm²*. ఇదే *వైశాల్యం* (area).",
+     "a": [
+      "30 + 8 ≈ 38 cm²"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Full ones, plus the big halves.*",
+     "te": "ట్రిక్: *పూర్తి గడులు, పెద్ద సగాలు.*",
+     "b": [
+      "small bits: leave"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "20 full squares and 6 squares more than half, each 1 cm². Area is about?",
+     "o": [
+      "26 cm²",
+      "20 cm²",
+      "23 cm²"
+     ],
+     "a": 0,
+     "re": "Decide how a big part is counted.",
+     "q_te": "20 పూర్తి గడులు, సగానికి మించినవి 6, ఒక్కోటి 1 cm². వైశాల్యం సుమారు?",
+     "o_te": [
+      "26 cm²",
+      "20 cm²",
+      "23 cm²"
+     ],
+     "re_te": "పెద్ద భాగాన్ని ఎలా లెక్కిస్తామో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Which gives a closer answer?",
+     "o": [
+      "Smaller squares",
+      "Bigger squares",
+      "A thicker pencil"
+     ],
+     "a": 0,
+     "re": "Think how well the squares can follow the edge.",
+     "q_te": "ఏది మరింత దగ్గరి జవాబు ఇస్తుంది?",
+     "o_te": [
+      "చిన్న గడులు",
+      "పెద్ద గడులు",
+      "లావు పెన్సిల్"
+     ],
+     "re_te": "గడులు అంచును ఎంత బాగా అనుసరిస్తాయో ఆలోచించు."
+    },
+    {
+     "q": "The unit of area here is?",
+     "o": [
+      "Square centimetre",
+      "Centimetre",
+      "Cubic centimetre"
+     ],
+     "a": 0,
+     "re": "You counted flat tiles, not a line or a box.",
+     "q_te": "ఇక్కడ వైశాల్య ప్రమాణం?",
+     "o_te": [
+      "చదరపు సెంటీమీటర్",
+      "సెంటీమీటర్",
+      "ఘన సెంటీమీటర్"
+     ],
+     "re_te": "నువ్వు లెక్కించింది గీతనో పెట్టెనో కాదు, చదునైన గడులను."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: the same counting works for a footprint or a pond on a map.",
+     "te": "పుస్తకం దాటి: పాదముద్రకు, మ్యాప్‌లో చెరువుకు కూడా ఇదే పద్ధతి పనిచేస్తుంది.",
+     "b": [
+      "any odd shape"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168phy5",
+   "t": "The empty balance shows 20 g: how heavy is the box really?",
+   "t_te": "ఖాళీ త్రాసు 20 g చూపిస్తోంది: డబ్బా అసలు బరువెంత?",
+   "kw": "zero error correction weighing balance measurement physics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The empty digital balance already shows 20 g. My box then shows 520 g. ⚖️",
+     "te": "ఖాళీ డిజిటల్ త్రాసు ముందే 20 g చూపింది. నా డబ్బా పెడితే 520 g. ⚖️",
+     "b": [
+      "empty: 20 g"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That starting reading is a *zero error* (శూన్యాంశ దోషం). Every reading carries it.",
+     "te": "ఆ మొదటి రీడింగే *శూన్యాంశ దోషం* (zero error). ప్రతి రీడింగ్‌లో అది కలిసే ఉంటుంది.",
+     "a": [
+      "zero error = +20 g"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So I must take it away!",
+     "te": "అంటే దాన్ని తీసేయాలి!",
+     "b": [
+      "subtract?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes: 520 − 20 = *500 g*. If empty showed *below* zero, you would add.",
+     "te": "అవును: 520 − 20 = *500 g*. ఖాళీగా ఉన్నప్పుడు సున్నా *కంటే తక్కువ* చూపితే కలపాలి.",
+     "a": [
+      "true = shown − error"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Look at zero before you measure.*",
+     "te": "ట్రిక్: *కొలిచే ముందు సున్నా చూడు.*",
+     "b": [
+      "check 0 first"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Empty shows 5 g, a fruit shows 105 g. True mass?",
+     "o": [
+      "100 g",
+      "110 g",
+      "105 g"
+     ],
+     "a": 0,
+     "re": "Remove what was there before the fruit came.",
+     "q_te": "ఖాళీగా 5 g, పండుతో 105 g. అసలు ద్రవ్యరాశి?",
+     "o_te": [
+      "100 g",
+      "110 g",
+      "105 g"
+     ],
+     "re_te": "పండు రాకముందే ఉన్నదాన్ని తీసేయి."
+    },
+    {
+     "q": "Empty shows −10 g, a cup shows 90 g. True mass?",
+     "o": [
+      "100 g",
+      "80 g",
+      "90 g"
+     ],
+     "a": 0,
+     "re": "The start was below zero, so think which way to correct.",
+     "q_te": "ఖాళీగా −10 g, కప్పుతో 90 g. అసలు ద్రవ్యరాశి?",
+     "o_te": [
+      "100 g",
+      "80 g",
+      "90 g"
+     ],
+     "re_te": "మొదలు సున్నా కింద ఉంది; ఎటు సరిచేయాలో ఆలోచించు."
+    },
+    {
+     "q": "What does the tare button do?",
+     "o": [
+      "Sets the display to zero",
+      "Makes things heavier",
+      "Switches the unit off"
+     ],
+     "a": 0,
+     "re": "It helps you weigh only what you add next.",
+     "q_te": "tare బటన్ ఏం చేస్తుంది?",
+     "o_te": [
+      "తెరను సున్నాకు తెస్తుంది",
+      "వస్తువులను బరువు చేస్తుంది",
+      "ప్రమాణాన్ని తీసేస్తుంది"
+     ],
+     "re_te": "తర్వాత పెట్టేదాన్ని మాత్రమే తూచడానికి సాయపడుతుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: rulers with a worn end have the same trouble: start from 1 cm and subtract 1.",
+     "te": "పుస్తకం దాటి: చివర అరిగిన స్కేలుతోనూ ఇదే సమస్య: 1 cm నుంచి మొదలుపెట్టి 1 తీసేయి.",
+     "b": [
+      "start at 1 cm, subtract 1"
+     ]
+    }
+   ]
+  }
+ ]
+}

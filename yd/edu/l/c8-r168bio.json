@@ -1,0 +1,570 @@
+{
+ "id": "c8-r168bio",
+ "ls": [
+  {
+   "id": "c8-r168bio1",
+   "t": "Onion skin cells look like bricks: why not your cheek cells?",
+   "t_te": "ఉల్లి పొర కణాలు ఇటుకల్లా ఉంటాయి: చెంప కణాలు ఎందుకలా ఉండవు?",
+   "kw": "cell wall onion peel cheek plant animal cell microscope biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Under the school microscope onion cells look like neat bricks. Cheek cells look uneven. 🔬",
+     "te": "స్కూల్ మైక్రోస్కోప్‌లో ఉల్లి కణాలు ఇటుకల్లా, చెంప కణాలు అడ్డదిడ్డంగా కనిపించాయి. 🔬",
+     "b": [
+      "bricks vs blobs"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Plant cells have a stiff *cell wall* (కణకవచం) outside the thin *cell membrane* (కణత్వచం).",
+     "te": "మొక్క కణాలకు పలుచని *కణత్వచం* (cell membrane) బయట గట్టి *కణకవచం* (cell wall) ఉంటుంది.",
+     "a": [
+      "wall outside membrane"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And our cells?",
+     "te": "మరి మన కణాలకు?",
+     "b": [
+      "ours?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Animal cells have only the membrane, no wall. So their shape is softer.",
+     "te": "జంతు కణాలకు త్వచమే ఉంటుంది, కవచం ఉండదు. అందుకే ఆకారం మెత్తగా ఉంటుంది.",
+     "a": [
+      "animal: no wall"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Plants have a wall, animals do not.*",
+     "te": "ట్రిక్: *మొక్కలకు కవచం ఉంది, జంతువులకు లేదు.*",
+     "b": [
+      "🧅 wall · 🙂 no wall"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which has a cell wall?",
+     "o": [
+      "Onion cell",
+      "Cheek cell",
+      "Blood cell"
+     ],
+     "a": 0,
+     "re": "Recall which living things have the extra outer layer.",
+     "q_te": "దేనికి కణకవచం ఉంది?",
+     "o_te": [
+      "ఉల్లి కణం",
+      "చెంప కణం",
+      "రక్త కణం"
+     ],
+     "re_te": "ఏ జీవులకు బయట అదనపు పొర ఉంటుందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "What surrounds every one of these cells?",
+     "o": [
+      "Cell membrane",
+      "Bark",
+      "Shell"
+     ],
+     "a": 0,
+     "re": "It is thin and lets things pass.",
+     "q_te": "ఈ కణాలన్నిటి చుట్టూ ఏముంటుంది?",
+     "o_te": [
+      "కణత్వచం",
+      "బెరడు",
+      "పెంకు"
+     ],
+     "re_te": "అది పలుచగా ఉండి కొన్నిటిని పోనిస్తుంది."
+    },
+    {
+     "q": "What helps a plant cell keep a firm shape?",
+     "o": [
+      "Its wall",
+      "Its colour",
+      "Its smell"
+     ],
+     "a": 0,
+     "re": "Think of the brick look.",
+     "q_te": "మొక్క కణం ఆకారం గట్టిగా ఉండటానికి సాయం?",
+     "o_te": [
+      "దాని కవచం",
+      "దాని రంగు",
+      "దాని వాసన"
+     ],
+     "re_te": "ఇటుక ఆకారం గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: wood is strong largely because of thick cell walls.",
+     "te": "పుస్తకం దాటి: కలప గట్టిగా ఉండటానికి ముఖ్య కారణం మందమైన కణకవచాలు.",
+     "b": [
+      "wood = many thick walls"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168bio2",
+   "t": "Can one single cell be as big as a ball?",
+   "t_te": "ఒక్క కణమే బంతి అంత పెద్దగా ఉంటుందా?",
+   "kw": "largest cell ostrich egg yolk ovum size biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Cells need a microscope. So can any cell fit in my hand? 🥚",
+     "te": "కణాలు చూడాలంటే మైక్రోస్కోప్ కావాలి. చేతిలో పట్టేంత కణం ఉంటుందా? 🥚",
+     "b": [
+      "a huge cell?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. The *yolk* of an ostrich egg is one *cell* (కణం), the largest single cell we know among living animals.",
+     "te": "ఉంది. ఉష్ట్రపక్షి గుడ్డులోని *పచ్చసొన* ఒకే *కణం* (cell): ఇప్పటి జంతువుల్లో తెలిసిన అతి పెద్ద కణం.",
+     "a": [
+      "yolk = one cell"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why is it so big?",
+     "te": "అంత పెద్దగా ఎందుకు?",
+     "b": [
+      "why big?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It stores food for the growing chick. The white and shell are outside that cell.",
+     "te": "పెరిగే పిల్లకు ఆహారం దాచుకుంటుంది. తెల్లసొన, పెంకు ఆ కణానికి బయటివి.",
+     "a": [
+      "stored food"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Big egg cell, big food store.*",
+     "te": "ట్రిక్: *పెద్ద అండకణం, పెద్ద ఆహార నిల్వ.*",
+     "b": [
+      "yolk = food"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which part of the egg is the cell?",
+     "o": [
+      "Yolk",
+      "Shell",
+      "White"
+     ],
+     "a": 0,
+     "re": "Recall which part the lesson named as one cell.",
+     "q_te": "గుడ్డులో కణం ఏ భాగం?",
+     "o_te": [
+      "పచ్చసొన",
+      "పెంకు",
+      "తెల్లసొన"
+     ],
+     "re_te": "పాఠంలో ఒకే కణం అని దేన్ని చెప్పామో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why is this cell so large?",
+     "o": [
+      "It stores food",
+      "It has many brains",
+      "It is full of air"
+     ],
+     "a": 0,
+     "re": "Think what a chick needs.",
+     "q_te": "ఈ కణం ఎందుకు పెద్దది?",
+     "o_te": [
+      "ఆహారం దాచుకుంటుంది",
+      "చాలా మెదళ్ళు ఉంటాయి",
+      "గాలితో నిండి ఉంటుంది"
+     ],
+     "re_te": "పిల్లకు ఏం కావాలో ఆలోచించు."
+    },
+    {
+     "q": "Most cells are seen with?",
+     "o": [
+      "A microscope",
+      "A telescope",
+      "Bare eyes"
+     ],
+     "a": 0,
+     "re": "They are very tiny.",
+     "q_te": "చాలా కణాలను దేనితో చూస్తాం?",
+     "o_te": [
+      "సూక్ష్మదర్శిని",
+      "దూరదర్శిని",
+      "ఉట్టి కళ్ళు"
+     ],
+     "re_te": "అవి చాలా చిన్నవి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: some nerve cells are very thin but can be about a metre long.",
+     "te": "పుస్తకం దాటి: కొన్ని నాడీ కణాలు చాలా సన్నగా ఉన్నా సుమారు మీటరు పొడవు ఉండవచ్చు.",
+     "b": [
+      "long nerve cells"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168bio3",
+   "t": "Is a leaf a cell, a tissue or an organ?",
+   "t_te": "ఆకు కణమా, కణజాలమా, అవయవమా?",
+   "kw": "cell tissue organ level of organisation leaf biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A leaf is one thing. Is it one big cell? 🍃",
+     "te": "ఆకు ఒకే వస్తువు. అది ఒక పెద్ద కణమా? 🍃",
+     "b": [
+      "one cell?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No, it has a huge number of *cells* (కణాలు). Similar cells working together form a *tissue* (కణజాలం).",
+     "te": "కాదు, అందులో చాలా చాలా *కణాలు* (cells) ఉంటాయి. ఒకే పని చేసే సారూప్య కణాల గుంపు *కణజాలం* (tissue).",
+     "a": [
+      "cells → tissue"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is the leaf a tissue then?",
+     "te": "అయితే ఆకు కణజాలమా?",
+     "b": [
+      "tissue?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A leaf has several tissues: a covering, food makers and tubes. Different tissues working together make an *organ* (అవయవం).",
+     "te": "ఆకులో చాలా కణజాలాలు ఉంటాయి: పై పొర, ఆహారం తయారుచేసేవి, గొట్టాలు. వేర్వేరు కణజాలాలు కలిసి పనిచేస్తే *అవయవం* (organ).",
+     "a": [
+      "tissues → organ"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Cell, tissue, organ: small to big.*",
+     "te": "ట్రిక్: *కణం, కణజాలం, అవయవం: చిన్నది నుంచి పెద్దది.*",
+     "b": [
+      "cell < tissue < organ"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A group of similar cells doing one job is a?",
+     "o": [
+      "Tissue",
+      "Organ",
+      "Organism"
+     ],
+     "a": 0,
+     "re": "It is the step just above one cell.",
+     "q_te": "ఒకే పని చేసే సారూప్య కణాల గుంపు?",
+     "o_te": [
+      "కణజాలం",
+      "అవయవం",
+      "జీవి"
+     ],
+     "re_te": "ఇది ఒక కణం తర్వాతి మెట్టు."
+    },
+    {
+     "q": "Which is an organ?",
+     "o": [
+      "The heart",
+      "A red blood cell",
+      "Muscle tissue"
+     ],
+     "a": 0,
+     "re": "Look for the one built from different tissues.",
+     "q_te": "వీటిలో అవయవం ఏది?",
+     "o_te": [
+      "గుండె",
+      "ఎర్ర రక్త కణం",
+      "కండర కణజాలం"
+     ],
+     "re_te": "వేర్వేరు కణజాలాలతో కట్టినదాన్ని చూడు."
+    },
+    {
+     "q": "Which order goes from small to big?",
+     "o": [
+      "Cell, tissue, organ",
+      "Organ, cell, tissue",
+      "Tissue, organ, cell"
+     ],
+     "a": 0,
+     "re": "Start with the building brick.",
+     "q_te": "చిన్నది నుంచి పెద్దదానికి సరైన వరుస?",
+     "o_te": [
+      "కణం, కణజాలం, అవయవం",
+      "అవయవం, కణం, కణజాలం",
+      "కణజాలం, అవయవం, కణం"
+     ],
+     "re_te": "నిర్మాణంలో మొదటి ఇటుకతో మొదలుపెట్టు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: organs that work together form an organ system, such as the digestive system.",
+     "te": "పుస్తకం దాటి: కలిసి పనిచేసే అవయవాలు అవయవ వ్యవస్థ అవుతాయి, ఉదాహరణకు జీర్ణ వ్యవస్థ.",
+     "b": [
+      "organs → system"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168bio4",
+   "t": "Why are nerve cells long but red blood cells tiny discs?",
+   "t_te": "నాడీ కణాలు పొడవుగా, ఎర్ర రక్త కణాలు చిన్న బిళ్ళల్లా ఎందుకు?",
+   "kw": "cell shape and function nerve muscle red blood cell biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In my book, cells have very different shapes. Why not all round? 🔬",
+     "te": "నా పుస్తకంలో కణాల ఆకారాలు చాలా వేరుగా ఉన్నాయి. అన్నీ గుండ్రంగా ఎందుకు లేవు? 🔬",
+     "b": [
+      "why different?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A cell's *shape* suits its *job*. A *nerve cell* (నాడీ కణం) is long, to carry messages far.",
+     "te": "కణం *ఆకారం* దాని *పని*కి తగ్గట్టు ఉంటుంది. *నాడీ కణం* (nerve cell) పొడవుగా ఉండి సందేశాలను దూరం చేరవేస్తుంది.",
+     "a": [
+      "long → far messages"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And the red ones?",
+     "te": "మరి ఎర్రవి?",
+     "b": [
+      "red cell?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *red blood cell* (ఎర్ర రక్త కణం) is a small bendy disc, so it slips through narrow tubes carrying oxygen.",
+     "te": "*ఎర్ర రక్త కణం* (red blood cell) వంగగల చిన్న బిళ్ళ; సన్నని నాళాల్లోంచి జారుతూ ఆక్సిజన్ మోస్తుంది.",
+     "a": [
+      "small bendy disc"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Ask the job, and the shape makes sense.*",
+     "te": "ట్రిక్: *పని ఏమిటో అడిగితే ఆకారం అర్థమవుతుంది.*",
+     "b": [
+      "shape ↔ job"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is a nerve cell long?",
+     "o": [
+      "To carry messages far",
+      "To store starch",
+      "To make food from light"
+     ],
+     "a": 0,
+     "re": "Think what nerves do in your body.",
+     "q_te": "నాడీ కణం ఎందుకు పొడవుగా ఉంటుంది?",
+     "o_te": [
+      "సందేశాలు దూరం చేరవేయడానికి",
+      "పిండి పదార్థం దాచడానికి",
+      "కాంతితో ఆహారం చేయడానికి"
+     ],
+     "re_te": "శరీరంలో నాడులు చేసే పని ఆలోచించు."
+    },
+    {
+     "q": "A muscle cell is special because it can?",
+     "o": [
+      "Shorten and relax",
+      "Make sunlight",
+      "Grow leaves"
+     ],
+     "a": 0,
+     "re": "Feel your arm when you lift a bag.",
+     "q_te": "కండర కణం ప్రత్యేకత?",
+     "o_te": [
+      "కుంచించుకుని, సడలగలదు",
+      "సూర్యకాంతి చేయగలదు",
+      "ఆకులు పెంచగలదు"
+     ],
+     "re_te": "సంచి ఎత్తేటప్పుడు నీ చేతిని గమనించు."
+    },
+    {
+     "q": "Which job does a red blood cell do?",
+     "o": [
+      "Carries oxygen",
+      "Carries thoughts",
+      "Digests rice"
+     ],
+     "a": 0,
+     "re": "Think what blood delivers from the lungs.",
+     "q_te": "ఎర్ర రక్త కణం పని?",
+     "o_te": [
+      "ఆక్సిజన్ మోయడం",
+      "ఆలోచనలు మోయడం",
+      "అన్నం జీర్ణం చేయడం"
+     ],
+     "re_te": "ఊపిరితిత్తుల నుంచి రక్తం ఏం తీసుకెళ్తుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a white blood cell can change its shape to surround germs.",
+     "te": "పుస్తకం దాటి: తెల్ల రక్త కణం ఆకారం మార్చుకుని క్రిములను చుట్టేయగలదు.",
+     "b": [
+      "changes shape"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168bio5",
+   "t": "Two gardens have 20 plants each: which is richer in variety?",
+   "t_te": "రెండు తోటల్లో 20 చొప్పున మొక్కలు: వైవిధ్యం దేనిలో ఎక్కువ?",
+   "kw": "biodiversity species richness variety count garden biology class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My garden has 20 marigolds. My friend's has 20 plants too. Are we equal? 🌼",
+     "te": "నా తోటలో 20 బంతి మొక్కలు. స్నేహితుడి తోటలోనూ 20 మొక్కలు. సమానమేనా? 🌼",
+     "b": [
+      "20 and 20"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Count the *kinds* too. Each kind of living thing is a *species* (జాతి). Yours has 1.",
+     "te": "*రకాలు* కూడా లెక్కించు. ఒక్కో రకం జీవిని *జాతి* (species) అంటారు. నీ తోటలో 1.",
+     "a": [
+      "yours: 1 species"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "My friend has tulsi, hibiscus, neem, curry leaf and rose.",
+     "te": "స్నేహితుడికి తులసి, మందార, వేప, కరివేపాకు, గులాబీ ఉన్నాయి.",
+     "b": [
+      "5 kinds"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is 5 species, so more *biodiversity* (జీవ వైవిధ్యం). More kinds of plants can feed and shelter more kinds of creatures.",
+     "te": "అవి 5 జాతులు, కాబట్టి *జీవ వైవిధ్యం* (biodiversity) ఎక్కువ. ఎక్కువ రకాల మొక్కలు ఎక్కువ రకాల జీవులకు ఆహారం, నీడ ఇవ్వగలవు.",
+     "a": [
+      "5 species > 1"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Count kinds, not just heads.*",
+     "te": "ట్రిక్: *సంఖ్య మాత్రమే కాదు, రకాలు లెక్కించు.*",
+     "b": [
+      "kinds matter"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which place has more biodiversity?",
+     "o": [
+      "10 trees of 6 kinds",
+      "50 trees of 1 kind",
+      "30 trees of 2 kinds"
+     ],
+     "a": 0,
+     "re": "Do not let the biggest number trick you.",
+     "q_te": "ఎక్కడ జీవ వైవిధ్యం ఎక్కువ?",
+     "o_te": [
+      "6 రకాల 10 చెట్లు",
+      "1 రకం 50 చెట్లు",
+      "2 రకాల 30 చెట్లు"
+     ],
+     "re_te": "పెద్ద సంఖ్య చూసి మోసపోవద్దు."
+    },
+    {
+     "q": "A group of one kind of living thing that can breed together is a?",
+     "o": [
+      "Species",
+      "Tissue",
+      "Habitat"
+     ],
+     "a": 0,
+     "re": "Recall the word used for each kind.",
+     "q_te": "కలిసి సంతానం పొందగల ఒకే రకం జీవుల గుంపు?",
+     "o_te": [
+      "జాతి",
+      "కణజాలం",
+      "ఆవాసం"
+     ],
+     "re_te": "ఒక్కో రకానికి వాడిన మాట గుర్తు చేసుకో."
+    },
+    {
+     "q": "A disease hits one kind of plant. Which garden loses less?",
+     "o": [
+      "The mixed garden",
+      "The one-kind garden",
+      "Both lose everything"
+     ],
+     "a": 0,
+     "re": "Think how many plants the disease can reach.",
+     "q_te": "ఒక రకం మొక్కకు తెగులు వస్తే ఏ తోటకు నష్టం తక్కువ?",
+     "o_te": [
+      "రకరకాల తోట",
+      "ఒకే రకం తోట",
+      "రెండింటిలో అంతా పోతుంది"
+     ],
+     "re_te": "తెగులు ఎన్ని మొక్కలకు చేరగలదో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: forests usually hold far more species than a field of one crop.",
+     "te": "పుస్తకం దాటి: ఒకే పంట పొలం కంటే అడవుల్లో సాధారణంగా చాలా ఎక్కువ జాతులుంటాయి.",
+     "b": [
+      "forest > one crop"
+     ]
+    }
+   ]
+  }
+ ]
+}

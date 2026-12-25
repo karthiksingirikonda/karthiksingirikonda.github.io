@@ -1,0 +1,570 @@
+{
+ "id": "c8-r168chem",
+ "ls": [
+  {
+   "id": "c8-r168chem1",
+   "t": "50 mL water + 50 mL spirit: why not 100 mL?",
+   "t_te": "50 mL నీరు + 50 mL స్పిరిట్: 100 mL ఎందుకు కాదు?",
+   "kw": "particles space between molecules alcohol water volume chemistry class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In the lab teacher mixed 50 mL water and 50 mL spirit. It read less than 100 mL! 🧪",
+     "te": "ల్యాబ్‌లో టీచర్ 50 mL నీరు, 50 mL స్పిరిట్ కలిపారు. 100 mL కంటే తక్కువ వచ్చింది! 🧪",
+     "b": [
+      "50 + 50 < 100"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Liquids are made of tiny *particles* (కణాలు) with small gaps between them.",
+     "te": "ద్రవాలు చిన్న *కణాలతో* (particles) ఉంటాయి; వాటి మధ్య చిన్న ఖాళీలు ఉంటాయి.",
+     "a": [
+      "particles + gaps"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So did some liquid vanish?",
+     "te": "అంటే కొంత ద్రవం మాయమైందా?",
+     "b": [
+      "lost?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. The two kinds of particles *pack closer* together. It shows about 96 mL, but the mass stays the same.",
+     "te": "లేదు. రెండు రకాల కణాలు *దగ్గరగా సర్దుకుంటాయి*. సుమారు 96 mL చూపుతుంది, కానీ ద్రవ్యరాశి మారదు.",
+     "a": [
+      "≈ 96 mL, same mass"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Volume can shrink, mass does not.*",
+     "te": "ట్రిక్: *ఘనపరిమాణం తగ్గొచ్చు, ద్రవ్యరాశి తగ్గదు.*",
+     "b": [
+      "V ↓ · m same"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is the mixture less than 100 mL?",
+     "o": [
+      "Particles fit closer",
+      "Water was destroyed",
+      "The glass shrank"
+     ],
+     "a": 0,
+     "re": "Think about the gaps.",
+     "q_te": "మిశ్రమం 100 mL కంటే ఎందుకు తక్కువ?",
+     "o_te": [
+      "కణాలు దగ్గరగా సర్దుకుంటాయి",
+      "నీరు నాశనమైంది",
+      "గాజు కుంచించుకుంది"
+     ],
+     "re_te": "ఖాళీల గురించి ఆలోచించు."
+    },
+    {
+     "q": "What happens to the total mass?",
+     "o": [
+      "Stays the same",
+      "Becomes half",
+      "Doubles"
+     ],
+     "a": 0,
+     "re": "No particle left the container.",
+     "q_te": "మొత్తం ద్రవ్యరాశి ఏమవుతుంది?",
+     "o_te": [
+      "అలాగే ఉంటుంది",
+      "సగమవుతుంది",
+      "రెట్టింపవుతుంది"
+     ],
+     "re_te": "ఏ కణమూ పాత్ర వదలలేదు."
+    },
+    {
+     "q": "This shows that matter has?",
+     "o": [
+      "Spaces between particles",
+      "No particles",
+      "Only one kind of particle"
+     ],
+     "a": 0,
+     "re": "Something allowed the packing to change.",
+     "q_te": "ఇది పదార్థంలో ఏముందని చూపుతుంది?",
+     "o_te": [
+      "కణాల మధ్య ఖాళీలు",
+      "కణాలే లేవు",
+      "ఒకే రకం కణం"
+     ],
+     "re_te": "సర్దుకోవడానికి ఏదో వీలిచ్చింది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: spirit catches fire easily, so this is only for the school lab with your teacher, never near a flame.",
+     "te": "పుస్తకం దాటి: స్పిరిట్ సులభంగా మండుతుంది, అందుకే ఇది స్కూల్ ల్యాబ్‌లో టీచర్‌తో మాత్రమే, మంట దగ్గర ఎప్పుడూ కాదు.",
+     "b": [
+      "lab + teacher only"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168chem2",
+   "t": "A gas cylinder sloshes: is the gas a liquid?",
+   "t_te": "గ్యాస్ సిలిండర్‌లో కదిలిన చప్పుడు: లోపల ద్రవమా?",
+   "kw": "LPG liquefied petroleum gas pressure cylinder states of matter chemistry class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "When the cylinder was moved, I heard something slosh. Isn't it gas? 🔵",
+     "te": "సిలిండర్ కదిపినప్పుడు లోపల ఏదో ఊగిన చప్పుడు. అది గ్యాస్ కదా? 🔵",
+     "b": [
+      "gas that sloshes?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Inside, it is mostly *liquid*. High *pressure* (పీడనం) pushes the gas particles close till they turn liquid.",
+     "te": "లోపల ఎక్కువగా *ద్రవమే*. ఎక్కువ *పీడనం* (pressure) కణాలను దగ్గరకు నొక్కి ద్రవంగా మారుస్తుంది.",
+     "a": [
+      "high pressure → liquid"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why do that?",
+     "te": "అలా ఎందుకు చేస్తారు?",
+     "b": [
+      "why?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A liquid takes far less room: it spreads out to about 250 times as much gas. That is *LPG*, liquefied petroleum gas.",
+     "te": "ద్రవం చాలా తక్కువ చోటు తీసుకుంటుంది: బయటికొస్తే సుమారు 250 రెట్లు గ్యాస్ అవుతుంది. అదే *LPG* (ద్రవీకృత పెట్రోలియం గ్యాస్).",
+     "a": [
+      "liquid → ≈ 250× gas"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Squeeze a gas hard and it can become liquid.*",
+     "te": "ట్రిక్: *గ్యాస్‌ను గట్టిగా నొక్కితే ద్రవం కావచ్చు.*",
+     "b": [
+      "pressure packs particles"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What keeps LPG liquid in the cylinder?",
+     "o": [
+      "High pressure",
+      "Sunlight",
+      "Added water"
+     ],
+     "a": 0,
+     "re": "Something pushes the particles together.",
+     "q_te": "సిలిండర్‌లో LPGని ద్రవంగా ఉంచేది?",
+     "o_te": [
+      "ఎక్కువ పీడనం",
+      "సూర్యకాంతి",
+      "కలిపిన నీరు"
+     ],
+     "re_te": "ఏదో కణాలను దగ్గరకు నెడుతోంది."
+    },
+    {
+     "q": "Why store it as a liquid?",
+     "o": [
+      "Much more fits inside",
+      "It looks nicer",
+      "It cannot burn later"
+     ],
+     "a": 0,
+     "re": "Compare the room each state needs.",
+     "q_te": "ద్రవంగా ఎందుకు నిల్వ చేస్తారు?",
+     "o_te": [
+      "లోపల చాలా ఎక్కువ పడుతుంది",
+      "చూడటానికి బాగుంటుంది",
+      "తర్వాత మండదు"
+     ],
+     "re_te": "ప్రతి స్థితికి కావాల్సిన చోటు పోల్చు."
+    },
+    {
+     "q": "You smell leaking gas at home. First thing?",
+     "o": [
+      "Tell a grown-up at once",
+      "Light a match to check",
+      "Switch on the fan"
+     ],
+     "a": 0,
+     "re": "Any spark is dangerous.",
+     "q_te": "ఇంట్లో గ్యాస్ వాసన వస్తే మొదట?",
+     "o_te": [
+      "వెంటనే పెద్దవాళ్ళకు చెప్పు",
+      "అగ్గిపుల్ల వెలిగించి చూడు",
+      "ఫ్యాన్ వెయ్యి"
+     ],
+     "re_te": "చిన్న నిప్పురవ్వ కూడా ప్రమాదం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a cylinder must stand upright, so that gas and not liquid goes into the pipe.",
+     "te": "పుస్తకం దాటి: సిలిండర్ నిలువుగా ఉండాలి; అప్పుడే పైపులోకి ద్రవం కాకుండా గ్యాస్ వెళ్తుంది.",
+     "b": [
+      "keep it upright"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168chem3",
+   "t": "How many atoms fit across one hair?",
+   "t_te": "ఒక వెంట్రుక మందంలో ఎన్ని పరమాణువులు పడతాయి?",
+   "kw": "atom size nanometre hair scale chemistry class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A hair is so thin. Is it only a few atoms wide? 🔬",
+     "te": "వెంట్రుక చాలా సన్నం. అది కొన్ని పరమాణువుల వెడల్పేనా? 🔬",
+     "b": [
+      "a few atoms?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A hair is about 0.1 mm thick. That is about 100000 *nanometres* (nm).",
+     "te": "వెంట్రుక మందం సుమారు 0.1 mm. అంటే సుమారు 100000 *నానోమీటర్లు* (nm).",
+     "a": [
+      "0.1 mm ≈ 100000 nm"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And one atom?",
+     "te": "ఒక పరమాణువు ఎంత?",
+     "b": [
+      "atom = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A carbon *atom* (పరమాణువు) is about 0.2 nm. So 100000 ÷ 0.2 = about *5 lakh* atoms side by side!",
+     "te": "కార్బన్ *పరమాణువు* (atom) సుమారు 0.2 nm. అంటే 100000 ÷ 0.2 = పక్కపక్కన సుమారు *5 లక్షల* పరమాణువులు!",
+     "a": [
+      "≈ 500000 atoms"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Count = big width ÷ small width, in the same unit.*",
+     "te": "ట్రిక్: *సంఖ్య = పెద్ద వెడల్పు ÷ చిన్న వెడల్పు, ఒకే ప్రమాణంలో.*",
+     "b": [
+      "same units first"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "1 mm equals how many nanometres?",
+     "o": [
+      "10 lakh",
+      "1 thousand",
+      "1 hundred"
+     ],
+     "a": 0,
+     "re": "A nanometre is a billionth of a metre.",
+     "q_te": "1 mm అంటే ఎన్ని నానోమీటర్లు?",
+     "o_te": [
+      "10 లక్షలు",
+      "1 వెయ్యి",
+      "1 వంద"
+     ],
+     "re_te": "నానోమీటర్ అంటే మీటరులో వంద కోట్లవ వంతు."
+    },
+    {
+     "q": "About how many carbon atoms cross a hair?",
+     "o": [
+      "Lakhs",
+      "About ten",
+      "About a hundred"
+     ],
+     "a": 0,
+     "re": "Divide the hair's width by one atom's width.",
+     "q_te": "వెంట్రుక అడ్డంగా సుమారు ఎన్ని కార్బన్ పరమాణువులు?",
+     "o_te": [
+      "లక్షల్లో",
+      "సుమారు పది",
+      "సుమారు వంద"
+     ],
+     "re_te": "వెంట్రుక వెడల్పును పరమాణువు వెడల్పుతో భాగించు."
+    },
+    {
+     "q": "Before dividing two lengths, you must?",
+     "o": [
+      "Use the same unit",
+      "Add them",
+      "Round both to zero"
+     ],
+     "a": 0,
+     "re": "mm and nm cannot mix.",
+     "q_te": "రెండు పొడవులను భాగించే ముందు?",
+     "o_te": [
+      "ఒకే ప్రమాణంలోకి మార్చాలి",
+      "కూడాలి",
+      "రెండూ సున్నా చేయాలి"
+     ],
+     "re_te": "mm, nm కలిపి వాడలేం."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: special microscopes can now show single atoms as tiny bumps.",
+     "te": "పుస్తకం దాటి: ప్రత్యేక సూక్ష్మదర్శినులు ఒక్కో పరమాణువును చిన్న బుడిపెలా చూపగలవు.",
+     "b": [
+      "atoms can be imaged"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168chem4",
+   "t": "CO and Co: does one small letter matter?",
+   "t_te": "CO, Co: చిన్న అక్షరం తేడా చేస్తుందా?",
+   "kw": "chemical symbol formula capital small letter cobalt carbon monoxide chemistry class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I wrote CO for cobalt and my teacher circled it. Why? ✏️",
+     "te": "కోబాల్ట్‌కు CO అని రాస్తే టీచర్ గుండ్రం చుట్టారు. ఎందుకు? ✏️",
+     "b": [
+      "CO = cobalt?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *symbol* (సంకేతం) has one capital letter. A second letter, if any, is small. So cobalt is *Co*.",
+     "te": "*సంకేతం* (symbol) లో పెద్ద అక్షరం ఒక్కటే ఉంటుంది. రెండో అక్షరం ఉంటే అది చిన్నది. అందుకే కోబాల్ట్ *Co*.",
+     "a": [
+      "Co = one element"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then what is CO?",
+     "te": "మరి CO అంటే?",
+     "b": [
+      "CO = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Two capitals mean two elements: carbon C and oxygen O. CO is *carbon monoxide*, a poisonous gas.",
+     "te": "రెండు పెద్ద అక్షరాలు అంటే రెండు మూలకాలు: కార్బన్ C, ఆక్సిజన్ O. CO అంటే *కార్బన్ మోనాక్సైడ్*, విషవాయువు.",
+     "a": [
+      "CO = C + O"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Each capital starts a new element.*",
+     "te": "ట్రిక్: *ప్రతి పెద్ద అక్షరంతో కొత్త మూలకం.*",
+     "b": [
+      "count the capitals"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many elements are in NaCl?",
+     "o": [
+      "2",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "re": "Count only the capital letters.",
+     "q_te": "NaCl లో ఎన్ని మూలకాలు?",
+     "o_te": [
+      "2",
+      "4",
+      "3"
+     ],
+     "re_te": "పెద్ద అక్షరాలను మాత్రమే లెక్కించు."
+    },
+    {
+     "q": "Which is the right symbol for calcium?",
+     "o": [
+      "Ca",
+      "CA",
+      "ca"
+     ],
+     "a": 0,
+     "re": "Think about which letter may be big.",
+     "q_te": "కాల్షియం సరైన సంకేతం?",
+     "o_te": [
+      "Ca",
+      "CA",
+      "ca"
+     ],
+     "re_te": "ఏ అక్షరం పెద్దదిగా ఉండాలో ఆలోచించు."
+    },
+    {
+     "q": "Which one is a single element?",
+     "o": [
+      "Cu",
+      "CO",
+      "HF"
+     ],
+     "a": 0,
+     "re": "Look for the one with a lone capital.",
+     "q_te": "వీటిలో ఒకే మూలకం ఏది?",
+     "o_te": [
+      "Cu",
+      "CO",
+      "HF"
+     ],
+     "re_te": "పెద్ద అక్షరం ఒక్కటే ఉన్నదాన్ని చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: Cu for copper comes from its Latin name, cuprum.",
+     "te": "పుస్తకం దాటి: రాగి సంకేతం Cu దాని లాటిన్ పేరు cuprum నుంచి వచ్చింది.",
+     "b": [
+      "Cu ← cuprum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r168chem5",
+   "t": "Water has a formula: why does air have none?",
+   "t_te": "నీటికి ఫార్ములా ఉంది: గాలికి ఎందుకు లేదు?",
+   "kw": "mixture compound fixed ratio air water formula chemistry class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Water is H₂O. So what is the formula of air? 🌬️",
+     "te": "నీరు H₂O. మరి గాలి ఫార్ములా ఏమిటి? 🌬️",
+     "b": [
+      "air = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "There is none. In a *compound* (సమ్మేళనం) like water, elements join in a fixed ratio.",
+     "te": "లేదు. నీటి లాంటి *సమ్మేళనం* (compound) లో మూలకాలు స్థిరమైన నిష్పత్తిలో కలుస్తాయి.",
+     "a": [
+      "water: always 2 H : 1 O"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And in air?",
+     "te": "గాలిలో?",
+     "b": [
+      "air?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Air is a *mixture* (మిశ్రమం): nitrogen, oxygen and more, just mingled. The amounts can change, like water vapour on a rainy day.",
+     "te": "గాలి *మిశ్రమం* (mixture): నత్రజని, ఆక్సిజన్ వంటివి కలిసిపోయి ఉంటాయి, అంతే. పరిమాణాలు మారవచ్చు: వానరోజు నీటి ఆవిరి ఎక్కువ.",
+     "a": [
+      "amounts can change"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fixed ratio gets a formula; a mix does not.*",
+     "te": "ట్రిక్: *స్థిర నిష్పత్తికి ఫార్ములా; మిశ్రమానికి లేదు.*",
+     "b": [
+      "fixed or free?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is a mixture?",
+     "o": [
+      "Salt water",
+      "Pure water",
+      "Carbon dioxide"
+     ],
+     "a": 0,
+     "re": "Ask where you could add more of one part.",
+     "q_te": "ఏది మిశ్రమం?",
+     "o_te": [
+      "ఉప్పు నీరు",
+      "శుద్ధ జలం",
+      "కార్బన్ డైఆక్సైడ్"
+     ],
+     "re_te": "ఏదాంట్లో ఒక భాగాన్ని ఇంకాస్త కలపగలవో ఆలోచించు."
+    },
+    {
+     "q": "In a compound, the elements are in?",
+     "o": [
+      "A fixed ratio",
+      "Any ratio",
+      "No ratio at all"
+     ],
+     "a": 0,
+     "re": "Think of water from a well and from rain.",
+     "q_te": "సమ్మేళనంలో మూలకాలు ఎలా ఉంటాయి?",
+     "o_te": [
+      "స్థిర నిష్పత్తిలో",
+      "ఏ నిష్పత్తిలోనైనా",
+      "నిష్పత్తే లేకుండా"
+     ],
+     "re_te": "బావి నీరు, వాన నీరు గుర్తు చేసుకో."
+    },
+    {
+     "q": "Which gas is the largest part of air?",
+     "o": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide"
+     ],
+     "a": 0,
+     "re": "It is not the one we breathe in to live.",
+     "q_te": "గాలిలో ఎక్కువ భాగం ఏ వాయువు?",
+     "o_te": [
+      "నత్రజని",
+      "ఆక్సిజన్",
+      "కార్బన్ డైఆక్సైడ్"
+     ],
+     "re_te": "మనం బతకడానికి పీల్చుకునే వాయువు కాదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: dry air is about 78 parts nitrogen and 21 parts oxygen in every 100.",
+     "te": "పుస్తకం దాటి: పొడి గాలిలో ప్రతి 100 భాగాల్లో నత్రజని సుమారు 78, ఆక్సిజన్ 21.",
+     "b": [
+      "≈ 78 · 21"
+     ]
+    }
+   ]
+  }
+ ]
+}
