@@ -38,14 +38,16 @@ CV.who=s=>Math.floor(Math.max(0,s-1)/60)%4;
 CV.line=s=>{const m=Math.floor(s/60),v=CV.v[CV.who(s)];return v.who+' · '+v.lang+(m?' · '+m+' min over':'')};
 const quiet=()=>{try{if(speechSynthesis.speaking&&!(CV.run&&CV.run.own>Date.now()))return true}catch(e){}const v=(getNav()||{}).v;return (CV.run&&CV.run.w==='timer'&&/^(talk|hw|hwItem|class|routine)/.test(v||''))};
 CV.on=w=>CV.ready&&!off(w);
-CV.start=function(w,t0,show,max){CV.stop();const r=CV.run={w:w,t0:t0,next:Math.floor((Date.now()-t0)/1000)+1,shown:-1,src:[],show:show};try{ctx()}catch(e){}
+CV.start=function(w,t0,show,max){CV.stop();if(!CV.ready&&!CV.none&&typeof BOOT!=='undefined'&&BOOT)CV.ensure();const r=CV.run={w:w,t0:t0,next:Math.floor((Date.now()-t0)/1000)+1,shown:-1,src:[],show:show};try{ctx()}catch(e){}
  r.i=setInterval(()=>{if(w==='routine'&&!document.getElementById('rtCount')){CV.stop();try{clearInterval(RT.timer);RT.audio&&RT.audio.pause()}catch(e){}return}const el=Date.now()-t0,s=Math.floor(el/1000);
-  if(s!==r.shown){r.shown=s;show(CV.num(s),s)}
+  if(s!==r.shown){r.shown=s;show(CV.num(s),s);if(!CV.ready&&w==='timer'&&s>0&&!off(w)&&!/^(talk|hw|hwItem|class|routine)/.test((getNav()||{}).v||''))try{const k=CV.num(s),m=s/60,u=new SpeechSynthesisUtterance(k===60?m+(m===1?' minute over':' minutes over'):String(k));u.lang='en-IN';u.rate=k===60?1.15:1.25;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
   if(r.next<=s)r.next=s+1;                                           // came back from the background: carry on with the right number
   if(CV.ready&&(!max||r.next<=max)&&(w==='test'||!off(w))&&r.next*1000-el<260){const nn=r.next,k=CV.num(nn),vi=CV.who(nn),wait=(nn*1000-el)/1000;r.next++;if(k===60&&nn>240){if(w==='timer'&&!quiet())try{const u=new SpeechSynthesisUtterance((nn/60)+' minutes over');u.lang='en-IN';u.rate=1.15;r.own=Date.now()+1900;speechSynthesis.speak(u)}catch(e){}}else if(!quiet())try{const c=ctx();r.src=r.src.slice(-2);r.src.push(play(k,c.currentTime+wait,vi))}catch(e){}}},40);return r};
 CV.stop=function(w){const r=CV.run;if(!r||(w&&r.w!==w))return;clearInterval(r.i);r.src.forEach(s=>{try{s.stop()}catch(e){}});CV.run=null};
 CV.btn=w=>CV.ready?`<button class="ghost" style="width:100%;margin-top:8px" onclick="CV.flip('${w}',this)">${off(w)?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'}</button>`:'';
 CV.flip=function(w,b){const o=!off(w);try{localStorage.setItem('ydCVoff_'+w,o?'1':'0')}catch(e){}if(o&&CV.run)CV.run.src.forEach(s=>{try{s.stop()}catch(e){}});if(b)b.textContent=o?'🔇 Counting voice is off – tap to turn on':'🔊 Counting voice is on – tap to turn off'};
+/* internet is back, or YD is opened again → bring the voices if they are still missing */
+const again=()=>{if(!CV.ready&&!CV.none&&typeof BOOT!=='undefined'&&BOOT)CV.ensure()};window.addEventListener('online',again);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')again()});
 document.addEventListener('pointerdown',()=>{if(CV.ready)try{ctx()}catch(e){}},{passive:true});
 let tries=0;(function go(){if(typeof BOOT!=='undefined'&&BOOT)return CV.ensure();if(tries++<60)setTimeout(go,1000)})();
 })();
