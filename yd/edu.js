@@ -50,7 +50,7 @@ async function eduIdx(){if(EDUIX)return EDUIX;const r=await fetch('edu/index.jso
 async function eduCh(id){if(EDUL[id])return EDUL[id];const r=await fetch('edu/l/'+id+'.json?v='+encodeURIComponent(APPVER));if(!r.ok)throw 0;return EDUL[id]=await r.json()}
 function eduSt(){try{return JSON.parse(localStorage.getItem('ydEdu_'+CHILD.id)||'{}')}catch(e){return{}}}
 function eduSave(o){try{localStorage.setItem('ydEdu_'+CHILD.id,JSON.stringify(o))}catch(e){}}
-function eduMyCl(){const c=String((CHILD&&(CHILD.cls||CHILD.class||CHILD.grade))||'').toLowerCase();if(/ukg/.test(c))return 'ukg';if(/lkg|nursery|pre/.test(c))return 'lkg';const n=parseInt(c.replace(/\D/g,''),10);return n>=1&&n<=10?'c'+n:(CHILD&&CHILD.id==='ditya'?'lkg':'c4')}
+function eduMyCl(){const c=String((CHILD&&(CHILD.cls||CHILD.class||CHILD.grade))||'').toLowerCase();if(/ukg/.test(c))return 'ukg';if(/nursery|^nur|playgroup/.test(c)&&EDUIX&&EDUIX.classes.some(x=>x.id==='nur'))return 'nur';if(/lkg|nur|pre|play/.test(c))return 'lkg';const n=parseInt(c.replace(/\D/g,''),10);return n>=1&&n<=10?'c'+n:(CHILD&&CHILD.id==='ditya'?'lkg':'c4')}
 function eduFind(id){for(const c of EDUIX.ch){const k=c.ls.findIndex(l=>l.id===id);if(k>=0)return{c,k}}return null}
 function eduClN(cl){const c=(EDUIX.classes||[]).find(x=>x.id===cl);return c?c.n:cl}
 function eduSjOf(cl,sj){return (EDUIX.subj[cl]||[]).find(s=>s.id===sj)||{n:sj,ic:'📘'}}
@@ -67,7 +67,7 @@ async function openEdu(cl,q){if(CHILD&&typeof RESTING!=='undefined'&&RESTING[CHI
  const chips=ix.classes.map(c=>`<button class="${c.id===cl?'on':''}" onclick="openEdu('${c.id}')">${esc(c.n)}</button>`).join('');
  const rows=(ix.subj[cl]||[]).map(s=>{const chs=ix.ch.filter(c=>c.cl===cl&&c.sj===s.id),nl=chs.reduce((a,c)=>a+c.ls.length,0),nd=chs.reduce((a,c)=>a+c.ls.filter(l=>done[l.id]).length,0);
   return `<button class="eduRow${nl?'':' off'}" ${nl?`onclick="openEduSubj('${cl}','${s.id}')"`:''}><span class="ic">${s.ic}</span><span>${esc(eT(s.n,s.n_te))}<small>${nl?`${chs.length} ${chs.length>1?eT('chapters','అధ్యాయాలు'):eT('chapter','అధ్యాయం')} · ${nl} ${eT('lessons','పాఠాలు')}${nd?` · ✅ ${nd}`:''}`:eT('Coming soon','త్వరలో')}</small></span></button>`}).join('');
- render(`<b style="font-size:22px">🎓 ${eT('Education','చదువు')}</b>${(cl==='lkg'||cl==='ukg')?lLangSeg(`openEdu('${cl}')`):''}
+ render(`<b style="font-size:22px">🎓 ${eT('Education','చదువు')}</b>${/^(nur|lkg|ukg)$/.test(cl)?lLangSeg(`openEdu('${cl}')`):''}
  <input id="eduQ" class="eduSearch" type="search" placeholder="🔍 ${eT('Search: percentage, magnet, LCM …','వెతుకు …')}" value="${esc(q||'')}" oninput="eduSearchRun(this.value)">
  <div id="eduRes"></div><div id="eduMain">${cont}<div class="eduChips" id="eduChips">${chips}</div>${rows}</div>`,true);
  setTimeout(()=>{const o=document.querySelector('#eduChips .on');if(o)o.scrollIntoView({inline:'center',block:'nearest'})},50);
