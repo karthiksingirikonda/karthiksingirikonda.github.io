@@ -1,0 +1,635 @@
+{
+ "id": "c6-elec-r13-6",
+ "ls": [
+  {
+   "id": "c6-r13-6e1",
+   "t": "A two-pin plug works both ways – why not a cell?",
+   "t_te": "రెండు పిన్నుల ప్లగ్ ఎటు పెట్టినా పనిచేస్తుంది – సెల్ ఎందుకు కాదు?",
+   "kw": "alternating current direct current ac dc 50 hertz plug cell direction class 6 electronics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, a cell must face the right way. But a *two-pin plug* works either way round! 🔌",
+     "te": "అన్నా, సెల్ సరైన వైపే పెట్టాలి. కానీ *రెండు పిన్నుల ప్లగ్* ఎటు పెట్టినా పనిచేస్తుంది! 🔌",
+     "b": [
+      "cell ➕➖  plug ↔️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A cell pushes current *one way only*. That is *DC*, direct current.",
+     "te": "సెల్ కరెంటును *ఒకే వైపు* నెడుతుంది. దాన్ని *DC* (direct current, ఏకముఖ ప్రవాహం) అంటారు.",
+     "b": [
+      "DC →"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Home sockets give *AC*, alternating current. It *keeps changing direction*, back and forth.",
+     "te": "ఇంటి సాకెట్లలో *AC* (alternating current, ఏకాంతర ప్రవాహం) ఉంటుంది. అది *ముందుకూ వెనక్కూ దిశ మారుస్తూ* ఉంటుంది.",
+     "b": [
+      "AC ↔️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How fast?",
+     "te": "ఎంత వేగంగా?"
+    },
+    {
+     "w": "b",
+     "en": "In India it makes *50 full back-and-forth rounds a second*, so it changes direction *100 times* a second! So turning a two-pin plug round changes nothing for such things.",
+     "te": "మన దేశంలో సెకనుకు *50 సార్లు ముందుకూ వెనక్కూ* తిరుగుతుంది, అంటే సెకనుకు *100 సార్లు* దిశ మారుతుంది! అందుకే ఇలాంటి వాటికి రెండు పిన్నుల ప్లగ్ తిప్పి పెట్టినా తేడా ఉండదు.",
+     "b": [
+      "50 × 2 = 100"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Danger: socket electricity can badly hurt. Only *grown-ups* handle plugs and sockets. ⚠️",
+     "te": "ప్రమాదం: సాకెట్ కరెంటు తీవ్రంగా గాయపరుస్తుంది. ప్లగ్గులు, సాకెట్లు *పెద్దవాళ్ళే* పట్టుకోవాలి. ⚠️",
+     "b": [
+      "grown-ups only ⚠️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *DC: one direction. AC: always changing!* ↔️",
+     "te": "ట్రిక్: *DC ఒకే దిశ, AC దిశ మారుతూనే ఉంటుంది!* ↔️",
+     "b": [
+      "DC →  AC ↔️"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Current from a cell is…",
+     "o": [
+      "DC, one way",
+      "AC, to and fro",
+      "not a current at all"
+     ],
+     "a": 0,
+     "re": "A cell has fixed plus and minus ends.",
+     "q_te": "సెల్ నుంచి వచ్చే కరెంటు…",
+     "o_te": [
+      "DC, ఒకే వైపు",
+      "AC, ముందుకూ వెనక్కూ",
+      "అసలు కరెంటే కాదు"
+     ],
+     "re_te": "సెల్‌కు ప్లస్, మైనస్ చివరలు స్థిరంగా ఉంటాయి."
+    },
+    {
+     "q": "How many back-and-forth rounds a second in India?",
+     "o": [
+      "50",
+      "10",
+      "200"
+     ],
+     "a": 0,
+     "re": "It was said just after \"How fast?\".",
+     "q_te": "భారతదేశంలో సెకనుకు ఎన్నిసార్లు ముందుకూ వెనక్కూ?",
+     "o_te": [
+      "50",
+      "10",
+      "200"
+     ],
+     "re_te": "\"ఎంత వేగంగా?\" తర్వాత చెప్పింది గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Who should plug in an iron or heater?",
+     "o": [
+      "a grown-up",
+      "a small child",
+      "a child with wet hands"
+     ],
+     "a": 0,
+     "re": "Think about safety.",
+     "q_te": "ఇస్త్రీ పెట్టె, హీటర్ ప్లగ్ ఎవరు పెట్టాలి?",
+     "o_te": [
+      "పెద్దవాళ్ళు",
+      "చిన్న పిల్లలు",
+      "తడి చేతుల పిల్లలు"
+     ],
+     "re_te": "భద్రత గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Chargers change the AC of the socket into DC for your phone or tablet. 🔋",
+     "te": "ఛార్జర్లు సాకెట్‌లోని AC ని ఫోన్‌కు, టాబ్‌కు కావలసిన DC గా మారుస్తాయి. 🔋",
+     "b": [
+      "AC → DC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6e2",
+   "t": "Why does the toy ask for 4 cells, not 1?",
+   "t_te": "బొమ్మ 4 సెల్స్ ఎందుకు అడుగుతుంది, 1 ఎందుకు చాలదు?",
+   "kw": "cells in series voltage adds 1.5 volt battery toy class 6 electronics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the toy car wants *four* cells. Is one too lazy? 🚗",
+     "te": "అన్నా, బొమ్మ కారుకు *నాలుగు* సెల్స్ కావాలట. ఒక్కటి చాలదా? 🚗",
+     "b": [
+      "4 cells? 🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "One common pencil cell gives about *1.5 volts* (V). Volts tell how hard it *pushes* the current.",
+     "te": "మామూలు పెన్సిల్ సెల్ సుమారు *1.5 వోల్టులు* (V) ఇస్తుంది. వోల్టు అంటే కరెంటును ఎంత బలంగా *నెడుతుందో* చెప్పే కొలత.",
+     "b": [
+      "1 cell = 1.5 V"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put 4 in a row, plus touching minus, and the pushes *add*: 1.5 × 4 = 6 V.",
+     "te": "4 సెల్స్‌ను ప్లస్‌కు మైనస్ తగిలేలా వరుసగా పెడితే నెట్టుడు *కలుస్తుంది*: 1.5 × 4 = 6 V.",
+     "b": [
+      "1.5 × 4 = 6 V"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The holder looks zig-zag, not one straight line.",
+     "te": "హోల్డర్‌లో సెల్స్ ఒకే సరళ వరుసలో లేకుండా అటూ ఇటూ ఉన్నాయే."
+    },
+    {
+     "w": "b",
+     "en": "Metal strips join them inside, so they are *still in one chain*. This is called *series*.",
+     "te": "లోపల లోహపు పట్టీలు కలుపుతాయి, కాబట్టి అవి *ఒకే గొలుసులో* ఉన్నట్టే. దీన్ని *సిరీస్* (series) అంటారు.",
+     "b": [
+      "series 🔗"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Never use more cells than the toy asks: it may get hot and spoil. A grown-up helps with cells.",
+     "te": "బొమ్మ అడిగినదానికన్నా ఎక్కువ సెల్స్ పెట్టకు: వేడెక్కి పాడవవచ్చు. సెల్స్ విషయంలో పెద్దవాళ్ళ సాయం తీసుకో.",
+     "b": [
+      "only as asked ✅"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *In a chain, volts add!* ➕",
+     "te": "ట్రిక్: *గొలుసులో వోల్టులు కలుస్తాయి!* ➕",
+     "b": [
+      "series: add"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Two 1.5 V cells in series give…",
+     "o": [
+      "3 V",
+      "1.5 V",
+      "6 V"
+     ],
+     "a": 0,
+     "re": "Count one push for each cell.",
+     "q_te": "సిరీస్‌లో రెండు 1.5 V సెల్స్ ఇచ్చేది…",
+     "o_te": [
+      "3 V",
+      "1.5 V",
+      "6 V"
+     ],
+     "re_te": "ప్రతి సెల్ నెట్టుడు ఒకసారి లెక్కించు."
+    },
+    {
+     "q": "In series, cells are joined…",
+     "o": [
+      "plus to minus, in a chain",
+      "plus to plus everywhere",
+      "without any metal"
+     ],
+     "a": 0,
+     "re": "Think of a queue all facing one way.",
+     "q_te": "సిరీస్‌లో సెల్స్ ఎలా కలుపుతారు?",
+     "o_te": [
+      "ప్లస్‌కు మైనస్, గొలుసులా",
+      "అన్నిచోట్లా ప్లస్‌కు ప్లస్",
+      "ఏ లోహమూ లేకుండా"
+     ],
+     "re_te": "అందరూ ఒకే వైపు చూస్తున్న క్యూ ఊహించు."
+    },
+    {
+     "q": "Volts measure the…",
+     "o": [
+      "push that drives current",
+      "weight of the cell",
+      "length of the wire"
+     ],
+     "a": 0,
+     "re": "Remember what the 1.5 V of one cell tells us.",
+     "q_te": "వోల్ట్ దేన్ని కొలుస్తుంది?",
+     "o_te": [
+      "కరెంటును నడిపే నెట్టుడు",
+      "సెల్ బరువు",
+      "తీగ పొడవు"
+     ],
+     "re_te": "ఒక సెల్‌లోని 1.5 V మనకు ఏం చెబుతుందో గుర్తు తెచ్చుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Used cells should not go in fire or ordinary waste; give them for e-waste collection. ♻️",
+     "te": "వాడేసిన సెల్స్ నిప్పులో, మామూలు చెత్తలో వేయకూడదు; ఈ-వేస్ట్ సేకరణకు ఇవ్వాలి. ♻️",
+     "b": [
+      "e-waste ♻️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6e3",
+   "t": "Left ear hears a drum, right ear a flute – how?",
+   "t_te": "ఎడమ చెవిలో డప్పు, కుడి చెవిలో పిల్లనగ్రోవి – ఎలా?",
+   "kw": "stereo two channels earphones left right sound recording class 6 electronics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, in one song the drum is in my *left* ear and the flute in my *right*! 🎧",
+     "te": "అన్నా, ఒక పాటలో డప్పు నా *ఎడమ* చెవిలో, పిల్లనగ్రోవి *కుడి* చెవిలో! 🎧",
+     "b": [
+      "L 🥁  R 🎶"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The song carries *two sound tracks* at once: one for left, one for right. This is *stereo*.",
+     "te": "పాటలో ఒకేసారి *రెండు సౌండ్ ట్రాక్‌లు* (channels) ఉంటాయి: ఒకటి ఎడమకు, ఒకటి కుడికి. దీన్ని *స్టీరియో* (stereo) అంటారు.",
+     "b": [
+      "2 channels = stereo"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each earbud has its *own tiny speaker* and gets its own signal.",
+     "te": "ప్రతి ఇయర్‌బడ్‌లో *సొంత చిన్న స్పీకర్* ఉంటుంది, దానికి సొంత సంకేతం వస్తుంది.",
+     "b": [
+      "L speaker  R speaker"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why bother with two?",
+     "te": "రెండు ఎందుకు?"
+    },
+    {
+     "w": "b",
+     "en": "Your brain uses two ears to judge *direction*. So stereo makes players seem to sit in *different places*.",
+     "te": "మెదడు రెండు చెవులతో *దిశ* అంచనా వేస్తుంది. అందుకే స్టీరియోలో వాయించేవాళ్ళు *వేర్వేరు చోట్ల* కూర్చున్నట్టు అనిపిస్తుంది.",
+     "b": [
+      "direction 🧭"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Keep the volume low and take breaks: loud sound can harm hearing for good.",
+     "te": "శబ్దం తక్కువగా ఉంచు, మధ్యలో విరామం ఇవ్వు: పెద్ద శబ్దం వినికిడిని శాశ్వతంగా దెబ్బతీస్తుంది.",
+     "b": [
+      "low volume 🔉"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Two ears, two tracks!* 🎧",
+     "te": "ట్రిక్: *రెండు చెవులు, రెండు ట్రాక్‌లు!* 🎧",
+     "b": [
+      "2 ears, 2 tracks"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Stereo sound has…",
+     "o": [
+      "two channels",
+      "only one channel",
+      "no signal"
+     ],
+     "a": 0,
+     "re": "Think why left and right can sound different.",
+     "q_te": "స్టీరియో శబ్దంలో ఉండేవి…",
+     "o_te": [
+      "రెండు ఛానెళ్ళు",
+      "ఒక్క ఛానెలే",
+      "సంకేతమే లేదు"
+     ],
+     "re_te": "ఎడమ, కుడి వేరుగా ఎందుకు వినిపించగలవో ఆలోచించు."
+    },
+    {
+     "q": "Two ears help the brain judge…",
+     "o": [
+      "direction",
+      "colour",
+      "smell"
+     ],
+     "a": 0,
+     "re": "Think of someone calling from one side.",
+     "q_te": "రెండు చెవులు మెదడుకు దేన్ని అంచనా వేయడంలో సాయపడతాయి?",
+     "o_te": [
+      "దిశ",
+      "రంగు",
+      "వాసన"
+     ],
+     "re_te": "పక్కనుంచి ఎవరో పిలవడం ఊహించు."
+    },
+    {
+     "q": "A safe habit with earphones is…",
+     "o": [
+      "low volume with breaks",
+      "full volume all day",
+      "sleeping with loud music"
+     ],
+     "a": 0,
+     "re": "Which habit is kind to your ears?",
+     "q_te": "ఇయర్‌ఫోన్లతో మంచి అలవాటు…",
+     "o_te": [
+      "తక్కువ శబ్దం, మధ్యలో విరామం",
+      "రోజంతా పూర్తి శబ్దం",
+      "పెద్ద పాటలతో నిద్ర"
+     ],
+     "re_te": "ఏ అలవాటు నీ చెవులకు మేలు చేస్తుంది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "If one side of a stereo plug is loose, some parts of a song seem to disappear! 🎶",
+     "te": "స్టీరియో ప్లగ్‌లో ఒక వైపు సరిగ్గా తగలకపోతే పాటలో కొన్ని భాగాలు మాయమైనట్టు ఉంటుంది! 🎶",
+     "b": [
+      "one side lost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6e4",
+   "t": "The mixer stopped by itself – is it broken?",
+   "t_te": "మిక్సీ దానంతట అదే ఆగిపోయింది – పాడైందా?",
+   "kw": "mixer grinder overload protector reset button motor heating safety class 6 electronics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, Amma was grinding hard chutney and the mixer *stopped*. Broken? 😟",
+     "te": "అన్నా, అమ్మ గట్టి పచ్చడి రుబ్బుతుంటే మిక్సీ *ఆగిపోయింది*. పాడైందా? 😟",
+     "b": [
+      "stopped! 😟"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Maybe not. Many mixers have an *overload protector*, often a small button *under the base*.",
+     "te": "కాకపోవచ్చు. చాలా మిక్సీల్లో *ఓవర్‌లోడ్ రక్షణ* (overload protector) ఉంటుంది, తరచుగా *అడుగున* చిన్న బటన్.",
+     "b": [
+      "overload button"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A struggling motor draws *more current* and gets hot. The protector *cuts the power* before the motor burns.",
+     "te": "కష్టపడే మోటార్ *ఎక్కువ కరెంటు* లాగి వేడెక్కుతుంది. మోటార్ కాలకముందే రక్షణ *కరెంటు ఆపేస్తుంది*.",
+     "b": [
+      "heavy load → heat → cut"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then what should Amma do?",
+     "te": "మరి అమ్మ ఏం చేయాలి?"
+    },
+    {
+     "w": "b",
+     "en": "A grown-up *switches off, unplugs*, waits for it to cool, removes some load, then presses the button.",
+     "te": "పెద్దవాళ్ళు *స్విచ్ ఆపి, ప్లగ్ తీసి*, చల్లారేదాకా ఆగి, లోపలి పదార్థం కొంత తీసి, అప్పుడు బటన్ నొక్కాలి.",
+     "b": [
+      "off → cool → less → press"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Never turn a mixer over or touch its jar while it is plugged in. ⚠️ You only watch: a grown-up handles it.",
+     "te": "ప్లగ్‌లో ఉండగా మిక్సీని తిప్పకు, జార్‌ను తాకకు. ⚠️ నువ్వు చూడు మాత్రమే: పెద్దవాళ్ళే దాన్ని పట్టుకోవాలి.",
+     "b": [
+      "unplug first ⚠️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Too much work, too much heat, take a break!* 🛑",
+     "te": "ట్రిక్: *పని ఎక్కువ, వేడి ఎక్కువ, విరామం ఇవ్వు!* 🛑",
+     "b": [
+      "load → heat → rest"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The overload protector saves the…",
+     "o": [
+      "motor",
+      "chutney taste",
+      "kitchen floor"
+     ],
+     "a": 0,
+     "re": "Which part gets hot?",
+     "q_te": "ఓవర్‌లోడ్ రక్షణ దేన్ని కాపాడుతుంది?",
+     "o_te": [
+      "మోటార్",
+      "పచ్చడి రుచి",
+      "వంటింటి నేల"
+     ],
+     "re_te": "ఏ భాగం వేడెక్కుతుందో ఆలోచించు."
+    },
+    {
+     "q": "Before pressing the button, a grown-up should…",
+     "o": [
+      "unplug and let it cool",
+      "add more to the jar",
+      "keep it switched on"
+     ],
+     "a": 0,
+     "re": "Make it safe first.",
+     "q_te": "బటన్ నొక్కే ముందు పెద్దవాళ్ళు ఏం చేయాలి?",
+     "o_te": [
+      "ప్లగ్ తీసి చల్లారనివ్వాలి",
+      "జార్‌లో ఇంకా వేయాలి",
+      "స్విచ్ ఆన్‌లోనే ఉంచాలి"
+     ],
+     "re_te": "ముందు సురక్షితం చేయాలి."
+    },
+    {
+     "q": "Why did it stop?",
+     "o": [
+      "the motor was working too hard",
+      "the socket felt sleepy",
+      "the jar was too clean"
+     ],
+     "a": 0,
+     "re": "The chutney was hard to grind.",
+     "q_te": "అది ఎందుకు ఆగింది?",
+     "o_te": [
+      "మోటార్ మరీ కష్టపడింది",
+      "సాకెట్‌కు నిద్ర వచ్చింది",
+      "జార్ మరీ శుభ్రంగా ఉంది"
+     ],
+     "re_te": "పచ్చడి రుబ్బడం కష్టంగా ఉంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The same idea, cutting power before harm, is used in many home machines. 🛡️",
+     "te": "హాని జరగకముందే కరెంటు ఆపే ఇదే ఆలోచన ఇంట్లోని చాలా యంత్రాల్లో వాడతారు. 🛡️",
+     "b": [
+      "cut before harm 🛡️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6e5",
+   "t": "Sunglasses on, screen turns black – why?",
+   "t_te": "చలువ కళ్ళద్దాలు పెట్టుకుంటే తెర నల్లగా – ఎందుకు?",
+   "kw": "polarised sunglasses lcd screen dark rotate polarisation light class 6 electronics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I wore *polarised sunglasses*, tilted the calculator, and it went *black*! 🕶️",
+     "te": "అన్నా, *పోలరైజ్డ్* (polarised) చలువ కళ్ళద్దాలు పెట్టి కాలిక్యులేటర్ వంచితే తెర *నల్లగా* అయింది! 🕶️",
+     "b": [
+      "screen ⬛ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Nothing broke. Light is a wave, and it can wiggle in many directions.",
+     "te": "ఏమీ పాడవలేదు. కాంతి ఒక తరంగం, అది అనేక దిశల్లో కంపించగలదు.",
+     "b": [
+      "light wiggles ↕️↔️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *polariser* is like a comb: it lets through the wiggle in *one direction* only.",
+     "te": "*పోలరైజర్* (polariser) దువ్వెన లాంటిది: *ఒక్క దిశ* కంపనాన్నే దాటనిస్తుంది.",
+     "b": [
+      "one direction only"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many screens, like *LCD* ones, send out such one-direction light. Polarised glasses are a second comb.",
+     "te": "*LCD* లాంటి చాలా తెరలు ఇలాంటి ఒకే దిశ కాంతినే పంపుతాయి. పోలరైజ్డ్ కళ్ళద్దాలు రెండో దువ్వెన.",
+     "b": [
+      "screen 🔲 + glasses 🕶️"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So turning changes it?",
+     "te": "అంటే తిప్పితే మారుతుందా?"
+    },
+    {
+     "w": "b",
+     "en": "Yes! When the two directions *cross* at a right angle, almost no light passes. Turn back and it returns.",
+     "te": "అవును! రెండు దిశలు *లంబకోణంలో అడ్డంగా* ఉంటే కాంతి దాదాపు దాటదు. తిరిగి తిప్పితే మళ్ళీ కనిపిస్తుంది.",
+     "b": [
+      "cross = dark ✚"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Crossed combs, closed door!* ✚",
+     "te": "ట్రిక్: *దువ్వెనలు అడ్డంగా ఉంటే దారి మూసుకుంటుంది!* ✚",
+     "b": [
+      "cross → dark"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A polariser lets through…",
+     "o": [
+      "one direction of wiggle",
+      "only red light",
+      "all sound"
+     ],
+     "a": 0,
+     "re": "Remember why only some of the light gets past.",
+     "q_te": "పోలరైజర్ దేన్ని దాటనిస్తుంది?",
+     "o_te": [
+      "ఒకే దిశ కంపనం",
+      "ఎరుపు కాంతి మాత్రమే",
+      "శబ్దమంతా"
+     ],
+     "re_te": "కొంత కాంతే ఎందుకు దాటుతుందో గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "The screen looks darkest when the two directions are…",
+     "o": [
+      "at a right angle",
+      "exactly the same",
+      "both switched off"
+     ],
+     "a": 0,
+     "re": "Picture the second comb being turned. When is the way most shut?",
+     "q_te": "రెండు దిశలు ఎలా ఉంటే తెర అత్యంత నల్లగా ఉంటుంది?",
+     "o_te": [
+      "లంబకోణంలో",
+      "అచ్చం ఒకేలా",
+      "రెండూ ఆఫ్ చేసి"
+     ],
+     "re_te": "రెండో దువ్వెనను తిప్పుతున్నట్టు ఊహించు. దారి ఎప్పుడు ఎక్కువగా మూసుకుంటుంది?"
+    },
+    {
+     "q": "To see it again you can…",
+     "o": [
+      "turn the screen or your head",
+      "shout at the screen",
+      "wash the calculator"
+     ],
+     "a": 0,
+     "re": "Think what made it go dark in the first place.",
+     "q_te": "మళ్ళీ చూడాలంటే ఏం చేయవచ్చు?",
+     "o_te": [
+      "తెరను లేదా తలను తిప్పవచ్చు",
+      "తెర మీద అరవవచ్చు",
+      "కాలిక్యులేటర్ కడగవచ్చు"
+     ],
+     "re_te": "అసలు అది ఎందుకు నల్లబడిందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Never look at the Sun, even with sunglasses. ☀️⚠️",
+     "te": "కళ్ళద్దాలు పెట్టుకున్నా సూర్యుడి వైపు ఎప్పుడూ చూడకు. ☀️⚠️",
+     "b": [
+      "never at the Sun ⚠️"
+     ]
+    }
+   ]
+  }
+ ]
+}

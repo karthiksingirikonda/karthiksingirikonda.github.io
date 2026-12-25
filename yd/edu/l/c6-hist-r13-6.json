@@ -1,0 +1,612 @@
+{
+ "id": "c6-hist-r13-6",
+ "ls": [
+  {
+   "id": "c6-r13-6h1",
+   "t": "Far-apart old towns, bricks of one shape – why?",
+   "t_te": "దూర దూరంగా ఉన్న పాత పట్టణాలు, ఒకే ఆకారం ఇటుకలు – ఎందుకు?",
+   "kw": "harappa indus bricks ratio 1 2 4 standard size planning class 6 history",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, old Indus towns were far apart. Yet their bricks have the *same shape*! 🧱",
+     "te": "అన్నా, పాత సింధు పట్టణాలు దూర దూరంగా ఉండేవి. అయినా వాటి ఇటుకల *ఆకారం ఒకటే*! 🧱",
+     "b": [
+      "same shape? 🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many are about *7 cm* high, *14 cm* wide and *28 cm* long. That is *1 : 2 : 4*.",
+     "te": "చాలా ఇటుకలు సుమారు *7 సెం.మీ.* ఎత్తు, *14 సెం.మీ.* వెడల్పు, *28 సెం.మీ.* పొడవు. అంటే *1 : 2 : 4*.",
+     "b": [
+      "7 : 14 : 28",
+      "= 1 : 2 : 4"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why is that shape so handy?",
+     "te": "ఆ ఆకారం ఎందుకంత ఉపయోగం?"
+    },
+    {
+     "w": "b",
+     "en": "Two widths make one length: 14 + 14 = 28. So bricks laid long-way and cross-way *fit together* with no odd gaps.",
+     "te": "రెండు వెడల్పులు కలిస్తే ఒక పొడవు: 14 + 14 = 28. కాబట్టి ఇటుకలను నిలువుగా, అడ్డంగా పేర్చినా *చక్కగా అమరిపోతాయి*.",
+     "b": [
+      "14 + 14 = 28"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Joints in one layer get covered by the next, so the wall is *strong*. A shared shape also hints that people *agreed on rules*.",
+     "te": "ఒక వరుసలోని కీళ్ళను పై వరుస కప్పేస్తుంది, అందుకే గోడ *గట్టిగా* ఉంటుంది. ఒకే ఆకారం, ప్రజలు *ఒక పద్ధతిని పాటించారని* సూచిస్తుంది.",
+     "b": [
+      "cover the joints"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *1, 2, 4 – each is double the one before!* 🧱",
+     "te": "ట్రిక్: *1, 2, 4 – ప్రతిదీ ముందుదానికి రెండింతలు!* 🧱",
+     "b": [
+      "1 → 2 → 4"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A brick is 7 cm high. In 1 : 2 : 4, how long is it?",
+     "o": [
+      "28 cm",
+      "14 cm",
+      "21 cm"
+     ],
+     "a": 0,
+     "re": "Compare the height part of the ratio with the length part.",
+     "q_te": "ఇటుక ఎత్తు 7 సెం.మీ. 1 : 2 : 4 నిష్పత్తి (ratio) లో దాని పొడవు ఎంత?",
+     "o_te": [
+      "28 సెం.మీ.",
+      "14 సెం.మీ.",
+      "21 సెం.మీ."
+     ],
+     "re_te": "నిష్పత్తిలో ఎత్తు భాగాన్ని, పొడవు భాగాన్ని పోల్చి చూడు."
+    },
+    {
+     "q": "Why does this shape help a builder?",
+     "o": [
+      "the bricks fit together neatly",
+      "the bricks become lighter than air",
+      "the bricks need no baking or drying"
+     ],
+     "a": 0,
+     "re": "Think about laying them both ways.",
+     "q_te": "ఈ ఆకారం కట్టేవారికి ఎలా సహాయపడుతుంది?",
+     "o_te": [
+      "ఇటుకలు చక్కగా అమరుతాయి",
+      "ఇటుకలు గాలి కంటే తేలికవుతాయి",
+      "ఇటుకలు కాల్చక్కర్లేదు, ఆరబెట్టక్కర్లేదు"
+     ],
+     "re_te": "రెండు రకాలుగా పేర్చడం గురించి ఆలోచించు."
+    },
+    {
+     "q": "Same brick shape in far towns hints at…",
+     "o": [
+      "shared rules",
+      "one single brick-maker for all",
+      "towns with no people"
+     ],
+     "a": 0,
+     "re": "Think how far apart the towns were.",
+     "q_te": "దూర పట్టణాల్లో ఒకే ఇటుక ఆకారం ఏమి సూచిస్తుంది?",
+     "o_te": [
+      "అందరూ పాటించిన పద్ధతి",
+      "అందరికీ ఇటుకలు చేసే మనిషి ఒక్కడే",
+      "మనుషులు లేని పట్టణాలు"
+     ],
+     "re_te": "ఆ పట్టణాలు ఎంత దూరంగా ఉండేవో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Look at a brick wall on your street: can you spot the long sides and the short ends? 👀",
+     "te": "మీ వీధిలో ఇటుక గోడ చూడు: పొడవు వైపులు, పొట్టి చివరలు కనిపిస్తాయా? 👀",
+     "b": [
+      "spot them 👀"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6h2",
+   "t": "No king! Then who decided things?",
+   "t_te": "రాజు లేడు! మరి నిర్ణయాలు ఎవరివి?",
+   "kw": "gana sangha old republics assembly discussion vote sixth century class 6 history civics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, in old stories every land has a king. 👑 Was it always so?",
+     "te": "అన్నా, పాత కథల్లో ప్రతి రాజ్యానికీ ఒక రాజు ఉంటాడు. 👑 ఎప్పుడూ అలాగేనా?",
+     "b": [
+      "only kings? 🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No! About *2,500 years ago* some lands in north India were *ganas* or *sanghas*. A group ruled, not one king.",
+     "te": "కాదు! సుమారు *2,500 ఏళ్ళ క్రితం* ఉత్తర భారతంలో కొన్ని రాజ్యాలు *గణాలు* లేదా *సంఘాలు*. ఒక్క రాజు కాదు, ఒక బృందం పాలించేది.",
+     "b": [
+      "gana / sangha"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How can a whole group decide?",
+     "te": "ఒక బృందం మొత్తం ఎలా నిర్ణయిస్తుంది?"
+    },
+    {
+     "w": "b",
+     "en": "Members met in an *assembly* (సభ), talked, argued and tried to agree. If they could not, they could *vote*.",
+     "te": "సభ్యులు *సభ* (assembly) లో కలిసి మాట్లాడేవారు, వాదించేవారు, ఒప్పందానికి ప్రయత్నించేవారు. కుదరకపోతే *ఓటు* వేయవచ్చు.",
+     "b": [
+      "meet → talk → decide"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "But not everyone could join. Mostly the men of leading families sat there; *women and workers were left out*.",
+     "te": "కానీ అందరూ చేరలేరు. ఎక్కువగా పెద్ద కుటుంబాల మగవారే కూర్చునేవారు; *ఆడవారు, కూలీలు బయటే* ఉండేవారు.",
+     "b": [
+      "not everyone ✋"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Gana means group: many heads, not one!* 👥",
+     "te": "ట్రిక్: *గణం అంటే గుంపు: ఒక్కరు కాదు, చాలామంది!* 👥",
+     "b": [
+      "gana = group"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who ruled a gana or sangha?",
+     "o": [
+      "a group in an assembly",
+      "one king alone",
+      "a visiting trader"
+     ],
+     "a": 0,
+     "re": "Remember what was different about these lands.",
+     "q_te": "గణం లేదా సంఘాన్ని ఎవరు పాలించేవారు?",
+     "o_te": [
+      "సభలోని ఒక బృందం",
+      "ఒక్క రాజు మాత్రమే",
+      "బయటి నుంచి వచ్చిన వ్యాపారి"
+     ],
+     "re_te": "ఈ రాజ్యాలలో ఉన్న తేడా ఏమిటో గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "What did members do before deciding?",
+     "o": [
+      "discussed",
+      "ran a race",
+      "tossed a coin every time"
+     ],
+     "a": 0,
+     "re": "Think what happens in an assembly.",
+     "q_te": "నిర్ణయానికి ముందు సభ్యులు ఏం చేసేవారు?",
+     "o_te": [
+      "చర్చించేవారు",
+      "పరుగు పందెం పెట్టేవారు",
+      "ప్రతిసారీ నాణెం ఎగరేసేవారు"
+     ],
+     "re_te": "సభలో ఏం జరుగుతుందో ఆలోచించు."
+    },
+    {
+     "q": "How was it different from voting today?",
+     "o": [
+      "many people were left out",
+      "every grown-up could join",
+      "children made all the rules"
+     ],
+     "a": 0,
+     "re": "Remember the last part of the talk.",
+     "q_te": "గణాల పద్ధతికీ ఈనాటి ఓటుకీ తేడా ఏమిటి?",
+     "o_te": [
+      "చాలామందిని బయటే ఉంచేవారు",
+      "ప్రతి పెద్దవారూ చేరేవారు",
+      "నియమాలన్నీ పిల్లలే చేసేవారు"
+     ],
+     "re_te": "మాటల్లోని చివరి భాగం గుర్తు తెచ్చుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Today in India every adult citizen can vote, man or woman, rich or poor. 🗳️",
+     "te": "ఈ రోజు భారతదేశంలో ఆడ, మగ, ధనిక, పేద తేడా లేకుండా ప్రతి వయోజన పౌరుడూ ఓటు వేయవచ్చు. 🗳️",
+     "b": [
+      "all adults 🗳️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6h3",
+   "t": "Before writing – is there no history?",
+   "t_te": "రాత పుట్టకముందు – చరిత్రే లేదా?",
+   "kw": "prehistory history difference writing sources tools bones pictures class 6 history",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, people lived before writing began. So do we know *nothing* about them?",
+     "te": "అన్నా, రాత రాకముందే మనుషులు ఉన్నారు. అంటే వాళ్ళ గురించి మనకు *ఏమీ* తెలియదా?",
+     "b": [
+      "no books 📕❌"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "We know a lot! That time is called *prehistory* (చరిత్ర పూర్వ యుగం). *Things* tell its story.",
+     "te": "చాలా తెలుసు! ఆ కాలాన్ని *చరిత్ర పూర్వ యుగం* (prehistory) అంటారు. దాని కథ *వస్తువులు* చెబుతాయి.",
+     "b": [
+      "prehistory"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Stone tools, ash from old fires, bones, seeds and rock pictures are all *clues*.",
+     "te": "రాతి పనిముట్లు, పాత పొయ్యిల బూడిద, ఎముకలు, గింజలు, రాతిబొమ్మలు అన్నీ *ఆధారాలే*.",
+     "b": [
+      "tools 🪨 bones 🦴"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then what changes when writing comes?",
+     "te": "మరి రాత వచ్చాక ఏం మారింది?"
+    },
+    {
+     "w": "b",
+     "en": "People can leave *names, numbers and their own words*. That time is called *history*.",
+     "te": "మనుషులు *పేర్లు, లెక్కలు, తమ మాటలు* రాసి ఉంచగలరు. ఆ కాలాన్ని *చారిత్రక యుగం* (history) అంటారు.",
+     "b": [
+      "history ✍️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A tool shows what hands did. It cannot easily tell the *name* of the person who held it.",
+     "te": "పనిముట్టు చేతులు ఏం చేశాయో చూపిస్తుంది. పట్టుకున్న మనిషి *పేరు* మాత్రం సులభంగా చెప్పలేదు.",
+     "b": [
+      "tool: no name"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Pre means before: before written history!* ⏳",
+     "te": "ట్రిక్: *Pre అంటే ముందు: రాత చరిత్రకు ముందు!* ⏳",
+     "b": [
+      "pre = before"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Prehistory is the time…",
+     "o": [
+      "before writing",
+      "after computers came",
+      "when nobody lived"
+     ],
+     "a": 0,
+     "re": "Break the word into its two parts.",
+     "q_te": "చరిత్ర పూర్వ యుగం అంటే…",
+     "o_te": [
+      "రాతకు ముందు కాలం",
+      "కంప్యూటర్లు వచ్చాక కాలం",
+      "ఎవరూ బతకని కాలం"
+     ],
+     "re_te": "ఆ పదాన్ని రెండు భాగాలుగా విడదీయి."
+    },
+    {
+     "q": "Which is a clue from before writing?",
+     "o": [
+      "a stone tool",
+      "a printed newspaper",
+      "a typed letter"
+     ],
+     "a": 0,
+     "re": "Which one needs no letters at all?",
+     "q_te": "రాతకు ముందు కాలపు ఆధారం ఏది?",
+     "o_te": [
+      "రాతి పనిముట్టు",
+      "అచ్చు వేసిన వార్తాపత్రిక",
+      "టైపు చేసిన ఉత్తరం"
+     ],
+     "re_te": "అక్షరాలే అక్కర్లేనిది ఏదో చూడు."
+    },
+    {
+     "q": "What can writing tell that a tool usually cannot?",
+     "o": [
+      "a person's name",
+      "that stone is hard",
+      "that someone used hands"
+     ],
+     "a": 0,
+     "re": "Think what only words can carry.",
+     "q_te": "పనిముట్టు చెప్పలేనిది, రాత చెప్పగలిగేది ఏది?",
+     "o_te": [
+      "మనిషి పేరు",
+      "రాయి గట్టిదని",
+      "ఎవరో చేతులు వాడారని"
+     ],
+     "re_te": "మాటలు మాత్రమే మోయగలది ఏదో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Writing did not start everywhere at once, so prehistory ends at different times in different places. 🌍",
+     "te": "రాత అన్ని చోట్లా ఒకేసారి మొదలవలేదు. అందుకే చరిత్ర పూర్వ యుగం ఒక్కో చోట ఒక్కో సమయంలో ముగిసింది. 🌍",
+     "b": [
+      "different times"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6h4",
+   "t": "Most of the class votes yes – is it always fair?",
+   "t_te": "క్లాసులో ఎక్కువమంది సరే అన్నారు – అది ఎప్పుడూ న్యాయమేనా?",
+   "kw": "majority minority rights equality fair vote constitution class 6 civics democracy",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, 29 children vote that *one child* must always field, never bat. 29 against 1! Fair? 🏏",
+     "te": "అన్నా, *ఒక పిల్లాడు* ఎప్పుడూ ఫీల్డింగే చేయాలి, బ్యాటింగ్ వద్దని 29 మంది ఓటు వేశారు. 29కి 1! న్యాయమేనా? 🏏",
+     "b": [
+      "29 vs 1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. A vote helps a group *choose*, but it should not take away anyone's *equal chance*.",
+     "te": "కాదు. ఓటు ఒక గుంపు *ఎంచుకోవడానికి* సాయపడుతుంది, కానీ ఎవరి *సమాన అవకాశాన్నీ* లాక్కోకూడదు.",
+     "b": [
+      "vote ≠ unfair rule"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then what is a vote good for?",
+     "te": "మరి ఓటు దేనికి మంచిది?"
+    },
+    {
+     "w": "b",
+     "en": "For choices we share: *which game today?* Most votes wins, and next time others may win.",
+     "te": "అందరికీ చెందిన ఎంపికలకు: *ఈ రోజు ఏ ఆట?* ఎక్కువ ఓట్లది గెలుస్తుంది, ఇంకోసారి ఇతరులది గెలవవచ్చు.",
+     "b": [
+      "which game? 🎲"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "India's Constitution gives every person some *rights*. A larger group cannot simply vote them away.",
+     "te": "భారత రాజ్యాంగం (Constitution) ప్రతి ఒక్కరికీ కొన్ని *హక్కులు* (rights) ఇస్తుంది. పెద్ద గుంపు ఓటేసి వాటిని తీసేయలేదు.",
+     "b": [
+      "rights 🛡️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Votes pick the game, rights protect the player!* 🛡️",
+     "te": "ట్రిక్: *ఓట్లు ఆటను ఎంచుతాయి, హక్కులు ఆటగాడిని కాపాడతాయి!* 🛡️",
+     "b": [
+      "vote + rights"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is a fair thing to decide by vote?",
+     "o": [
+      "which game to play",
+      "that one child never bats",
+      "that one child gets no water"
+     ],
+     "a": 0,
+     "re": "Ask: would anyone lose an equal chance because of it?",
+     "q_te": "ఓటుతో నిర్ణయించడం న్యాయమైనది ఏది?",
+     "o_te": [
+      "ఏ ఆట ఆడాలి",
+      "ఒక పిల్లాడికి ఎప్పుడూ బ్యాటింగ్ లేకపోవడం",
+      "ఒక పిల్లాడికి నీళ్ళు ఇవ్వకపోవడం"
+     ],
+     "re_te": "దీనివల్ల ఎవరికైనా సమాన అవకాశం పోతుందా అని అడిగి చూడు."
+    },
+    {
+     "q": "What protects the one who is outvoted?",
+     "o": [
+      "rights",
+      "a louder voice",
+      "a bigger bat"
+     ],
+     "a": 0,
+     "re": "Remember the last part of the talk.",
+     "q_te": "ఓట్లలో ఓడిన ఒక్కరిని ఏది కాపాడుతుంది?",
+     "o_te": [
+      "హక్కులు",
+      "గట్టిగా అరవడం",
+      "పెద్ద బ్యాటు"
+     ],
+     "re_te": "మాటల్లోని చివరి భాగం గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "The group of fewer people is called the…",
+     "o": [
+      "minority",
+      "majority",
+      "assembly"
+     ],
+     "a": 0,
+     "re": "Think of the words 'major' and 'minor'.",
+     "q_te": "తక్కువమంది ఉన్న వర్గాన్ని ఏమంటారు?",
+     "o_te": [
+      "మైనారిటీ (minority)",
+      "మెజారిటీ (majority)",
+      "అసెంబ్లీ (assembly)"
+     ],
+     "re_te": "major, minor అనే ఇంగ్లీష్ పదాలు గుర్తు తెచ్చుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Good class leaders ask the quiet ones too, before and after a vote. 🤝",
+     "te": "మంచి క్లాస్ లీడర్లు ఓటుకు ముందూ తర్వాతా మౌనంగా ఉండేవారిని కూడా అడుగుతారు. 🤝",
+     "b": [
+      "ask everyone 🤝"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6h5",
+   "t": "Why is the picture on an old seal carved backwards?",
+   "t_te": "పాత ముద్ర మీద బొమ్మ తిరగేసి ఎందుకు చెక్కారు?",
+   "kw": "indus seals mirror image stamp clay trade mark harappa class 6 history",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, on some old Indus *seals* (ముద్రలు) the writing is *reversed*. A mistake? 🤔",
+     "te": "అన్నా, కొన్ని పాత సింధు *ముద్రల* (seals) మీద రాత *తిరగేసి* ఉంది. పొరపాటా? 🤔",
+     "b": [
+      "reversed? 🔄"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No! A seal was made to be *pressed* into soft clay. The clay gets the *mirror picture*.",
+     "te": "కాదు! ముద్రను మెత్తని మట్టిలో *అదమడానికే* చేశారు. మట్టి మీద దాని *అద్దం బొమ్మ* (mirror picture) పడుతుంది.",
+     "b": [
+      "seal → clay"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So the carver cuts it backwards, and the print comes out the *right way*.",
+     "te": "అందుకే చెక్కేవాడు తిరగేసి చెక్కుతాడు, అచ్చు మాత్రం *సరిగ్గా* వస్తుంది.",
+     "b": [
+      "backwards → correct ✅"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What was the clay print for?",
+     "te": "ఆ మట్టి అచ్చు దేనికి?"
+    },
+    {
+     "w": "b",
+     "en": "Likely to *mark goods*: a tied bundle got clay with a print. A broken print shows someone *opened* it.",
+     "te": "బహుశా *సరుకుల మీద గుర్తు* కోసం: కట్టిన మూటకు మట్టి పెట్టి ముద్ర వేసేవారు. అచ్చు పగిలితే ఎవరో *విప్పారని* తెలుస్తుంది.",
+     "b": [
+      "broken = opened"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Rubber stamps in offices are still made backwards for the same reason. 📮",
+     "te": "ఆఫీసుల్లోని రబ్బరు స్టాంపులు కూడా ఇదే కారణంతో ఇప్పటికీ తిరగేసే ఉంటాయి. 📮",
+     "b": [
+      "stamp 📮"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Carve it wrong to print it right!* 🔄",
+     "te": "ట్రిక్: *తిరగేసి చెక్కితే సరిగ్గా అచ్చు పడుతుంది!* 🔄",
+     "b": [
+      "mirror"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is a seal carved backwards?",
+     "o": [
+      "so the print reads correctly",
+      "because carvers could not write",
+      "to make the seal heavier"
+     ],
+     "a": 0,
+     "re": "Think what happens when you press it.",
+     "q_te": "ముద్రను తిరగేసి ఎందుకు చెక్కుతారు?",
+     "o_te": [
+      "అచ్చు సరిగ్గా పడాలని",
+      "చెక్కేవాళ్ళకు రాయడం రాదని",
+      "ముద్ర బరువుగా ఉండాలని"
+     ],
+     "re_te": "దాన్ని అదిమితే ఏమవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "A broken clay print on a bundle tells you…",
+     "o": [
+      "someone may have opened it",
+      "the goods have become fresh",
+      "the bundle weighs nothing"
+     ],
+     "a": 0,
+     "re": "The clay sat over the tie.",
+     "q_te": "మూట మీద మట్టి ముద్ర పగిలి ఉంటే?",
+     "o_te": [
+      "ఎవరో విప్పి ఉండవచ్చు",
+      "సరుకు తాజాగా మారింది",
+      "మూటకు బరువే లేదు"
+     ],
+     "re_te": "మట్టి ముడి మీద ఉండేది."
+    },
+    {
+     "q": "Which thing today works like a seal?",
+     "o": [
+      "a rubber stamp",
+      "a pencil sharpener",
+      "a water bottle"
+     ],
+     "a": 0,
+     "re": "Think how a seal was used.",
+     "q_te": "ఈనాడు ముద్రలా పని చేసేది ఏది?",
+     "o_te": [
+      "రబ్బరు స్టాంపు",
+      "పెన్సిల్ షార్పనర్",
+      "నీళ్ళ సీసా"
+     ],
+     "re_te": "ముద్రను ఎలా వాడేవారో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Many Indus seals show animals too. Their writing has still not been read by anyone. 🐂",
+     "te": "చాలా సింధు ముద్రలపై జంతువుల బొమ్మలూ ఉన్నాయి. వాటి రాతను ఇప్పటికీ ఎవరూ చదవలేకపోయారు. 🐂",
+     "b": [
+      "not yet read ❓"
+     ]
+    }
+   ]
+  }
+ ]
+}

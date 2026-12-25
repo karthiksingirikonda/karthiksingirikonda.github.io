@@ -1,0 +1,607 @@
+{
+ "id": "c6-geo-r13-6",
+ "ls": [
+  {
+   "id": "c6-r13-6g1",
+   "t": "One star tells how far north you are – how?",
+   "t_te": "ఒక్క నక్షత్రం మనం ఎంత ఉత్తరాన ఉన్నామో చెబుతుంది – ఎలా?",
+   "kw": "pole star height latitude north angle navigation class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, can a *star* tell where we are on Earth? ⭐",
+     "te": "అన్నా, మనం భూమి మీద ఎక్కడ ఉన్నామో *నక్షత్రం* చెప్పగలదా? ⭐",
+     "b": [
+      "star → place?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The *Pole Star* (ధ్రువ నక్షత్రం) sits almost exactly above the North Pole. So it hardly moves at night.",
+     "te": "*ధ్రువ నక్షత్రం* (Pole Star) దాదాపు సరిగ్గా ఉత్తర ధ్రువం పైన ఉంటుంది. అందుకే రాత్రంతా దాదాపు కదలదు.",
+     "b": [
+      "Pole Star ⭐ north"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Its *height angle* above the flat horizon is about your *latitude* (అక్షాంశం).",
+     "te": "*క్షితిజం* (horizon, ఆకాశం నేలను తాకినట్టు కనిపించే గీత) నుంచి దాని *ఎత్తు కోణం* దాదాపు నీ *అక్షాంశం* (latitude) అంత ఉంటుంది.",
+     "b": [
+      "height ≈ latitude"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So in Hyderabad?",
+     "te": "మరి హైదరాబాద్‌లో?"
+    },
+    {
+     "w": "b",
+     "en": "Hyderabad is about *17° N*, so the star is about *17°* up. At the North Pole it is *90°*, right overhead. At the Equator, *0°*.",
+     "te": "హైదరాబాద్ సుమారు *17° ఉత్తరం*, కాబట్టి నక్షత్రం సుమారు *17°* ఎత్తులో ఉంటుంది. ఉత్తర ధ్రువం దగ్గర *90°*, అంటే నడినెత్తిన. భూమధ్యరేఖ దగ్గర *0°*.",
+     "b": [
+      "Equator 0°",
+      "Hyderabad 17°",
+      "Pole 90°"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Star height = north latitude!* ⭐",
+     "te": "ట్రిక్: *నక్షత్రం ఎత్తు = ఉత్తర అక్షాంశం!* ⭐",
+     "b": [
+      "height = latitude"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You see the Pole Star 30° up. Your latitude is about…",
+     "o": [
+      "30° N",
+      "60° N",
+      "90° N"
+     ],
+     "a": 0,
+     "re": "Think of the Hyderabad example.",
+     "q_te": "ధ్రువ నక్షత్రం 30° ఎత్తులో కనిపిస్తే నీ అక్షాంశం సుమారు…",
+     "o_te": [
+      "30° ఉత్తరం",
+      "60° ఉత్తరం",
+      "90° ఉత్తరం"
+     ],
+     "re_te": "హైదరాబాద్ ఉదాహరణ గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Where is the Pole Star right overhead?",
+     "o": [
+      "at the North Pole",
+      "at the Equator",
+      "in Hyderabad"
+     ],
+     "a": 0,
+     "re": "Compare the three places and their angles once more.",
+     "q_te": "ధ్రువ నక్షత్రం నడినెత్తిన ఎక్కడ కనిపిస్తుంది?",
+     "o_te": [
+      "ఉత్తర ధ్రువం దగ్గర",
+      "భూమధ్యరేఖ దగ్గర",
+      "హైదరాబాద్‌లో"
+     ],
+     "re_te": "ఆ మూడు చోట్లు, వాటి కోణాలు మరోసారి పోల్చి చూడు."
+    },
+    {
+     "q": "Why does the Pole Star hardly move?",
+     "o": [
+      "it is nearly in line with Earth's axis",
+      "it is stuck to the Moon",
+      "it is very close to us"
+     ],
+     "a": 0,
+     "re": "Think of the centre of a spinning top.",
+     "q_te": "ధ్రువ నక్షత్రం ఎందుకు దాదాపు కదలదు?",
+     "o_te": [
+      "భూమి అక్షం దాదాపు దాని వైపే ఉంది",
+      "అది చంద్రుడికి అతుక్కుని ఉంది",
+      "అది మనకు చాలా దగ్గర"
+     ],
+     "re_te": "తిరిగే బొంగరం మధ్య భాగం గుర్తు తెచ్చుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Long ago sailors at sea used this angle to know how far north they were. ⛵",
+     "te": "పూర్వం సముద్రంలో నావికులు ఎంత ఉత్తరాన ఉన్నారో తెలుసుకోవడానికి ఈ కోణాన్ని వాడేవారు. ⛵",
+     "b": [
+      "sailors ⛵"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6g2",
+   "t": "Higher than many mountains – why is it a plateau?",
+   "t_te": "ఎన్నో కొండలకన్నా ఎత్తు – అయినా పీఠభూమి ఎందుకు?",
+   "kw": "landforms mountain plateau plain tibet roof of the world flat top class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, *Tibet* is higher than many mountains. So is it one giant mountain? 🏔️",
+     "te": "అన్నా, *టిబెట్* ఎన్నో కొండలకన్నా ఎత్తులో ఉంది. అంటే అది ఒక పెద్ద పర్వతమా? 🏔️",
+     "b": [
+      "so high! 🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Height alone does not decide. Look at the *shape*. A *mountain* (పర్వతం) has steep sides and a narrow top.",
+     "te": "కాదు. ఎత్తు ఒక్కటే తేల్చదు. *ఆకారం* చూడాలి. *పర్వతం* (mountain) వాలు ఎక్కువగా ఉండి, పైన సన్నగా ఉంటుంది.",
+     "b": [
+      "mountain: peak ▲"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *plateau* (పీఠభూమి) is high land with a *wide, fairly flat top*, like a table.",
+     "te": "*పీఠభూమి* (plateau) అంటే బల్లలాగా *వెడల్పైన, కొంచెం చదునైన పైభాగం* ఉన్న ఎత్తైన నేల.",
+     "b": [
+      "plateau: flat top ▔"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And low flat land?",
+     "te": "మరి తక్కువ ఎత్తులో ఉన్న చదును నేల?"
+    },
+    {
+     "w": "b",
+     "en": "That is a *plain* (మైదానం). So ask two things: *how high*, and *what shape on top*.",
+     "te": "అది *మైదానం* (plain). కాబట్టి రెండు అడుగు: *ఎంత ఎత్తు*, *పైన ఆకారం ఎలా ఉంది*.",
+     "b": [
+      "height + shape"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The Tibetan Plateau averages more than *4,500 m*. Doddabetta, a tall peak of the Nilgiris, is about *2,637 m*. 😮",
+     "te": "టిబెట్ పీఠభూమి సగటు ఎత్తు *4,500 మీటర్ల* కన్నా ఎక్కువ. నీలగిరుల్లో ఎత్తైన శిఖరం దొడ్డబెట్ట సుమారు *2,637 మీటర్లు*. 😮",
+     "b": [
+      "4,500 m > 2,637 m"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Peak is pointed, plateau is a table, plain is low and flat!*",
+     "te": "ట్రిక్: *పర్వతానికి శిఖరం, పీఠభూమి బల్ల, మైదానం పల్లపు చదును!*",
+     "b": [
+      "▲  ▔  ▁"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "High land with a wide, flat top is a…",
+     "o": [
+      "plateau",
+      "plain",
+      "peak"
+     ],
+     "a": 0,
+     "re": "Think of both things: the height and the shape.",
+     "q_te": "వెడల్పైన చదును పైభాగం ఉన్న ఎత్తైన నేల…",
+     "o_te": [
+      "పీఠభూమి (plateau)",
+      "మైదానం (plain)",
+      "శిఖరం (peak)"
+     ],
+     "re_te": "ఎత్తు, ఆకారం రెండూ ఆలోచించు."
+    },
+    {
+     "q": "Which pair of facts tells these landforms apart?",
+     "o": [
+      "height and shape",
+      "colour and name",
+      "rain and wind"
+     ],
+     "a": 0,
+     "re": "What did the talk ask you to look at?",
+     "q_te": "ఈ భూస్వరూపాలను వేరు చేసే రెండు విషయాలు ఏవి?",
+     "o_te": [
+      "ఎత్తు, ఆకారం",
+      "రంగు, పేరు",
+      "వాన, గాలి"
+     ],
+     "re_te": "మాటల్లో ఏమి చూడమని చెప్పారో గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Low, wide and flat land is a…",
+     "o": [
+      "plain",
+      "plateau",
+      "mountain"
+     ],
+     "a": 0,
+     "re": "One of the three is not raised high.",
+     "q_te": "తక్కువ ఎత్తులో విశాలంగా, చదునుగా ఉండే నేల…",
+     "o_te": [
+      "మైదానం (plain)",
+      "పీఠభూమి (plateau)",
+      "పర్వతం (mountain)"
+     ],
+     "re_te": "మూడింటిలో ఒకటి ఎత్తుగా ఉండదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Much of south India stands on the *Deccan Plateau*. 🗺️",
+     "te": "దక్షిణ భారతదేశంలో చాలా భాగం *దక్కన్ పీఠభూమి* మీదే ఉంది. 🗺️",
+     "b": [
+      "Deccan ▔"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6g3",
+   "t": "Why does a river split into many mouths at the sea?",
+   "t_te": "సముద్రం దగ్గర నది అనేక పాయలుగా ఎందుకు చీలుతుంది?",
+   "kw": "delta distributaries silt deposit river mouth fertile godavari krishna class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, near the sea one river becomes *many branches*. Who cut it up? 🌊",
+     "te": "అన్నా, సముద్రం దగ్గర ఒక్క నది *అనేక పాయలు* అవుతుంది. ఎవరు చీల్చారు? 🌊",
+     "b": [
+      "1 → many?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Nobody! The river carries fine mud called *silt* (ఒండ్రు). Near the sea it slows down and *drops* it.",
+     "te": "ఎవరూ కాదు! నది *ఒండ్రు* (silt) అనే సన్నని మట్టిని మోస్తుంది. సముద్రం దగ్గర వేగం తగ్గి దాన్ని *వదిలేస్తుంది*.",
+     "b": [
+      "slow → drops silt"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The heaps of silt *block the way*, so the water goes round them in new channels.",
+     "te": "ఒండ్రు దిబ్బలు *దారికి అడ్డం* పడతాయి, అందుకే నీరు కొత్త పాయల్లో పక్క నుంచి పోతుంది.",
+     "b": [
+      "heap → new path"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What is this land called?",
+     "te": "ఈ నేలను ఏమంటారు?"
+    },
+    {
+     "w": "b",
+     "en": "A *delta* (డెల్టా). The Godavari and Krishna deltas in Andhra Pradesh have rich soil for *rice*. 🌾",
+     "te": "*డెల్టా* (delta). ఆంధ్రప్రదేశ్‌లోని గోదావరి, కృష్ణా డెల్టాల సారవంతమైన నేలలో *వరి* బాగా పండుతుంది. 🌾",
+     "b": [
+      "delta 🌾"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Slow, drop, split!* 🐢",
+     "te": "ట్రిక్: *నెమ్మది, పేర్చు, చీలు!* 🐢",
+     "b": [
+      "slow → drop → split"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does a river drop its silt near the sea?",
+     "o": [
+      "it slows down",
+      "it becomes very hot",
+      "fish push the mud out"
+     ],
+     "a": 0,
+     "re": "Think what moving water needs to carry mud.",
+     "q_te": "సముద్రం దగ్గర నది ఒండ్రు ఎందుకు వదిలేస్తుంది?",
+     "o_te": [
+      "వేగం తగ్గుతుంది",
+      "బాగా వేడెక్కుతుంది",
+      "చేపలు మట్టిని తోస్తాయి"
+     ],
+     "re_te": "మట్టి మోయడానికి నీటికి ఏం కావాలో ఆలోచించు."
+    },
+    {
+     "q": "The land built from dropped silt is a…",
+     "o": [
+      "delta",
+      "plateau",
+      "glacier"
+     ],
+     "a": 0,
+     "re": "It often looks like a fan.",
+     "q_te": "వదిలిన ఒండ్రుతో ఏర్పడే నేల…",
+     "o_te": [
+      "డెల్టా (delta)",
+      "పీఠభూమి (plateau)",
+      "హిమానీనదం (glacier)"
+     ],
+     "re_te": "అది చాలాసార్లు విసనకర్రలా కనిపిస్తుంది."
+    },
+    {
+     "q": "Why do farmers like deltas?",
+     "o": [
+      "the soil is rich",
+      "the ground is bare rock",
+      "it never gets water"
+     ],
+     "a": 0,
+     "re": "What did the river bring with it?",
+     "q_te": "రైతులు డెల్టాలను ఎందుకు ఇష్టపడతారు?",
+     "o_te": [
+      "నేల సారవంతమైనది",
+      "నేలంతా బండరాయి",
+      "అక్కడ నీరే రాదు"
+     ],
+     "re_te": "నది తనతో ఏం తెచ్చిందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The name comes from the Greek letter Δ, because some river mouths look like that triangle. 🔺",
+     "te": "ఈ పేరు గ్రీకు అక్షరం Δ నుంచి వచ్చింది. కొన్ని నదుల ముఖద్వారాలు ఆ త్రిభుజంలా కనిపిస్తాయి. 🔺",
+     "b": [
+      "Δ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6g4",
+   "t": "One very hot day – is that the climate?",
+   "t_te": "ఒక్క రోజు బాగా ఎండ – అదే శీతోష్ణస్థితా?",
+   "kw": "weather and climate difference average many years temperature class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, today is so hot. Has our climate turned hot? 🥵",
+     "te": "అన్నా, ఈ రోజు ఎంత ఎండగా ఉందో. మన శీతోష్ణస్థితి వేడిగా మారిపోయిందా? 🥵",
+     "b": [
+      "1 hot day?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. *Weather* (వాతావరణం) is today's sky and air. It can change in hours.",
+     "te": "కాదు. *వాతావరణం* (weather) అంటే ఈ రోజు ఆకాశం, గాలి పరిస్థితి. గంటల్లోనే మారవచ్చు.",
+     "b": [
+      "weather = today"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Climate* (శీతోష్ణస్థితి) is the *usual pattern* of a place over many years, often *30 years*.",
+     "te": "*శీతోష్ణస్థితి* (climate) అంటే ఒక చోట చాలా ఏళ్ళ *మామూలు తీరు*, సాధారణంగా *30 ఏళ్ళు* చూస్తారు.",
+     "b": [
+      "climate = many years"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How do we find the usual?",
+     "te": "మామూలు తీరు ఎలా కనుక్కుంటాం?"
+    },
+    {
+     "w": "b",
+     "en": "With an *average*. A tiny example: 34, 35, 36, 37, 38 °C add to 180. 180 ÷ 5 = 36 °C.",
+     "te": "*సగటు* (average) తీసి. చిన్న ఉదాహరణ: 34, 35, 36, 37, 38 °C కలిపితే 180. 180 ÷ 5 = 36 °C.",
+     "b": [
+      "180 ÷ 5 = 36 °C"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Weather is a day, climate is a habit!* 📅",
+     "te": "ట్రిక్: *వాతావరణం ఒక రోజు మాట, శీతోష్ణస్థితి ఎన్నో ఏళ్ళ అలవాటు!* 📅",
+     "b": [
+      "day vs years"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which sentence is about climate?",
+     "o": [
+      "Our summers are usually hot",
+      "It is raining right now",
+      "This morning was foggy"
+     ],
+     "a": 0,
+     "re": "Ask of each: one moment, or year after year?",
+     "q_te": "ఏ వాక్యం శీతోష్ణస్థితి గురించి?",
+     "o_te": [
+      "మా ఊరి వేసవులు సాధారణంగా వేడిగా ఉంటాయి",
+      "ఇప్పుడు వాన పడుతోంది",
+      "ఈ ఉదయం పొగమంచు ఉంది"
+     ],
+     "re_te": "ప్రతిదాన్నీ అడుగు: ఒక్క సమయమా, ఏటేటా జరిగేదా?"
+    },
+    {
+     "q": "Average of 20, 22 and 24 is…",
+     "o": [
+      "22",
+      "66",
+      "24"
+     ],
+     "a": 0,
+     "re": "Add, then share equally among three.",
+     "q_te": "20, 22, 24 ల సగటు…",
+     "o_te": [
+      "22",
+      "66",
+      "24"
+     ],
+     "re_te": "కలిపి, మూడు సమాన భాగాలుగా పంచు."
+    },
+    {
+     "q": "Climate is usually studied over about…",
+     "o": [
+      "30 years",
+      "30 minutes",
+      "3 days"
+     ],
+     "a": 0,
+     "re": "Remember how climate differs from weather.",
+     "q_te": "శీతోష్ణస్థితిని సాధారణంగా ఎంత కాలం చూస్తారు?",
+     "o_te": [
+      "30 ఏళ్ళు",
+      "30 నిమిషాలు",
+      "3 రోజులు"
+     ],
+     "re_te": "శీతోష్ణస్థితికీ వాతావరణానికీ తేడా గుర్తు తెచ్చుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Clothes show both: the climate decides what you keep in the cupboard, the weather what you wear today. 👕",
+     "te": "బట్టలే రెండూ చూపిస్తాయి: అల్మారాలో ఏం ఉంచాలో శీతోష్ణస్థితి, ఈ రోజు ఏం వేసుకోవాలో వాతావరణం చెబుతాయి. 👕",
+     "b": [
+      "cupboard vs today"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6g5",
+   "t": "Join all the land – can one ocean still hold it?",
+   "t_te": "భూమి మీది నేలంతా కలిపినా – ఒక్క సముద్రమే పెద్దదా?",
+   "kw": "pacific ocean bigger than all land continents oceans area class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, put all *seven continents* together. Surely no single ocean is that big! 🌍",
+     "te": "అన్నా, *ఏడు ఖండాలు* కలిపేస్తే, అంత పెద్ద సముద్రం ఒక్కటీ ఉండదు కదా! 🌍",
+     "b": [
+      "7 continents"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "One is: the *Pacific Ocean* (పసిఫిక్ మహాసముద్రం). It is bigger than all the land put together!",
+     "te": "ఒకటి ఉంది: *పసిఫిక్ మహాసముద్రం* (Pacific Ocean). అది నేలంతా కలిపిన దానికన్నా పెద్దది!",
+     "b": [
+      "Pacific > all land 🌊"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "By how much?",
+     "te": "ఎంత పెద్దది?"
+    },
+    {
+     "w": "b",
+     "en": "Pacific: more than *155 million km²*. All land: about *149 million km²*. So at least *6 million km²* is still left over.",
+     "te": "పసిఫిక్: *15.5 కోట్ల చ.కి.మీ.* కన్నా ఎక్కువ. నేల మొత్తం: సుమారు *14.9 కోట్ల చ.కి.మీ.* అంటే కనీసం *60 లక్షల చ.కి.మీ.* ఇంకా మిగులుతుంది.",
+     "b": [
+      "155 − 149 = 6",
+      "million km²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *continent* (ఖండం) is a huge piece of land. An *ocean* (మహాసముద్రం) is a huge body of salt water. There are *five* oceans.",
+     "te": "*ఖండం* (continent) అంటే చాలా పెద్ద భూభాగం. *మహాసముద్రం* (ocean) అంటే చాలా విశాలమైన ఉప్పునీటి భాగం. మహాసముద్రాలు *ఐదు*.",
+     "b": [
+      "7 continents",
+      "5 oceans"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Pacific beats all the land!* 🌊",
+     "te": "ట్రిక్: *నేలంతా కలిపినా పసిఫిక్ దే పైచేయి!* 🌊",
+     "b": [
+      "Pacific > land"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is bigger than all the land put together?",
+     "o": [
+      "the Pacific Ocean",
+      "the continent of Asia",
+      "the Indian Ocean"
+     ],
+     "a": 0,
+     "re": "Remember the surprise about one very wide body of water.",
+     "q_te": "నేలంతా కలిపిన దానికన్నా పెద్దది ఏది?",
+     "o_te": [
+      "పసిఫిక్ మహాసముద్రం",
+      "ఆసియా ఖండం",
+      "హిందూ మహాసముద్రం"
+     ],
+     "re_te": "ఒక విశాలమైన నీటి భాగం గురించిన ఆశ్చర్యం గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "How many oceans are named in the usual school list?",
+     "o": [
+      "five",
+      "seven",
+      "two"
+     ],
+     "a": 0,
+     "re": "Do not mix them up with the continents.",
+     "q_te": "బడిలో చెప్పే లెక్కలో మహాసముద్రాలు ఎన్ని?",
+     "o_te": [
+      "ఐదు",
+      "ఏడు",
+      "రెండు"
+     ],
+     "re_te": "ఖండాల సంఖ్యతో కలిపేయకు."
+    },
+    {
+     "q": "A continent is a huge piece of…",
+     "o": [
+      "land",
+      "salt water",
+      "cloud"
+     ],
+     "a": 0,
+     "re": "Think of the opposite of an ocean.",
+     "q_te": "ఖండం అంటే చాలా పెద్ద…",
+     "o_te": [
+      "భూభాగం",
+      "ఉప్పునీటి భాగం",
+      "మేఘం"
+     ],
+     "re_te": "మహాసముద్రానికి వ్యతిరేకమైనది ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Land covers only about 29 parts in 100 of Earth's surface. Water covers the rest. 💧",
+     "te": "భూమి ఉపరితలంలో నేల సుమారు 100 లో 29 భాగాలు మాత్రమే. మిగతాది నీరే. 💧",
+     "b": [
+      "land ≈ 29%"
+     ]
+    }
+   ]
+  }
+ ]
+}

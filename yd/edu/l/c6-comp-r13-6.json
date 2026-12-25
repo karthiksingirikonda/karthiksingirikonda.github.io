@@ -1,0 +1,596 @@
+{
+ "id": "c6-comp-r13-6",
+ "ls": [
+  {
+   "id": "c6-r13-6c1",
+   "t": "Two files named homework – how is there no fight?",
+   "t_te": "రెండు ఫైళ్ళకూ homework అనే పేరు – గొడవ ఎందుకు రాదు?",
+   "kw": "file path folders same name extension address computer class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I have *homework.txt* and you have *homework.txt*. Same name! Will one vanish? 😟",
+     "te": "అన్నా, నా దగ్గర *homework.txt*, నీ దగ్గరా *homework.txt*. ఒకే పేరు! ఒకటి పోతుందా? 😟",
+     "b": [
+      "2 × homework.txt"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not if they are in *different folders*. The computer reads the whole *path*, not only the name.",
+     "te": "*వేర్వేరు ఫోల్డర్లలో* ఉంటే పోదు. కంప్యూటర్ పేరు ఒక్కటే కాదు, మొత్తం *దారి* (path) చూస్తుంది.",
+     "b": [
+      "full path"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Example: *School/Maths/homework.txt* and *School/English/homework.txt* are two different files.",
+     "te": "ఉదాహరణ: *School/Maths/homework.txt*, *School/English/homework.txt* రెండు వేర్వేరు ఫైళ్ళు.",
+     "b": [
+      "Maths/…",
+      "English/…"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And in the *same* folder?",
+     "te": "మరి *ఒకే* ఫోల్డర్‌లో అయితే?"
+    },
+    {
+     "w": "b",
+     "en": "Then it asks: *replace*, or keep both? Replace can wipe out the old one. Stop and read before you tap! ✋",
+     "te": "అప్పుడు అడుగుతుంది: *మార్చేయాలా* (Replace), లేక రెండూ ఉంచాలా? Replace నొక్కితే పాతది పోవచ్చు. నొక్కేముందు చదువు! ✋",
+     "b": [
+      "Replace? ✋"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Same name is fine, same path is not!* 📁",
+     "te": "ట్రిక్: *ఒకే పేరు ఫర్వాలేదు, ఒకే దారి కుదరదు!* 📁",
+     "b": [
+      "path must differ"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Two files may share a name when they are…",
+     "o": [
+      "in different folders",
+      "opened on a Sunday",
+      "both very small"
+     ],
+     "a": 0,
+     "re": "Think of two houses with door number 5 on two streets.",
+     "q_te": "రెండు ఫైళ్ళకు ఒకే పేరు ఎప్పుడు ఉండవచ్చు?",
+     "o_te": [
+      "వేర్వేరు ఫోల్డర్లలో ఉన్నప్పుడు",
+      "ఆదివారం తెరిచినప్పుడు",
+      "రెండూ చాలా చిన్నవైనప్పుడు"
+     ],
+     "re_te": "రెండు వీధుల్లో 5 నంబర్ ఇళ్ళు గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "What is a path?",
+     "o": [
+      "the folders leading to a file",
+      "the colour of a file",
+      "the sound of a click"
+     ],
+     "a": 0,
+     "re": "It is like a postal address.",
+     "q_te": "path అంటే ఏమిటి?",
+     "o_te": [
+      "ఫైల్ దాకా వెళ్ళే ఫోల్డర్ల దారి",
+      "ఫైల్ రంగు",
+      "క్లిక్ శబ్దం"
+     ],
+     "re_te": "అది ఇంటి చిరునామా లాంటిది."
+    },
+    {
+     "q": "The computer asks \"Replace?\". You should first…",
+     "o": [
+      "read and check which file is old",
+      "tap yes very fast",
+      "shut the lid"
+     ],
+     "a": 0,
+     "re": "A wrong tap can lose work.",
+     "q_te": "\"Replace?\" అని అడిగితే ముందు ఏం చేయాలి?",
+     "o_te": [
+      "చదివి, ఏది పాత ఫైలో చూడాలి",
+      "గబగబా yes నొక్కాలి",
+      "మూత మూసేయాలి"
+     ],
+     "re_te": "తప్పు నొక్కితే పని పోవచ్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Good names help you later: *maths-fractions* tells more than *new file 7*. 🏷️",
+     "te": "మంచి పేర్లు తర్వాత సాయపడతాయి: *new file 7* కన్నా *maths-fractions* ఎక్కువ చెబుతుంది. 🏷️",
+     "b": [
+      "name it well 🏷️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6c2",
+   "t": "Which part of a web address shows the real owner?",
+   "t_te": "వెబ్ అడ్రస్‌లో అసలు యజమానిని చూపే భాగం ఏది?",
+   "kw": "web address url domain name fake lookalike site safety class 6 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the address has the word *school* in it. So it is our school's site? 🏫",
+     "te": "అన్నా, అడ్రస్‌లో *school* అనే మాట ఉంది. అంటే అది మన బడి సైటేనా? 🏫",
+     "b": [
+      "word = owner? 🤔"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not always. Look at the part just *before the first single slash*, and read it from the *right end*.",
+     "te": "అన్నిసార్లూ కాదు. *మొదటి ఒంటరి స్లాష్ (/) ముందున్న* భాగాన్ని చూడు, దాన్ని *కుడి చివర* నుంచి చదువు.",
+     "b": [
+      "read right → left"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In *school.example.com/fees*, the owner name (*domain name*) is *example.com*. *school* is just a room inside it.",
+     "te": "*school.example.com/fees* లో యజమాని పేరు (*domain name*) *example.com*. *school* దాని లోపలి ఒక గది మాత్రమే.",
+     "b": [
+      "owner: example.com"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And *example.com.prize.net*?",
+     "te": "మరి *example.com.prize.net*?"
+    },
+    {
+     "w": "b",
+     "en": "Read from the right: the owner is *prize.net*! The *example.com* in front is only decoration to fool you. 🎭",
+     "te": "కుడి నుంచి చదువు: యజమాని *prize.net*! ముందున్న *example.com* మోసం చేయడానికి పెట్టిన అలంకారం మాత్రమే. 🎭",
+     "b": [
+      "owner: prize.net ⚠️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Before the slash, read from the back!* 🔙",
+     "te": "ట్రిక్: *స్లాష్ ముందు, వెనక నుంచి చదువు!* 🔙",
+     "b": [
+      "right end first"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Who owns games.example.org/play?",
+     "o": [
+      "example.org",
+      "games",
+      "play"
+     ],
+     "a": 0,
+     "re": "Stop at the first slash, then look at the right end.",
+     "q_te": "games.example.org/play యజమాని ఎవరు?",
+     "o_te": [
+      "example.org",
+      "games",
+      "play"
+     ],
+     "re_te": "మొదటి స్లాష్ దగ్గర ఆగి, కుడి చివర చూడు."
+    },
+    {
+     "q": "Who owns bank.example.com.win.net?",
+     "o": [
+      "win.net",
+      "example.com",
+      "bank"
+     ],
+     "a": 0,
+     "re": "The front part can be anything.",
+     "q_te": "bank.example.com.win.net యజమాని ఎవరు?",
+     "o_te": [
+      "win.net",
+      "example.com",
+      "bank"
+     ],
+     "re_te": "ముందు భాగంలో ఏదైనా రాయవచ్చు."
+    },
+    {
+     "q": "A link looks odd. What should you do?",
+     "o": [
+      "don't open it, ask a grown-up",
+      "type your password to test it",
+      "send it to all friends"
+     ],
+     "a": 0,
+     "re": "Safety first.",
+     "q_te": "లింక్ వింతగా ఉంది. ఏం చేయాలి?",
+     "o_te": [
+      "తెరవకు, పెద్దవాళ్ళను అడుగు",
+      "పాస్‌వర్డ్ టైప్ చేసి చూడు",
+      "స్నేహితులందరికీ పంపు"
+     ],
+     "re_te": "ముందు జాగ్రత్త."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some endings have two parts, like *co.in*; then look one step further left. Unsure? Ask a grown-up. 👨‍👩‍👧",
+     "te": "కొన్ని చివరలు *co.in* లాగా రెండు భాగాలు; అప్పుడు ఇంకో అడుగు ఎడమకు చూడు. సందేహమా? పెద్దవాళ్ళను అడుగు. 👨‍👩‍👧",
+     "b": [
+      "co.in → one more"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6c3",
+   "t": "One word hidden in 40 pages – find it in seconds!",
+   "t_te": "40 పేజీల్లో దాగిన ఒక్క పదం – క్షణాల్లో పట్టేయ్!",
+   "kw": "find on page ctrl f keyboard shortcut search word document class 6 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the story is *40 pages* long. Where is the word *peacock*? Read it all? 😮",
+     "te": "అన్నా, కథ *40 పేజీలు*. *peacock* అనే పదం ఎక్కడ? అంతా చదవాలా? 😮",
+     "b": [
+      "40 pages 😮"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No! On a computer keyboard hold *Ctrl* and press *F*. F is for *Find*.",
+     "te": "వద్దు! కంప్యూటర్ కీబోర్డ్‌లో *Ctrl* పట్టుకుని *F* నొక్కు. F అంటే *Find* (వెతుకు).",
+     "b": [
+      "Ctrl + F"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Type the word in the small box. The matches *light up*, and a count shows how many.",
+     "te": "చిన్న పెట్టెలో పదం టైప్ చేయి. కనిపించిన చోట్లన్నీ *రంగుతో మెరుస్తాయి*, ఎన్ని ఉన్నాయో లెక్క కూడా వస్తుంది.",
+     "b": [
+      "e.g. 1 of 6"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "I typed *peacocks* and got nothing!",
+     "te": "నేను *peacocks* అని టైప్ చేస్తే ఏమీ రాలేదు!"
+    },
+    {
+     "w": "b",
+     "en": "It hunts for your *exact letters*. Type the shorter part, *peacock*, and it finds *peacocks* too.",
+     "te": "అది నువ్వు టైప్ చేసిన *అక్షరాలనే* వెతుకుతుంది. చిన్న భాగం *peacock* టైప్ చేస్తే *peacocks* కూడా దొరుకుతుంది.",
+     "b": [
+      "shorter finds more"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *F for Find, short word finds more!* 🔎",
+     "te": "ట్రిక్: *F అంటే Find, చిన్న పదం ఎక్కువ పట్టుకుంటుంది!* 🔎",
+     "b": [
+      "Ctrl + F"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which keys open Find on most computers?",
+     "o": [
+      "Ctrl + F",
+      "Ctrl + P",
+      "Ctrl + S"
+     ],
+     "a": 0,
+     "re": "Remember what the trick at the end says.",
+     "q_te": "చాలా కంప్యూటర్లలో Find తెరిచే కీలు ఏవి?",
+     "o_te": [
+      "Ctrl + F",
+      "Ctrl + P",
+      "Ctrl + S"
+     ],
+     "re_te": "చివర్లో చెప్పిన ట్రిక్ గుర్తు తెచ్చుకో."
+    },
+    {
+     "q": "Typing \"play\" can also find…",
+     "o": [
+      "playing",
+      "plan",
+      "toy"
+     ],
+     "a": 0,
+     "re": "Look for your letters inside a longer word.",
+     "q_te": "\"play\" అని టైప్ చేస్తే ఇది కూడా దొరకవచ్చు…",
+     "o_te": [
+      "playing",
+      "plan",
+      "toy"
+     ],
+     "re_te": "పెద్ద పదం లోపల అవే అక్షరాలు ఎక్కడున్నాయో చూడు."
+    },
+    {
+     "q": "No match found. A good next step is…",
+     "o": [
+      "check spelling, try fewer letters",
+      "buy a new keyboard",
+      "read all 40 pages twice"
+     ],
+     "a": 0,
+     "re": "The box looks for exact letters.",
+     "q_te": "ఏమీ దొరకలేదు. తర్వాత ఏం చేస్తే మంచిది?",
+     "o_te": [
+      "స్పెల్లింగ్ చూసి, తక్కువ అక్షరాలతో ప్రయత్నించు",
+      "కొత్త కీబోర్డ్ కొను",
+      "40 పేజీలూ రెండుసార్లు చదువు"
+     ],
+     "re_te": "పెట్టె అచ్చం అవే అక్షరాలను వెతుకుతుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Many phone browsers also have *Find in page* in the menu. 📱",
+     "te": "చాలా ఫోన్ బ్రౌజర్ల మెనూలో కూడా *Find in page* ఉంటుంది. 📱",
+     "b": [
+      "menu → Find 📱"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6c4",
+   "t": "Half my list vanished! – did the filter delete it?",
+   "t_te": "సగం జాబితా మాయం! – ఫిల్టర్ తీసేసిందా?",
+   "kw": "spreadsheet filter versus delete hidden rows table class 6 computer",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the sheet had *30 names*. Now I see only *12*. I lost 18! 😱",
+     "te": "అన్నా, షీట్‌లో *30 పేర్లు* ఉన్నాయి. ఇప్పుడు *12* మాత్రమే. 18 పోయాయి! 😱",
+     "b": [
+      "30 → 12 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Relax. A *filter* is on. It only *hides* rows that do not match.",
+     "te": "కంగారు పడకు. *ఫిల్టర్* (filter) ఆన్‌లో ఉంది. సరిపోని వరుసలను అది *దాస్తుంది* అంతే.",
+     "b": [
+      "filter = hide"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "You chose *Team = Red*. 12 rows are Red, so 30 − 12 = 18 rows are hiding.",
+     "te": "నువ్వు *Team = Red* ఎంచుకున్నావు. 12 వరుసలు Red, కాబట్టి 30 − 12 = 18 వరుసలు దాక్కున్నాయి.",
+     "b": [
+      "30 − 12 = 18"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How do I get them back?",
+     "te": "తిరిగి ఎలా తెచ్చుకోవాలి?"
+    },
+    {
+     "w": "b",
+     "en": "*Clear the filter*, and all 30 return. A clue: row numbers *jump*, like 2, 3, 7.",
+     "te": "*ఫిల్టర్ తీసేయి* (Clear filter), 30 అన్నీ తిరిగొస్తాయి. ఒక ఆధారం: వరుస నంబర్లు 2, 3, 7 లాగా *గెంతుతాయి*.",
+     "b": [
+      "2, 3, 7 → hidden"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Filter hides, delete removes!* 🙈",
+     "te": "ట్రిక్: *ఫిల్టర్ దాస్తుంది, డిలీట్ తీసేస్తుంది!* 🙈",
+     "b": [
+      "hide ≠ delete"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A filter does what to other rows?",
+     "o": [
+      "hides them",
+      "erases them for ever",
+      "copies them twice"
+     ],
+     "a": 0,
+     "re": "Think what happened to the 18 names.",
+     "q_te": "ఫిల్టర్ మిగతా వరుసలను ఏం చేస్తుంది?",
+     "o_te": [
+      "దాస్తుంది",
+      "శాశ్వతంగా చెరిపేస్తుంది",
+      "రెండుసార్లు కాపీ చేస్తుంది"
+     ],
+     "re_te": "ఆ 18 పేర్లు ఏమయ్యాయో ఆలోచించు."
+    },
+    {
+     "q": "25 rows, 10 are shown. How many are hidden?",
+     "o": [
+      "15",
+      "35",
+      "10"
+     ],
+     "a": 0,
+     "re": "Take the shown ones away from the total.",
+     "q_te": "25 వరుసల్లో 10 కనిపిస్తున్నాయి. ఎన్ని దాగున్నాయి?",
+     "o_te": [
+      "15",
+      "35",
+      "10"
+     ],
+     "re_te": "మొత్తం నుంచి కనిపించేవి తీసేయి."
+    },
+    {
+     "q": "To see every row again you…",
+     "o": [
+      "clear the filter",
+      "switch off the screen light",
+      "type the names again"
+     ],
+     "a": 0,
+     "re": "Undo the choice you made.",
+     "q_te": "అన్ని వరుసలూ మళ్ళీ చూడాలంటే…",
+     "o_te": [
+      "ఫిల్టర్ తీసేయాలి",
+      "స్క్రీన్ వెలుగు ఆపాలి",
+      "పేర్లు మళ్ళీ టైప్ చేయాలి"
+     ],
+     "re_te": "నువ్వు పెట్టిన ఎంపికను వెనక్కి తీసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "*Sorting* is different: it shows every row, only in a new order. 🔀",
+     "te": "*సార్ట్* (sort) వేరు: అది అన్ని వరుసలూ చూపిస్తుంది, క్రమం మాత్రమే మారుస్తుంది. 🔀",
+     "b": [
+      "sort = new order"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r13-6c5",
+   "t": "I searched mouse, I wanted the animal! – now what?",
+   "t_te": "mouse అని వెతికితే కంప్యూటర్ మౌస్! – నాకు ఎలుక కావాలి, ఎలా?",
+   "kw": "search engine better keywords quotes minus sign exclude class 6 computer internet",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I typed *mouse*. I get computer mouse pictures! 🖱️ I wanted the animal. 🐭",
+     "te": "అన్నా, *mouse* అని టైప్ చేస్తే కంప్యూటర్ మౌస్‌లే వస్తున్నాయి! 🖱️ నాకు ఎలుక కావాలి. 🐭",
+     "b": [
+      "mouse ❓"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The search box cannot read your mind. *Add a helping word*: *mouse animal food*.",
+     "te": "సెర్చ్ పెట్టె నీ మనసు చదవలేదు. *సాయపడే పదం కలుపు*: *mouse animal food*.",
+     "b": [
+      "+ animal"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many search engines also allow a *minus sign*: *mouse -computer* leaves out pages with computer.",
+     "te": "చాలా సెర్చ్ ఇంజన్లలో *మైనస్ గుర్తు* కూడా పనిచేస్తుంది: *mouse -computer* అంటే computer ఉన్న పేజీలను వదిలేయి.",
+     "b": [
+      "mouse -computer"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And for a line from a poem?",
+     "te": "పద్యంలోని ఒక లైన్ కావాలంటే?"
+    },
+    {
+     "w": "b",
+     "en": "Put it inside *quotation marks* \" \". Then it looks for those words *together, in that order*.",
+     "te": "దాన్ని *కొటేషన్ గుర్తుల్లో* \" \" పెట్టు. అప్పుడు ఆ పదాలు *కలిపి, అదే క్రమంలో* ఉన్నవి వెతుకుతుంది.",
+     "b": [
+      "\" exact words \""
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Add to aim, minus to remove, quotes to lock!* 🎯",
+     "te": "ట్రిక్: *కలిపితే గురి, మైనస్ తీసేస్తుంది, కొటేషన్ క్రమం పట్టేస్తుంది!* 🎯",
+     "b": [
+      "+  −  \" \""
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "To leave out computer pages, type…",
+     "o": [
+      "mouse -computer",
+      "computer -mouse",
+      "\"mouse computer\""
+     ],
+     "a": 0,
+     "re": "One sign means take away.",
+     "q_te": "computer పేజీలు వద్దంటే ఏం టైప్ చేయాలి?",
+     "o_te": [
+      "mouse -computer",
+      "computer -mouse",
+      "\"mouse computer\""
+     ],
+     "re_te": "ఒక గుర్తుకు తీసేయమని అర్థం."
+    },
+    {
+     "q": "Quotation marks ask for words…",
+     "o": [
+      "together in that order",
+      "in any order",
+      "spelt backwards"
+     ],
+     "a": 0,
+     "re": "They hold the words tight.",
+     "q_te": "కొటేషన్ గుర్తులు పదాలను ఎలా కోరతాయి?",
+     "o_te": [
+      "కలిపి, అదే క్రమంలో",
+      "ఏ క్రమంలోనైనా",
+      "తిరగేసిన స్పెల్లింగ్‌లో"
+     ],
+     "re_te": "అవి పదాలను గట్టిగా పట్టి ఉంచుతాయి."
+    },
+    {
+     "q": "Which search is the clearest?",
+     "o": [
+      "how a house mouse finds food",
+      "thing",
+      "stuff"
+     ],
+     "a": 0,
+     "re": "Which one tells the box exactly what you want to know?",
+     "q_te": "ఏ సెర్చ్ అన్నింటికన్నా స్పష్టం?",
+     "o_te": [
+      "how a house mouse finds food",
+      "thing",
+      "stuff"
+     ],
+     "re_te": "నీకు ఏం తెలుసుకోవాలో సరిగ్గా చెప్పేది ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The first result is not always the best. Check a second trusted page, and ask a grown-up if unsure. ✅",
+     "te": "మొదటి ఫలితమే ఎప్పుడూ ఉత్తమం కాదు. నమ్మదగిన ఇంకో పేజీ చూడు, సందేహమైతే పెద్దవాళ్ళను అడుగు. ✅",
+     "b": [
+      "check twice ✅"
+     ]
+    }
+   ]
+  }
+ ]
+}
