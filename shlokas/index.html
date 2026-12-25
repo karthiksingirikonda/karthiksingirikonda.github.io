@@ -22,11 +22,11 @@ main{padding:12px;max-width:760px;margin:0 auto 120px}
 .muted{color:var(--mut);font-size:14px}
 .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#FCE7C8;color:#8A2E0B;margin-left:4px}
 .soon{opacity:.55}
-.sa{font-size:19px;font-family:"Noto Sans Devanagari",system-ui,sans-serif;white-space:pre-line;color:#5A1E05;font-weight:600}
-.tr{font-size:14px;color:var(--mut);white-space:pre-line;font-style:italic;margin-top:4px}
-.mean{margin-top:10px}
-.kid{background:var(--kid);border-left:4px solid var(--kidb);border-radius:10px;padding:8px 10px;margin-top:10px;font-size:15.5px}
-.par{background:var(--par);border-left:4px solid var(--parb);border-radius:10px;padding:8px 10px;margin-top:10px;font-size:15px}
+.sa{font-size:calc(19px*var(--k,1));font-family:"Noto Sans Devanagari",system-ui,sans-serif;white-space:pre-line;color:#5A1E05;font-weight:600}
+.tr{font-size:calc(14px*var(--k,1));color:var(--mut);white-space:pre-line;font-style:italic;margin-top:4px}
+.mean{margin-top:10px;font-size:calc(17px*var(--k,1))}
+.kid{background:var(--kid);border-left:4px solid var(--kidb);border-radius:10px;padding:8px 10px;margin-top:10px;font-size:calc(15.5px*var(--k,1))}
+.par{background:var(--par);border-left:4px solid var(--parb);border-radius:10px;padding:8px 10px;margin-top:10px;font-size:calc(15px*var(--k,1))}
 .vno{font-weight:800;color:var(--acc)}
 .play{background:var(--acc);color:#fff;border:0;border-radius:24px;padding:8px 16px;font-size:16px;font-weight:700}
 .play.on{background:#2B1A0E}
@@ -49,14 +49,16 @@ details summary{cursor:pointer;color:var(--parb);font-size:14px;margin-top:8px}
 .pin .ico{width:56px;height:56px;font-size:30px}.pins{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .kh{background:#E9F6EC;border:1px solid #A9D8B6;border-radius:12px;padding:10px;margin-top:10px;font-size:15.5px}
 .newb{background:#FFF1D6;border:1px solid #F4C56E;border-radius:12px;padding:10px 12px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
-.card,.card *{overflow-wrap:anywhere}</style>
+.card,.card *{overflow-wrap:anywhere}
+.star{background:none;border:0;font-size:24px;line-height:1;padding:4px 8px;color:#B08A5A}.star.on{color:#E08A00}.fs{display:inline-flex;gap:6px}.fs button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:7px 12px;font-weight:800;color:var(--ink)}
+.srch{display:flex;gap:8px;margin:10px 0}.srch input{flex:1;min-width:0;font:inherit;padding:12px 14px;border-radius:14px;border:1.5px solid #E2C79A;background:#fff;color:var(--ink)}.srch button{flex:none}.res{display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}</style>
 </head>
 <body>
 <header><button id="back" onclick="history.back()" style="display:none">‹</button><div style="flex:1;min-width:0"><h1 id="ttl"></h1><div id="sub" style="font-size:12px;font-style:italic;display:none;line-height:1.3">Offered as a seva by <b class="kn">Karthik Singirikonda</b> &amp; family</div></div><button id="info" onclick="go('info')">ⓘ</button></header>
 <main id="app"></main>
 <div class="bar" id="bar"><span id="barT"></span><button onclick="stopAll()">■ Stop</button></div>
 <script>
-const APPVER='dv18 · Fri 25/12/26';
+const APPVER='dv19 · Fri 25/12/26';
 const COUNTER_URL='https://script.google.com/macros/s/AKfycbzoJVFylqOIFcjF0eqQC3BwExopA8uO4ogMYwLVwh9zK8wsr2HRTClEgpVxUiBMDotO9g/exec';
 const BRAND='DHARMA VAANI',BRAND_TE='ధర్మ వాణి',OFFER='Offered as a seva by <b class="kn">Karthik Singirikonda</b> &amp; family';
 /* Only ready books are listed. A new book is added here when it is fully written. */
@@ -134,7 +136,7 @@ function splash(){const t=(te,en,hi)=>LANG==='hi'?hi:LANG==='en'?en:te;const d=d
 
 function setTtl(t){$('#ttl').textContent=t;$('#sub').style.display=/DHARMA VAANI/.test(t)?'':'none'}
 async function route(){const h=location.hash.slice(1).split('/').filter(Boolean);$('#back').style.display=h.length?'':'none';window.scrollTo(0,0);
- if(!h.length)return home();if(h[0]==='info')return info();if(h[0]==='kids')return kidsRoute(h);
+ if(!h.length)return home();if(h[0]==='info')return info();if(h[0]==='saved')return savedPage();if(h[0]==='find')return findPage(decodeURIComponent(h.slice(1).join('/')));if(h[0]==='kids')return kidsRoute(h);
  const b=BOOKS.find(x=>x.id===h[0]);if(!b)return home();
  app.innerHTML=`<div class="muted" style="padding:20px">${T('opening')}</div>`;
  try{if(b.kind==='flat'){const d=await getJ('data/'+b.id+'.json');return h[1]?flatChapter(b,d,+h[1]):flatList(b,d)}
@@ -147,7 +149,7 @@ function newsBanner(){let seen=[];try{seen=JSON.parse(localStorage.getItem('dvSe
 function seeNews(id){let seen=[];try{seen=JSON.parse(localStorage.getItem('dvSeen')||'[]')}catch(e){}seen.push(id);try{localStorage.setItem('dvSeen',JSON.stringify(seen))}catch(e){}const x=NEWS.find(n=>n.id===id);if(x&&x.to==='')home();else go(x&&x.to!=null?x.to:id)}
 
 function home(){setTtl(BRAND);CUR=null;
- app.innerHTML=instBar()+`<div class="row" style="justify-content:center;margin:6px 0 10px">${langSeg()}</div>`+newsBanner()+voiceWarn('home')+
+ app.innerHTML=instBar()+`<div class="row" style="justify-content:center;margin:6px 0 10px">${langSeg()}</div>`+newsBanner()+helpBoxes()+voiceWarn('home')+
  `<div style="font-weight:800;margin:14px 2px 8px">${T('pinned')}</div><div class="pins">`+
  BOOKS.filter(b=>!b.grp).map(b=>`<button class="pin" onclick="go('${b.id}')"><div class="ico">${b.ico}</div><div style="font-size:19px;font-weight:800">${b[LANG]||b.en}</div><div class="muted" style="font-size:12.5px">${b.note[LANG]}</div></button>`).join('')+`<div style="grid-column:1/-1;font-weight:800;margin:10px 2px 0">${(LANG==='hi'?'🪔 शतक · पद्य':LANG==='en'?'🪔 Satakams · poems':'🪔 శతకాలు · పద్యాలు')}</div>`+BOOKS.filter(b=>b.grp==='p').map(b=>`<button class="pin" onclick="go('${b.id}')"><div class="ico">${b.ico}</div><div style="font-size:19px;font-weight:800">${b[LANG]||b.en}</div><div class="muted" style="font-size:12.5px">${b.note[LANG]}</div></button>`).join('')+
  `<button class="pin" style="grid-column:1/-1;flex-direction:row;gap:14px;background:#E9F6EC;border-color:#A9D8B6" onclick="go('kids')"><div class="ico" style="background:#fff;font-size:20px;white-space:nowrap">👧👦</div><div style="text-align:left"><div style="font-size:19px;font-weight:800">${LANG==='hi'?'केवल बच्चों के लिए':LANG==='en'?'For children only':'పిల్లల కోసం మాత్రమే'}</div><div class="muted" style="font-size:12.5px">${LANG==='hi'?'12,405 श्लोक – अर्थ और सीख, उदाहरण के साथ':LANG==='en'?'12,405 verses – meaning and lesson with an example':'12,405 శ్లోకాలు – అర్థం, ఉదాహరణతో నీతి'}</div></div></button></div><div class="card muted" style="text-align:center">${T('more')}</div><div class="foot">${OFFER}<br>${APPVER}</div>`}
@@ -159,8 +161,8 @@ function flatChapter(b,d,n){const c=d.chapters.find(x=>x.n===n);if(!c)return fla
  const sum=LANG==='te'?c.ste:(LANG==='hi'?(c.shi||c.sen):c.sen);
  CUR={list:c.verses,sl:b.sl,label:v=>b.sl?`${v.v}`:`${n}.${v.v}`,intro:sum,ref:v=>b.id+'/'+n+'.'+v.v,aud:RECORDED[b.id]?v=>`audio/${b.id}/${n}_${v.v}_`:null};
  app.innerHTML=`<div class="card"><div style="font-weight:800;font-size:20px">${n}. ${esc(name)}</div>${tx(c.kh)?`<div class="kh"><b>${T('kh')}</b><br>${esc(tx(c.kh))}</div>`:''}<div class="mean">${esc(sum)}</div>
- <div class="row" style="margin-top:10px">${langSeg()}<button class="play" id="pc" onclick="playAll()">${T('listenAll')}</button></div></div>`+voiceWarn(b.id)+verseCards()+
- nav(n>1?`${b.id}/${n-1}`:'',n<d.chapters.length?`${b.id}/${n+1}`:'',`‹ ${T('ch')} ${n-1}`,`${T('ch')} ${n+1} ›`)}
+ <div class="row" style="margin-top:10px">${langSeg()}${fsBar()}<button class="play" id="pc" onclick="playAll()">${T('listenAll')}</button></div>${autoBox()}</div>`+voiceWarn(b.id)+verseCards()+
+ nav(n>1?`${b.id}/${n-1}`:'',n<d.chapters.length?`${b.id}/${n+1}`:'',`‹ ${T('ch')} ${n-1}`,`${T('ch')} ${n+1} ›`);CUR.nx=n<d.chapters.length?`${b.id}/${n+1}`:'';arrive(b.id+'/'+n,`${n}. ${name}`)}
 
 /* ---------- Ramayana-style book: kandas → sargas → verses ---------- */
 function kandaList(b,idx){setTtl(b[LANG]||b.en);CUR=null;
@@ -173,11 +175,56 @@ async function sargaPage(b,idx,k,n){const K=idx.kandas.find(x=>x.n===k);if(!K)re
  const i=K.sargas.findIndex(s=>s.n===n),prev=i>0?K.sargas[i-1]:null,next=i<K.sargas.length-1?K.sargas[i+1]:null;
  app.innerHTML=`<div class="card"><div class="muted">${esc(kn)} · ${T(b.u1||'sarga')} ${n}</div><div style="font-weight:800;font-size:20px">${esc(tx(d.t))}</div>
  ${tx(d.kh)?`<div class="kh"><b>${T('kh')}</b><br>${esc(tx(d.kh))}</div>`:''}<div class="mean">${esc(tx(d.s))}</div>
- <div class="row" style="margin-top:10px">${langSeg()}<button class="play" id="pc" onclick="playAll()">${T('listenAll')}</button></div></div>`+voiceWarn(b.id)+verseCards()+
- nav(prev?`${b.id}/${k}/${prev.n}`:'',next?`${b.id}/${k}/${next.n}`:'',`‹ ${T(b.u1||'sarga')} ${prev?prev.n:''}`,`${T(b.u1||'sarga')} ${next?next.n:''} ›`)}
+ <div class="row" style="margin-top:10px">${langSeg()}${fsBar()}<button class="play" id="pc" onclick="playAll()">${T('listenAll')}</button></div>${autoBox()}</div>`+voiceWarn(b.id)+verseCards()+
+ nav(prev?`${b.id}/${k}/${prev.n}`:'',next?`${b.id}/${k}/${next.n}`:'',`‹ ${T(b.u1||'sarga')} ${prev?prev.n:''}`,`${T(b.u1||'sarga')} ${next?next.n:''} ›`);CUR.nx=next?`${b.id}/${k}/${next.n}`:'';arrive(`${b.id}/${k}/${n}`,`${kn} · ${n}`)}
 
+/* ---------- reader's helpers ---------- */
+const LS=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}},LP=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let FS=+LS('dvFs',1)||1;const fsSet=()=>document.documentElement.style.setProperty('--k',FS);fsSet();
+function fsz(d){FS=Math.max(.85,Math.min(1.9,Math.round((FS+d)*100)/100));LP('dvFs',FS);fsSet()}
+const fsBar=()=>`<span class="fs"><button onclick="fsz(-.15)" aria-label="${IT('చిన్న అక్షరాలు','Smaller letters','छोटे अक्षर')}">${IT('అ','A','अ')}−</button><button onclick="fsz(.15)" aria-label="${IT('పెద్ద అక్షరాలు','Bigger letters','बड़े अक्षर')}" style="font-size:19px">${IT('అ','A','अ')}+</button></span>`;
+const autoBox=()=>`<label class="muted" style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" ${LS('dvAuto',0)?'checked':''} onchange="LPauto(this.checked)" style="width:20px;height:20px"> ${IT('పూర్తయ్యాక తర్వాతి అధ్యాయం కూడా వినిపించు','Then go on to the next chapter by itself','पूरा होने पर अगला अध्याय अपने आप सुनाएँ')}</label>`;
+function LPauto(v){LP('dvAuto',v?1:0)}
+const here=()=>location.hash.slice(1),bookOf=h=>BOOKS.find(b=>b.id===h.split('/')[0]);
+/* where the reader stopped */
+let WANT=null;function mark(i){if(!CUR||!CUR.ch)return;const v=CUR.list[i];if(!v)return;LP('dvLast',{h:CUR.ch,i,l:CUR.label(v),t:CUR.name,at:Date.now()})}
+let MT=0;window.addEventListener('scroll',()=>{if(MT||!CUR||!CUR.ch)return;MT=setTimeout(()=>{MT=0;if(!CUR||!CUR.ch)return;for(let i=0;i<CUR.list.length;i++){const e=document.getElementById('v'+i);if(!e)break;const b=e.getBoundingClientRect();if(b.bottom>140){mark(i);break}}},400)},{passive:true});
+function arrive(ch,name){CUR.ch=ch;CUR.name=name;let w=WANT;WANT=null;const l=LS('dvLast',null),same=!w&&l&&l.h===ch&&l.i>0&&!AUTOGO;if(same)w=l;if(w!=null&&w.h===ch){const e=document.getElementById('v'+w.i);if(e){const y=e.getBoundingClientRect().top+scrollY-70;window.scrollTo(0,y);if(!same){e.classList.add('playing');setTimeout(()=>e.classList.remove('playing'),2500)}}mark(w.i)}else mark(0);if(AUTOGO){AUTOGO=0;setTimeout(()=>{if(CUR&&CUR.ch===ch)playAll()},600)}}
+function open_(h,i){WANT={h,i};if(here()===h)route();else go(h)}
+/* saved verses */
+const saved=()=>{const a=LS('dvSaved',[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.h==='string'&&/^[a-z]+\/[\d\/]+$/.test(x.h)):[]},isSaved=(h,i)=>saved().some(x=>x.h===h&&x.i===i);
+function star(i,b){const v=CUR&&CUR.list[i];if(!v||!CUR.ch)return;let a=saved();const h=CUR.ch;if(isSaved(h,i))a=a.filter(x=>!(x.h===h&&x.i===i));else{a.unshift({h,i,l:CUR.label(v),sa:String(v.sa||'').split('\n')[0].slice(0,90)});a=a.slice(0,300)}LP('dvSaved',a);const on=isSaved(h,i);b.classList.toggle('on',on);b.textContent=on?'★':'☆'}
+function savedPage(){setTtl('⭐ '+IT('దాచుకున్నవి','Saved verses','सहेजे हुए'));CUR=null;const a=saved();app.innerHTML=`<div class="row" style="justify-content:center">${langSeg()}</div>`+(a.length?a.map((x,k)=>{const b=bookOf(x.h);return `<div class="card" style="display:flex;gap:10px;align-items:center"><button class="res" style="background:none;border:0;flex:1;min-width:0" onclick="open_('${x.h}',${x.i})"><b class="vno">${b?b.ico+' '+esc(b[LANG]||b.en):''} ${esc(x.l)}</b><div class="muted">${esc(x.sa)}</div></button><button class="star on" aria-label="${IT('తీసేయి','Remove','हटाएँ')}" onclick="unsave(${k})">★</button></div>`}).join(''):`<div class="card muted" style="text-align:center">${IT('శ్లోకం పక్కన ☆ నొక్కితే అది ఇక్కడ ఉంటుంది.','Tap ☆ beside a verse and it stays here.','श्लोक के पास ☆ दबाएँ, वह यहाँ रहेगा।')}</div>`)}
+function unsave(k){const a=saved();a.splice(k,1);LP('dvSaved',a);savedPage()}
+/* the home boxes */
+function helpBoxes(){const l=LS('dvLast',null),b=l&&typeof l.h==='string'&&/^[a-z]+\/[\d\/]+$/.test(l.h)&&bookOf(l.h),n=saved().length;setTimeout(todayV,30);return srchBox('')+(b?`<button class="card tap" style="background:#FFF1D6;border-color:#F4C56E" onclick="open_('${l.h}',${+l.i||0})"><div class="ico">▶</div><div style="min-width:0"><div style="font-weight:800">${IT('ఆపిన చోట నుంచి','Continue where you stopped','जहाँ रुके थे वहाँ से')}</div><div class="muted">${b.ico} ${esc(b[LANG]||b.en)} · ${esc(l.l)}</div></div></button>`:'')+`<div id="tdv"></div>`+(n?`<button class="card tap" onclick="go('saved')"><div class="ico">⭐</div><div style="font-weight:800">${IT('దాచుకున్నవి','Saved verses','सहेजे हुए')} (${n})</div></button>`:'')}
+async function todayV(){let d;try{d=await getJ('data/kids/gita.json')}catch(e){return}const e=$('#tdv');if(!e)return;const A=d.chapters.flatMap(c=>c.verses.map(v=>[c.n,v])),k=Math.floor((Date.now()+198e5)/864e5),x=A[(k*61)%A.length],v=x[1];
+ e.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><b>🌅 ${IT('ఈ రోజు శ్లోకం','Today\'s verse','आज का श्लोक')}</b><span class="vno">${IT('గీత','Gita','गीता')} ${x[0]}.${v.v}</span></div><div class="sa" style="margin-top:8px">${esc(v.sa)}</div><div class="mean">${esc(mean(v))}</div><div class="row" style="margin-top:10px"><button class="play" onclick="todayGo(${x[0]},${v.v},1)">${T('listen')}</button><button class="play" style="background:#8A2E0B" onclick="todayGo(${x[0]},${v.v})">${IT('అధ్యాయం తెరువు','Open the chapter','अध्याय खोलें')}</button></div></div>`}
+async function todayGo(c,n,p){let i=0;try{const d=await getJ('data/gita.json');i=Math.max(0,d.chapters.find(x=>x.n===c).verses.findIndex(v=>v.v===n))}catch(e){}open_('gita/'+c,i);if(p)setTimeout(()=>{if(CUR&&CUR.ch==='gita/'+c)playOne(i)},900)}
+/* search: a verse number, a chapter name, or the words of a poem / Gita verse */
+const srchBox=q=>`<form class="srch" onsubmit="event.preventDefault();const q=this.q.value.trim();if(q)go('find/'+encodeURIComponent(q))"><input name="q" type="search" enterkeyhint="search" autocomplete="off" value="${esc(q)}" placeholder="🔍 ${IT('పేరు, కథ, పద్యం లేదా గీత 2.47','A name, a story, a poem or Gita 2.47','नाम, कथा, पद या गीता 2.47')}"><button class="play">${IT('వెతుకు','Search','खोजें')}</button></form>`;
+const nz=t=>String(t||'').toLowerCase().normalize('NFC').replace(/[\u200b-\u200d\u0c01]/g,'').replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,' ').trim(),has=(h,W)=>W.every(w=>(' '+h).includes(' '+w));
+const cut=W=>W.map(w=>/[\u0c00-\u0c7f]/.test(w)&&w.length>4?w.slice(0,-1).replace(/[\u0c3e-\u0c4d\u0c02]+$/,''):w.length>4?w.replace(/(es|s)$/,''):w);
+async function findPage(q){setTtl('🔍 '+q);CUR=null;const my=here();app.innerHTML=srchBox(q)+`<div id="fr" class="muted" style="padding:12px">${T('opening')}</div><div id="fp"></div>`;const put=(id,h)=>{const e=$(id);if(e&&here()===my)e.outerHTML=h};
+ const K=BOOKS.filter(b=>b.kind==='kanda'),IX=await Promise.all(K.map(b=>getJ('data/'+b.id+'/index.json').catch(()=>null)));
+ const row=(h,i,b,l,t)=>`<button class="card res" onclick="open_('${h}',${i})"><b class="vno">${b.ico} ${esc(b[LANG]||b.en)}${l?' · '+esc(l):''}</b><div>${esc(t)}</div></button>`;
+ /* a number: 2.47 · ramayana 5.1.3 */
+ const num=q.match(/(\d+)(?:[.\s:\/-]+(\d+))?(?:[.\s:\/-]+(\d+))?\s*$/),word=nz(q.replace(/[\d.:\/-]+\s*$/,''));let out=[];
+ if(num){const nm=BOOKS.filter(b=>word&&[b.te,b.en,b.hi,b.id].some(x=>nz(x).includes(word)||nz(x).split(' ').some(y=>y.startsWith(word)))),bs=nm.length?nm:word?[]:[BOOKS[0]],a=+num[1],b2=+num[2]||0,c=+num[3]||0;
+  for(const b of bs){if(b.kind==='flat'){let d;try{d=await getJ('data/'+b.id+'.json')}catch(e){continue}if(b.sl){for(const ch of d.chapters){const i=ch.verses.findIndex(v=>v.v===a);if(i>=0)out.push(row(b.id+'/'+ch.n,i,b,a,String(ch.verses[i].sa).split('\n')[0]))}}else{const ch=d.chapters.find(x=>x.n===a);if(ch){const i=b2?ch.verses.findIndex(v=>v.v===b2):0;if(i>=0)out.push(row(b.id+'/'+a,i,b,b2?a+'.'+b2:a,b2?mean(ch.verses[i]).slice(0,120):ch[LANG]||ch.en))}}}
+   else{const ix=IX[K.indexOf(b)],k=ix&&ix.kandas.find(x=>x.n===a);if(!k)continue;if(!b2){out.push(`<button class="card res" onclick="go('${b.id}/${a}')"><b class="vno">${b.ico} ${esc(b[LANG]||b.en)} · ${a}</b><div>${esc(k[LANG]||k.en)}</div></button>`);continue}const g=k.sargas.find(x=>x.n===b2);if(g)out.push(row(b.id+'/'+a+'/'+b2,Math.max(0,Math.min(g.c,c||1)-1),b,a+'.'+b2+(c?'.'+c:''),tx(g.t)))}}}
+ const W0=nz(q).split(' ').filter(Boolean),try2=f=>{let r=f(W0);return r.length?r:f(cut(W0))};
+ if(W0.length&&!(num&&out.length)){out=out.concat(try2(W=>{const o=[];BOOKS.forEach(b=>{if(has(nz([b.te,b.en,b.hi].join(' ')),W))o.push(`<button class="card res" onclick="go('${b.id}')"><b class="vno">${b.ico} ${esc(b[LANG]||b.en)}</b><div class="muted">${b.note[LANG]}</div></button>`)});
+  K.forEach((b,j)=>IX[j]&&IX[j].kandas.forEach(k=>k.sargas.forEach(g=>{if(has(nz([g.t.te,g.t.en,g.t.hi].join(' ')),W))o.push(row(b.id+'/'+k.n+'/'+g.n,0,b,(k[LANG]||k.en)+' '+g.n,tx(g.t)))})));return o}))}
+ put('#fr',`<div>${out.length?`<div class="muted" style="margin:4px 2px">${out.length} ${IT('దొరికాయి','found','मिले')}</div>`+out.slice(0,60).join('')+(out.length>60?`<div class="muted" style="padding:8px">${IT('ఇంకా ఉన్నాయి – ఇంకో మాట కూడా చేర్చు.','There are more – add one more word.','और भी हैं – एक शब्द और जोड़ें।')}</div>`:''):`<div id="fn" class="card muted">${IT('అధ్యాయాల పేర్లలో లేదు. పద్యాలు, గీతలో చూస్తున్నాం…','Not in the chapter names. Looking in the poems and the Gita…','अध्यायों के नाम में नहीं। पदों और गीता में देख रहे हैं…')}</div>`}</div>`);
+ if(num&&out.length)return;
+ const F=BOOKS.filter(b=>b.kind==='flat'),P=[];await Promise.all(F.map(async b=>{try{const d=await getJ('data/'+b.id+'.json');d.chapters.forEach(c=>c.verses.forEach((v,i)=>P.push([b,c,v,i])))}catch(e){}}));if(here()!==my)return;P.sort((a,b)=>F.indexOf(a[0])-F.indexOf(b[0]));
+ let R=try2(W=>P.filter(([b,c,v])=>has(nz([v.sa,v.te,v.en,v.hi,v.tr].join(' ')),W)));if(!R.length){const j=nz(q).replace(/ /g,'');if(j.length>4)R=P.filter(([b,c,v])=>nz(v.sa).replace(/ /g,'').includes(j))}
+ put('#fp',`<div>${R.length?`<div style="font-weight:800;margin:16px 2px 4px">🪔 ${IT('శ్లోకాలు, పద్యాల్లో','In the verses and poems','श्लोकों और पदों में')} (${R.length})</div>`+R.slice(0,40).map(([b,c,v,i])=>row(b.id+'/'+c.n,i,b,b.sl?v.v:c.n+'.'+v.v,String(v.sa).split('\n')[0]+' – '+String(mean(v)||'').slice(0,110)+'…')).join('')+(R.length>40?`<div class="muted" style="padding:8px">${IT('ఇంకా ఉన్నాయి – ఇంకో మాట కూడా చేర్చు.','There are more – add one more word.','और भी हैं – एक शब्द और जोड़ें।')}</div>`:''):''}</div>`);
+ const n=$('#fn');if(n){if(R.length)n.remove();else n.textContent=IT('దొరకలేదు. వేరే మాటతో వెతకండి.','Not found. Please try another word.','नहीं मिला। दूसरा शब्द आज़माएँ।')}}
+let AUTOGO=0,WL=null;async function awake(on){try{if(on){if(!WL)WL=await navigator.wakeLock.request('screen')}else if(WL){const w=WL;WL=null;await w.release()}}catch(e){WL=null}}
 function verseCards(){return CUR.list.map((v,i)=>{const m=mean(v),kd=kidT(v),p=parT(v);
- return `<div class="card" id="v${i}"><div class="row" style="justify-content:space-between"><span class="vno">${CUR.label(v)}</span><button class="play" id="p${i}" onclick="playOne(${i})">${T('listen')}</button></div>
+ return `<div class="card" id="v${i}"><div class="row" style="justify-content:space-between"><span class="vno">${CUR.label(v)}</span><span class="row" style="flex-wrap:nowrap"><button class="star${isSaved(here(),i)?' on':''}" aria-label="${IT('దాచుకో','Save','सहेजें')}" onclick="star(${i},this)">${isSaved(here(),i)?'★':'☆'}</button><button class="play" id="p${i}" onclick="playOne(${i})">${T('listen')}</button></span></div>
  <div class="sa" style="margin-top:8px">${esc(v.sa)}</div>${v.tr?`<div class="tr">${esc(v.tr)}</div>`:''}
  <div class="mean">${m?esc(m):`<span class="muted">${T('noMean')}</span>`}</div>
  ${kd?`<div class="kid"><b>${T('kid')}</b> ${esc(kd)}</div>`:''}
@@ -246,7 +293,7 @@ function say(text,lang,rate,run){return new Promise(res=>{const parts=chunks(tex
  const next=()=>{if(run!==RUN||i>=parts.length)return res();const u=new SpeechSynthesisUtterance(parts[i++]);const v=vFor(lang);if(v)u.voice=v;u.lang=LC[lang]||'hi-IN';u.rate=rate;u.onend=next;u.onerror=next;speechSynthesis.speak(u)};next()})}
 function testVoice(l){stopAll();const run=++RUN;say({te:'నమస్కారం. తెలుగు గొంతు పనిచేస్తోంది.',hi:'नमस्ते। हिंदी आवाज़ काम कर रही है।',en:'Hello. The English voice is working.'}[l],l,0.95,run)}
 const pause=(ms,run)=>new Promise(r=>setTimeout(r,run===RUN?ms:0));
-async function speakVerse(i,run){const v=CUR.list[i];const el=$('#v'+i);document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'));
+async function speakVerse(i,run){const v=CUR.list[i];mark(i);awake(1);const el=$('#v'+i);document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'));
  if(el){el.classList.add('playing');el.scrollIntoView({behavior:'smooth',block:'center'})}$('#barT').textContent=`${CUR.label(v)} ${T('playing')}`;ping('play',CUR.ref(v));
  const A=CUR.aud&&CUR.aud(v);
  if(!(A&&await clip(A+'sa.mp3',run)))await say(v.sa,CUR.sl||'hi',CUR.sl?0.9:0.8,run);if(run!==RUN)return;await pause(500,run);
@@ -256,8 +303,8 @@ async function playOne(i){const b=$('#p'+i),on=b&&b.classList.contains('on');sto
  await speakVerse(i,run);if(run===RUN)stopAll()}
 async function playAll(){const on=$('#pc').classList.contains('on');stopAll();if(on||!CUR)return;const run=++RUN;
  $('#pc').classList.add('on');$('#pc').textContent=T('stop');$('#bar').classList.add('show');
- if(CUR.intro&&!(CUR.aud&&!vFor(LANG)))await say(CUR.intro,LANG,0.95,run);for(let i=0;i<CUR.list.length&&run===RUN;i++){await speakVerse(i,run);await pause(700,run)}if(run===RUN)stopAll()}
-function stopAll(){RUN++;try{speechSynthesis.cancel()}catch(e){}try{if(AUD){AUD.pause();AUD=null}}catch(e){}$('#bar').classList.remove('show');document.querySelectorAll('.play.on').forEach(b=>{b.classList.remove('on');b.textContent=b.id==='pc'?T('listenAll'):T('listen')});document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'))}
+ if(CUR.intro&&!(CUR.aud&&!vFor(LANG)))await say(CUR.intro,LANG,0.95,run);for(let i=0;i<CUR.list.length&&run===RUN;i++){await speakVerse(i,run);await pause(700,run)}if(run===RUN){const nx=CUR&&CUR.nx;stopAll();if(nx&&LS('dvAuto',0)){AUTOGO=1;go(nx)}}}
+function stopAll(){RUN++;awake(0);try{speechSynthesis.cancel()}catch(e){}try{if(AUD){AUD.pause();AUD=null}}catch(e){}$('#bar').classList.remove('show');document.querySelectorAll('.play.on').forEach(b=>{b.classList.remove('on');b.textContent=b.id==='pc'?T('listenAll'):T('listen')});document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'))}
 
 /* ---------- anonymous usage count: a random device number only, no personal data (off until the sheet is set up) ---------- */
 let DEV=null;try{DEV=localStorage.getItem('dvDev');if(!DEV){DEV=Math.random().toString(36).slice(2,12);localStorage.setItem('dvDev',DEV)}}catch(e){}
