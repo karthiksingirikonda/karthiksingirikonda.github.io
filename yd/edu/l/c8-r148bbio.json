@@ -1,0 +1,655 @@
+{
+ "id": "c8-r148bbio",
+ "ls": [
+  {
+   "id": "c8-r148bbio1",
+   "t": "A book no animal wants to be in – what is it?",
+   "t_te": "ఏ జంతువూ చేరకూడని పుస్తకం – ఏమిటది?",
+   "kw": "Red Data Book endangered species IUCN conservation plants animals class 8 biology",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I heard there is a book that no animal would want its name in. A scary story book? 📕",
+     "te": "ఏ జంతువూ తన పేరు ఉండకూడదనుకునే పుస్తకం ఒకటుందట. భయంకరమైన కథల పుస్తకమా? 📕",
+     "b": [
+      "a red book?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is the *Red Data Book*: a record of animals, plants and fungi that are in danger of disappearing.",
+     "te": "అది *రెడ్ డేటా బుక్*: కనుమరుగయ్యే ప్రమాదంలో ఉన్న జంతువులు, మొక్కలు, శిలీంధ్రాల రికార్డు.",
+     "a": [
+      "Red Data Book = list of species at risk"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What does *endangered* mean?",
+     "te": "*Endangered* అంటే ఏమిటి?",
+     "b": [
+      "endangered?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A species whose numbers are so low that it may vanish (అంతరించిపోతున్న జాతి). If none is left anywhere, it is *extinct* (అంతరించిపోయింది).",
+     "te": "సంఖ్య చాలా తగ్గిపోయి మాయమైపోయే ప్రమాదం ఉన్న జాతి (అంతరించిపోతున్న జాతి). ఎక్కడా ఒక్కటీ మిగలకపోతే *extinct* (అంతరించిపోయింది).",
+     "a": [
+      "endangered → few left",
+      "extinct → none"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What is the use of writing them down? 📝",
+     "te": "రాసి పెడితే ఉపయోగం ఏమిటి? 📝",
+     "b": [
+      "why list?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It shows who needs help first, so people can protect their homes. The international Red List is kept by a body called *IUCN*.",
+     "te": "ఎవరికి ముందు సహాయం కావాలో తెలుస్తుంది, అప్పుడు వాటి నివాసాలను కాపాడొచ్చు. అంతర్జాతీయ Red List ను *IUCN* అనే సంస్థ నిర్వహిస్తుంది.",
+     "a": [
+      "list → protect habitat",
+      "IUCN"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Red means “stop and save”.* 🔴",
+     "te": "ట్రిక్: *ఎరుపు అంటే “ఆగి కాపాడు”.* 🔴",
+     "b": [
+      "red → save"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What does the Red Data Book record?",
+     "o": [
+      "Species in danger of vanishing",
+      "Prices of farm animals",
+      "Names of pet dogs"
+     ],
+     "a": 0,
+     "re": "Red is the colour of a warning. Who needs that warning?",
+     "q_te": "రెడ్ డేటా బుక్‌లో ఏం నమోదు చేస్తారు?",
+     "o_te": [
+      "కనుమరుగయ్యే ప్రమాదంలో ఉన్న జాతులు",
+      "పశువుల ధరలు",
+      "పెంపుడు కుక్కల పేర్లు"
+     ],
+     "re_te": "ఎరుపు హెచ్చరిక రంగు. ఆ హెచ్చరిక ఎవరి కోసం?"
+    },
+    {
+     "q": "A species with none left anywhere is…",
+     "o": [
+      "Extinct",
+      "Endangered",
+      "Common"
+     ],
+     "a": 0,
+     "re": "One word says “in danger”, another says it is too late.",
+     "q_te": "ఎక్కడా ఒక్కటీ మిగలని జాతిని ఏమంటారు?",
+     "o_te": [
+      "Extinct (అంతరించిపోయింది)",
+      "Endangered (ప్రమాదంలో ఉంది)",
+      "Common (సాధారణం)"
+     ],
+     "re_te": "ఒక పదం “ప్రమాదం” అంటుంది, ఇంకొకటి “ఆలస్యమైపోయింది” అంటుంది."
+    },
+    {
+     "q": "What helps an endangered animal most?",
+     "o": [
+      "Protecting the place it lives",
+      "Keeping its picture",
+      "Catching it to sell"
+     ],
+     "a": 0,
+     "re": "Think what it needs for food and young ones.",
+     "q_te": "ప్రమాదంలో ఉన్న జంతువుకు ఎక్కువగా సహాయపడేది ఏది?",
+     "o_te": [
+      "అది నివసించే చోటును కాపాడటం",
+      "దాని బొమ్మ దాచుకోవడం",
+      "పట్టుకుని అమ్మడం"
+     ],
+     "re_te": "దానికి తిండికి, పిల్లలకు ఏం కావాలో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a species can come back when protected. Tiger numbers in India have risen with care. 🐅",
+     "te": "పుస్తకం దాటి: కాపాడితే జాతులు మళ్ళీ కోలుకోవచ్చు. శ్రద్ధ తీసుకోవడం వల్ల భారతదేశంలో పులుల సంఖ్య పెరిగింది. 🐅",
+     "b": [
+      "protect → numbers rise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bbio2",
+   "t": "A sack of damp grain grows warm – who is heating it?",
+   "t_te": "తడిగా ఉన్న ధాన్యం బస్తా వేడెక్కుతుంది – ఎవరు వేడి చేస్తున్నారు?",
+   "kw": "storage of grains moisture respiration fungus heat spoilage drying silo crop production class 8 biology",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A sack of grain felt warm inside. No sun, no stove near it! 🌾",
+     "te": "ఒక ధాన్యం బస్తా లోపల వెచ్చగా ఉంది. దగ్గర ఎండా లేదు, పొయ్యీ లేదు! 🌾",
+     "b": [
+      "warm sack ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The grains are alive. They *respire* (శ్వాసక్రియ), and respiration releases a little heat. Damp grain respires faster.",
+     "te": "ధాన్యం గింజలు ప్రాణంతో ఉంటాయి. అవి *శ్వాసక్రియ* (respiration) జరుపుతాయి, దానిలో కొంచెం వేడి విడుదలవుతుంది. తడి గింజల్లో అది వేగంగా జరుగుతుంది.",
+     "a": [
+      "damp grain → faster respiration → heat"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is it only the grain? 🤔",
+     "te": "గింజలు మాత్రమేనా? 🤔",
+     "b": [
+      "only grain?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. *Fungi* (శిలీంధ్రాలు) and insects love warm, damp places. They respire too, so the sack grows warmer and the grain spoils.",
+     "te": "కాదు. *శిలీంధ్రాలు* (fungi), పురుగులకు వెచ్చని తడి చోట్లు ఇష్టం. అవీ శ్వాసక్రియ జరుపుతాయి, బస్తా ఇంకా వేడెక్కుతుంది, ధాన్యం పాడవుతుంది.",
+     "a": [
+      "fungi + insects → more heat"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So how dry should paddy be? ☀️",
+     "te": "మరి వరి ధాన్యం ఎంత ఆరాలి? ☀️",
+     "b": [
+      "how dry?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "About *14% moisture or less*. A 50 kg sack at 14% still holds 50 × 14 ÷ 100 = *7 kg* of water. So farmers dry it in the sun before storing.",
+     "te": "తేమ సుమారు *14% లేదా తక్కువ*. 14% తేమ ఉన్న 50 kg బస్తాలో కూడా 50 × 14 ÷ 100 = *7 kg* నీరు ఉంటుంది. అందుకే దాచే ముందు రైతులు ఎండలో ఆరబెడతారు.",
+     "a": [
+      "50 × 14 ÷ 100 = 7 kg"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Damp breathes fast, dry rests.* ☀️",
+     "te": "ట్రిక్: *తడి గింజకు ఆయాసం, పొడి గింజకు విశ్రాంతి.* ☀️",
+     "b": [
+      "dry → slow respiration"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does a sack of damp grain grow warm?",
+     "o": [
+      "Living things in it respire",
+      "The sack makes its own fire",
+      "Water is always hot"
+     ],
+     "a": 0,
+     "re": "Think about what in the sack is alive.",
+     "q_te": "తడి ధాన్యం బస్తా ఎందుకు వేడెక్కుతుంది?",
+     "o_te": [
+      "దానిలోని జీవులు శ్వాసక్రియ జరుపుతాయి",
+      "బస్తాయే మంట పుట్టిస్తుంది",
+      "నీరు ఎప్పుడూ వేడిగానే ఉంటుంది"
+     ],
+     "re_te": "బస్తాలో ప్రాణమున్నవి ఏవో ఆలోచించు."
+    },
+    {
+     "q": "A 200 kg heap of paddy has 14% moisture. The water in it is about…",
+     "o": [
+      "28 kg",
+      "14 kg",
+      "172 kg"
+     ],
+     "a": 0,
+     "re": "Fourteen belongs to every hundred. Count the hundreds.",
+     "q_te": "14% తేమ ఉన్న 200 kg ధాన్యంలో నీరు సుమారు ఎంత?",
+     "o_te": [
+      "28 kg",
+      "14 kg",
+      "172 kg"
+     ],
+     "re_te": "పద్నాలుగు అనేది ప్రతి వందకు. వందలు ఎన్ని ఉన్నాయో లెక్కించు."
+    },
+    {
+     "q": "Which paddy is safest to store?",
+     "o": [
+      "Paddy with 13% moisture",
+      "Paddy with 18% moisture",
+      "Paddy with 24% moisture"
+     ],
+     "a": 0,
+     "re": "Compare each with the safe limit.",
+     "q_te": "ఏ ధాన్యం దాచడానికి అత్యంత భద్రం?",
+     "o_te": [
+      "13% తేమ ఉన్నది",
+      "18% తేమ ఉన్నది",
+      "24% తేమ ఉన్నది"
+     ],
+     "re_te": "ఒక్కోదాన్ని భద్రమైన హద్దుతో పోల్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: big stores use tall bins called *silos* and check the temperature inside to catch trouble early. 🌡️",
+     "te": "పుస్తకం దాటి: పెద్ద నిల్వల్లో *సైలో* అనే ఎత్తైన గాదెలు వాడతారు. సమస్యను ముందే పట్టుకోవడానికి లోపలి ఉష్ణోగ్రతను గమనిస్తారు. 🌡️",
+     "b": [
+      "silo + thermometer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bbio3",
+   "t": "Cut a forest on a hill – why do floods follow?",
+   "t_te": "కొండ మీది అడవిని నరికితే – వరదలు ఎందుకు వస్తాయి?",
+   "kw": "deforestation flood soil erosion roots rainwater conservation of forests class 8 biology",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Trees drink only a little of a big storm. So how can cutting them bring a flood? 🌳",
+     "te": "పెద్ద వానలో చెట్లు తాగేది కొంచెమే. మరి వాటిని నరికితే వరద ఎలా వస్తుంది? 🌳",
+     "b": [
+      "🌳✂️ → 🌊 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Drinking is only part of it. Leaves break the fall of the drops, and fallen leaves and roots help water *soak into* the soil.",
+     "te": "తాగడం ఒక్కటే కాదు. ఆకులు వాన చినుకుల వేగాన్ని తగ్గిస్తాయి, రాలిన ఆకులు, వేర్లు నీరు నేలలోకి *ఇంకడానికి* సహాయపడతాయి.",
+     "a": [
+      "leaves slow drops",
+      "soil soaks water"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And on a bare hill? ⛰️",
+     "te": "బోడి కొండ మీద అయితే? ⛰️",
+     "b": [
+      "bare slope?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Drops hit the soil hard and the water *runs off* at once, carrying soil. This washing away is *soil erosion* (నేల కోత).",
+     "te": "చినుకులు నేలను గట్టిగా కొడతాయి, నీరు వెంటనే *పారిపోతుంది*, మట్టిని మోసుకెళ్తుంది. దీన్నే *నేల కోత* (soil erosion) అంటారు.",
+     "a": [
+      "run off + soil → erosion"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Where does that soil go?",
+     "te": "ఆ మట్టి ఎక్కడికి పోతుంది?",
+     "b": [
+      "soil → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Into streams and rivers. The bed fills up, so the river holds less and spills over. Less soaking also means less *groundwater* for dry months.",
+     "te": "వాగులు, నదుల్లోకి. అడుగున మట్టి పేరుకుని నది తక్కువ నీరే పట్టగలుగుతుంది, పొంగుతుంది. ఇంకే నీరు తగ్గితే ఎండాకాలానికి *భూగర్భ జలం* కూడా తగ్గుతుంది.",
+     "a": [
+      "filled river bed → flood",
+      "less soak → dry wells"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Forest = sponge; bare hill = slide.* 🧽",
+     "te": "ట్రిక్: *అడవి అంటే స్పాంజి; బోడి కొండ అంటే జారుడుబండ.* 🧽",
+     "b": [
+      "sponge vs slide"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "On a bare slope, rainwater mostly…",
+     "o": [
+      "Runs off quickly",
+      "Soaks in slowly",
+      "Stays where it falls"
+     ],
+     "a": 0,
+     "re": "Think about what was holding it back before the cutting.",
+     "q_te": "బోడి వాలు మీద వాన నీరు ఎక్కువగా…",
+     "o_te": [
+      "త్వరగా పారిపోతుంది",
+      "నెమ్మదిగా ఇంకుతుంది",
+      "పడిన చోటే ఉంటుంది"
+     ],
+     "re_te": "నరకక ముందు దాన్ని ఏది ఆపేదో ఆలోచించు."
+    },
+    {
+     "q": "Washing away of the top soil is called…",
+     "o": [
+      "Soil erosion",
+      "Evaporation",
+      "Germination"
+     ],
+     "a": 0,
+     "re": "Recall what the running water did to the bare hill.",
+     "q_te": "పై మట్టి కొట్టుకుపోవడాన్ని ఏమంటారు?",
+     "o_te": [
+      "నేల కోత",
+      "బాష్పీభవనం",
+      "మొలకెత్తడం"
+     ],
+     "re_te": "పారే నీరు బోడి కొండకు ఏం చేసిందో గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why can a soil-filled river flood more easily?",
+     "o": [
+      "It has less room for water",
+      "Its water becomes hotter",
+      "It flows up the hill"
+     ],
+     "a": 0,
+     "re": "Compare a mug half full of mud with an empty mug.",
+     "q_te": "మట్టి నిండిన నది ఎందుకు సులువుగా పొంగుతుంది?",
+     "o_te": [
+      "నీటికి చోటు తగ్గుతుంది",
+      "నీరు వేడెక్కుతుంది",
+      "నీరు కొండ పైకి పారుతుంది"
+     ],
+     "re_te": "సగం బురద ఉన్న మగ్గును ఖాళీ మగ్గుతో పోల్చి చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: growing a new forest by planting young trees is called afforestation. 🌱",
+     "te": "పుస్తకం దాటి: కొత్త అడవిని పెంచడానికి మొక్కలు నాటడాన్ని afforestation (అడవుల పెంపకం) అంటారు. 🌱",
+     "b": [
+      "afforestation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bbio4",
+   "t": "Rice gets planted twice – why move the baby plants?",
+   "t_te": "వరి మొక్కలను ఒకచోట పెంచి మరోచోట ఎందుకు నాటుతారు?",
+   "kw": "transplantation paddy nursery seedlings sowing crop production spacing class 8 biology",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Farmers grow rice seedlings in one small patch, then pull them out and plant them again. Why not just scatter seeds? 🌾",
+     "te": "రైతులు ఒక చిన్న మడిలో వరి నారు పెంచి, పీకి మళ్ళీ నాటుతారు. విత్తనాలు చల్లేస్తే సరిపోదా? 🌾",
+     "b": [
+      "small bed → big field"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The small bed is the *nursery* (నారుమడి). Moving seedlings to the field is *transplantation* (నాట్లు).",
+     "te": "ఆ చిన్న మడే *నారుమడి* (nursery). నారును పొలంలోకి మార్చడమే *transplantation* (నాట్లు).",
+     "a": [
+      "nursery → transplantation"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Sounds like double work! 😓",
+     "te": "రెండింతల పని కదా! 😓",
+     "b": [
+      "extra work?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It pays back. A tiny bed is easy to water and guard, and the farmer picks only the *healthy* seedlings.",
+     "te": "దానికి లాభం ఉంది. చిన్న మడికి నీళ్ళు పెట్టడం, కాపాడటం తేలిక. రైతు *ఆరోగ్యంగా* ఉన్న మొక్కలనే ఎంచుకుంటాడు.",
+     "a": [
+      "easy care · pick healthy"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And in the big field?",
+     "te": "మరి పెద్ద పొలంలో?",
+     "b": [
+      "field?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "They are set with *space* between them, so each gets light, water and food from the soil, and weeds are easier to pull.",
+     "te": "మొక్కల మధ్య *ఖాళీ* ఉంచి నాటుతారు. అప్పుడు ప్రతిదానికీ వెలుతురు, నీరు, నేల పోషకాలు అందుతాయి, కలుపు తీయడమూ తేలిక.",
+     "a": [
+      "🌱 ← space → 🌱",
+      "light + water + food"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Nurse small, choose strong, plant apart.* 🌱",
+     "te": "ట్రిక్: *చిన్నగా పెంచు, బలమైనవి ఎంచు, దూరంగా నాటు.* 🌱",
+     "b": [
+      "nurse → choose → space"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is transplantation?",
+     "o": [
+      "Moving seedlings to the main field",
+      "Cutting the ripe crop",
+      "Spraying water on leaves"
+     ],
+     "a": 0,
+     "re": "Think about the journey of the baby plants.",
+     "q_te": "Transplantation అంటే ఏమిటి?",
+     "o_te": [
+      "నారును అసలు పొలంలో నాటడం",
+      "పండిన పంట కోయడం",
+      "ఆకుల మీద నీళ్ళు చల్లడం"
+     ],
+     "re_te": "చిన్న మొక్కల ప్రయాణం గురించి ఆలోచించు."
+    },
+    {
+     "q": "Why keep space between paddy plants?",
+     "o": [
+      "So each gets enough light and food",
+      "So the field looks empty",
+      "So weeds feel welcome"
+     ],
+     "a": 0,
+     "re": "Crowded children at one plate: what goes wrong?",
+     "q_te": "వరి మొక్కల మధ్య ఖాళీ ఎందుకు ఉంచుతారు?",
+     "o_te": [
+      "ప్రతిదానికీ తగినంత వెలుతురు, పోషకాలు అందాలని",
+      "పొలం ఖాళీగా కనిపించాలని",
+      "కలుపు మొక్కలకు స్వాగతం పలకాలని"
+     ],
+     "re_te": "ఒకే పళ్ళెం దగ్గర చాలామంది పిల్లలుంటే ఏమవుతుంది?"
+    },
+    {
+     "q": "The small bed where seedlings start is a…",
+     "o": [
+      "Nursery",
+      "Silo",
+      "Well"
+     ],
+     "a": 0,
+     "re": "Recall where the story began, before the big field.",
+     "q_te": "నారు మొదట పెరిగే చిన్న మడి ఏది?",
+     "o_te": [
+      "నారుమడి (nursery)",
+      "సైలో",
+      "బావి"
+     ],
+     "re_te": "పెద్ద పొలానికి ముందు కథ ఎక్కడ మొదలైందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: some farmers now use machines that transplant many rows at once. 🚜",
+     "te": "పుస్తకం దాటి: ఇప్పుడు కొందరు రైతులు ఒకేసారి చాలా వరుసల్లో నాట్లు వేసే యంత్రాలు వాడుతున్నారు. 🚜",
+     "b": [
+      "planting machine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bbio5",
+   "t": "Bee boxes beside sunflowers – more seeds. Why?",
+   "t_te": "పొద్దుతిరుగుడు పొలం పక్కన తేనెటీగల పెట్టెలు – గింజలు ఎందుకు పెరుగుతాయి?",
+   "kw": "bee keeping apiculture pollination sunflower seeds honey crop yield class 8 biology",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A farmer keeps boxes of honey bees beside his sunflowers. Only for the honey? 🐝🌻",
+     "te": "ఒక రైతు పొద్దుతిరుగుడు పొలం పక్కన తేనెటీగల పెట్టెలు పెట్టాడు. తేనె కోసమేనా? 🐝🌻",
+     "b": [
+      "🐝 + 🌻"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Honey is one gift. Keeping bees is *apiculture* (తేనెటీగల పెంపకం). The bees give a second gift too.",
+     "te": "తేనె ఒక లాభం. తేనెటీగల పెంపకాన్ని *apiculture* అంటారు. వాటి వల్ల ఇంకో లాభం కూడా ఉంది.",
+     "a": [
+      "apiculture → honey + ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What gift?",
+     "te": "ఏమిటది?",
+     "b": [
+      "gift?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A bee moving from flower to flower carries *pollen* (పుప్పొడి) on its hairy body. This transfer is *pollination* (పరాగ సంపర్కం).",
+     "te": "తేనెటీగ పువ్వు నుంచి పువ్వుకు వెళ్తూ ఒంటి మీది నూగుతో *పుప్పొడి* (pollen) మోస్తుంది. ఈ మార్పిడే *పరాగ సంపర్కం* (pollination).",
+     "a": [
+      "pollen → flower to flower"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So more visits, more seeds?",
+     "te": "అంటే ఎక్కువ సార్లు వస్తే ఎక్కువ గింజలు?",
+     "b": [
+      "visits → seeds?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. More flowers get pollen, so more of them can make seeds. Farmer gets honey, wax and a better crop. Never go near hives without a trained grown-up.",
+     "te": "అవును. ఎక్కువ పువ్వులకు పుప్పొడి అందుతుంది, ఎక్కువ గింజలు కడతాయి. రైతుకు తేనె, మైనం, మంచి పంట. శిక్షణ ఉన్న పెద్దవాళ్ళు లేకుండా తేనెపట్టు దగ్గరికి వెళ్ళొద్దు.",
+     "a": [
+      "honey + wax + more seeds"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Bee pays rent in pollen delivery.* 📦",
+     "te": "ట్రిక్: *తేనెటీగ అద్దె కట్టేది పుప్పొడి మోసి.* 📦",
+     "b": [
+      "bee = pollen courier"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Keeping honey bees is called…",
+     "o": [
+      "Apiculture",
+      "Pisciculture",
+      "Horticulture"
+     ],
+     "a": 0,
+     "re": "The first part of the word comes from the Latin name for a bee.",
+     "q_te": "తేనెటీగల పెంపకాన్ని ఏమంటారు?",
+     "o_te": [
+      "Apiculture",
+      "Pisciculture",
+      "Horticulture"
+     ],
+     "re_te": "ఈ పదంలోని మొదటి భాగం తేనెటీగకు లాటిన్ పేరు నుంచి వచ్చింది."
+    },
+    {
+     "q": "How do bees raise the seed crop?",
+     "o": [
+      "By carrying pollen between flowers",
+      "By watering the roots",
+      "By eating the weeds"
+     ],
+     "a": 0,
+     "re": "Watch what sticks to the insect during a visit.",
+     "q_te": "తేనెటీగలు గింజల పంటను ఎలా పెంచుతాయి?",
+     "o_te": [
+      "పువ్వుల మధ్య పుప్పొడి మోసి",
+      "వేర్లకు నీళ్ళు పెట్టి",
+      "కలుపు మొక్కలు తిని"
+     ],
+     "re_te": "పువ్వు మీద వాలినప్పుడు పురుగుకు ఏం అంటుకుంటుందో చూడు."
+    },
+    {
+     "q": "Besides honey, bees give us…",
+     "o": [
+      "Wax",
+      "Silk",
+      "Wool"
+     ],
+     "a": 0,
+     "re": "Think of what some candles and polishes are made from.",
+     "q_te": "తేనెతో పాటు తేనెటీగలు ఇచ్చేది ఏది?",
+     "o_te": [
+      "మైనం",
+      "పట్టు",
+      "ఉన్ని"
+     ],
+     "re_te": "కొన్ని కొవ్వొత్తులు, పాలిష్‌లు దేనితో చేస్తారో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a bee can tell its hive mates where flowers are by a “waggle dance”. 💃",
+     "te": "పుస్తకం దాటి: పువ్వులు ఎక్కడున్నాయో తేనెటీగ తోటి తేనెటీగలకు ఒక “ఊగే నాట్యం”తో చెబుతుంది. 💃",
+     "b": [
+      "waggle dance"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,651 @@
+{
+ "id": "c8-r148bhist",
+ "ls": [
+  {
+   "id": "c8-r148bhist1",
+   "t": "Old government files – do they tell the whole story?",
+   "t_te": "పాత ప్రభుత్వ ఫైళ్ళు – కథ మొత్తం చెబుతాయా?",
+   "kw": "archives official records sources historians how when where class 8 history",
+   "steps": [
+    {
+     "w": "g",
+     "en": "The British government in India saved piles of letters and reports. So we know everything, right? 🗄️",
+     "te": "భారతదేశంలో బ్రిటిష్ ప్రభుత్వం బోలెడు ఉత్తరాలు, నివేదికలు దాచింది. అంటే మనకు అంతా తెలిసినట్టే కదా? 🗄️",
+     "b": [
+      "files → all truth?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Those files are kept in *archives* (పత్రాల భాండాగారం), like the National Archives in New Delhi. They are very useful.",
+     "te": "ఆ ఫైళ్ళను *archives* (పురాతన పత్రాల భాండాగారం) లో దాస్తారు, న్యూఢిల్లీలోని National Archives లాగా. అవి చాలా ఉపయోగం.",
+     "a": [
+      "archive = store of old records"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then what is missing? 🤔",
+     "te": "మరి లోటు ఏమిటి? 🤔",
+     "b": [
+      "missing?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Officers wrote what *they* saw and cared about. A farmer’s fear or a weaver’s day may hardly appear.",
+     "te": "అధికారులు *తమకు* కనిపించినవి, తమకు ముఖ్యమైనవి రాశారు. రైతు భయం, నేతపనివారి రోజువారీ జీవితం అందులో పెద్దగా కనిపించకపోవచ్చు.",
+     "a": [
+      "officer’s view ≠ everyone’s view"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How can we hear the others?",
+     "te": "మిగతా వాళ్ళ మాట ఎలా తెలుస్తుంది?",
+     "b": [
+      "other voices?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Historians also read diaries, newspapers, letters and songs, and compare them. Each source shows one window.",
+     "te": "చరిత్రకారులు డైరీలు, పత్రికలు, ఉత్తరాలు, పాటలు కూడా చదివి పోల్చి చూస్తారు. ఒక్కో ఆధారం ఒక్కో కిటికీ.",
+     "a": [
+      "diary · newspaper · song → compare"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Ask who wrote it, and who is silent.* 🤫",
+     "te": "ట్రిక్: *ఎవరు రాశారు, ఎవరి మాట లేదు అని అడుగు.* 🤫",
+     "b": [
+      "who wrote? who is silent?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "An archive is a place that…",
+     "o": [
+      "Keeps old records safely",
+      "Sells new books",
+      "Prints money"
+     ],
+     "a": 0,
+     "re": "Think of where a historian goes to read old papers.",
+     "q_te": "Archive అంటే ఎలాంటి చోటు?",
+     "o_te": [
+      "పాత పత్రాలు భద్రంగా దాచేది",
+      "కొత్త పుస్తకాలు అమ్మేది",
+      "నోట్లు ముద్రించేది"
+     ],
+     "re_te": "పాత కాగితాలు చదవడానికి చరిత్రకారుడు ఎక్కడికి వెళ్తాడో ఆలోచించు."
+    },
+    {
+     "q": "Why are official files not the whole story?",
+     "o": [
+      "They mostly show the officials’ view",
+      "They are all blank",
+      "They were written last year"
+     ],
+     "a": 0,
+     "re": "Ask whose eyes saw the events in those papers.",
+     "q_te": "ప్రభుత్వ ఫైళ్ళు కథ మొత్తం ఎందుకు చెప్పవు?",
+     "o_te": [
+      "ఎక్కువగా అధికారుల చూపునే చూపిస్తాయి",
+      "అవన్నీ ఖాళీగా ఉంటాయి",
+      "అవి పోయిన ఏడాది రాసినవి"
+     ],
+     "re_te": "ఆ కాగితాల్లోని సంఘటనలను ఎవరి కళ్ళు చూశాయో అడుగు."
+    },
+    {
+     "q": "What does a good historian do?",
+     "o": [
+      "Compares many kinds of sources",
+      "Trusts the first paper found",
+      "Guesses without reading"
+     ],
+     "a": 0,
+     "re": "One window shows only part of a garden.",
+     "q_te": "మంచి చరిత్రకారుడు ఏం చేస్తాడు?",
+     "o_te": [
+      "రకరకాల ఆధారాలను పోల్చి చూస్తాడు",
+      "దొరికిన మొదటి కాగితాన్నే నమ్ముతాడు",
+      "చదవకుండా ఊహిస్తాడు"
+     ],
+     "re_te": "ఒక కిటికీలోంచి తోటలో కొంత భాగమే కనిపిస్తుంది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: your family’s old photos, bills and letters are a small archive too. Handle them gently. 📸",
+     "te": "పుస్తకం దాటి: మీ ఇంట్లోని పాత ఫొటోలు, రశీదులు, ఉత్తరాలు కూడా ఒక చిన్న archive. జాగ్రత్తగా పట్టుకో. 📸",
+     "b": [
+      "family archive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bhist2",
+   "t": "Tankers sell water – so why must the government supply it?",
+   "t_te": "ట్యాంకర్లు నీళ్ళు అమ్ముతున్నాయి కదా – ప్రభుత్వమే ఎందుకు ఇవ్వాలి?",
+   "kw": "public facilities water supply government right to life tax civics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anyone with money can call a water tanker. So why should the government lay pipes at all? 🚰",
+     "te": "డబ్బున్న ఎవరైనా నీళ్ళ ట్యాంకర్ పిలిపించొచ్చు. మరి ప్రభుత్వం పైపులెందుకు వేయాలి? 🚰",
+     "b": [
+      "tanker 💰 · tap ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Water is needed by *everyone* to live, rich or poor. Such shared services are *public facilities* (ప్రజా సౌకర్యాలు).",
+     "te": "నీళ్ళు బతకడానికి *అందరికీ* కావాలి, డబ్బున్నా లేకున్నా. ఇలా అందరి కోసం ఉండే సేవలను *ప్రజా సౌకర్యాలు* (public facilities) అంటారు.",
+     "a": [
+      "water → everyone"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What goes wrong if only sellers give it?",
+     "te": "అమ్మేవాళ్ళే ఇస్తే ఏం తప్పు?",
+     "b": [
+      "only sellers?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Those who cannot pay get little or dirty water. Courts in India have held safe drinking water to be part of the *right to life*.",
+     "te": "డబ్బు కట్టలేనివారికి తక్కువ నీళ్ళో, మురికి నీళ్ళో దొరుకుతాయి. సురక్షితమైన తాగునీరు *జీవించే హక్కు*లో భాగమని భారత న్యాయస్థానాలు చెప్పాయి.",
+     "a": [
+      "safe water → right to life"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Who pays for the pipes then?",
+     "te": "మరి పైపులకు డబ్బు ఎవరిది?",
+     "b": [
+      "who pays?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Mostly the public, through *taxes* and small water charges. One big shared system can also serve a whole area more cheaply.",
+     "te": "ఎక్కువగా ప్రజలే, *పన్నులు*, చిన్న నీటి రుసుముల ద్వారా. అందరికీ ఒకే పెద్ద వ్యవస్థ ఉంటే తక్కువ ఖర్చుతో ప్రాంతమంతటికీ అందించొచ్చు.",
+     "a": [
+      "taxes → pipes for all"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Needed by all → looked after for all.* 🤝",
+     "te": "ట్రిక్: *అందరికీ కావాల్సింది అందరి కోసం చూడాలి.* 🤝",
+     "b": [
+      "all need → all served"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is water supply a public facility?",
+     "o": [
+      "Everyone needs it to live",
+      "Only a few use it",
+      "It is a luxury item"
+     ],
+     "a": 0,
+     "re": "Ask who could manage without it.",
+     "q_te": "నీటి సరఫరా ప్రజా సౌకర్యం ఎందుకు?",
+     "o_te": [
+      "బతకడానికి అందరికీ కావాలి",
+      "కొందరే వాడతారు",
+      "అది విలాస వస్తువు"
+     ],
+     "re_te": "అది లేకుండా ఎవరు ఉండగలరో అడిగి చూడు."
+    },
+    {
+     "q": "Safe drinking water has been linked to the right to…",
+     "o": [
+      "Life",
+      "Vote",
+      "Travel abroad"
+     ],
+     "a": 0,
+     "re": "The courts linked it to one of the most basic rights of all.",
+     "q_te": "సురక్షిత తాగునీటిని ఏ హక్కులో భాగంగా చూశారు?",
+     "o_te": [
+      "జీవించే హక్కు",
+      "ఓటు హక్కు",
+      "విదేశాలకు వెళ్ళే హక్కు"
+     ],
+     "re_te": "న్యాయస్థానాలు దీన్ని అన్నిటికంటే ప్రాథమికమైన ఒక హక్కుతో ముడిపెట్టాయి."
+    },
+    {
+     "q": "Public water pipes are paid for mainly through…",
+     "o": [
+      "Taxes",
+      "Lottery prizes",
+      "Tanker drivers"
+     ],
+     "a": 0,
+     "re": "Think of money collected from people for shared work.",
+     "q_te": "ప్రభుత్వ నీటి పైపులకు ముఖ్యంగా డబ్బు ఎలా వస్తుంది?",
+     "o_te": [
+      "పన్నుల ద్వారా",
+      "లాటరీ బహుమతుల ద్వారా",
+      "ట్యాంకర్ డ్రైవర్ల ద్వారా"
+     ],
+     "re_te": "అందరి పనికి ప్రజల నుంచి వసూలు చేసే డబ్బు గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: even a public tap needs care. Close it, and tell a grown-up about a leaking pipe. 💧",
+     "te": "పుస్తకం దాటి: ప్రభుత్వ కొళాయికీ జాగ్రత్త కావాలి. కట్టేయి, పైపు లీక్ అయితే పెద్దవాళ్ళకు చెప్పు. 💧",
+     "b": [
+      "close the tap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bhist3",
+   "t": "A forest is declared “reserved” – what changes for its people?",
+   "t_te": "అడవిని “రిజర్వ్” అని ప్రకటిస్తే – అక్కడి ప్రజలకు ఏం మారుతుంది?",
+   "kw": "reserved forest colonial forest laws forest dwellers rights timber railways class 8 history",
+   "steps": [
+    {
+     "w": "g",
+     "en": "“Reserved forest” sounds nice. The trees are saved, so everybody is happy? 🌲",
+     "te": "“రిజర్వ్ అడవి” అంటే బాగుంది. చెట్లు బతుకుతాయి, అందరికీ సంతోషమేగా? 🌲",
+     "b": [
+      "reserved = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Under British rule, forest laws let the government *take control* of many forests. It wanted timber, for example for railway lines.",
+     "te": "బ్రిటిష్ పాలనలో అటవీ చట్టాల ద్వారా ప్రభుత్వం చాలా అడవులను తన *అదుపులోకి* తీసుకుంది. రైలు పట్టాలు లాంటి వాటికి దానికి కలప కావాలి.",
+     "a": [
+      "government control → timber"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What about people already living there?",
+     "te": "అక్కడే బతుకుతున్నవారి సంగతి?",
+     "b": [
+      "forest people?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In reserved forests they faced limits or bans on collecting wood, grazing animals, hunting and *shifting farming* (పోడు వ్యవసాయం).",
+     "te": "రిజర్వ్ అడవుల్లో కట్టెలు ఏరడం, పశువులు మేపడం, వేట, *పోడు వ్యవసాయం* మీద ఆంక్షలు లేదా నిషేధాలు వచ్చాయి.",
+     "a": [
+      "wood ✋ grazing ✋ podu ✋"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So their food and work were in the forest...",
+     "te": "వాళ్ళ తిండి, పని అడవిలోనే ఉండేవి కదా...",
+     "b": [
+      "livelihood?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, many lost their living, and some rose in protest. Today a law of 2006, the *Forest Rights Act*, recognises certain rights of forest dwellers.",
+     "te": "అవును, చాలామంది బతుకుతెరువు పోయింది, కొందరు తిరగబడ్డారు. ఇప్పుడు 2006 నాటి *అటవీ హక్కుల చట్టం* అడవుల్లో నివసించేవారి కొన్ని హక్కులను గుర్తిస్తుంది.",
+     "a": [
+      "2006: Forest Rights Act"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Ask of every rule: who gains, who loses?* ⚖️",
+     "te": "ట్రిక్: *ప్రతి నియమాన్ని అడుగు: ఎవరికి లాభం, ఎవరికి నష్టం?* ⚖️",
+     "b": [
+      "who gains? who loses?"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why did the colonial government want control of forests?",
+     "o": [
+      "It wanted timber",
+      "It wanted to grow tea cups",
+      "It wanted to stop rain"
+     ],
+     "a": 0,
+     "re": "Think of what long railway tracks were laid on.",
+     "q_te": "బ్రిటిష్ ప్రభుత్వం అడవులపై అదుపు ఎందుకు కోరింది?",
+     "o_te": [
+      "దానికి కలప కావాలి",
+      "టీ కప్పులు పండించాలని",
+      "వానను ఆపాలని"
+     ],
+     "re_te": "పొడవైన రైలు పట్టాలను దేని మీద పరిచారో ఆలోచించు."
+    },
+    {
+     "q": "What happened to many forest dwellers then?",
+     "o": [
+      "Their use of the forest was limited",
+      "They got free trains",
+      "They were given more forest to use"
+     ],
+     "a": 0,
+     "re": "“Reserved” means kept aside for someone.",
+     "q_te": "అప్పుడు చాలామంది అడవి వాసులకు ఏమైంది?",
+     "o_te": [
+      "అడవి వాడకంపై ఆంక్షలు వచ్చాయి",
+      "ఉచిత రైళ్ళు దొరికాయి",
+      "వాడుకోవడానికి ఇంకా ఎక్కువ అడవి ఇచ్చారు"
+     ],
+     "re_te": "“రిజర్వ్” అంటే ఎవరికోసమో పక్కన పెట్టడం."
+    },
+    {
+     "q": "Which later law recognises forest dwellers’ rights?",
+     "o": [
+      "Forest Rights Act",
+      "Railway Act",
+      "Motor Vehicles Act"
+     ],
+     "a": 0,
+     "re": "Think what the forest people needed a law to give back.",
+     "q_te": "అడవి వాసుల హక్కులను గుర్తించే తర్వాతి చట్టం ఏది?",
+     "o_te": [
+      "అటవీ హక్కుల చట్టం",
+      "రైల్వే చట్టం",
+      "మోటారు వాహనాల చట్టం"
+     ],
+     "re_te": "అడవి వాసులకు చట్టం ఏం తిరిగి ఇవ్వాలో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: in many places villagers and forest staff now look after forests together. 🤝",
+     "te": "పుస్తకం దాటి: చాలా చోట్ల ఇప్పుడు గ్రామస్థులు, అటవీ సిబ్బంది కలిసి అడవులను చూసుకుంటున్నారు. 🤝",
+     "b": [
+      "village + forest staff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bhist4",
+   "t": "Can a member of Parliament make a minister answer?",
+   "t_te": "పార్లమెంటు సభ్యుడు మంత్రిని జవాబు చెప్పమనొచ్చా?",
+   "kw": "Question Hour Parliament Lok Sabha minister accountable starred question civics class 8",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Ministers are very powerful. Who can ask them, “What have you done about this?” 🏛️",
+     "te": "మంత్రులకు చాలా అధికారం ఉంటుంది. “దీని గురించి ఏం చేశారు?” అని ఎవరు అడగగలరు? 🏛️",
+     "b": [
+      "minister ← ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Members of Parliament can. A fixed time for this is *Question Hour* (ప్రశ్నోత్తరాల సమయం), usually the first hour of a Lok Sabha sitting.",
+     "te": "పార్లమెంటు సభ్యులు అడగొచ్చు. దీని కోసం ఒక సమయం ఉంది: *Question Hour* (ప్రశ్నోత్తరాల సమయం), సాధారణంగా లోక్‌సభ సమావేశంలో మొదటి గంట.",
+     "a": [
+      "Question Hour: usually the first hour"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can they ask anything suddenly?",
+     "te": "అకస్మాత్తుగా ఏదైనా అడిగేయొచ్చా?",
+     "b": [
+      "sudden?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Usually questions are sent *days earlier*, so the ministry can collect facts. For a *starred question*, the minister answers aloud.",
+     "te": "సాధారణంగా ప్రశ్నలు *కొన్ని రోజుల ముందే* పంపాలి, అప్పుడు శాఖ వివరాలు సేకరిస్తుంది. *Starred question* కు మంత్రి సభలో నోటితో జవాబు చెబుతారు.",
+     "a": [
+      "notice first",
+      "★ → spoken answer"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And if the answer is weak?",
+     "te": "జవాబు సరిగా లేకపోతే?",
+     "b": [
+      "weak answer?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Members can ask *follow-up* (supplementary) questions. This keeps the government *accountable* (జవాబుదారీ) to Parliament, and so to the people.",
+     "te": "సభ్యులు *అనుబంధ ప్రశ్నలు* (supplementary) అడగొచ్చు. దీని వల్ల ప్రభుత్వం పార్లమెంటుకు, తద్వారా ప్రజలకు *జవాబుదారీ*గా ఉంటుంది.",
+     "a": [
+      "supplementary → accountable"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Power must answer questions.* ❓",
+     "te": "ట్రిక్: *అధికారం ఉన్నవారు ప్రశ్నలకు జవాబు చెప్పాలి.* ❓",
+     "b": [
+      "power → answers"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is Question Hour for?",
+     "o": [
+      "Members questioning the government",
+      "Judges deciding a case",
+      "Voters casting votes"
+     ],
+     "a": 0,
+     "re": "Look at the name and think who sits in that house.",
+     "q_te": "Question Hour దేని కోసం?",
+     "o_te": [
+      "సభ్యులు ప్రభుత్వాన్ని ప్రశ్నించడం",
+      "జడ్జీలు కేసు తేల్చడం",
+      "ఓటర్లు ఓట్లు వేయడం"
+     ],
+     "re_te": "పేరు చూసి, ఆ సభలో ఎవరు కూర్చుంటారో ఆలోచించు."
+    },
+    {
+     "q": "A starred question gets an answer that is…",
+     "o": [
+      "Spoken in the House",
+      "Never given",
+      "Sung as a song"
+     ],
+     "a": 0,
+     "re": "Recall what the minister must do for this kind in the House.",
+     "q_te": "Starred question కు జవాబు ఎలా వస్తుంది?",
+     "o_te": [
+      "సభలో నోటితో చెబుతారు",
+      "అసలు ఇవ్వరు",
+      "పాటగా పాడతారు"
+     ],
+     "re_te": "ఈ రకం ప్రశ్నకు సభలో మంత్రి ఏం చేయాలో గుర్తు చేసుకో."
+    },
+    {
+     "q": "A question asked right after an answer is a…",
+     "o": [
+      "Supplementary question",
+      "Census question",
+      "Exam question"
+     ],
+     "a": 0,
+     "re": "It adds on to the first one.",
+     "q_te": "జవాబు వెంటనే అడిగే ప్రశ్నను ఏమంటారు?",
+     "o_te": [
+      "అనుబంధ ప్రశ్న",
+      "జనగణన ప్రశ్న",
+      "పరీక్ష ప్రశ్న"
+     ],
+     "re_te": "మొదటి దానికి జత కలిసేది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: you can watch Parliament sittings on television with a grown-up. 📺",
+     "te": "పుస్తకం దాటి: పార్లమెంటు సమావేశాలను పెద్దవాళ్ళతో కలిసి టీవీలో చూడొచ్చు. 📺",
+     "b": [
+      "watch Parliament"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bhist5",
+   "t": "Can you go to court for a stranger?",
+   "t_te": "పరిచయం లేని వారి కోసం మీరు కోర్టుకు వెళ్ళొచ్చా?",
+   "kw": "public interest litigation PIL High Court Supreme Court judiciary access to justice class 8 civics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Workers far away are being treated unfairly. They cannot reach a court. I am not one of them, so nothing can be done? 🧑‍⚖️",
+     "te": "ఎక్కడో కొందరు కూలీలకు అన్యాయం జరుగుతోంది. వాళ్ళు కోర్టు దాకా రాలేరు. నేను వాళ్ళలో ఒకరిని కాను, కాబట్టి ఏమీ చేయలేమా? 🧑‍⚖️",
+     "b": [
+      "not my case → no help?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Usually the person who is harmed goes to court. But India's higher courts also allow a *Public Interest Litigation* or *PIL* (ప్రజా ప్రయోజన వ్యాజ్యం).",
+     "te": "సాధారణంగా నష్టపోయినవారే కోర్టుకు వెళ్తారు. కానీ మన పై కోర్టులు *ప్రజా ప్రయోజన వ్యాజ్యం* (Public Interest Litigation, *PIL*) కు కూడా అవకాశం ఇస్తాయి.",
+     "a": [
+      "PIL = case for public good"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Who can file it? 🤔",
+     "te": "దాన్ని ఎవరు వేయొచ్చు? 🤔",
+     "b": [
+      "who?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Any person or group can, on behalf of people who cannot. It goes to a *High Court* or the *Supreme Court*.",
+     "te": "కోర్టుకు రాలేనివారి తరఫున ఏ వ్యక్తి అయినా, సంఘమైనా వేయొచ్చు. అది *హైకోర్టు* లేదా *సుప్రీంకోర్టు*లో వేస్తారు.",
+     "a": [
+      "High Court · Supreme Court"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can I file one to settle my own quarrel? 😄",
+     "te": "నా సొంత గొడవ తీర్చుకోవడానికి వేయొచ్చా? 😄",
+     "b": [
+      "my own quarrel?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. It must be for the *public good*. Courts can reject cases filed for personal gain. Sometimes even a simple letter to a court has been taken up as a PIL.",
+     "te": "కాదు. అది *ప్రజల మేలు* కోసం ఉండాలి. సొంత లాభం కోసం వేసిన కేసులను కోర్టు తిరస్కరించొచ్చు. కొన్నిసార్లు కోర్టుకు రాసిన ఒక సాధారణ ఉత్తరాన్నీ PIL గా స్వీకరించారు.",
+     "a": [
+      "public good ✅ · own gain ❌"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *PIL: my voice, their right, everyone's good.* 🤝",
+     "te": "ట్రిక్: *PIL: గొంతు నాది, హక్కు వారిది, మేలు అందరిది.* 🤝",
+     "b": [
+      "PIL → public good"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is a PIL for?",
+     "o": [
+      "Protecting the public good",
+      "Winning a private quarrel",
+      "Buying land"
+     ],
+     "a": 0,
+     "re": "Ask what kind of harm the story was about, and whose.",
+     "q_te": "PIL దేని కోసం?",
+     "o_te": [
+      "ప్రజల మేలును కాపాడటం",
+      "సొంత గొడవ గెలవడం",
+      "భూమి కొనడం"
+     ],
+     "re_te": "కథలో ఎలాంటి నష్టం, ఎవరిదో ఆలోచించు."
+    },
+    {
+     "q": "Where is a PIL filed?",
+     "o": [
+      "In a High Court or the Supreme Court",
+      "At a post office",
+      "In a school office"
+     ],
+     "a": 0,
+     "re": "Recall the courts the story named.",
+     "q_te": "PIL ఎక్కడ వేస్తారు?",
+     "o_te": [
+      "హైకోర్టు లేదా సుప్రీంకోర్టులో",
+      "పోస్టాఫీసులో",
+      "స్కూల్ ఆఫీసులో"
+     ],
+     "re_te": "కథలో చెప్పిన కోర్టుల పేర్లు గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why is a PIL useful?",
+     "o": [
+      "It helps those who cannot reach a court",
+      "It removes all the judges",
+      "It makes every case free of rules"
+     ],
+     "a": 0,
+     "re": "Remember the workers in the story.",
+     "q_te": "PIL ఎందుకు ఉపయోగం?",
+     "o_te": [
+      "కోర్టు దాకా రాలేనివారికి సహాయపడుతుంది",
+      "జడ్జీలందరినీ తొలగిస్తుంది",
+      "ఏ నియమాలూ లేకుండా చేస్తుంది"
+     ],
+     "re_te": "కథలోని కూలీలను గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: courts have used such cases on matters like clean air and the rights of workers. 🌳",
+     "te": "పుస్తకం దాటి: స్వచ్ఛమైన గాలి, కూలీల హక్కులు లాంటి విషయాల్లో కోర్టులు ఇలాంటి కేసులను విచారించాయి. 🌳",
+     "b": [
+      "clean air · workers' rights"
+     ]
+    }
+   ]
+  }
+ ]
+}

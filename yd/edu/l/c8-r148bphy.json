@@ -1,0 +1,660 @@
+{
+ "id": "c8-r148bphy",
+ "ls": [
+  {
+   "id": "c8-r148bphy1",
+   "t": "A short ruler twangs high, a long one low – why?",
+   "t_te": "స్కేలు కొంచెం బయట ఉంటే సన్నని శబ్దం, ఎక్కువ ఉంటే బొంగురు – ఎందుకు?",
+   "kw": "sound pitch frequency hertz vibration ruler high low note class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I held a ruler on the table edge and flicked it. Short end out: a high note. Long end out: a low one! 📏",
+     "te": "టేబుల్ అంచు మీద స్కేలు పట్టుకుని మీటాను. కొంచెం బయట ఉంటే సన్నని శబ్దం, ఎక్కువ బయట ఉంటే బొంగురు శబ్దం! 📏",
+     "b": [
+      "short → high",
+      "long → low"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Sound comes from *vibration* (కంపనం): quick to-and-fro shaking.",
+     "te": "శబ్దం *కంపనం* (vibration) వల్ల వస్తుంది: వేగంగా అటూ ఇటూ ఊగడం.",
+     "a": [
+      "vibration ↔"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So how are the two tries different? 🤔",
+     "te": "మరి రెండు సార్లకు తేడా ఏమిటి? 🤔",
+     "b": [
+      "same ruler, two notes?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The short part shakes *more times each second*. That number is the *frequency* (పౌనఃపున్యం). Its unit is *hertz (Hz)*.",
+     "te": "పొట్టి భాగం *సెకనుకు ఎక్కువ సార్లు* ఊగుతుంది. ఆ లెక్కే *పౌనఃపున్యం* (frequency). దీని ప్రమాణం *హెర్ట్జ్ (Hz)*.",
+     "a": [
+      "frequency = vibrations ÷ seconds",
+      "unit: Hz"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So if something shakes 500 times in 2 seconds...",
+     "te": "అయితే ఏదైనా 2 సెకన్లలో 500 సార్లు ఊగితే...",
+     "b": [
+      "500 in 2 s"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Its frequency is 500 ÷ 2 = *250 Hz*. Higher frequency means higher *pitch* (స్థాయి), a thinner sound.",
+     "te": "దాని పౌనఃపున్యం 500 ÷ 2 = *250 Hz*. పౌనఃపున్యం ఎక్కువైతే *కీచుదనం* (pitch) ఎక్కువ, శబ్దం సన్నగా ఉంటుంది.",
+     "a": [
+      "500 ÷ 2 = 250 Hz",
+      "more Hz → higher pitch"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fast shake, thin sound; slow shake, deep sound.* 🎵",
+     "te": "ట్రిక్: *వేగంగా ఊగితే సన్నని శబ్దం, నెమ్మదిగా ఊగితే బొంగురు శబ్దం.* 🎵",
+     "b": [
+      "fast → thin · slow → deep"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What decides how high a sound is?",
+     "o": [
+      "Vibrations in each second",
+      "How far you stand",
+      "Colour of the object"
+     ],
+     "a": 0,
+     "re": "Think about what changed when the ruler was made shorter: watch its shaking.",
+     "q_te": "శబ్దం ఎంత సన్నగా ఉంటుందో ఏది నిర్ణయిస్తుంది?",
+     "o_te": [
+      "సెకనుకు జరిగే కంపనాలు",
+      "మనం ఎంత దూరంలో ఉన్నాం",
+      "వస్తువు రంగు"
+     ],
+     "re_te": "స్కేలు పొట్టిది చేసినప్పుడు దాని ఊగడంలో ఏం మారిందో ఆలోచించు."
+    },
+    {
+     "q": "A string vibrates 900 times in 3 seconds. Its frequency?",
+     "o": [
+      "300 Hz",
+      "900 Hz",
+      "2700 Hz"
+     ],
+     "a": 0,
+     "re": "Frequency is about one second only. Share the count over the time.",
+     "q_te": "ఒక తీగ 3 సెకన్లలో 900 సార్లు కంపించింది. పౌనఃపున్యం ఎంత?",
+     "o_te": [
+      "300 Hz",
+      "900 Hz",
+      "2700 Hz"
+     ],
+     "re_te": "పౌనఃపున్యం అంటే ఒక్క సెకను లెక్క. మొత్తాన్ని కాలంతో పంచు."
+    },
+    {
+     "q": "Which unit measures frequency?",
+     "o": [
+      "Hertz",
+      "Newton",
+      "Metre"
+     ],
+     "a": 0,
+     "re": "It is named after a scientist, and written with two letters.",
+     "q_te": "పౌనఃపున్యాన్ని ఏ ప్రమాణంలో కొలుస్తారు?",
+     "o_te": [
+      "హెర్ట్జ్",
+      "న్యూటన్",
+      "మీటర్"
+     ],
+     "re_te": "ఒక శాస్త్రవేత్త పేరు మీద వచ్చింది, రెండు అక్షరాలతో రాస్తారు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: a mosquito beats its wings hundreds of times a second. That is the thin whine you hear. 🦟",
+     "te": "పుస్తకం దాటి: దోమ సెకనుకు వందల సార్లు రెక్కలు ఆడిస్తుంది. మనకు వినిపించే సన్నని రొద అదే. 🦟",
+     "b": [
+      "mosquito: hundreds of Hz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bphy2",
+   "t": "Tap the drum softly, then hard – what really changes?",
+   "t_te": "డ్రమ్ము మెల్లగా, తర్వాత గట్టిగా కొడితే – నిజంగా ఏం మారుతుంది?",
+   "kw": "loudness amplitude sound drum soft loud vibration decibel class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "When I tap my drum gently it makes a small sound. When I hit harder it booms! Is it shaking faster? 🥁",
+     "te": "డ్రమ్మును మెల్లగా తడితే చిన్న శబ్దం. గట్టిగా కొడితే పెద్ద శబ్దం! అది వేగంగా ఊగుతోందా? 🥁",
+     "b": [
+      "soft tap · hard hit"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Mostly no. It moves *farther* from its resting place. That farthest distance is the *amplitude* (కంపన పరిమితి).",
+     "te": "దాదాపుగా లేదు. అది తన స్థానం నుంచి *ఎక్కువ దూరం* ఊగుతుంది. ఆ గరిష్ఠ దూరమే *కంపన పరిమితి* (amplitude).",
+     "a": [
+      "amplitude = farthest distance from rest"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How can I see that? 👀",
+     "te": "అది ఎలా కనిపిస్తుంది? 👀",
+     "b": [
+      "can I see it?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put a few puffed rice grains on the drum. A gentle tap makes small hops; a hard hit makes big jumps.",
+     "te": "డ్రమ్ము మీద కొన్ని మరమరాలు వెయ్యి. మెల్లగా తడితే కొంచెం ఎగురుతాయి, గట్టిగా కొడితే బాగా ఎగురుతాయి.",
+     "a": [
+      "small hop → soft",
+      "big jump → loud"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So big swing means loud sound!",
+     "te": "అంటే పెద్ద ఊపు అయితే పెద్ద శబ్దం!",
+     "b": [
+      "big swing → loud"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. Sound energy grows with the *square* of amplitude: double the amplitude gives about *4 times* the energy. Loudness is measured in *decibel (dB)*.",
+     "te": "అవును. శబ్ద శక్తి amplitude *వర్గం* ప్రకారం పెరుగుతుంది: amplitude రెట్టింపైతే శక్తి సుమారు *4 రెట్లు*. శబ్ద తీవ్రతను *డెసిబెల్ (dB)* లో కొలుస్తారు.",
+     "a": [
+      "energy ∝ amplitude²",
+      "2² = 4",
+      "loudness unit: dB"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Amplitude for loud, frequency for thin.* 🔊",
+     "te": "ట్రిక్: *Amplitude అంటే శబ్దం ఎంత పెద్దది, frequency అంటే ఎంత సన్ననిది.* 🔊",
+     "b": [
+      "amplitude → loud · frequency → pitch"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "You hit a drum harder. What mainly increases?",
+     "o": [
+      "Amplitude",
+      "Frequency",
+      "Size of the drum"
+     ],
+     "a": 0,
+     "re": "Picture the grains on the drum: what grew about their jumping?",
+     "q_te": "డ్రమ్మును గట్టిగా కొడితే ముఖ్యంగా ఏది పెరుగుతుంది?",
+     "o_te": [
+      "కంపన పరిమితి (amplitude)",
+      "పౌనఃపున్యం (frequency)",
+      "డ్రమ్ము సైజు"
+     ],
+     "re_te": "మరమరాలను ఊహించు: వాటి ఎగరడంలో ఏం పెరిగింది?"
+    },
+    {
+     "q": "Amplitude becomes 3 times. Sound energy becomes about?",
+     "o": [
+      "9 times",
+      "3 times",
+      "6 times"
+     ],
+     "a": 0,
+     "re": "Use the square rule: the number multiplies itself.",
+     "q_te": "Amplitude 3 రెట్లు అయితే శబ్ద శక్తి సుమారు ఎంత అవుతుంది?",
+     "o_te": [
+      "9 రెట్లు",
+      "3 రెట్లు",
+      "6 రెట్లు"
+     ],
+     "re_te": "వర్గం నియమం వాడు: సంఖ్యను దానితోనే గుణించు."
+    },
+    {
+     "q": "Loudness is measured in which unit?",
+     "o": [
+      "Decibel",
+      "Hertz",
+      "Kilogram"
+     ],
+     "a": 0,
+     "re": "One unit counts shakes per second. You need the other sound unit.",
+     "q_te": "శబ్ద తీవ్రతను ఏ ప్రమాణంలో కొలుస్తారు?",
+     "o_te": [
+      "డెసిబెల్",
+      "హెర్ట్జ్",
+      "కిలోగ్రామ్"
+     ],
+     "re_te": "ఒక ప్రమాణం సెకనుకు కంపనాలను లెక్కిస్తుంది. నీకు కావాల్సింది శబ్దానికి సంబంధించిన ఇంకొకటి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: very loud sound for a long time can harm hearing. Keep earphone volume low. 👂",
+     "te": "పుస్తకం దాటి: చాలా పెద్ద శబ్దం ఎక్కువసేపు వింటే వినికిడి దెబ్బతినొచ్చు. ఇయర్‌ఫోన్ శబ్దం తక్కువగా పెట్టు. 👂",
+     "b": [
+      "protect your ears"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bphy3",
+   "t": "A brick lying flat or standing up – which drags harder?",
+   "t_te": "ఇటుకను పడుకోబెట్టి లాగినా, నిలబెట్టి లాగినా – ఏది కష్టం?",
+   "kw": "friction brick area of contact surface pressing force spring balance newton class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A brick lying flat touches the floor much more. So it must be harder to drag than a standing brick! 🧱",
+     "te": "పడుకోబెట్టిన ఇటుక నేలను ఎక్కువ చోట తాకుతుంది. కాబట్టి నిలబెట్టినదాని కంటే దాన్ని లాగడమే కష్టం! 🧱",
+     "b": [
+      "flat vs standing ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Friction* (ఘర్షణ) is the force that opposes sliding between two surfaces. We can measure the pull with a *spring balance*.",
+     "te": "రెండు ఉపరితలాలు ఒకదాని మీద ఒకటి జారడాన్ని అడ్డుకునే బలమే *ఘర్షణ* (friction). ఎంత లాగుతున్నామో *స్ప్రింగ్ త్రాసు* (spring balance) తో కొలవొచ్చు.",
+     "a": [
+      "friction opposes sliding"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "In class we pulled it both ways. Flat: about 8 newton. Standing: about 8 newton again! 😮",
+     "te": "క్లాసులో రెండు రకాలుగా లాగాం. పడుకోబెట్టి సుమారు 8 న్యూటన్లు. నిలబెట్టినా మళ్ళీ సుమారు 8 న్యూటన్లే! 😮",
+     "b": [
+      "flat ≈ 8 N",
+      "standing ≈ 8 N"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For the same two surfaces, friction depends on how hard they are *pressed together*. The brick's weight is the same both ways.",
+     "te": "అవే రెండు ఉపరితలాలైతే, అవి ఒకదానిపై ఒకటి *ఎంత బలంగా నొక్కుకుంటున్నాయో* దాన్ని బట్టి ఘర్షణ ఉంటుంది. ఎలా పెట్టినా ఇటుక బరువు ఒకటే.",
+     "a": [
+      "same weight → same friction"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So what would change it? 🤔",
+     "te": "మరి దేనివల్ల మారుతుంది? 🤔",
+     "b": [
+      "what changes it?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put a second, equal brick on top. The pressing force doubles, so friction is about 2 × 8 = *16 N*. A rougher floor also gives more friction.",
+     "te": "పైన అలాంటిదే ఇంకో ఇటుక పెట్టు. నొక్కే బలం రెండింతలు అవుతుంది, కాబట్టి ఘర్షణ సుమారు 2 × 8 = *16 N*. నేల ఎంత గరుకుగా ఉంటే ఘర్షణ అంత ఎక్కువ.",
+     "a": [
+      "2 × 8 = 16 N",
+      "rougher floor → more friction"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Ask how hard and how rough, not how big the face is.* 🧱",
+     "te": "ట్రిక్: *ఎంత నొక్కుతోంది, ఎంత గరుకు అని అడుగు; ముఖం ఎంత పెద్దదని కాదు.* 🧱",
+     "b": [
+      "press + roughness"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The same brick is turned from flat to standing. Friction…",
+     "o": [
+      "Stays about the same",
+      "Becomes double",
+      "Becomes zero"
+     ],
+     "a": 0,
+     "re": "Think about what presses on the floor in both cases.",
+     "q_te": "అదే ఇటుకను పడుకోబెట్టిన స్థితి నుంచి నిలబెడితే ఘర్షణ…",
+     "o_te": [
+      "దాదాపు అంతే ఉంటుంది",
+      "రెండింతలు అవుతుంది",
+      "సున్నా అవుతుంది"
+     ],
+     "re_te": "రెండు సందర్భాల్లో నేలపై ఏది నొక్కుతోందో ఆలోచించు."
+    },
+    {
+     "q": "One box needs 10 N to drag. Two such boxes, one on the other, need about…",
+     "o": [
+      "20 N",
+      "10 N",
+      "5 N"
+     ],
+     "a": 0,
+     "re": "See how the pressing force changed first.",
+     "q_te": "ఒక పెట్టెను లాగడానికి 10 N కావాలి. అలాంటి రెండు పెట్టెలు ఒకదానిపై ఒకటి ఉంటే సుమారు…",
+     "o_te": [
+      "20 N",
+      "10 N",
+      "5 N"
+     ],
+     "re_te": "ముందు నొక్కే బలం ఎలా మారిందో చూడు."
+    },
+    {
+     "q": "Which floor gives the most friction to the brick?",
+     "o": [
+      "A rough cement floor",
+      "A polished tile floor",
+      "A wet polished tile floor"
+     ],
+     "a": 0,
+     "re": "Imagine walking on each and feeling the grip.",
+     "q_te": "ఏ నేల ఇటుకకు ఎక్కువ ఘర్షణ ఇస్తుంది?",
+     "o_te": [
+      "గరుకు సిమెంట్ నేల",
+      "నున్నని టైల్ నేల",
+      "తడిసిన నున్నని టైల్ నేల"
+     ],
+     "re_te": "ఒక్కోదాని మీద నడిస్తే పట్టు ఎలా ఉంటుందో ఊహించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: this rule works well for hard, dry things. Soft rubber, as in tyres, behaves in a more complex way. 🛞",
+     "te": "పుస్తకం దాటి: ఈ నియమం గట్టి, పొడి వస్తువులకు బాగా సరిపోతుంది. టైర్లలోని మెత్తని రబ్బరు తీరు ఇంకాస్త క్లిష్టంగా ఉంటుంది. 🛞",
+     "b": [
+      "hard + dry: rule works"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bphy4",
+   "t": "The dog heard the whistle, you heard nothing – how?",
+   "t_te": "ఈల కుక్కకు వినిపించింది, మనకు వినిపించలేదు – ఎలా?",
+   "kw": "audible range 20 Hz 20000 Hz ultrasound dog whistle frequency hearing class 8 physics sound",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A man blew a tiny whistle. I heard almost nothing, but his dog ran to him! 🐕",
+     "te": "ఒకాయన చిన్న ఈల ఊదాడు. నాకు దాదాపు ఏమీ వినిపించలేదు, కానీ ఆయన కుక్క పరిగెత్తుకొచ్చింది! 🐕",
+     "b": [
+      "🐕 heard · 🧒 did not"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Our ears catch only some frequencies: about *20 Hz to 20,000 Hz*. This is the *audible range* (శ్రవ్య అవధి).",
+     "te": "మన చెవులు కొన్ని పౌనఃపున్యాలనే పట్టుకుంటాయి: సుమారు *20 Hz నుంచి 20,000 Hz* వరకు. దీన్నే *శ్రవ్య అవధి* (audible range) అంటారు.",
+     "a": [
+      "humans: 20 Hz – 20,000 Hz"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And above 20,000 Hz? Is there no sound? 🤔",
+     "te": "మరి 20,000 Hz పైన? అక్కడ శబ్దమే లేదా? 🤔",
+     "b": [
+      "above 20,000 Hz ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The sound is there, but we cannot hear it. It is called *ultrasound* (అతిధ్వని). Dogs can hear much higher than we can.",
+     "te": "శబ్దం ఉంటుంది, మనకే వినిపించదు. దాన్ని *అతిధ్వని* (ultrasound) అంటారు. కుక్కలు మనకంటే చాలా ఎక్కువ పౌనఃపున్యాలను వినగలవు.",
+     "a": [
+      "above 20,000 Hz = ultrasound"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So if a whistle makes 25,000 vibrations every second...",
+     "te": "అయితే ఒక ఈల సెకనుకు 25,000 కంపనాలు చేస్తే...",
+     "b": [
+      "25,000 Hz"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is 25,000 − 20,000 = *5,000 Hz above* our limit. We hear nothing of that note, but a dog can.",
+     "te": "అది మన హద్దు కంటే 25,000 − 20,000 = *5,000 Hz ఎక్కువ*. ఆ స్వరం మనకు వినిపించదు, కుక్కకు వినిపిస్తుంది.",
+     "a": [
+      "25,000 − 20,000 = 5,000"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Our ears work from 20 to 20 thousand.* 👂",
+     "te": "ట్రిక్: *మన చెవి 20 నుంచి 20 వేల వరకే.* 👂",
+     "b": [
+      "20 … 20,000 Hz"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which sound can a person with normal hearing hear?",
+     "o": [
+      "500 Hz",
+      "30,000 Hz",
+      "5 Hz"
+     ],
+     "a": 0,
+     "re": "Check which number lies between the two limits.",
+     "q_te": "సాధారణ వినికిడి ఉన్నవారికి ఏ శబ్దం వినిపిస్తుంది?",
+     "o_te": [
+      "500 Hz",
+      "30,000 Hz",
+      "5 Hz"
+     ],
+     "re_te": "రెండు హద్దుల మధ్య ఏ సంఖ్య ఉందో చూడు."
+    },
+    {
+     "q": "Sound above 20,000 Hz is called…",
+     "o": [
+      "Ultrasound",
+      "Echo",
+      "Noise"
+     ],
+     "a": 0,
+     "re": "The word begins with a part that means “beyond”.",
+     "q_te": "20,000 Hz కంటే ఎక్కువ పౌనఃపున్యం ఉన్న శబ్దాన్ని ఏమంటారు?",
+     "o_te": [
+      "అతిధ్వని (ultrasound)",
+      "ప్రతిధ్వని (echo)",
+      "రణగొణ ధ్వని (noise)"
+     ],
+     "re_te": "ఆ పేరు “హద్దు దాటిన” అనే అర్థం ఇచ్చే భాగంతో మొదలవుతుంది."
+    },
+    {
+     "q": "A source vibrates 10 times in 1 second. Can we hear it?",
+     "o": [
+      "No, it is below our range",
+      "Yes, very clearly",
+      "Yes, as a thin whistle"
+     ],
+     "a": 0,
+     "re": "Compare it with the lower limit.",
+     "q_te": "ఒక వస్తువు 1 సెకనులో 10 సార్లు కంపిస్తుంది. మనకు వినిపిస్తుందా?",
+     "o_te": [
+      "లేదు, అది మన అవధి కంటే తక్కువ",
+      "అవును, చాలా స్పష్టంగా",
+      "అవును, సన్నని ఈలలా"
+     ],
+     "re_te": "తక్కువ హద్దుతో పోల్చి చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: doctors use ultrasound to get pictures of parts inside the body. 🏥",
+     "te": "పుస్తకం దాటి: శరీరం లోపలి భాగాల బొమ్మలు చూడటానికి డాక్టర్లు ultrasound వాడతారు. 🏥",
+     "b": [
+      "ultrasound → pictures"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bphy5",
+   "t": "The brightest dot in the evening sky – is it a star?",
+   "t_te": "సాయంత్రం ఆకాశంలో అతి ప్రకాశవంతమైన చుక్క – అది నక్షత్రమేనా?",
+   "kw": "Venus evening star morning star planet reflects sunlight twinkle solar system class 8 physics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "After sunset I saw one very bright dot. People call it the evening star. So it is a star! ✨",
+     "te": "సూర్యాస్తమయం తర్వాత చాలా మెరిసే ఒక చుక్క చూశాను. దాన్ని సాయంకాలపు చుక్క అంటారు. అంటే అది నక్షత్రమే! ✨",
+     "b": [
+      "evening star = star ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Its name fools us. That bright “evening star” is *Venus* (శుక్రుడు), a *planet* (గ్రహం).",
+     "te": "పేరు మనల్ని మోసం చేస్తుంది. ఆ మెరిసే “సాయంకాలపు చుక్క” *శుక్రుడు* (Venus), అది ఒక *గ్రహం* (planet).",
+     "a": [
+      "Venus = planet"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But it is shining! 🤔",
+     "te": "కానీ అది మెరుస్తోందిగా! 🤔",
+     "b": [
+      "shines, but how?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A star makes its own light. A planet only *reflects* (పరావర్తనం) sunlight. Venus has thick clouds that reflect a lot, and it comes close to Earth.",
+     "te": "నక్షత్రం తన కాంతిని తానే తయారు చేస్తుంది. గ్రహం సూర్యకాంతిని *పరావర్తనం* (reflect) చేస్తుంది అంతే. శుక్రుడి దట్టమైన మేఘాలు కాంతిని బాగా తిప్పి పంపుతాయి, పైగా అది భూమికి దగ్గరగా వస్తుంది.",
+     "a": [
+      "star → own light",
+      "planet → reflected light"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How can I tell a planet from a star? 👀",
+     "te": "గ్రహమో నక్షత్రమో ఎలా గుర్తుపట్టాలి? 👀",
+     "b": [
+      "planet or star?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look with your eyes: stars usually *twinkle*, planets mostly shine *steadily*. Venus is seen after sunset or before sunrise, at different times of the year.",
+     "te": "కళ్ళతో చూడు: నక్షత్రాలు సాధారణంగా *మిణుకుమిణుకుమంటాయి*, గ్రహాలు ఎక్కువగా *నిలకడగా* వెలుగుతాయి. శుక్రుడు ఏడాదిలో వేర్వేరు కాలాల్లో సూర్యాస్తమయం తర్వాత గానీ, సూర్యోదయానికి ముందు గానీ కనిపిస్తాడు.",
+     "a": [
+      "twinkles → usually star",
+      "steady → usually planet"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Stars make light, planets borrow it.* 🪐",
+     "te": "ట్రిక్: *నక్షత్రం కాంతిని తయారు చేస్తుంది, గ్రహం అరువు తెచ్చుకుంటుంది.* 🪐",
+     "b": [
+      "planet = borrowed light"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The “evening star” is really…",
+     "o": [
+      "The planet Venus",
+      "A very small star",
+      "A piece of the Moon"
+     ],
+     "a": 0,
+     "re": "Remember that the name fools us.",
+     "q_te": "“సాయంకాలపు చుక్క” నిజానికి ఏమిటి?",
+     "o_te": [
+      "శుక్ర గ్రహం",
+      "చాలా చిన్న నక్షత్రం",
+      "చంద్రుడి ముక్క"
+     ],
+     "re_te": "పేరు మనల్ని మోసం చేస్తుందని గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why can we see a planet?",
+     "o": [
+      "It reflects sunlight",
+      "It burns like a lamp",
+      "It gets light from our eyes"
+     ],
+     "a": 0,
+     "re": "Think where the light starts its journey.",
+     "q_te": "గ్రహం మనకు ఎందుకు కనిపిస్తుంది?",
+     "o_te": [
+      "సూర్యకాంతిని పరావర్తనం చేస్తుంది",
+      "దీపంలా మండుతుంది",
+      "మన కళ్ళ నుంచి కాంతి తీసుకుంటుంది"
+     ],
+     "re_te": "కాంతి ప్రయాణం ఎక్కడ మొదలవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "A dot shines steadily without twinkling. It is most likely…",
+     "o": [
+      "A planet",
+      "A distant star",
+      "A group of stars"
+     ],
+     "a": 0,
+     "re": "Recall which kind of object flickers and which does not.",
+     "q_te": "ఒక చుక్క మిణుకుమనకుండా నిలకడగా వెలుగుతోంది. అది ఎక్కువగా ఏమై ఉంటుంది?",
+     "o_te": [
+      "గ్రహం",
+      "దూరపు నక్షత్రం",
+      "నక్షత్రాల గుంపు"
+     ],
+     "re_te": "ఏ రకం వస్తువు మిణుకుమంటుందో, ఏది అనదో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: Venus is the hottest planet, though Mercury is nearer the Sun. Never look for it while the Sun is up. ☀️",
+     "te": "పుస్తకం దాటి: సూర్యుడికి బుధుడు దగ్గరైనా, అన్నిటికంటే వేడి గ్రహం శుక్రుడే. సూర్యుడు ఆకాశంలో ఉన్నప్పుడు దాని కోసం వెతకొద్దు. ☀️",
+     "b": [
+      "Venus: hottest planet"
+     ]
+    }
+   ]
+  }
+ ]
+}

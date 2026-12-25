@@ -1,0 +1,656 @@
+{
+ "id": "c8-r148bchem",
+ "ls": [
+  {
+   "id": "c8-r148bchem1",
+   "t": "1 kg wood or 1 kg cooking gas – which gives more heat?",
+   "t_te": "1 kg కట్టెలు, 1 kg వంట గ్యాస్ – ఏది ఎక్కువ వేడి ఇస్తుంది?",
+   "kw": "calorific value fuel LPG wood kilojoule heat per kg class 8 chemistry coal and fuels",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Both weigh 1 kg. So both must give the same heat! ⚖️",
+     "te": "రెండూ 1 కేజీయే. కాబట్టి రెండూ ఒకే వేడి ఇవ్వాలి! ⚖️",
+     "b": [
+      "1 kg wood · 1 kg gas"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Not at all. The heat from burning 1 kg of a fuel fully is its *calorific value* (కెలోరిఫిక్ విలువ), in *kJ/kg*.",
+     "te": "అస్సలు కాదు. 1 kg ఇంధనం పూర్తిగా మండితే వచ్చే వేడిని దాని *కెలోరిఫిక్ విలువ* (calorific value) అంటారు. ప్రమాణం *kJ/kg*.",
+     "a": [
+      "calorific value: kJ per kg"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "What are the numbers? 🔢",
+     "te": "సంఖ్యలు ఎంత? 🔢",
+     "b": [
+      "wood ? gas ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Wood gives about *20,000 kJ/kg*. LPG, our cooking gas, gives about *55,000 kJ/kg*.",
+     "te": "కట్టెలు సుమారు *20,000 kJ/kg* ఇస్తాయి. మన వంట గ్యాస్ LPG సుమారు *55,000 kJ/kg* ఇస్తుంది.",
+     "a": [
+      "wood ≈ 20,000",
+      "LPG ≈ 55,000"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 2 kg of LPG gives...",
+     "te": "అయితే 2 kg LPG ఇచ్చే వేడి...",
+     "b": [
+      "2 kg LPG"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "2 × 55,000 = *110,000 kJ*. And LPG also leaves no ash and very little smoke.",
+     "te": "2 × 55,000 = *110,000 kJ*. పైగా LPG బూడిద మిగల్చదు, పొగ చాలా తక్కువ.",
+     "a": [
+      "2 × 55,000 = 110,000 kJ"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Same kilo, different heat.* 🔥",
+     "te": "ట్రిక్: *కేజీ ఒక్కటే, వేడి వేరు.* 🔥",
+     "b": [
+      "heat = kg × calorific value"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Calorific value tells us…",
+     "o": [
+      "Heat from 1 kg of fuel",
+      "Price of 1 kg of fuel",
+      "Weight of the ash"
+     ],
+     "a": 0,
+     "re": "It compares fuels taking the same mass of each.",
+     "q_te": "కెలోరిఫిక్ విలువ ఏం చెబుతుంది?",
+     "o_te": [
+      "1 kg ఇంధనం ఇచ్చే వేడి",
+      "1 kg ఇంధనం ధర",
+      "మిగిలే బూడిద బరువు"
+     ],
+     "re_te": "ఒకే ద్రవ్యరాశి తీసుకుని ఇంధనాలను పోలుస్తుంది."
+    },
+    {
+     "q": "A fuel has 40,000 kJ/kg. Half a kg gives?",
+     "o": [
+      "20,000 kJ",
+      "40,000 kJ",
+      "80,000 kJ"
+     ],
+     "a": 0,
+     "re": "Heat grows and shrinks with the mass burnt.",
+     "q_te": "ఒక ఇంధనం విలువ 40,000 kJ/kg. అర కేజీ ఎంత వేడి ఇస్తుంది?",
+     "o_te": [
+      "20,000 kJ",
+      "40,000 kJ",
+      "80,000 kJ"
+     ],
+     "re_te": "ఎంత ద్రవ్యరాశి మండితే అంత వేడి."
+    },
+    {
+     "q": "Which unit is used for calorific value?",
+     "o": [
+      "kJ/kg",
+      "km/h",
+      "kg/m"
+     ],
+     "a": 0,
+     "re": "It joins a unit of energy with a unit of mass.",
+     "q_te": "కెలోరిఫిక్ విలువ ప్రమాణం ఏది?",
+     "o_te": [
+      "kJ/kg",
+      "km/h",
+      "kg/m"
+     ],
+     "re_te": "శక్తి ప్రమాణం, ద్రవ్యరాశి ప్రమాణం కలిసినది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: hydrogen gives far more heat per kg than LPG, but storing it safely is hard. Only grown-ups light the stove. 🧑‍🍳",
+     "te": "పుస్తకం దాటి: hydrogen ఒక కేజీకి LPG కంటే చాలా ఎక్కువ వేడి ఇస్తుంది, కానీ దాన్ని భద్రంగా నిల్వ చేయడం కష్టం. పొయ్యి వెలిగించేది పెద్దవాళ్ళే. 🧑‍🍳",
+     "b": [
+      "hydrogen: more heat, hard to store"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bchem2",
+   "t": "The old copper pot turned green – is it paint?",
+   "t_te": "పాత రాగి బిందె ఆకుపచ్చగా మారింది – అది రంగా?",
+   "kw": "copper green coating basic copper carbonate corrosion metals moist air class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Grandma’s old copper pot has green patches. Who painted it? 🏺",
+     "te": "అమ్మమ్మ పాత రాగి బిందె మీద ఆకుపచ్చ మచ్చలు. ఎవరు రంగు వేశారు? 🏺",
+     "b": [
+      "copper pot: green?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Nobody. *Copper* (రాగి) slowly reacts with *moist air*. A new substance forms on its surface.",
+     "te": "ఎవరూ వేయలేదు. *రాగి* (copper) *తేమ గాలి*తో నెమ్మదిగా చర్య జరుపుతుంది. ఉపరితలం మీద కొత్త పదార్థం ఏర్పడుతుంది.",
+     "a": [
+      "Cu + moist air → green coat"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Which parts of the air take part? 🌬️",
+     "te": "గాలిలో ఏవేవి పాల్గొంటాయి? 🌬️",
+     "b": [
+      "air: what?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Water vapour, oxygen and carbon dioxide. The green stuff is mainly *basic copper carbonate* (బేసిక్ కాపర్ కార్బొనేట్).",
+     "te": "నీటి ఆవిరి, ఆక్సిజన్, కార్బన్ డయాక్సైడ్. ఆ ఆకుపచ్చ పదార్థం ముఖ్యంగా *బేసిక్ కాపర్ కార్బొనేట్*.",
+     "a": [
+      "Cu + H₂O + O₂ + CO₂",
+      "→ copper carbonate + hydroxide"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is it like rust on iron?",
+     "te": "ఇనుముకు పట్టే తుప్పు లాంటిదేనా?",
+     "b": [
+      "rust?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Same family: both are *corrosion* (క్షయం). Iron rust is reddish brown and flakes off; copper’s coat is green. Never eat or lick the green layer, and do not cook or eat in such a pot.",
+     "te": "అదే కోవ: రెండూ *క్షయం* (corrosion). ఇనుము తుప్పు ఎర్రటి గోధుమ రంగులో పొరలుగా రాలుతుంది; రాగి పూత ఆకుపచ్చ. ఆ ఆకుపచ్చ పొరను ఎప్పుడూ తినొద్దు, నాకొద్దు. అలాంటి పాత్రలో వండొద్దు, తినొద్దు.",
+     "a": [
+      "iron → brown rust",
+      "copper → green coat"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Iron goes brown, copper goes green.* 🟫🟩",
+     "te": "ట్రిక్: *ఇనుముకు గోధుమ, రాగికి ఆకుపచ్చ.* 🟫🟩",
+     "b": [
+      "Fe 🟫 · Cu 🟩"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The green coat on copper is…",
+     "o": [
+      "A new substance from a reaction",
+      "Paint from the shop",
+      "Moss growing on metal"
+     ],
+     "a": 0,
+     "re": "Think about whether the metal itself changed.",
+     "q_te": "రాగి మీది ఆకుపచ్చ పూత ఏమిటి?",
+     "o_te": [
+      "చర్య వల్ల ఏర్పడిన కొత్త పదార్థం",
+      "దుకాణం రంగు",
+      "లోహం మీద పెరిగిన నాచు"
+     ],
+     "re_te": "లోహమే మారిందా అని ఆలోచించు."
+    },
+    {
+     "q": "Which helps the green coat to form?",
+     "o": [
+      "Moist air",
+      "Completely dry air",
+      "A closed empty vacuum"
+     ],
+     "a": 0,
+     "re": "Think about what surrounds a pot that stands for years.",
+     "q_te": "ఆకుపచ్చ పూత ఏర్పడటానికి ఏది సహాయపడుతుంది?",
+     "o_te": [
+      "తేమ గాలి",
+      "పూర్తిగా పొడి గాలి",
+      "గాలే లేని శూన్యం"
+     ],
+     "re_te": "ఏళ్ళ తరబడి ఉన్న బిందె చుట్టూ ఏముంటుందో ఆలోచించు."
+    },
+    {
+     "q": "The slow eating away of metals is called…",
+     "o": [
+      "Corrosion",
+      "Condensation",
+      "Filtration"
+     ],
+     "a": 0,
+     "re": "It is the family name that covers rust too.",
+     "q_te": "లోహాలు నెమ్మదిగా పాడవడాన్ని ఏమంటారు?",
+     "o_te": [
+      "క్షయం (corrosion)",
+      "సాంద్రీకరణం (condensation)",
+      "వడపోత (filtration)"
+     ],
+     "re_te": "తుప్పు కూడా చేరే పెద్ద పేరు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: many old copper statues and roofs look green for this very reason. 🗽",
+     "te": "పుస్తకం దాటి: చాలా పాత రాగి విగ్రహాలు, పైకప్పులు ఆకుపచ్చగా కనిపించడానికి కారణం ఇదే. 🗽",
+     "b": [
+      "old copper → green"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bchem3",
+   "t": "Gold is found shining – why is iron hidden in rock?",
+   "t_te": "బంగారం మెరుస్తూ దొరుకుతుంది – ఇనుము మాత్రం రాతిలో ఎందుకు దాగి ఉంటుంది?",
+   "kw": "reactivity of metals gold iron ore free state combined state extraction class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "People can find tiny shiny bits of gold in river sand. Why not shiny bits of iron? ✨",
+     "te": "నది ఇసుకలో మెరిసే బంగారు రేణువులు దొరుకుతాయి. మెరిసే ఇనుప రేణువులు ఎందుకు దొరకవు? ✨",
+     "b": [
+      "gold ✨ · iron ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Some metals join with other substances easily, some hardly. This eagerness is *reactivity* (చర్యాశీలత).",
+     "te": "కొన్ని లోహాలు ఇతర పదార్థాలతో సులువుగా కలుస్తాయి, కొన్ని అసలు కలవవు. ఈ గుణమే *చర్యాశీలత* (reactivity).",
+     "a": [
+      "reactivity = eagerness to join"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So gold is the lazy one? 😄",
+     "te": "అంటే బంగారానికి బద్ధకమా? 😄",
+     "b": [
+      "gold: lazy?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, very low reactivity. It stays by itself, the *free state*. Iron joins with oxygen and stays locked in compounds called *ores* (ధాతువులు).",
+     "te": "అవును, చర్యాశీలత చాలా తక్కువ. అది విడిగానే ఉంటుంది (*free state*). ఇనుము ఆక్సిజన్‌తో కలిసి *ధాతువులు* (ores) అనే సమ్మేళనాల్లో బందీగా ఉంటుంది.",
+     "a": [
+      "gold: free",
+      "iron: in ore"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How do we get the iron out?",
+     "te": "ఇనుమును బయటికి ఎలా తీస్తారు?",
+     "b": [
+      "ore → iron?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In a very hot *blast furnace*, carbon takes the oxygen away from the ore, and iron is left. That needs much heat and work.",
+     "te": "చాలా వేడిగా ఉండే *బ్లాస్ట్ ఫర్నేస్* కొలిమిలో కార్బన్ ధాతువు నుంచి ఆక్సిజన్‌ను లాగేస్తుంది, ఇనుము మిగులుతుంది. దానికి చాలా వేడి, శ్రమ కావాలి.",
+     "a": [
+      "ore + carbon + heat → iron"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Lazy metals lie free, eager metals hide in ores.* 🪨",
+     "te": "ట్రిక్: *బద్ధక లోహాలు విడిగా, చురుకైన లోహాలు ధాతువుల్లో.* 🪨",
+     "b": [
+      "low → free · high → ore"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why can gold be found as metal in nature?",
+     "o": [
+      "It reacts very little",
+      "It is very light",
+      "It is made by rivers"
+     ],
+     "a": 0,
+     "re": "Think about how eagerly it joins with other things.",
+     "q_te": "బంగారం ప్రకృతిలో లోహంగానే ఎందుకు దొరుకుతుంది?",
+     "o_te": [
+      "చాలా తక్కువగా చర్య జరుపుతుంది",
+      "చాలా తేలిక",
+      "నదులే దాన్ని తయారు చేస్తాయి"
+     ],
+     "re_te": "ఇతర పదార్థాలతో ఎంత సులువుగా కలుస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "A rock from which a metal is got profitably is an…",
+     "o": [
+      "Ore",
+      "Alloy",
+      "Acid"
+     ],
+     "a": 0,
+     "re": "Miners dig it up and send it to the furnace.",
+     "q_te": "లాభకరంగా లోహం తీయగల రాతిని ఏమంటారు?",
+     "o_te": [
+      "ధాతువు (ore)",
+      "మిశ్రమ లోహం (alloy)",
+      "ఆమ్లం (acid)"
+     ],
+     "re_te": "గనుల్లో తవ్వి కొలిమికి పంపేది."
+    },
+    {
+     "q": "In the furnace, carbon takes away which thing from iron ore?",
+     "o": [
+      "Oxygen",
+      "Gold",
+      "Water from a river"
+     ],
+     "a": 0,
+     "re": "Remember what iron had joined with.",
+     "q_te": "కొలిమిలో కార్బన్ ఇనుప ధాతువు నుంచి దేన్ని లాగేస్తుంది?",
+     "o_te": [
+      "ఆక్సిజన్",
+      "బంగారం",
+      "నది నీరు"
+     ],
+     "re_te": "ఇనుము దేనితో కలిసిందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: people used iron from fallen meteorites long before they learnt to make it from ore. ☄️",
+     "te": "పుస్తకం దాటి: ధాతువు నుంచి ఇనుము తీయడం నేర్వక ముందే మనుషులు ఆకాశం నుంచి పడిన ఉల్కల ఇనుమును వాడారు. ☄️",
+     "b": [
+      "meteorite iron"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bchem4",
+   "t": "A yellow-white solid kept under water – why?",
+   "t_te": "లేత పసుపు రంగు ఘనపదార్థాన్ని నీటి కింద దాచుతారు – ఎందుకు?",
+   "kw": "phosphorus non metal stored in water catches fire in air ignition class 8 chemistry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In a science picture, a solid was sitting in a bottle full of water. Why soak it? 🫙",
+     "te": "సైన్స్ బొమ్మలో ఒక ఘనపదార్థం నీళ్ళున్న సీసాలో ఉంది. ఎందుకు నానబెట్టారు? 🫙",
+     "b": [
+      "solid under water?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That is *white phosphorus* (తెల్ల భాస్వరం), a *non-metal* (అలోహం). In air it can catch fire by itself.",
+     "te": "అది *తెల్ల భాస్వరం* (white phosphorus), ఒక *అలోహం* (non-metal). గాలిలో అది దానంతట అదే మంటుకోగలదు.",
+     "a": [
+      "P + air → 🔥"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "With no matchstick? 😮",
+     "te": "అగ్గిపుల్ల లేకుండానే? 😮",
+     "b": [
+      "no match?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. Its *ignition temperature* (జ్వలన ఉష్ణోగ్రత) is very low, only about 30 °C in moist air. A warm day can be enough.",
+     "te": "అవును. దాని *జ్వలన ఉష్ణోగ్రత* చాలా తక్కువ, తేమ గాలిలో సుమారు 30 °C మాత్రమే. వేసవి రోజు వేడి కూడా చాలొచ్చు.",
+     "a": [
+      "catches fire ≈ 30 °C"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And water protects it how?",
+     "te": "నీళ్ళు ఎలా కాపాడతాయి?",
+     "b": [
+      "water → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Water keeps air (oxygen) away, and it does not react with phosphorus. Only a trained teacher handles it, in the school lab.",
+     "te": "నీళ్ళు గాలిని (ఆక్సిజన్‌ను) తగలనివ్వవు, భాస్వరంతో చర్య కూడా జరపవు. దీన్ని శిక్షణ ఉన్న టీచర్ మాత్రమే స్కూల్ ల్యాబ్‌లో పట్టుకుంటారు.",
+     "a": [
+      "water = air blocker",
+      "teacher only"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *No air, no fire.* 🚫🔥",
+     "te": "ట్రిక్: *గాలి లేకుంటే మంట లేదు.* 🚫🔥",
+     "b": [
+      "air ✂️ → safe"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why is white phosphorus kept under water?",
+     "o": [
+      "To keep air away from it",
+      "To make it taste better",
+      "To turn it into a metal"
+     ],
+     "a": 0,
+     "re": "Think of the three things every fire needs.",
+     "q_te": "తెల్ల భాస్వరాన్ని నీటిలో ఎందుకు ఉంచుతారు?",
+     "o_te": [
+      "గాలి తగలకుండా చూడటానికి",
+      "రుచి పెంచడానికి",
+      "లోహంగా మార్చడానికి"
+     ],
+     "re_te": "ప్రతి మంటకూ కావాల్సిన మూడు విషయాలను గుర్తు చేసుకో."
+    },
+    {
+     "q": "Phosphorus is a…",
+     "o": [
+      "Non-metal",
+      "Alloy",
+      "Acid"
+     ],
+     "a": 0,
+     "re": "It does not shine or bend like copper does.",
+     "q_te": "భాస్వరం ఎలాంటిది?",
+     "o_te": [
+      "అలోహం",
+      "మిశ్రమ లోహం",
+      "ఆమ్లం"
+     ],
+     "re_te": "రాగిలా మెరవదు, వంగదు."
+    },
+    {
+     "q": "A substance with a low ignition temperature…",
+     "o": [
+      "Catches fire easily",
+      "Never burns",
+      "Freezes easily"
+     ],
+     "a": 0,
+     "re": "It needs only a little warmth to start.",
+     "q_te": "జ్వలన ఉష్ణోగ్రత తక్కువ ఉన్న పదార్థం…",
+     "o_te": [
+      "సులువుగా మంటుకుంటుంది",
+      "ఎప్పటికీ మండదు",
+      "సులువుగా గడ్డకడుతుంది"
+     ],
+     "re_te": "మొదలవడానికి కొంచెం వేడి చాలు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: the side strip of a safety matchbox has a safer form, red phosphorus. Only grown-ups strike matches. 🧨",
+     "te": "పుస్తకం దాటి: safety అగ్గిపెట్టె పక్కన ఉండే పట్టీలో సురక్షితమైన ఎర్ర భాస్వరం ఉంటుంది. అగ్గిపుల్ల గీసేది పెద్దవాళ్ళే. 🧨",
+     "b": [
+      "match strip: red phosphorus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c8-r148bchem5",
+   "t": "Coal fire in a shut room – why is it so dangerous?",
+   "t_te": "తలుపులు మూసిన గదిలో బొగ్గుల మంట – ఎందుకంత ప్రమాదం?",
+   "kw": "incomplete combustion carbon monoxide poisonous gas ventilation safety class 8 chemistry flame",
+   "steps": [
+    {
+     "w": "g",
+     "en": "On a cold night someone wants to keep a coal stove inside and shut all the windows. It feels cosy! 🥶",
+     "te": "చలి రాత్రి ఎవరో బొగ్గుల కుంపటి లోపల పెట్టి కిటికీలన్నీ మూయాలంటున్నారు. వెచ్చగా ఉంటుందని! 🥶",
+     "b": [
+      "coal stove + shut room"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Never do that. Burning needs *oxygen*. With plenty of it, carbon makes carbon dioxide: *complete combustion* (సంపూర్ణ దహనం).",
+     "te": "అలా ఎప్పుడూ చేయకూడదు. మండటానికి *ఆక్సిజన్* కావాలి. అది బాగా ఉంటే కార్బన్ నుంచి కార్బన్ డయాక్సైడ్ వస్తుంది: *సంపూర్ణ దహనం* (complete combustion).",
+     "a": [
+      "C + O₂ → CO₂"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And when the room is shut?",
+     "te": "గది మూసేస్తే?",
+     "b": [
+      "less O₂ → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Oxygen runs low. Then *incomplete combustion* (అసంపూర్ణ దహనం) makes *carbon monoxide (CO)*.",
+     "te": "ఆక్సిజన్ తగ్గిపోతుంది. అప్పుడు *అసంపూర్ణ దహనం* (incomplete combustion) వల్ల *కార్బన్ మోనాక్సైడ్ (CO)* వస్తుంది.",
+     "a": [
+      "2C + O₂ → 2CO"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Can we smell it and run out? 👃",
+     "te": "వాసన వస్తే బయటికి పరిగెత్తొచ్చు కదా? 👃",
+     "b": [
+      "smell?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. CO has *no smell and no colour*, and it stops blood from carrying oxygen. So open the windows, go out into fresh air and tell a grown-up.",
+     "te": "లేదు. CO కు *వాసన, రంగు ఉండవు*. రక్తం ఆక్సిజన్ మోయకుండా అడ్డుకుంటుంది. అందుకే కిటికీలు తెరవాలి, బయటి తాజా గాలిలోకి వెళ్ళాలి, పెద్దవాళ్ళకు చెప్పాలి.",
+     "a": [
+      "CO: no smell, no colour",
+      "open windows → go out → tell"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Less air, deadly gas.* 🪟",
+     "te": "ట్రిక్: *గాలి తక్కువైతే ప్రమాద వాయువు ఎక్కువ.* 🪟",
+     "b": [
+      "less O₂ → CO"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which gas forms when fuel burns with too little oxygen?",
+     "o": [
+      "Carbon monoxide",
+      "Oxygen",
+      "Nitrogen"
+     ],
+     "a": 0,
+     "re": "Look at the equation for when oxygen runs short.",
+     "q_te": "తక్కువ ఆక్సిజన్‌లో ఇంధనం మండితే ఏ వాయువు ఏర్పడుతుంది?",
+     "o_te": [
+      "కార్బన్ మోనాక్సైడ్",
+      "ఆక్సిజన్",
+      "నైట్రోజన్"
+     ],
+     "re_te": "ఆక్సిజన్ తగ్గినప్పటి సమీకరణాన్ని చూడు."
+    },
+    {
+     "q": "Why is this gas hard to notice?",
+     "o": [
+      "It has no smell or colour",
+      "It makes a loud noise",
+      "It is bright green"
+     ],
+     "a": 0,
+     "re": "Think about what our nose and eyes can pick up.",
+     "q_te": "ఈ వాయువును గుర్తించడం ఎందుకు కష్టం?",
+     "o_te": [
+      "వాసన, రంగు ఉండవు",
+      "పెద్ద శబ్దం చేస్తుంది",
+      "ముదురు ఆకుపచ్చగా ఉంటుంది"
+     ],
+     "re_te": "మన ముక్కు, కళ్ళు ఏం గుర్తించగలవో ఆలోచించు."
+    },
+    {
+     "q": "What keeps a room safe when something burns?",
+     "o": [
+      "Fresh air coming in",
+      "Shutting every window",
+      "Sleeping close to the fire"
+     ],
+     "a": 0,
+     "re": "Burning needs a steady supply of something.",
+     "q_te": "ఏదైనా మండుతున్నప్పుడు గదిని ఏది సురక్షితంగా ఉంచుతుంది?",
+     "o_te": [
+      "తాజా గాలి లోపలికి రావడం",
+      "కిటికీలన్నీ మూయడం",
+      "మంట పక్కనే పడుకోవడం"
+     ],
+     "re_te": "మండటానికి ఒకటి నిరంతరం అందుతూ ఉండాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Beyond the book: never sleep in a shut room with a burning stove. A grown-up should take it outside. 🪟",
+     "te": "పుస్తకం దాటి: కుంపటి మండుతున్న మూసిన గదిలో ఎప్పుడూ పడుకోవద్దు. పెద్దవాళ్ళు దాన్ని బయట పెట్టాలి. 🪟",
+     "b": [
+      "shut room + stove ❌"
+     ]
+    }
+   ]
+  }
+ ]
+}
