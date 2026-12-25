@@ -1,0 +1,653 @@
+{
+ "id": "c10-elec-r17xc",
+ "ls": [
+  {
+   "id": "c10-r17xc06",
+   "t": "Nothing is pressed – why does the input keep changing?",
+   "t_te": "ఏమీ నొక్కలేదు – అయినా ఇన్‌పుట్ ఎందుకు మారుతోంది?",
+   "kw": "floating input pull down resistor switch microcontroller logic electronics class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "In our lab kit, a push button switches on an LED through a small computer chip. Nobody presses it, yet the LED flickers! 💡",
+     "te": "మా ల్యాబ్ కిట్‌లో ఒక పుష్ బటన్ చిన్న కంప్యూటర్ చిప్ ద్వారా LED ని వెలిగిస్తుంది. ఎవరూ నొక్కకపోయినా LED మిణుకుతోంది! 💡",
+     "a": [
+      "button not pressed"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "When the button is open, the chip's *input pin* is joined to nothing. It is neither 0 nor 1. We call it a *floating input* (ఎక్కడా కలపని ఇన్‌పుట్).",
+     "te": "బటన్ తెరిచి ఉన్నప్పుడు చిప్ *ఇన్‌పుట్ పిన్* దేనికీ కలిసి ఉండదు. అది 0 కాదు, 1 కాదు. దీన్ని *ఫ్లోటింగ్ ఇన్‌పుట్* (floating input) అంటారు.",
+     "b": [
+      "open → floating"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Such a pin picks up tiny stray charges from wires and hands nearby. So the chip reads 1, 0, 1 at random.",
+     "te": "అలాంటి పిన్ దగ్గర్లోని తీగల నుంచి, చేతుల నుంచి చిన్న చిన్న ఆవేశాలు పట్టుకుంటుంది. అందుకే చిప్ 1, 0, 1 అని ఇష్టమొచ్చినట్టు చదువుతుంది.",
+     "b": [
+      "1 0 1 1 0 ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Then how do we tell it 'nothing is pressed'?",
+     "te": "మరి 'ఏమీ నొక్కలేదు' అని దానికి ఎలా చెప్పాలి?",
+     "a": [
+      "?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Join the pin to *ground* (0 V) through a large resistor, say 10 kΩ. This is a *pull-down resistor*. Now an open button reads a steady 0.",
+     "te": "పిన్‌ను ఒక పెద్ద నిరోధకం, ఉదాహరణకు 10 kΩ, ద్వారా *గ్రౌండ్*‌కు (0 V) కలుపు. ఇదే *పుల్-డౌన్ రెసిస్టర్* (pull-down resistor). ఇప్పుడు బటన్ తెరిచి ఉంటే స్థిరంగా 0 వస్తుంది.",
+     "b": [
+      "pin — 10 kΩ — 0 V"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Press the button and the pin meets 5 V, so it reads 1. Only 5 V ÷ 10000 Ω = *0.5 mA* leaks down the resistor.",
+     "te": "బటన్ నొక్కితే పిన్‌కు 5 V అందుతుంది, 1 వస్తుంది. నిరోధకం ద్వారా 5 V ÷ 10000 Ω = *0.5 mA* మాత్రమే పోతుంది.",
+     "b": [
+      "I = V/R = 0.5 mA"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Never leave an input guessing!*",
+     "te": "ట్రిక్: *ఇన్‌పుట్‌ను ఊహల్లో వదలొద్దు!*",
+     "b": [
+      "open → give it 0 or 1"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A floating input reads…",
+     "o": [
+      "unpredictable values",
+      "always 1",
+      "always 0"
+     ],
+     "a": 0,
+     "re": "Ask what is holding the pin when the button is open.",
+     "q_te": "ఫ్లోటింగ్ ఇన్‌పుట్ ఏం చదువుతుంది?",
+     "o_te": [
+      "ఊహించలేని విలువలు",
+      "ఎప్పుడూ 1",
+      "ఎప్పుడూ 0"
+     ],
+     "re_te": "బటన్ తెరిచి ఉన్నప్పుడు పిన్‌ను ఏది పట్టి ఉంచుతోందో అడుగు."
+    },
+    {
+     "q": "A pull-down resistor joins the pin to…",
+     "o": [
+      "ground",
+      "the 5 V supply",
+      "the LED only"
+     ],
+     "a": 0,
+     "re": "The name says which way it pulls.",
+     "q_te": "పుల్-డౌన్ రెసిస్టర్ పిన్‌ను దేనికి కలుపుతుంది?",
+     "o_te": [
+      "గ్రౌండ్‌కు",
+      "5 V సరఫరాకు",
+      "LED కి మాత్రమే"
+     ],
+     "re_te": "ఏ వైపు లాగుతుందో పేరే చెబుతుంది."
+    },
+    {
+     "q": "Why is the resistor large?",
+     "o": [
+      "so very little current is wasted when pressed",
+      "so the button becomes heavy",
+      "so the pin floats more"
+     ],
+     "a": 0,
+     "re": "Use Ohm's law with a bigger R.",
+     "q_te": "నిరోధకం పెద్దది ఎందుకు?",
+     "o_te": [
+      "నొక్కినప్పుడు చాలా తక్కువ కరెంటు వృథా అయ్యేలా",
+      "బటన్ బరువుగా అయ్యేలా",
+      "పిన్ ఇంకా ఎక్కువ తేలేలా"
+     ],
+     "re_te": "R పెద్దదైతే ఓమ్ నియమం ఏం చెబుతుందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A pull-up resistor does the reverse: the pin rests at 1 and a press makes it 0.",
+     "te": "పుల్-అప్ రెసిస్టర్ దీనికి రివర్స్: పిన్ మామూలుగా 1 లో ఉంటుంది, నొక్కితే 0 అవుతుంది.",
+     "b": [
+      "pull-up: rest = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc07",
+   "t": "Four digits are glowing – or are they?",
+   "t_te": "నాలుగు అంకెలు వెలుగుతున్నాయి – నిజంగానా?",
+   "kw": "multiplexed seven segment display persistence of vision wires digits electronics class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our digital clock shows 12:45. In a slow-motion video, the digits blink one after another! 🕐",
+     "te": "మా డిజిటల్ గడియారం 12:45 చూపిస్తుంది. స్లో-మోషన్ వీడియోలో మాత్రం అంకెలు ఒకదాని తర్వాత ఒకటి మిణుకుతున్నాయి! 🕐",
+     "a": [
+      "12:45"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each digit is made of 7 LED bars, called a *seven-segment display*. Four digits have 4 × 7 = 28 bars.",
+     "te": "ప్రతి అంకె 7 LED గీతలతో తయారవుతుంది. దీన్ని *సెవెన్-సెగ్మెంట్ డిస్‌ప్లే* (seven-segment display) అంటారు. నాలుగు అంకెలకు 4 × 7 = 28 గీతలు.",
+     "b": [
+      "4 × 7 = 28"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Instead of 28 control wires, the circuit shares 7 segment wires and adds 1 select wire per digit: 7 + 4 = *11*.",
+     "te": "28 కంట్రోల్ తీగల బదులు, సర్క్యూట్ 7 సెగ్మెంట్ తీగలను అన్ని అంకెలకూ పంచుతుంది, ఒక్కో అంకెకు 1 సెలెక్ట్ తీగ చేరుస్తుంది: 7 + 4 = *11*.",
+     "b": [
+      "7 + 4 = 11 wires"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But shared wires can show only one digit at a time!",
+     "te": "పంచుకున్న తీగలతో ఒకసారి ఒక అంకే చూపగలం కదా!",
+     "a": [
+      "one at a time?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. It lights digit 1, then 2, 3, 4, and repeats very fast. Our eyes keep each image for a moment, so all four seem lit. This sharing by turns is *multiplexing* (వంతుల వారీగా పంచుకోవడం).",
+     "te": "అవును. 1వ అంకె, తర్వాత 2, 3, 4 వెలిగించి, చాలా వేగంగా మళ్ళీ మొదలుపెడుతుంది. మన కన్ను ప్రతి బొమ్మను ఒక క్షణం నిలుపుకుంటుంది, అందుకే నాలుగూ వెలుగుతున్నట్టు కనిపిస్తాయి. ఈ వంతుల పద్ధతే *మల్టీప్లెక్సింగ్* (multiplexing).",
+     "b": [
+      "1 → 2 → 3 → 4 → 1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "If the whole round repeats 100 times a second, each digit gets 1/400 s = *2.5 ms* per turn.",
+     "te": "మొత్తం చుట్టు సెకనుకు 100 సార్లు తిరిగితే, ప్రతి అంకెకు ఒక వంతులో 1/400 సె = *2.5 ms* దొరుకుతుంది.",
+     "b": [
+      "10 ms ÷ 4 = 2.5 ms"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Share the wires, take turns, be quick!*",
+     "te": "ట్రిక్: *తీగలు పంచుకో, వంతులు తీసుకో, వేగంగా చేయి!*",
+     "b": [
+      "share · turn · fast"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "With 6 such digits, how many wires by this method?",
+     "o": [
+      "13",
+      "42",
+      "11"
+     ],
+     "a": 0,
+     "re": "Count the shared ones, then one for each digit.",
+     "q_te": "ఇలాంటి 6 అంకెలకు ఈ పద్ధతిలో ఎన్ని తీగలు?",
+     "o_te": [
+      "13",
+      "42",
+      "11"
+     ],
+     "re_te": "పంచుకునేవి లెక్కించి, ఒక్కో అంకెకు ఒకటి కలుపు."
+    },
+    {
+     "q": "All digits seem lit together because…",
+     "o": [
+      "the eye holds an image briefly",
+      "the LEDs stay hot",
+      "the wires store pictures"
+     ],
+     "a": 0,
+     "re": "Think of a fast-spinning sparkler or fan.",
+     "q_te": "అన్ని అంకెలూ కలిసి వెలిగినట్టు ఎందుకు కనిపిస్తుంది?",
+     "o_te": [
+      "కన్ను బొమ్మను కాసేపు నిలుపుకుంటుంది",
+      "LED లు వేడిగా ఉంటాయి",
+      "తీగలు బొమ్మలు దాచుకుంటాయి"
+     ],
+     "re_te": "వేగంగా తిరిగే ఫ్యాన్ ఎలా కనిపిస్తుందో ఆలోచించు."
+    },
+    {
+     "q": "If the turns became very slow, we would see…",
+     "o": [
+      "digits blinking one by one",
+      "brighter digits",
+      "five digits"
+     ],
+     "a": 0,
+     "re": "Slow motion already showed it.",
+     "q_te": "వంతులు చాలా నెమ్మదిస్తే ఏం కనిపిస్తుంది?",
+     "o_te": [
+      "అంకెలు ఒక్కొక్కటిగా మిణుకుతాయి",
+      "అంకెలు ఇంకా ప్రకాశంగా ఉంటాయి",
+      "ఐదు అంకెలు"
+     ],
+     "re_te": "స్లో-మోషన్ వీడియో అదే చూపింది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Large LED signboards also light a few rows at a time, which is why a camera may catch dark bands.",
+     "te": "పెద్ద LED బోర్డులు కూడా ఒకసారి కొన్ని వరుసలే వెలిగిస్తాయి. అందుకే కెమెరాలో నల్ల పట్టీలు పడవచ్చు.",
+     "b": [
+      "rows take turns"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc08",
+   "t": "Three sensors, one says 'full' – who should the pump believe?",
+   "t_te": "మూడు సెన్సర్లు, ఒకటే 'నిండింది' అంటోంది – పంపు ఎవరి మాట వినాలి?",
+   "kw": "majority logic voting circuit AND OR gates three sensors redundancy electronics class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A factory tank has three level sensors. One says 'full', two say 'not full'. Should the pump stop? 🤔",
+     "te": "ఒక ఫ్యాక్టరీ ట్యాంక్‌కు మూడు లెవెల్ సెన్సర్లున్నాయి. ఒకటి 'నిండింది', రెండు 'నిండలేదు' అంటున్నాయి. పంపు ఆగాలా? 🤔",
+     "a": [
+      "1 · 0 · 0"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "One sensor can fail. So many safety circuits follow the *majority*: at least 2 of 3 must agree.",
+     "te": "ఒక సెన్సర్ పాడవవచ్చు. అందుకే చాలా భద్రతా సర్క్యూట్లు *మెజారిటీ* (majority) ని పాటిస్తాయి: 3 లో కనీసం 2 ఒకే మాట చెప్పాలి.",
+     "b": [
+      "2 of 3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Call 'full' 1. An *AND gate* gives 1 only when both inputs are 1. Use three: A·B, B·C and C·A.",
+     "te": "'నిండింది' ని 1 అనుకో. *AND గేట్* రెండు ఇన్‌పుట్లూ 1 అయితేనే 1 ఇస్తుంది. అలాంటివి మూడు వాడు: A·B, B·C, C·A.",
+     "b": [
+      "A·B , B·C , C·A"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And how are the three answers joined?",
+     "te": "ఆ మూడు జవాబులను ఎలా కలపాలి?",
+     "a": [
+      "?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With an *OR gate*, which gives 1 if any input is 1. So Y = A·B + B·C + C·A.",
+     "te": "*OR గేట్*‌తో. ఏ ఒక్క ఇన్‌పుట్ 1 అయినా అది 1 ఇస్తుంది. కాబట్టి Y = A·B + B·C + C·A.",
+     "b": [
+      "Y = AB + BC + CA"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Here A = 1, B = 0, C = 0: all three pairs give 0, so Y = 0 and the pump keeps running. Of the 8 possible cases, exactly 4 give 1.",
+     "te": "ఇక్కడ A = 1, B = 0, C = 0: మూడు జంటలూ 0 ఇస్తాయి, Y = 0, పంపు నడుస్తూనే ఉంటుంది. మొత్తం 8 సందర్భాల్లో సరిగ్గా 4 లో 1 వస్తుంది.",
+     "b": [
+      "Y = 0"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Any agreeing pair wins!*",
+     "te": "ట్రిక్: *ఒప్పుకున్న ఏ జంటైనా గెలుస్తుంది!*",
+     "b": [
+      "pairs → OR"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "If A = 1, B = 0, C = 1, then Y is…",
+     "o": [
+      "1",
+      "0",
+      "2"
+     ],
+     "a": 0,
+     "re": "Test each pair.",
+     "q_te": "A = 1, B = 0, C = 1 అయితే Y ఎంత?",
+     "o_te": [
+      "1",
+      "0",
+      "2"
+     ],
+     "re_te": "ప్రతి జంటనూ పరీక్షించు."
+    },
+    {
+     "q": "Which gate gives 1 only when both inputs are 1?",
+     "o": [
+      "AND",
+      "OR",
+      "NOT"
+     ],
+     "a": 0,
+     "re": "Recall the gate we used to build each pair.",
+     "q_te": "రెండు ఇన్‌పుట్లూ 1 అయితేనే 1 ఇచ్చే గేట్ ఏది?",
+     "o_te": [
+      "AND",
+      "OR",
+      "NOT"
+     ],
+     "re_te": "ప్రతి జంటను కలపడానికి వాడిన గేట్‌ను గుర్తు చేసుకో."
+    },
+    {
+     "q": "Why use three sensors instead of one?",
+     "o": [
+      "one faulty sensor cannot decide alone",
+      "three fill the tank faster",
+      "sensors need company to work"
+     ],
+     "a": 0,
+     "re": "Imagine one of them telling a lie.",
+     "q_te": "ఒకటి బదులు మూడు సెన్సర్లు ఎందుకు?",
+     "o_te": [
+      "పాడైన ఒక్క సెన్సర్ ఒంటరిగా నిర్ణయించలేదు",
+      "మూడు ఉంటే ట్యాంక్ త్వరగా నిండుతుంది",
+      "సెన్సర్లకు తోడు కావాలి"
+     ],
+     "re_te": "వాటిలో ఒకటి తప్పు చెబితే ఏమవుతుందో ఊహించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some aircraft systems also compare several computers and follow the ones that agree.",
+     "te": "కొన్ని విమాన వ్యవస్థలు కూడా అనేక కంప్యూటర్లను పోల్చి, ఒకే జవాబు ఇచ్చినవాటిని పాటిస్తాయి.",
+     "b": [
+      "vote for safety"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc09",
+   "t": "Two wires to a toy motor – how does it run backwards?",
+   "t_te": "బొమ్మ మోటార్‌కు రెండే తీగలు – అది వెనక్కి ఎలా తిరుగుతుంది?",
+   "kw": "H bridge motor direction reverse current four switches robot car electronics class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My robot car goes forward and also backward. The motor has just two wires. Is there a second motor hidden inside? 🚗",
+     "te": "నా రోబో కారు ముందుకూ, వెనక్కీ వెళ్తుంది. మోటార్‌కు రెండే తీగలు. లోపల రెండో మోటార్ దాగి ఉందా? 🚗",
+     "a": [
+      "⇄ ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. A small DC motor turns the other way when the *direction of current* through it is reversed.",
+     "te": "లేదు. చిన్న DC మోటార్‌లో *కరెంటు దిశ* (direction of current) తిప్పితే, అది అవతలి వైపు తిరుగుతుంది.",
+     "b": [
+      "reverse current → reverse spin"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Must someone swap the battery each time?",
+     "te": "ప్రతిసారీ ఎవరైనా బ్యాటరీని తిప్పి పెట్టాలా?",
+     "a": [
+      "swap cells?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Put four electronic switches around the motor, two on each side. The drawing looks like the letter H, so it is called an *H-bridge*.",
+     "te": "అక్కర్లేదు. మోటార్ చుట్టూ నాలుగు ఎలక్ట్రానిక్ స్విచ్‌లు, ఒక్కో వైపు రెండు పెడతారు. ఆ బొమ్మ H అక్షరంలా ఉంటుంది, అందుకే దాన్ని *H-బ్రిడ్జ్* (H-bridge) అంటారు.",
+     "b": [
+      "S1 S3",
+      "— M —",
+      "S2 S4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "S1 is left top, S2 left bottom, S3 right top, S4 right bottom. Close S1 and S4: current goes left to right. Close S3 and S2: it goes right to left.",
+     "te": "S1 ఎడమ పైన, S2 ఎడమ కింద, S3 కుడి పైన, S4 కుడి కింద. S1, S4 మూస్తే కరెంటు ఎడమ నుంచి కుడికి. S3, S2 మూస్తే కుడి నుంచి ఎడమకు.",
+     "b": [
+      "S1+S4 →",
+      "S3+S2 ←"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Never close S1 and S2 together: current would rush straight from + to − past the motor. That is a *short circuit*.",
+     "te": "S1, S2 ని కలిపి ఎప్పుడూ మూయకూడదు: కరెంటు మోటార్‌ను వదిలి + నుంచి − కి నేరుగా దూసుకెళ్తుంది. అదే *షార్ట్ సర్క్యూట్* (short circuit).",
+     "b": [
+      "S1+S2 ✖"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Close opposite corners, never one whole side!*",
+     "te": "ట్రిక్: *ఎదురు మూలలు మూయి, ఒకే వైపు రెండూ వద్దు!*",
+     "b": [
+      "diagonal ✔ side ✖"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "To reverse a DC motor we reverse the…",
+     "o": [
+      "current direction",
+      "motor's colour",
+      "length of the wire"
+     ],
+     "a": 0,
+     "re": "Think what the two switch pairs change.",
+     "q_te": "DC మోటార్‌ను వెనక్కి తిప్పడానికి మార్చాల్సింది…",
+     "o_te": [
+      "కరెంటు దిశ",
+      "మోటార్ రంగు",
+      "తీగ పొడవు"
+     ],
+     "re_te": "రెండు స్విచ్ జంటలు దేన్ని మారుస్తాయో ఆలోచించు."
+    },
+    {
+     "q": "Which pair causes a short circuit?",
+     "o": [
+      "S3 and S4",
+      "S1 and S4",
+      "S3 and S2"
+     ],
+     "a": 0,
+     "re": "Look for two switches on the same side.",
+     "q_te": "ఏ జంట షార్ట్ సర్క్యూట్ చేస్తుంది?",
+     "o_te": [
+      "S3, S4",
+      "S1, S4",
+      "S3, S2"
+     ],
+     "re_te": "ఒకే వైపున్న రెండు స్విచ్‌లు ఏవో చూడు."
+    },
+    {
+     "q": "If all four switches are open, the motor…",
+     "o": [
+      "gets no current",
+      "spins twice as fast",
+      "reverses"
+     ],
+     "a": 0,
+     "re": "Is there any path from the battery?",
+     "q_te": "నాలుగు స్విచ్‌లూ తెరిచి ఉంటే మోటార్…",
+     "o_te": [
+      "కరెంటు అందదు",
+      "రెట్టింపు వేగంతో తిరుగుతుంది",
+      "వెనక్కి తిరుగుతుంది"
+     ],
+     "re_te": "బ్యాటరీ నుంచి ఏదైనా దారి ఉందా?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Robot kits often hold two H-bridges in one small chip, one for each wheel.",
+     "te": "రోబో కిట్లలో తరచూ ఒక చిన్న చిప్‌లోనే రెండు H-బ్రిడ్జ్‌లు ఉంటాయి, ఒక్కో చక్రానికి ఒకటి.",
+     "b": [
+      "1 chip · 2 motors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc10",
+   "t": "Only 0 V or 5 V – so how does the motor get 2 V?",
+   "t_te": "0 V, 5 V మాత్రమే – మరి మోటార్‌కు 2 V ఎలా అందుతుంది?",
+   "kw": "pulse width modulation duty cycle average voltage digital chip analog value electronics class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A chip pin can give only 0 V or 5 V. Yet our kit's small motor runs slowly, as if it gets 2 V. How? ⚙️",
+     "te": "చిప్ పిన్ 0 V లేదా 5 V మాత్రమే ఇవ్వగలదు. అయినా మా కిట్ చిన్న మోటార్‌కు 2 V అందినట్టు నెమ్మదిగా తిరుగుతోంది. ఎలా? ⚙️",
+     "a": [
+      "0 V or 5 V"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The pin switches on and off very fast. The motor cannot follow each jump, so it responds to the *average*.",
+     "te": "పిన్ చాలా వేగంగా ఆన్, ఆఫ్ అవుతుంది. మోటార్ ప్రతి మార్పునూ అనుసరించలేదు, అందుకే *సగటు* (average) కి స్పందిస్తుంది.",
+     "b": [
+      "on off on off"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The part of each cycle that stays on is the *duty cycle* (ఆన్‌లో ఉండే భాగం). On for 2 parts out of 5 is 40%.",
+     "te": "ప్రతి చక్రంలో ఆన్‌గా ఉండే భాగమే *డ్యూటీ సైకిల్* (duty cycle). 5 భాగాల్లో 2 ఆన్ అంటే 40%.",
+     "b": [
+      "duty = on ÷ total = 40%"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So 40% of 5 V?",
+     "te": "అంటే 5 V లో 40% యా?",
+     "a": [
+      "40% × 5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes: 0.4 × 5 V = *2 V* on average. This method is *PWM*, pulse width modulation.",
+     "te": "అవును: సగటున 0.4 × 5 V = *2 V*. ఈ పద్ధతే *PWM* (pulse width modulation).",
+     "b": [
+      "V avg = 0.4 × 5 = 2 V"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The pin never really gives 2 V. It is 5 V for a short while and 0 V for the rest.",
+     "te": "పిన్ నిజంగా 2 V ఎప్పుడూ ఇవ్వదు. కాసేపు 5 V, మిగతా సమయం 0 V.",
+     "b": [
+      "never 2 V, only average"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Longer on, stronger push!*",
+     "te": "ట్రిక్: *ఆన్ ఎక్కువైతే బలం ఎక్కువ!*",
+     "b": [
+      "on time ↑ → average ↑"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A 5 V pin with 60% duty cycle gives an average of…",
+     "o": [
+      "3 V",
+      "2 V",
+      "6 V"
+     ],
+     "a": 0,
+     "re": "Take that share of the full voltage.",
+     "q_te": "5 V పిన్, 60% డ్యూటీ సైకిల్: సగటు ఎంత?",
+     "o_te": [
+      "3 V",
+      "2 V",
+      "6 V"
+     ],
+     "re_te": "పూర్తి వోల్టేజీలో ఆ భాగం తీసుకో."
+    },
+    {
+     "q": "A 100% duty cycle means the pin is…",
+     "o": [
+      "on all the time",
+      "off all the time",
+      "on half the time"
+     ],
+     "a": 0,
+     "re": "What share of each cycle is that?",
+     "q_te": "100% డ్యూటీ సైకిల్ అంటే పిన్…",
+     "o_te": [
+      "ఎప్పుడూ ఆన్",
+      "ఎప్పుడూ ఆఫ్",
+      "సగం సమయం ఆన్"
+     ],
+     "re_te": "ప్రతి చక్రంలో అది ఎంత భాగం?"
+    },
+    {
+     "q": "To make the motor faster, we…",
+     "o": [
+      "raise the duty cycle",
+      "lower the duty cycle",
+      "remove the pin"
+     ],
+     "a": 0,
+     "re": "More average voltage is needed.",
+     "q_te": "మోటార్ వేగం పెంచాలంటే…",
+     "o_te": [
+      "డ్యూటీ సైకిల్ పెంచాలి",
+      "డ్యూటీ సైకిల్ తగ్గించాలి",
+      "పిన్ తీసేయాలి"
+     ],
+     "re_te": "సగటు వోల్టేజీ ఎక్కువ కావాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A motor is joined through a driver circuit, not straight to the pin, because it needs more current than a pin can give.",
+     "te": "మోటార్‌ను పిన్‌కు నేరుగా కాకుండా డ్రైవర్ సర్క్యూట్ ద్వారా కలుపుతారు. పిన్ ఇవ్వగలిగే దానికన్నా ఎక్కువ కరెంటు దానికి కావాలి.",
+     "b": [
+      "pin → driver → motor"
+     ]
+    }
+   ]
+  }
+ ]
+}

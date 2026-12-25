@@ -1,0 +1,619 @@
+{
+ "id": "c10-comp-r17xc",
+ "ls": [
+  {
+   "id": "c10-r17xc11",
+   "t": "I gave the name – why does the object say null?",
+   "t_te": "పేరు ఇచ్చాను – అయినా ఆబ్జెక్ట్ null అంటోంది ఎందుకు?",
+   "kw": "java this keyword constructor parameter same name null shadowing computer class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "My constructor is Student(String name) { name = name; }. I pass \"Sai\", but printing s.name gives null! 😕",
+     "te": "నా కన్‌స్ట్రక్టర్ Student(String name) { name = name; }. \"Sai\" ఇచ్చాను, అయినా s.name ప్రింట్ చేస్తే null! 😕",
+     "a": [
+      "name = name;"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "There are two boxes called name: the object's *field* and the *parameter* (the value coming in).",
+     "te": "name అనే పేరుతో రెండు డబ్బాలున్నాయి: ఆబ్జెక్ట్ *ఫీల్డ్* (field), లోపలికి వచ్చే *పారామీటర్* (parameter).",
+     "b": [
+      "field · parameter"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Inside the constructor, the plain word name means the *nearer* one, the parameter. So it copies itself into itself.",
+     "te": "కన్‌స్ట్రక్టర్ లోపల ఉత్తి name అంటే *దగ్గరిది*, అంటే పారామీటర్. అది తనను తనలోకే కాపీ చేసుకుంది.",
+     "b": [
+      "parameter → parameter"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the field was never touched. How do I point to it?",
+     "te": "అంటే ఫీల్డ్‌ను తాకనే లేదు. దాన్ని ఎలా చూపాలి?",
+     "a": [
+      "field = null"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Write *this.name = name;*. this means 'the object being made now'. The left side is the field.",
+     "te": "*this.name = name;* అని రాయి. this అంటే 'ఇప్పుడు తయారవుతున్న ఆబ్జెక్ట్'. ఎడమవైపుది ఫీల్డ్.",
+     "b": [
+      "this.name = name;"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *this dot means mine!*",
+     "te": "ట్రిక్: *this చుక్క అంటే నాది!*",
+     "b": [
+      "this.x = x"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "In this.marks = marks, the left side is the…",
+     "o": [
+      "object's field",
+      "parameter",
+      "class name"
+     ],
+     "a": 0,
+     "re": "The word before the dot points to the object.",
+     "q_te": "this.marks = marks లో ఎడమవైపుది…",
+     "o_te": [
+      "ఆబ్జెక్ట్ ఫీల్డ్",
+      "పారామీటర్",
+      "క్లాస్ పేరు"
+     ],
+     "re_te": "చుక్కకు ముందున్న మాట ఆబ్జెక్ట్‌ను చూపుతుంది."
+    },
+    {
+     "q": "A String field that is never given a value holds…",
+     "o": [
+      "null",
+      "0",
+      "\"name\""
+     ],
+     "a": 0,
+     "re": "Think what an empty reference looks like in Java.",
+     "q_te": "విలువ ఇవ్వని String ఫీల్డ్‌లో ఏముంటుంది?",
+     "o_te": [
+      "null",
+      "0",
+      "\"name\""
+     ],
+     "re_te": "Java లో ఖాళీ రిఫరెన్స్ ఎలా ఉంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Which also works without using this?",
+     "o": [
+      "naming the parameter n and writing name = n",
+      "writing name == name",
+      "writing name = name twice"
+     ],
+     "a": 0,
+     "re": "The trouble was two things with one name.",
+     "q_te": "this వాడకుండా కూడా పనిచేసేది ఏది?",
+     "o_te": [
+      "పారామీటర్‌కు n అని పెట్టి name = n రాయడం",
+      "name == name రాయడం",
+      "name = name రెండుసార్లు రాయడం"
+     ],
+     "re_te": "సమస్య ఒకే పేరుతో రెండు ఉండటమే."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The computer gives no error here, so test by printing the object's values just after making it.",
+     "te": "ఇక్కడ కంప్యూటర్ ఎర్రర్ చూపదు. కాబట్టి ఆబ్జెక్ట్ తయారవగానే దాని విలువలు ప్రింట్ చేసి చూడు.",
+     "b": [
+      "print and check"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc12",
+   "t": "5 ÷ 0 crashes – so why does 5.0 ÷ 0 print Infinity?",
+   "t_te": "5 ÷ 0 క్రాష్ అవుతుంది – మరి 5.0 ÷ 0 ఎందుకు Infinity అంటుంది?",
+   "kw": "java divide by zero ArithmeticException double infinity NaN int computer class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "System.out.println(5 / 0); stopped my program. But 5.0 / 0 printed *Infinity*! Both divide by zero! 😲",
+     "te": "System.out.println(5 / 0); నా ప్రోగ్రామ్‌ను ఆపేసింది. కానీ 5.0 / 0 *Infinity* అని ప్రింట్ చేసింది! రెండూ సున్నాతో భాగహారమే! 😲",
+     "a": [
+      "5/0 ✖ , 5.0/0 → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "5 and 0 are both *int*. An int has no value that means 'too big to write', so Java throws an *ArithmeticException*.",
+     "te": "5, 0 రెండూ *int*. 'రాయలేనంత పెద్దది' అనే విలువ int లో లేదు. అందుకే Java *ArithmeticException* విసురుతుంది.",
+     "b": [
+      "int / 0 → exception"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "5.0 is a *double*. Doubles follow a standard (IEEE 754) that keeps a special value called *Infinity*.",
+     "te": "5.0 ఒక *double*. double లు IEEE 754 అనే ప్రమాణాన్ని పాటిస్తాయి. అందులో *Infinity* అనే ప్రత్యేక విలువ ఉంది.",
+     "b": [
+      "5.0 / 0 → Infinity"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And 0.0 / 0?",
+     "te": "మరి 0.0 / 0?",
+     "a": [
+      "0.0 / 0 = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It prints *NaN*, 'Not a Number': no sensible answer exists. And −5.0 / 0 gives −Infinity.",
+     "te": "అది *NaN* (Not a Number, సంఖ్య కాదు) అని చూపుతుంది: సరైన జవాబు లేదు. −5.0 / 0 అయితే −Infinity.",
+     "b": [
+      "0.0/0 → NaN"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So a program may run on quietly with a wrong value. Check the divisor first: if (n != 0).",
+     "te": "అందువల్ల ప్రోగ్రామ్ తప్పు విలువతో చప్పుడు లేకుండా సాగిపోవచ్చు. ముందే భాజకాన్ని చూడు: if (n != 0).",
+     "b": [
+      "if (n != 0)"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Whole numbers shout, decimals whisper!*",
+     "te": "ట్రిక్: *పూర్ణ సంఖ్యలు అరుస్తాయి, దశాంశాలు గుసగుసలాడతాయి!*",
+     "b": [
+      "int → error · double → value"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "In Java, 8 / 0 with ints…",
+     "o": [
+      "throws an exception",
+      "gives Infinity",
+      "gives 0"
+     ],
+     "a": 0,
+     "re": "Look at the type of both numbers.",
+     "q_te": "Java లో int లతో 8 / 0…",
+     "o_te": [
+      "ఎక్సెప్షన్ విసురుతుంది",
+      "Infinity ఇస్తుంది",
+      "0 ఇస్తుంది"
+     ],
+     "re_te": "రెండు సంఖ్యల టైప్ చూడు."
+    },
+    {
+     "q": "−2.0 / 0 gives…",
+     "o": [
+      "−Infinity",
+      "Infinity",
+      "NaN"
+     ],
+     "a": 0,
+     "re": "The sign is not lost.",
+     "q_te": "−2.0 / 0 ఎంత?",
+     "o_te": [
+      "−Infinity",
+      "Infinity",
+      "NaN"
+     ],
+     "re_te": "గుర్తు పోదు."
+    },
+    {
+     "q": "The safe habit before dividing by n is to…",
+     "o": [
+      "check that n is not zero",
+      "make n a String",
+      "print n twice"
+     ],
+     "a": 0,
+     "re": "Stop the trouble before it happens.",
+     "q_te": "n తో భాగించే ముందు మంచి అలవాటు…",
+     "o_te": [
+      "n సున్నా కాదని చూడటం",
+      "n ను String చేయడం",
+      "n ను రెండుసార్లు ప్రింట్ చేయడం"
+     ],
+     "re_te": "సమస్య రాకముందే ఆపాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "NaN is not even equal to itself. Use Double.isNaN(x) to test for it.",
+     "te": "NaN తనతో తానే సమానం కాదు. దాన్ని పరీక్షించడానికి Double.isNaN(x) వాడు.",
+     "b": [
+      "NaN != NaN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc13",
+   "t": "40 students, but COUNT says 37 – who is missing?",
+   "t_te": "40 మంది విద్యార్థులు, COUNT 37 అంటోంది – ఎవరు తప్పిపోయారు?",
+   "kw": "sql count column null count star database computer class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our table has 40 rows. SELECT COUNT(marks) FROM student; shows 37. Did three rows get deleted? 🔍",
+     "te": "మా టేబుల్‌లో 40 వరుసలు. SELECT COUNT(marks) FROM student; 37 చూపిస్తోంది. మూడు వరుసలు డిలీట్ అయ్యాయా? 🔍",
+     "a": [
+      "COUNT(marks) = 37"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "No. Three students were absent, so their marks box is *NULL*: no value at all.",
+     "te": "లేదు. ముగ్గురు రాలేదు, అందుకే వాళ్ళ marks గడి *NULL*: అసలు విలువే లేదు.",
+     "b": [
+      "3 × NULL"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*COUNT(marks)* counts only filled boxes. *COUNT(*)* counts every row.",
+     "te": "*COUNT(marks)* నిండిన గడులనే లెక్కిస్తుంది. *COUNT(*)* ప్రతి వరుసనూ లెక్కిస్తుంది.",
+     "b": [
+      "COUNT(*) = 40",
+      "COUNT(marks) = 37"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "If an absent student had 0 written instead?",
+     "te": "రాని విద్యార్థికి 0 రాసి ఉంటే?",
+     "a": [
+      "0 vs NULL"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Then it would be counted, because 0 is a real value. NULL means 'not known', not zero.",
+     "te": "అప్పుడు లెక్కలోకి వస్తుంది, ఎందుకంటే 0 ఒక నిజమైన విలువ. NULL అంటే 'తెలియదు', సున్నా కాదు.",
+     "b": [
+      "NULL ≠ 0"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Star counts rows, a name counts values!*",
+     "te": "ట్రిక్: *నక్షత్రం వరుసలను, పేరు విలువలను లెక్కిస్తుంది!*",
+     "b": [
+      "* rows · col values"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "To count how many students are on the roll, use…",
+     "o": [
+      "COUNT(*)",
+      "COUNT(marks)",
+      "SUM(marks)"
+     ],
+     "a": 0,
+     "re": "Absent students are still on the roll.",
+     "q_te": "రిజిస్టర్‌లో ఎంతమంది ఉన్నారో లెక్కించడానికి…",
+     "o_te": [
+      "COUNT(*)",
+      "COUNT(marks)",
+      "SUM(marks)"
+     ],
+     "re_te": "రానివాళ్ళు కూడా రిజిస్టర్‌లో ఉంటారు."
+    },
+    {
+     "q": "A box holding 0 is…",
+     "o": [
+      "counted by COUNT(marks)",
+      "skipped by COUNT(marks)",
+      "the same as NULL"
+     ],
+     "a": 0,
+     "re": "Ask whether zero is a number someone wrote.",
+     "q_te": "0 ఉన్న గడి…",
+     "o_te": [
+      "COUNT(marks) లెక్కలోకి వస్తుంది",
+      "COUNT(marks) వదిలేస్తుంది",
+      "NULL తో సమానం"
+     ],
+     "re_te": "సున్నా ఎవరో రాసిన సంఖ్యేనా అని అడుగు."
+    },
+    {
+     "q": "10 rows, 4 have NULL in city. COUNT(city) gives…",
+     "o": [
+      "6",
+      "10",
+      "4"
+     ],
+     "a": 0,
+     "re": "Count only the filled boxes.",
+     "q_te": "10 వరుసల్లో 4 కి city NULL. COUNT(city) ఎంత?",
+     "o_te": [
+      "6",
+      "10",
+      "4"
+     ],
+     "re_te": "నిండిన గడులనే లెక్కించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "AVG(marks) also skips NULL. So it averages over 37 students here, not 40.",
+     "te": "AVG(marks) కూడా NULL ను వదిలేస్తుంది. కాబట్టి ఇక్కడ 40 మందితో కాదు, 37 మందితో సగటు తీస్తుంది.",
+     "b": [
+      "AVG skips NULL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc14",
+   "t": "The picture shows on my computer – why not on my friend's?",
+   "t_te": "బొమ్మ నా కంప్యూటర్‌లో కనిపిస్తోంది – స్నేహితుడి దాంట్లో ఎందుకు లేదు?",
+   "kw": "html img src relative absolute file path broken image web page computer class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "I sent my web page to Meena. My dog's photo became a broken little box on her computer. 🖼️",
+     "te": "నా వెబ్ పేజీని మీనాకు పంపాను. ఆమె కంప్యూటర్‌లో నా కుక్క ఫోటో బదులు విరిగిన చిన్న డబ్బా కనిపించింది. 🖼️",
+     "a": [
+      "broken image"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "An HTML page does not hold the photo. The *img* tag only holds its *path* (the address of the file).",
+     "te": "HTML పేజీలో ఫోటో ఉండదు. *img* ట్యాగ్‌లో దాని *పాత్* (path, ఫైల్ చిరునామా) మాత్రమే ఉంటుంది.",
+     "b": [
+      "<img src=\"...\">"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Mine said src=\"C:/Users/Ravi/Pictures/dog.jpg\". Meena's computer has no such folder.",
+     "te": "నా దాంట్లో src=\"C:/Users/Ravi/Pictures/dog.jpg\" అని ఉంది. మీనా కంప్యూటర్‌లో ఆ ఫోల్డర్ లేదు.",
+     "b": [
+      "full path ✖"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So what should I write?",
+     "te": "మరి ఏం రాయాలి?",
+     "a": [
+      "src = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Keep dog.jpg beside the page, write src=\"dog.jpg\", and send *both files* together. This is a *relative path*.",
+     "te": "dog.jpg ను పేజీ పక్కనే ఉంచి, src=\"dog.jpg\" అని రాసి, *రెండు ఫైళ్ళూ* కలిపి పంపు. దీన్నే *రిలేటివ్ పాత్* (relative path) అంటారు.",
+     "b": [
+      "src=\"dog.jpg\""
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Friends stay in one folder, travel in one folder!*",
+     "te": "ట్రిక్: *ఒకే ఫోల్డర్‌లో ఉంచు, ఒకే ఫోల్డర్‌గా పంపు!*",
+     "b": [
+      "page + photo"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The img tag stores the photo's…",
+     "o": [
+      "path",
+      "full picture",
+      "size in the printer"
+     ],
+     "a": 0,
+     "re": "Think of an address written on paper.",
+     "q_te": "img ట్యాగ్‌లో ఉండేది ఫోటోకు సంబంధించిన…",
+     "o_te": [
+      "పాత్",
+      "పూర్తి బొమ్మ",
+      "ప్రింటర్ సైజు"
+     ],
+     "re_te": "కాగితం మీద రాసిన చిరునామా గురించి ఆలోచించు."
+    },
+    {
+     "q": "src=\"photos/dog.jpg\" looks for the photo in…",
+     "o": [
+      "a photos folder beside the page",
+      "the C drive of the maker",
+      "the printer"
+     ],
+     "a": 0,
+     "re": "The path starts from where the page sits.",
+     "q_te": "src=\"photos/dog.jpg\" ఫోటోను ఎక్కడ వెతుకుతుంది?",
+     "o_te": [
+      "పేజీ పక్కనున్న photos ఫోల్డర్‌లో",
+      "తయారుచేసినవాడి C డ్రైవ్‌లో",
+      "ప్రింటర్‌లో"
+     ],
+     "re_te": "పాత్ పేజీ ఉన్న చోటు నుంచి మొదలవుతుంది."
+    },
+    {
+     "q": "The page is in the folder 'site' and the photo in 'site/img'. The right src is…",
+     "o": [
+      "img/dog.jpg",
+      "site.jpg",
+      "C:/dog.jpg"
+     ],
+     "a": 0,
+     "re": "Start walking from where the page sits.",
+     "q_te": "పేజీ 'site' ఫోల్డర్‌లో, ఫోటో 'site/img' లో ఉంది. సరైన src ఏది?",
+     "o_te": [
+      "img/dog.jpg",
+      "site.jpg",
+      "C:/dog.jpg"
+     ],
+     "re_te": "పేజీ ఉన్న చోటు నుంచి దారి మొదలుపెట్టు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "On a live website, small and capital letters in file names may matter: Dog.JPG and dog.jpg can be two different files.",
+     "te": "ఆన్‌లైన్ వెబ్‌సైట్‌లో ఫైల్ పేరులోని చిన్న, పెద్ద అక్షరాలు తేడా చూపవచ్చు: Dog.JPG, dog.jpg వేర్వేరు ఫైళ్ళు కావచ్చు.",
+     "b": [
+      "Dog.JPG ≠ dog.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc15",
+   "t": "Java rounds 2.5 to 3 – so why is −2.5 rounded to −2?",
+   "t_te": "Java 2.5 ను 3 చేస్తుంది – మరి −2.5 ను −2 ఎందుకు చేస్తుంది?",
+   "kw": "java math round negative half floor number line computer class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Math.round(2.5) gives 3. So I expected Math.round(−2.5) to give −3. It gave −2! 🔢",
+     "te": "Math.round(2.5) 3 ఇస్తుంది. కాబట్టి Math.round(−2.5) −3 ఇస్తుందనుకున్నా. −2 ఇచ్చింది! 🔢",
+     "a": [
+      "round(−2.5) = −2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Java's rule: *add 0.5*, then take the *floor*, the next whole number downwards.",
+     "te": "Java నియమం: *0.5 కలుపు*, తర్వాత *floor* తీసుకో, అంటే కిందివైపు ఉన్న పూర్ణసంఖ్య.",
+     "b": [
+      "floor(x + 0.5)"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "For 2.5: 2.5 + 0.5 = 3, floor is 3. For −2.5: −2.5 + 0.5 = −2, floor is −2.",
+     "te": "2.5 కి: 2.5 + 0.5 = 3, floor 3. −2.5 కి: −2.5 + 0.5 = −2, floor −2.",
+     "b": [
+      "3 and −2"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So an exact half always goes *up* the number line.",
+     "te": "అంటే సరిగ్గా సగం ఉంటే సంఖ్యారేఖ మీద ఎప్పుడూ *పైకే* వెళ్తుంది.",
+     "a": [
+      "−3 … −2.5 → −2"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, towards the bigger number. But −2.6 is not a half: it goes to −3, the nearer one.",
+     "te": "అవును, పెద్ద సంఖ్య వైపు. కానీ −2.6 సగం కాదు: అది దగ్గరైన −3 కే వెళ్తుంది.",
+     "b": [
+      "round(−2.6) = −3"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Add half, step down!*",
+     "te": "ట్రిక్: *సగం కలుపు, కిందికి అడుగేయి!*",
+     "b": [
+      "x + 0.5 → floor"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Math.round(−7.5) gives…",
+     "o": [
+      "−7",
+      "−8",
+      "8"
+     ],
+     "a": 0,
+     "re": "Add half first, then look downwards.",
+     "q_te": "Math.round(−7.5) ఎంత?",
+     "o_te": [
+      "−7",
+      "−8",
+      "8"
+     ],
+     "re_te": "ముందు సగం కలిపి, తర్వాత కిందివైపు చూడు."
+    },
+    {
+     "q": "Math.round(−4.4) gives…",
+     "o": [
+      "−4",
+      "−5",
+      "4"
+     ],
+     "a": 0,
+     "re": "This one is not an exact half, so picture the number line.",
+     "q_te": "Math.round(−4.4) ఎంత?",
+     "o_te": [
+      "−4",
+      "−5",
+      "4"
+     ],
+     "re_te": "ఇది సరిగ్గా సగం కాదు, సంఖ్యారేఖను ఊహించు."
+    },
+    {
+     "q": "Math.ceil(2.1) gives…",
+     "o": [
+      "3.0",
+      "2.0",
+      "2.5"
+     ],
+     "a": 0,
+     "re": "Ceil is the roof, floor is the ground.",
+     "q_te": "Math.ceil(2.1) ఎంత?",
+     "o_te": [
+      "3.0",
+      "2.0",
+      "2.5"
+     ],
+     "re_te": "ceil పైకప్పు, floor నేల."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Not every language rounds halves this way. Python's round(2.5) gives 2, choosing the even number.",
+     "te": "అన్ని భాషలూ సగాన్ని ఇలా రౌండ్ చేయవు. Python లో round(2.5) సరి సంఖ్యను ఎంచుకుని 2 ఇస్తుంది.",
+     "b": [
+      "Python: round(2.5) = 2"
+     ]
+    }
+   ]
+  }
+ ]
+}

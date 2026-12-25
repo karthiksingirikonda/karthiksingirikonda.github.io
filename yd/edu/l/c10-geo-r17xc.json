@@ -1,0 +1,610 @@
+{
+ "id": "c10-geo-r17xc",
+ "ls": [
+  {
+   "id": "c10-r17xc16",
+   "t": "A rubbish pit with a lined floor – why?",
+   "t_te": "చెత్త గుంత అడుగున పొరలు – ఎందుకు?",
+   "kw": "sanitary landfill liner leachate groundwater waste management geography class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A city is digging a huge pit for rubbish, and first they are laying thick sheets in it. Why line a dump? 🗑️",
+     "te": "ఒక నగరం చెత్త కోసం పెద్ద గొయ్యి తవ్వుతూ, ముందు అందులో మందపాటి షీట్‌లు పరుస్తోంది. చెత్త గొయ్యి అడుగున పొరలు ఎందుకు? 🗑️",
+     "a": [
+      "pit + sheets"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Rain soaks through rubbish and picks up harmful things. This dirty liquid is *leachate* (చెత్త నుంచి ఊరే మురికి ద్రవం).",
+     "te": "వాన నీరు చెత్తలోంచి ఇంకుతూ హానికరమైనవి కలుపుకుంటుంది. ఈ మురికి ద్రవమే *లీచేట్* (leachate).",
+     "b": [
+      "rain + waste → leachate"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In a *sanitary landfill*, packed clay and a strong plastic liner stop it from reaching the groundwater.",
+     "te": "*శానిటరీ ల్యాండ్‌ఫిల్* లో గట్టిగా దిమ్మిసా కొట్టిన బంకమట్టి, బలమైన ప్లాస్టిక్ పొర దాన్ని భూగర్భ జలాల్లోకి చేరనివ్వవు.",
+     "b": [
+      "clay + liner"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "But then it collects at the bottom.",
+     "te": "కానీ అప్పుడు అది అడుగున పేరుకుంటుంది కదా.",
+     "a": [
+      "leachate collects"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Pipes there carry it out to be treated. Each day's waste is also covered with soil, against flies and smell.",
+     "te": "అక్కడి పైపులు దాన్ని శుద్ధికి బయటికి తీసుకెళ్తాయి. ఈగలు, వాసన రాకుండా ఏ రోజు చెత్తను ఆ రోజు మట్టితో కప్పుతారు కూడా.",
+     "b": [
+      "pipes → treatment"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Line below, pipe out, cover above!*",
+     "te": "ట్రిక్: *కింద పొర, బయటికి పైపు, పైన మట్టి!*",
+     "b": [
+      "liner · pipe · cover"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The liner mainly protects the…",
+     "o": [
+      "groundwater",
+      "clouds",
+      "roads"
+     ],
+     "a": 0,
+     "re": "Liquid moves downwards.",
+     "q_te": "కింది పొర ముఖ్యంగా దేన్ని కాపాడుతుంది?",
+     "o_te": [
+      "భూగర్భ జలాన్ని",
+      "మేఘాలను",
+      "రోడ్లను"
+     ],
+     "re_te": "ద్రవం కిందికి వెళ్తుంది."
+    },
+    {
+     "q": "Leachate is…",
+     "o": [
+      "dirty liquid draining from waste",
+      "a kind of plastic sheet",
+      "clean rainwater"
+     ],
+     "a": 0,
+     "re": "It starts as rain and does not stay clean.",
+     "q_te": "లీచేట్ అంటే…",
+     "o_te": [
+      "చెత్త నుంచి కారే మురికి ద్రవం",
+      "ఒక రకం ప్లాస్టిక్ షీట్",
+      "శుభ్రమైన వాన నీరు"
+     ],
+     "re_te": "అది వానగా మొదలై శుభ్రంగా ఉండదు."
+    },
+    {
+     "q": "The best way to need less landfill space is to…",
+     "o": [
+      "waste less and sort what we throw",
+      "dig near a river",
+      "burn it on the road"
+     ],
+     "a": 0,
+     "re": "Think about what never needs to reach the pit.",
+     "q_te": "ల్యాండ్‌ఫిల్ స్థలం తక్కువ కావాలంటే మంచి దారి…",
+     "o_te": [
+      "చెత్త తగ్గించి, వేరు చేసి పారేయడం",
+      "నది పక్కన తవ్వడం",
+      "రోడ్డు మీద కాల్చడం"
+     ],
+     "re_te": "గొయ్యి దాకా వెళ్ళనక్కరలేనిది ఏమిటో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "An open dump has no liner or cover. Never go near one; tell a grown-up if rubbish is dumped near a well.",
+     "te": "బహిరంగ చెత్త కుప్పకు పొరలు గానీ, మూత గానీ ఉండవు. దాని దగ్గరికి వెళ్ళకు. బావి దగ్గర చెత్త వేస్తుంటే పెద్దవాళ్ళకు చెప్పు.",
+     "b": [
+      "🚫 keep away"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc17",
+   "t": "How can a chimney catch dust it cannot reach by hand?",
+   "t_te": "చేత్తో అందని దుమ్మును పొగగొట్టం ఎలా పట్టుకుంటుంది?",
+   "kw": "electrostatic precipitator industrial air pollution fly ash factory geography class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A power station burns coal, yet its chimney smoke looks much lighter than before. Where did the dust go? 🏭",
+     "te": "విద్యుత్ కేంద్రం బొగ్గు కాలుస్తున్నా, దాని పొగగొట్టం పొగ ముందుకన్నా చాలా పలచగా ఉంది. దుమ్ము ఎటు పోయింది? 🏭",
+     "a": [
+      "less dust"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many plants pass the smoke through an *electrostatic precipitator* (విద్యుత్ ఆవేశంతో ధూళిని పట్టే పరికరం).",
+     "te": "చాలా కర్మాగారాలు పొగను *ఎలక్ట్రోస్టాటిక్ ప్రెసిపిటేటర్* (electrostatic precipitator) గుండా పంపుతాయి.",
+     "b": [
+      "smoke → ESP"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Charged wires give each dust speck an electric *charge*. Plates with the opposite charge pull the specks to them.",
+     "te": "ఆవేశం ఉన్న తీగలు ప్రతి దుమ్ము కణానికి విద్యుత్ *ఆవేశం* ఇస్తాయి. వ్యతిరేక ఆవేశం ఉన్న పలకలు ఆ కణాలను లాగేస్తాయి.",
+     "b": [
+      "opposites attract"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Like a rubbed comb picking up paper bits!",
+     "te": "రుద్దిన దువ్వెన కాగితం ముక్కలు ఎత్తినట్టు!",
+     "a": [
+      "comb + paper"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes. The plates are tapped, and the ash falls into bins. This *fly ash* is used in bricks and cement.",
+     "te": "అవును. పలకలను తడితే బూడిద కింది తొట్టెల్లో పడుతుంది. ఈ *ఫ్లై యాష్* ను ఇటుకల్లో, సిమెంట్‌లో వాడతారు.",
+     "b": [
+      "fly ash → bricks"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Charge it, catch it, tap it!*",
+     "te": "ట్రిక్: *ఆవేశం ఇవ్వు, పట్టు, తట్టు!*",
+     "b": [
+      "charge → plate → bin"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The dust sticks to the plates because of…",
+     "o": [
+      "opposite electric charges",
+      "wet glue",
+      "strong wind"
+     ],
+     "a": 0,
+     "re": "Remember the rubbed comb.",
+     "q_te": "దుమ్ము పలకలకు ఎందుకు అంటుకుంటుంది?",
+     "o_te": [
+      "వ్యతిరేక విద్యుత్ ఆవేశాలు",
+      "తడి జిగురు",
+      "బలమైన గాలి"
+     ],
+     "re_te": "రుద్దిన దువ్వెన గుర్తు చేసుకో."
+    },
+    {
+     "q": "The collected ash is often used in…",
+     "o": [
+      "bricks and cement",
+      "drinking water",
+      "cloth dye"
+     ],
+     "a": 0,
+     "re": "Where could a factory send a fine grey powder instead of dumping it?",
+     "q_te": "సేకరించిన బూడిదను తరచూ ఎక్కడ వాడతారు?",
+     "o_te": [
+      "ఇటుకలు, సిమెంట్‌లో",
+      "తాగే నీటిలో",
+      "బట్టల రంగులో"
+     ],
+     "re_te": "కర్మాగారం ఆ సన్నని బూడిద పొడిని పారేయకుండా ఎక్కడికి పంపగలదు?"
+    },
+    {
+     "q": "This device mainly removes…",
+     "o": [
+      "solid particles",
+      "all gases",
+      "heat"
+     ],
+     "a": 0,
+     "re": "What can a plate hold on to?",
+     "q_te": "ఈ పరికరం ముఖ్యంగా దేన్ని తీసేస్తుంది?",
+     "o_te": [
+      "ఘన కణాలను",
+      "అన్ని వాయువులను",
+      "వేడిని"
+     ],
+     "re_te": "పలక దేన్ని పట్టి ఉంచగలదు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Clear-looking smoke can still carry harmful gases. Factories need other equipment for those.",
+     "te": "పలచగా కనిపించే పొగలోనూ హానికర వాయువులు ఉండవచ్చు. వాటికి కర్మాగారాలకు వేరే పరికరాలు కావాలి.",
+     "b": [
+      "clear ≠ clean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc18",
+   "t": "A visitor eats idli here – how is it like an export?",
+   "t_te": "విదేశీ యాత్రికుడు ఇక్కడ ఇడ్లీ తింటే – అది ఎగుమతి ఎలా అవుతుంది?",
+   "kw": "tourism invisible export services foreign exchange economy geography class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A traveller from Japan pays for a room and idli here. Nothing is shipped abroad. Why call it an export? 🧳",
+     "te": "జపాన్ నుంచి వచ్చిన యాత్రికుడు ఇక్కడ గదికి, ఇడ్లీకి డబ్బు కడతాడు. విదేశాలకు ఏమీ పంపలేదు. దీన్ని ఎగుమతి అని ఎందుకంటారు? 🧳",
+     "a": [
+      "no ship, no box"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "An export earns money *from another country*. When we sell mangoes abroad, foreign money comes in.",
+     "te": "*వేరే దేశం నుంచి* డబ్బు తెచ్చేది ఎగుమతి. మామిడిపళ్ళు విదేశాలకు అమ్మితే విదేశీ డబ్బు వస్తుంది.",
+     "b": [
+      "mangoes out → money in"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The traveller also brings foreign money in. What we sell is a *service*: stay, food, guiding, transport.",
+     "te": "యాత్రికుడు కూడా విదేశీ డబ్బు తెస్తాడు. మనం అమ్మేది ఒక *సేవ*: బస, భోజనం, గైడ్, రవాణా.",
+     "b": [
+      "service sold"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the buyer comes to the goods, not the goods to the buyer!",
+     "te": "అంటే సరుకు కొనేవాడి దగ్గరికి కాదు, కొనేవాడే సరుకు దగ్గరికి వస్తాడు!",
+     "a": [
+      "buyer travels"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Exactly. Because no box crosses the border, it is called an *invisible export* (అదృశ్య ఎగుమతి). Software work sold abroad is another.",
+     "te": "సరిగ్గా. సరిహద్దు దాటే పెట్టె ఏదీ లేదు కాబట్టి దీన్ని *అదృశ్య ఎగుమతి* (invisible export) అంటారు. విదేశాలకు అమ్మే సాఫ్ట్‌వేర్ పని మరొకటి.",
+     "b": [
+      "invisible export"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Follow the money, not the box!*",
+     "te": "ట్రిక్: *పెట్టెను కాదు, డబ్బు దారిని చూడు!*",
+     "b": [
+      "money in → export"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is an invisible export for India?",
+     "o": [
+      "a foreign guest paying a hotel here",
+      "rice sent by ship",
+      "machines bought from abroad"
+     ],
+     "a": 0,
+     "re": "Look for money coming in with no goods going out.",
+     "q_te": "భారతదేశానికి అదృశ్య ఎగుమతి ఏది?",
+     "o_te": [
+      "విదేశీ అతిథి ఇక్కడ హోటల్‌కు డబ్బు కట్టడం",
+      "ఓడలో బియ్యం పంపడం",
+      "విదేశాల నుంచి యంత్రాలు కొనడం"
+     ],
+     "re_te": "సరుకు వెళ్ళకుండా డబ్బు వచ్చేది వెతుకు."
+    },
+    {
+     "q": "An Indian family's holiday spending abroad counts as India's…",
+     "o": [
+      "import of services",
+      "export of services",
+      "farm produce"
+     ],
+     "a": 0,
+     "re": "See which way the money flows.",
+     "q_te": "భారతీయ కుటుంబం విదేశీ విహారంలో పెట్టే ఖర్చు భారతదేశానికి…",
+     "o_te": [
+      "సేవల దిగుమతి",
+      "సేవల ఎగుమతి",
+      "వ్యవసాయ ఉత్పత్తి"
+     ],
+     "re_te": "డబ్బు ఎటు వెళ్తుందో చూడు."
+    },
+    {
+     "q": "Which job depends directly on tourists?",
+     "o": [
+      "a guide at a fort",
+      "a miner deep underground",
+      "a weaver's loom repairer"
+     ],
+     "a": 0,
+     "re": "Who meets visitors face to face?",
+     "q_te": "నేరుగా యాత్రికుల మీద ఆధారపడే పని ఏది?",
+     "o_te": [
+      "కోట దగ్గర గైడ్",
+      "భూమి లోతున గని కార్మికుడు",
+      "మగ్గం బాగుచేసేవాడు"
+     ],
+     "re_te": "సందర్శకులను ఎదురుగా కలిసేదెవరు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A clean, safe and friendly place brings visitors back. That helps many small earners, from auto drivers to craft sellers.",
+     "te": "శుభ్రంగా, సురక్షితంగా, స్నేహంగా ఉన్న చోటికి యాత్రికులు మళ్ళీ వస్తారు. ఆటో డ్రైవర్ల నుంచి బొమ్మలమ్మేవాళ్ళ దాకా ఎందరికో అది సాయం.",
+     "b": [
+      "many earners"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc19",
+   "t": "A port with no sea – what is it for?",
+   "t_te": "సముద్రం లేని రేవు – దేనికి?",
+   "kw": "dry port inland container depot customs rail transport trade geography class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A yard full of sea containers stands hundreds of kilometres from any coast. Did someone lose the sea? 🚢",
+     "te": "ఏ తీరానికీ వందల కిలోమీటర్ల దూరంలో ఒక యార్డ్ నిండా ఓడ కంటైనర్లున్నాయి. సముద్రం ఎక్కడికి పోయింది? 🚢",
+     "a": [
+      "containers inland"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is a *dry port*, also called an *inland container depot*. Goods are loaded and checked there, near the factories.",
+     "te": "ఇది *డ్రై పోర్ట్*, అంటే *ఇన్‌లాండ్ కంటైనర్ డిపో* (inland container depot). కర్మాగారాలకు దగ్గర్లోనే సరుకు నింపి, తనిఖీ చేస్తారు.",
+     "b": [
+      "ICD"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "*Customs* officers (దిగుమతి, ఎగుమతి పన్నుల అధికారులు) can clear the box there and seal it. Then a train carries it to the seaport.",
+     "te": "అక్కడే *కస్టమ్స్* (customs) అధికారులు పెట్టెను తనిఖీ చేసి సీల్ వేయగలరు. తర్వాత రైలు దాన్ని సముద్ర రేవుకు తీసుకెళ్తుంది.",
+     "b": [
+      "factory → dry port → train → sea"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Why not do all that at the seaport?",
+     "te": "ఇదంతా సముద్ర రేవులోనే ఎందుకు చేయరు?",
+     "a": [
+      "why inland?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Seaports are crowded and land there is scarce. An inland yard saves waiting and helps landlocked regions trade.",
+     "te": "సముద్ర రేవులు రద్దీగా ఉంటాయి, అక్కడ స్థలం తక్కువ. లోపలి యార్డ్ వేచి ఉండే సమయం తగ్గిస్తుంది, సముద్రం లేని ప్రాంతాల వ్యాపారానికి సాయపడుతుంది.",
+     "b": [
+      "less crowd, less waiting"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Do the paperwork near home, sail from the coast!*",
+     "te": "ట్రిక్: *కాగితాలు ఇంటి దగ్గర, ప్రయాణం తీరం నుంచి!*",
+     "b": [
+      "clear inland → sail"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A dry port is usually linked to the seaport by…",
+     "o": [
+      "rail or road",
+      "a ropeway",
+      "a canal for small boats only"
+     ],
+     "a": 0,
+     "re": "Think what can carry heavy boxes over land.",
+     "q_te": "డ్రై పోర్ట్ నుంచి సముద్ర రేవుకు సాధారణంగా దేనితో కలుపుతారు?",
+     "o_te": [
+      "రైలు లేదా రోడ్డు",
+      "తాళ్ళ మార్గం",
+      "చిన్న పడవల కాలువ మాత్రమే"
+     ],
+     "re_te": "బరువైన పెట్టెలను నేల మీద ఏది మోయగలదో ఆలోచించు."
+    },
+    {
+     "q": "One gain of clearing goods inland is…",
+     "o": [
+      "less crowding at the seaport",
+      "ships can sail on land",
+      "goods need no transport"
+     ],
+     "a": 0,
+     "re": "Work moved elsewhere is work not done at the coast.",
+     "q_te": "లోపలే తనిఖీ పూర్తిచేయడం వల్ల లాభం…",
+     "o_te": [
+      "సముద్ర రేవులో రద్దీ తగ్గుతుంది",
+      "ఓడలు నేల మీద నడుస్తాయి",
+      "సరుకు రవాణా అక్కరలేదు"
+     ],
+     "re_te": "వేరే చోట చేసిన పని తీరంలో మిగలదు."
+    },
+    {
+     "q": "A landlocked region is one with…",
+     "o": [
+      "no coast of its own",
+      "no land for farming",
+      "no roads"
+     ],
+     "a": 0,
+     "re": "Break the word into its two parts.",
+     "q_te": "ల్యాండ్‌లాక్డ్ ప్రాంతం అంటే…",
+     "o_te": [
+      "సొంత సముద్ర తీరం లేనిది",
+      "సాగు భూమి లేనిది",
+      "రోడ్లు లేనిది"
+     ],
+     "re_te": "ఆ పదాన్ని రెండు భాగాలుగా విడదీసి చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The seal matters: a sealed box need not be unpacked again on the way, unless officers have a reason.",
+     "te": "సీల్ ముఖ్యం: అధికారులకు కారణం ఉంటే తప్ప, సీల్ వేసిన పెట్టెను దారిలో మళ్ళీ విప్పనక్కరలేదు.",
+     "b": [
+      "sealed once"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc20",
+   "t": "Roses fly, iron ore sails – why not the other way?",
+   "t_te": "గులాబీలు విమానంలో, ఇనుప ఖనిజం ఓడలో – తిరగేస్తే ఏంటి?",
+   "kw": "air cargo sea transport perishable bulk goods freight cost trade geography class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Cut roses from our farms reach other countries by plane, but iron ore goes by ship. Isn't the plane better for both? ✈️",
+     "te": "మన తోటల్లో కోసిన గులాబీలు విమానంలో విదేశాలకు వెళ్తాయి, ఇనుప ఖనిజం ఓడలో. రెండింటికీ విమానమే మంచిది కాదా? ✈️",
+     "a": [
+      "🌹 ✈️ · ⛏️ 🚢"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Ask two things: how fast will it *spoil*, and how much is *one kilogram* worth?",
+     "te": "రెండు ప్రశ్నలు అడుగు: ఎంత త్వరగా *పాడవుతుంది*, *ఒక కిలో* విలువ ఎంత?",
+     "b": [
+      "spoil? value per kg?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Roses wilt in days and fetch a good price. Paying for a fast flight is worth it. Such goods are *perishable* (త్వరగా పాడయ్యేవి).",
+     "te": "గులాబీలు కొన్ని రోజుల్లో వాడిపోతాయి, మంచి ధర పలుకుతాయి. వేగమైన విమానానికి ఖర్చు పెట్టడం లాభమే. ఇలాంటివి *త్వరగా పాడయ్యే* (perishable) సరుకులు.",
+     "b": [
+      "perishable + costly → air"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And ore does not spoil at all.",
+     "te": "ఖనిజం అసలు పాడవదు కదా.",
+     "a": [
+      "no hurry"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Right. It is heavy and cheap per kilogram. A giant ship carries huge loads at a low cost each: these are *bulk goods*.",
+     "te": "అవును. అది బరువు ఎక్కువ, కిలో ధర తక్కువ. పెద్ద ఓడ భారీ సరుకును తక్కువ ఖర్చుతో మోస్తుంది: ఇవి *బల్క్ సరుకులు* (bulk goods).",
+     "b": [
+      "bulk + cheap → sea"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Hurry and high price fly; heavy and cheap sail!*",
+     "te": "ట్రిక్: *తొందర, ఖరీదు ఉన్నవి విమానంలో; బరువు, చౌక ఉన్నవి ఓడలో!*",
+     "b": [
+      "✈️ urgent · 🚢 bulk"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which is most likely to go by air?",
+     "o": [
+      "life-saving vaccines",
+      "coal",
+      "building sand"
+     ],
+     "a": 0,
+     "re": "Which one cannot afford to wait?",
+     "q_te": "విమానంలో వెళ్ళే అవకాశం ఎక్కువ ఉన్నది?",
+     "o_te": [
+      "ప్రాణాలు కాపాడే వ్యాక్సీన్‌లు",
+      "బొగ్గు",
+      "నిర్మాణ ఇసుక"
+     ],
+     "re_te": "ఏది ఆగలేదు?"
+    },
+    {
+     "q": "Ships suit bulk goods mainly because the cost per tonne is…",
+     "o": [
+      "low",
+      "high",
+      "zero"
+     ],
+     "a": 0,
+     "re": "One trip is shared by a huge load.",
+     "q_te": "బల్క్ సరుకులకు ఓడలు ఎందుకు సరిపోతాయి? ఒక్కో టన్నుకు ఖర్చు…",
+     "o_te": [
+      "తక్కువ",
+      "ఎక్కువ",
+      "సున్నా"
+     ],
+     "re_te": "ఒక ప్రయాణ ఖర్చును భారీ సరుకు పంచుకుంటుంది."
+    },
+    {
+     "q": "Perishable goods are those that…",
+     "o": [
+      "spoil quickly",
+      "weigh a lot",
+      "cost little"
+     ],
+     "a": 0,
+     "re": "Think of milk left out on a hot day.",
+     "q_te": "త్వరగా పాడయ్యే సరుకులు అంటే…",
+     "o_te": [
+      "వెంటనే చెడిపోయేవి",
+      "బాగా బరువుండేవి",
+      "తక్కువ ధరవి"
+     ],
+     "re_te": "ఎండరోజు బయట ఉంచిన పాల గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some fruit also goes by sea, in cooled containers that slow ripening. Speed is not the only answer to spoiling.",
+     "te": "కొన్ని పండ్లు ఓడలోనూ వెళ్తాయి, పండటాన్ని నెమ్మదింపజేసే చల్లని కంటైనర్లలో. పాడవకుండా ఉంచడానికి వేగం ఒక్కటే దారి కాదు.",
+     "b": [
+      "cold container"
+     ]
+    }
+   ]
+  }
+ ]
+}

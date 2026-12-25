@@ -1,0 +1,628 @@
+{
+ "id": "c10-ma-r17xc",
+ "ls": [
+  {
+   "id": "c10-r17xc01",
+   "t": "Marks only in groups – what is the middle mark?",
+   "t_te": "మార్కులు గుంపులుగానే ఉన్నాయి – మధ్య మార్కు ఎంత?",
+   "kw": "median grouped data cumulative frequency median class statistics maths class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Our test list shows only groups: 0–10: 4, 10–20: 6, 20–30: 10, 30–40: 7, 40–50: 3 students. Which mark is in the middle? 📊",
+     "te": "మా పరీక్ష లిస్ట్‌లో గుంపులే ఉన్నాయి: 0–10: 4, 10–20: 6, 20–30: 10, 30–40: 7, 40–50: 3 మంది. మధ్యలో ఉన్న మార్కు ఎంత? 📊",
+     "a": [
+      "4, 6, 10, 7, 3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "That middle value is the *median* (మధ్యగతం). There are 30 students, so we look for the point with 15 below it.",
+     "te": "ఆ మధ్య విలువనే *మధ్యగతం* (median) అంటారు. 30 మంది ఉన్నారు, కాబట్టి 15 మంది కింద ఉండే చోటు వెతకాలి.",
+     "b": [
+      "n = 30, n/2 = 15"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Add the counts as you go: 4, 10, 20. This running total is *cumulative frequency* (సంచిత పౌనఃపున్యం). The 15th student is in 20–30.",
+     "te": "సంఖ్యలు కూడుకుంటూ వెళ్ళు: 4, 10, 20. ఈ కొనసాగే మొత్తమే *సంచిత పౌనఃపున్యం* (cumulative frequency). 15వ విద్యార్థి 20–30 గుంపులో ఉన్నాడు.",
+     "b": [
+      "cf: 4, 10, 20",
+      "median class 20–30"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the median is the middle of that group, 25?",
+     "te": "అంటే మధ్యగతం ఆ గుంపు మధ్య విలువ, 25 యేనా?",
+     "a": [
+      "25 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Don't just take the middle. Use median = l + ((n/2 − cf) / f) × h. Here l = 20, cf = 10, f = 10, h = 10.",
+     "te": "ఊరికే మధ్యది తీసుకోకు. సూత్రం: median = l + ((n/2 − cf) / f) × h. ఇక్కడ l = 20, cf = 10, f = 10, h = 10.",
+     "b": [
+      "l + ((n/2 − cf)/f) × h"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "20 + ((15 − 10) / 10) × 10 = *25*. It matched the middle only because we needed exactly half of that group.",
+     "te": "20 + ((15 − 10) / 10) × 10 = *25*. ఆ గుంపులో సరిగ్గా సగం మంది కావాల్సి వచ్చింది కాబట్టే మధ్య విలువతో సరిపోయింది.",
+     "b": [
+      "median = 25"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Count up, stop at half, then slide into the group!*",
+     "te": "ట్రిక్: *కూడుకుంటూ వెళ్ళు, సగం దగ్గర ఆగు, ఆ గుంపులోకి జారు!*",
+     "b": [
+      "total → half → class"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "In the formula, cf is the total…",
+     "o": [
+      "before the median class",
+      "up to the end of the median class",
+      "of all the classes"
+     ],
+     "a": 0,
+     "re": "Think who is already counted when you enter the group.",
+     "q_te": "సూత్రంలో cf అంటే ఏ మొత్తం?",
+     "o_te": [
+      "మధ్యగత తరగతికి ముందు వరకు",
+      "మధ్యగత తరగతి చివరి వరకు",
+      "అన్ని తరగతులది"
+     ],
+     "re_te": "ఆ గుంపులోకి అడుగు పెట్టేసరికి ఎవరు లెక్కలోకి వచ్చారో ఆలోచించు."
+    },
+    {
+     "q": "If n = 50, which position do we look for?",
+     "o": [
+      "25",
+      "50",
+      "10"
+     ],
+     "a": 0,
+     "re": "The median cuts the list into two equal parts.",
+     "q_te": "n = 50 అయితే ఏ స్థానం వెతకాలి?",
+     "o_te": [
+      "25",
+      "50",
+      "10"
+     ],
+     "re_te": "మధ్యగతం లిస్ట్‌ను రెండు సమాన భాగాలు చేస్తుంది."
+    },
+    {
+     "q": "In the formula, h stands for the…",
+     "o": [
+      "width of a class",
+      "number of students",
+      "highest mark"
+     ],
+     "a": 0,
+     "re": "Look at what 20–30 and 30–40 have in common.",
+     "q_te": "సూత్రంలో h అంటే…",
+     "o_te": [
+      "తరగతి వెడల్పు",
+      "విద్యార్థుల సంఖ్య",
+      "అత్యధిక మార్కు"
+     ],
+     "re_te": "20–30, 30–40 లలో ఒకేలా ఉన్నది ఏమిటో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Common mistake: taking f as the cumulative total. f is only the number of students *inside* the median class.",
+     "te": "సాధారణ పొరపాటు: f దగ్గర సంచిత మొత్తం రాయడం. f అంటే మధ్యగత తరగతి *లోపల* ఉన్న విద్యార్థులే.",
+     "b": [
+      "f ≠ cf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc02",
+   "t": "The tallest bar is 10–20 – is the mode just 15?",
+   "t_te": "పొడవైన బార్ 10–20 – బాహుళకం 15 యేనా?",
+   "kw": "mode grouped data modal class formula statistics maths class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Books read by age: 0–10: 6, 10–20: 12, 20–30: 10 readers. Most are 10–20. So the most common age is 15? 📚",
+     "te": "వయసుల వారీగా పాఠకులు: 0–10: 6, 10–20: 12, 20–30: 10 మంది. ఎక్కువ మంది 10–20 లో. అంటే ఎక్కువగా కనిపించే వయసు 15 యేనా? 📚",
+     "a": [
+      "6, 12, 10"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The most common value is the *mode* (బాహుళకం). The group with the biggest count is the *modal class*.",
+     "te": "ఎక్కువసార్లు వచ్చే విలువే *బాహుళకం* (mode). ఎక్కువ సంఖ్య ఉన్న గుంపు *బాహుళక తరగతి* (modal class).",
+     "b": [
+      "modal class 10–20"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at the neighbours. The right side has 10, the left only 6. So the peak leans towards the *right*.",
+     "te": "పక్కవాళ్ళను చూడు. కుడివైపు 10, ఎడమవైపు 6 మాత్రమే. అందుకే శిఖరం *కుడివైపు* వంగుతుంది.",
+     "b": [
+      "6 ← 12 → 10"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Is there a formula for that lean?",
+     "te": "ఆ వంపుకు సూత్రం ఉందా?",
+     "a": [
+      "?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes: mode = l + ((f1 − f0) / (2f1 − f0 − f2)) × h. Here f1 = 12, f0 = 6 is before, f2 = 10 is after.",
+     "te": "ఉంది: mode = l + ((f1 − f0) / (2f1 − f0 − f2)) × h. ఇక్కడ f1 = 12, ముందున్నది f0 = 6, తర్వాతది f2 = 10.",
+     "b": [
+      "l + (f1−f0)/(2f1−f0−f2) × h"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "10 + (6 / 8) × 10 = *17.5*. Not 15: the bigger neighbour pulls the mode its way.",
+     "te": "10 + (6 / 8) × 10 = *17.5*. 15 కాదు: పెద్ద సంఖ్య ఉన్న పక్కవైపు బాహుళకం లాగబడుతుంది.",
+     "b": [
+      "mode = 17.5"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *The stronger neighbour pulls the peak!*",
+     "te": "ట్రిక్: *బలమైన పక్కవాడు శిఖరాన్ని లాగుతాడు!*",
+     "b": [
+      "f0 vs f2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "f0 is the count of the class…",
+     "o": [
+      "just before the modal class",
+      "just after the modal class",
+      "with the smallest count"
+     ],
+     "a": 0,
+     "re": "The small numbers 0, 1, 2 follow the order of the classes.",
+     "q_te": "f0 ఏ తరగతి సంఖ్య?",
+     "o_te": [
+      "బాహుళక తరగతికి సరిగ్గా ముందుది",
+      "బాహుళక తరగతి తర్వాతది",
+      "అతి తక్కువ సంఖ్య ఉన్నది"
+     ],
+     "re_te": "0, 1, 2 అనే చిన్న అంకెలు తరగతుల వరుసను సూచిస్తాయి."
+    },
+    {
+     "q": "If both neighbours are equal, the mode is…",
+     "o": [
+      "in the middle of the modal class",
+      "at the start of the modal class",
+      "at the end of the modal class"
+     ],
+     "a": 0,
+     "re": "Picture two equal pulls from both sides.",
+     "q_te": "రెండు పక్కల సంఖ్యలు సమానమైతే బాహుళకం…",
+     "o_te": [
+      "బాహుళక తరగతి మధ్యలో",
+      "బాహుళక తరగతి మొదట్లో",
+      "బాహుళక తరగతి చివర"
+     ],
+     "re_te": "రెండు వైపుల నుంచి సమానంగా లాగడాన్ని ఊహించు."
+    },
+    {
+     "q": "The modal class is chosen by the…",
+     "o": [
+      "largest frequency",
+      "largest age",
+      "middle position"
+     ],
+     "a": 0,
+     "re": "Mode is about what turns up most often.",
+     "q_te": "బాహుళక తరగతిని దేనితో ఎంచుకుంటాం?",
+     "o_te": [
+      "ఎక్కువ పౌనఃపున్యం",
+      "ఎక్కువ వయసు",
+      "మధ్య స్థానం"
+     ],
+     "re_te": "బాహుళకం అంటే తరచుగా కనిపించేది."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A shopkeeper uses the mode to decide which size to keep more of. The average size may not even be sold.",
+     "te": "దుకాణదారు ఏ సైజు ఎక్కువ పెట్టాలో బాహుళకంతో నిర్ణయిస్తాడు. సగటు సైజు అసలు అమ్మకానికే ఉండకపోవచ్చు.",
+     "b": [
+      "mode → stock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc03",
+   "t": "A king or a heart – is the chance 17 in 52?",
+   "t_te": "రాజు లేదా హార్ట్ – అవకాశం 52 లో 17 యేనా?",
+   "kw": "probability cards king or heart overlap either event maths class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A pack has 52 cards: 4 kings and 13 hearts. So 'king or heart' is 4 + 13 = 17 cards. Right? 🃏",
+     "te": "ఒక కట్టలో 52 ముక్కలు: 4 రాజులు, 13 హార్ట్‌లు. అంటే 'రాజు లేదా హార్ట్' 4 + 13 = 17 ముక్కలు. అంతేనా? 🃏",
+     "a": [
+      "4 + 13 = 17 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Find the *king of hearts*. You counted it with the kings and again with the hearts!",
+     "te": "*హార్ట్ రాజు*ను చూడు. దాన్ని రాజుల్లో ఒకసారి, హార్ట్‌ల్లో మళ్ళీ లెక్కపెట్టావు!",
+     "b": [
+      "K♥ counted twice"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So one card too many.",
+     "te": "అంటే ఒక ముక్క ఎక్కువ వచ్చింది.",
+     "a": [
+      "17 − 1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Yes, 16 cards. The *probability* (సంభావ్యత) is 16/52 = *4/13*.",
+     "te": "అవును, 16 ముక్కలు. *సంభావ్యత* (probability) 16/52 = *4/13*.",
+     "b": [
+      "16/52 = 4/13"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In short: P(A or B) = P(A) + P(B) − P(both). If nothing is common, there is nothing to take away.",
+     "te": "సూత్రంగా: P(A లేదా B) = P(A) + P(B) − P(రెండూ). ఉమ్మడిది ఏమీ లేకపోతే తీసేయాల్సింది లేదు.",
+     "b": [
+      "P(A∪B) = P(A)+P(B)−P(A∩B)"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Ask: is anything standing in both lines?*",
+     "te": "ట్రిక్: *రెండు వరుసల్లోనూ నిలబడ్డది ఉందా అని అడుగు!*",
+     "b": [
+      "both? subtract once"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "'Queen or club' has how many cards?",
+     "o": [
+      "16",
+      "17",
+      "13"
+     ],
+     "a": 0,
+     "re": "Look for a card that belongs to both lists.",
+     "q_te": "'రాణి లేదా క్లబ్' లో ఎన్ని ముక్కలు?",
+     "o_te": [
+      "16",
+      "17",
+      "13"
+     ],
+     "re_te": "రెండు జాబితాల్లోనూ ఉండే ముక్క కోసం చూడు."
+    },
+    {
+     "q": "For which pair is there nothing to subtract?",
+     "o": [
+      "king or queen",
+      "king or red card",
+      "ace or spade"
+     ],
+     "a": 0,
+     "re": "Can one single card be both things?",
+     "q_te": "ఏ జంటలో తీసేయాల్సింది ఏమీ లేదు?",
+     "o_te": [
+      "రాజు లేదా రాణి",
+      "రాజు లేదా ఎర్ర ముక్క",
+      "ఆసు లేదా స్పేడ్"
+     ],
+     "re_te": "ఒకే ముక్క రెండూ కాగలదా?"
+    },
+    {
+     "q": "From 1 to 10, the chance of even or more than 8 is…",
+     "o": [
+      "6/10",
+      "7/10",
+      "5/10"
+     ],
+     "a": 0,
+     "re": "List the numbers and write each one only once.",
+     "q_te": "1 నుంచి 10 లో సరి సంఖ్య లేదా 8 కన్నా పెద్దది వచ్చే అవకాశం…",
+     "o_te": [
+      "6/10",
+      "7/10",
+      "5/10"
+     ],
+     "re_te": "సంఖ్యలు రాసి, ప్రతిదాన్ని ఒక్కసారే లెక్కించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Cards are only a tool for counting here. The same rule counts students who play cricket or chess, or both.",
+     "te": "ఇక్కడ ముక్కలు లెక్కించడానికి ఒక సాధనమే. క్రికెట్ లేదా చెస్, లేదా రెండూ ఆడే విద్యార్థుల లెక్కకూ ఇదే నియమం.",
+     "b": [
+      "cricket ∪ chess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc04",
+   "t": "Cut a ball in two – why is there more to paint?",
+   "t_te": "బంతిని రెండు ముక్కలు చేస్తే – రంగు వేయాల్సింది ఎందుకు పెరుగుతుంది?",
+   "kw": "hemisphere total surface area sphere cut 3 pi r squared maths class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A solid wooden ball of radius 7 cm is sawn into two equal halves. The wood is the same, so is the paint the same? 🎨",
+     "te": "7 cm వ్యాసార్థం ఉన్న గట్టి చెక్క బంతిని రెండు సమాన ముక్కలుగా కోశారు. చెక్క అంతే కదా, రంగు కూడా అంతేనా? 🎨",
+     "a": [
+      "r = 7 cm"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The whole ball has area 4πr². With π = 22/7 that is *616 cm²*.",
+     "te": "పూర్తి బంతి ఉపరితల వైశాల్యం 4πr². π = 22/7 తో అది *616 cm²*.",
+     "b": [
+      "4πr² = 616 cm²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Each half is a *hemisphere* (అర్ధగోళం). It has a curved part 2πr² and a new flat circle πr².",
+     "te": "ప్రతి ముక్క ఒక *అర్ధగోళం* (hemisphere). దానికి వక్ర భాగం 2πr², కొత్త చదును వృత్తం πr².",
+     "b": [
+      "2πr² + πr² = 3πr²"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So one half is 462 cm², not half of 616!",
+     "te": "అంటే ఒక ముక్క 462 cm², 616 లో సగం కాదు!",
+     "a": [
+      "3πr² = 462 cm²"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Two halves need *924 cm²*. The extra 308 cm² is the two flat faces that were hidden inside.",
+     "te": "రెండు ముక్కలకు *924 cm²*. అదనపు 308 cm² లోపల దాగి ఉన్న రెండు చదును ముఖాలే.",
+     "b": [
+      "924 − 616 = 308 cm²"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Every cut opens two new faces!*",
+     "te": "ట్రిక్: *ప్రతి కోత రెండు కొత్త ముఖాలు తెరుస్తుంది!*",
+     "b": [
+      "cut → 2 faces"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Total surface area of a solid hemisphere is…",
+     "o": [
+      "3πr²",
+      "2πr²",
+      "4πr²"
+     ],
+     "a": 0,
+     "re": "Count the round part and also what it sits on.",
+     "q_te": "గట్టి అర్ధగోళం సంపూర్ణ ఉపరితల వైశాల్యం…",
+     "o_te": [
+      "3πr²",
+      "2πr²",
+      "4πr²"
+     ],
+     "re_te": "గుండ్రని భాగంతో పాటు అది కూర్చునే భాగాన్నీ లెక్కించు."
+    },
+    {
+     "q": "After cutting, the total volume of wood (ignoring sawdust)…",
+     "o": [
+      "stays the same",
+      "becomes larger",
+      "becomes smaller"
+     ],
+     "a": 0,
+     "re": "Was any wood added or taken away?",
+     "q_te": "కోసిన తర్వాత చెక్క మొత్తం ఘనపరిమాణం (రంపపు పొట్టు వదిలేస్తే)…",
+     "o_te": [
+      "అలాగే ఉంటుంది",
+      "పెరుగుతుంది",
+      "తగ్గుతుంది"
+     ],
+     "re_te": "చెక్క ఏమైనా కలిపారా, తీశారా?"
+    },
+    {
+     "q": "An open empty hemisphere bowl's outer side has area…",
+     "o": [
+      "2πr²",
+      "3πr²",
+      "4πr²"
+     ],
+     "a": 0,
+     "re": "A bowl has no lid.",
+     "q_te": "ఖాళీ అర్ధగోళ గిన్నె బయటి వైపు వైశాల్యం…",
+     "o_te": [
+      "2πr²",
+      "3πr²",
+      "4πr²"
+     ],
+     "re_te": "గిన్నెకు మూత లేదు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "This is why cut pieces dry faster than a whole one: more surface touches the air.",
+     "te": "అందుకే పూర్తిదానికన్నా కోసిన ముక్కలు త్వరగా ఆరిపోతాయి: గాలికి తగిలే ఉపరితలం ఎక్కువ.",
+     "b": [
+      "more area → faster drying"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c10-r17xc05",
+   "t": "A thin pipe fills a big tank – how long will it take?",
+   "t_te": "సన్నని పైపు పెద్ద ట్యాంక్‌ను నింపడానికి ఎంతసేపు?",
+   "kw": "volume flow through pipe time to fill tank cylinder rate maths class 10",
+   "steps": [
+    {
+     "w": "g",
+     "en": "A pipe of inner radius 1 cm brings water at 100 cm every second. Our tank holds 942 litres. How long? 🚰",
+     "te": "లోపలి వ్యాసార్థం 1 cm ఉన్న పైపులో నీళ్ళు సెకనుకు 100 cm వేగంతో వస్తున్నాయి. మా ట్యాంక్‌లో 942 లీటర్లు పడతాయి. ఎంతసేపు? 🚰",
+     "a": [
+      "r = 1 cm, speed 100 cm/s"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "In one second, the water that comes out is like a *cylinder* (స్థూపం) 100 cm long.",
+     "te": "ఒక సెకనులో బయటికి వచ్చే నీరు 100 cm పొడవున్న ఒక *స్థూపం* (cylinder) లాంటిది.",
+     "b": [
+      "length in 1 s = 100 cm"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Its volume is πr²h = 3.14 × 1 × 1 × 100 = *314 cm³* each second.",
+     "te": "దాని ఘనపరిమాణం πr²h = 3.14 × 1 × 1 × 100 = సెకనుకు *314 cm³*.",
+     "b": [
+      "πr²h = 314 cm³/s"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The tank is in litres. What now?",
+     "te": "ట్యాంక్ లీటర్లలో ఉంది. ఇప్పుడెలా?",
+     "a": [
+      "1 L = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "1 litre = 1000 cm³, so the tank is 942000 cm³. Time = 942000 ÷ 314 = 3000 s = *50 minutes*.",
+     "te": "1 లీటరు = 1000 cm³, కాబట్టి ట్యాంక్ 942000 cm³. సమయం = 942000 ÷ 314 = 3000 సెకన్లు = *50 నిమిషాలు*.",
+     "b": [
+      "942000 ÷ 314 = 3000 s",
+      "= 50 min"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One second of water is one long cylinder!*",
+     "te": "ట్రిక్: *ఒక సెకను నీరు ఒక పొడవైన స్థూపం!*",
+     "b": [
+      "time = tank ÷ per second"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The 'height' of the water cylinder for one second is the…",
+     "o": [
+      "distance water moves in a second",
+      "height of the tank",
+      "radius of the pipe"
+     ],
+     "a": 0,
+     "re": "Imagine the water sliding out like a long rod.",
+     "q_te": "ఒక సెకను నీటి స్థూపం 'ఎత్తు' ఏది?",
+     "o_te": [
+      "సెకనులో నీరు కదిలే దూరం",
+      "ట్యాంక్ ఎత్తు",
+      "పైపు వ్యాసార్థం"
+     ],
+     "re_te": "నీరు పొడవైన కడ్డీలా బయటికి జారడం ఊహించు."
+    },
+    {
+     "q": "If the radius doubles, the water per second becomes…",
+     "o": [
+      "4 times",
+      "2 times",
+      "8 times"
+     ],
+     "a": 0,
+     "re": "See how r appears in the formula.",
+     "q_te": "వ్యాసార్థం రెట్టింపైతే సెకనుకు వచ్చే నీరు…",
+     "o_te": [
+      "4 రెట్లు",
+      "2 రెట్లు",
+      "8 రెట్లు"
+     ],
+     "re_te": "సూత్రంలో r ఎలా ఉందో చూడు."
+    },
+    {
+     "q": "Before dividing, the two volumes must be in…",
+     "o": [
+      "the same unit",
+      "different units",
+      "metres only"
+     ],
+     "a": 0,
+     "re": "Litres and cubic centimetres need care.",
+     "q_te": "భాగించే ముందు రెండు ఘనపరిమాణాలు…",
+     "o_te": [
+      "ఒకే ప్రమాణంలో",
+      "వేర్వేరు ప్రమాణాల్లో",
+      "మీటర్లలో మాత్రమే"
+     ],
+     "re_te": "లీటర్లు, ఘన సెంటీమీటర్ల దగ్గర జాగ్రత్త."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Common mistake: using the diameter as the radius. If a pipe is 2 cm *across*, its radius is only 1 cm.",
+     "te": "సాధారణ పొరపాటు: వ్యాసాన్ని వ్యాసార్థంగా వాడటం. పైపు *అడ్డంగా* 2 cm ఉంటే వ్యాసార్థం 1 cm మాత్రమే.",
+     "b": [
+      "r = d/2"
+     ]
+    }
+   ]
+  }
+ ]
+}
