@@ -1,0 +1,602 @@
+{
+ "id": "c6-geo-r14-6a",
+ "ls": [
+  {
+   "id": "c6-r14-6a-geo1",
+   "t": "Is South India an island?",
+   "t_te": "దక్షిణ భారతదేశం ఒక ద్వీపమా?",
+   "kw": "peninsula island three sides water landforms class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, South India has sea on the *left*, the *right* and *below*. So it is an island! 🏝️",
+     "te": "అన్నా, దక్షిణ భారతదేశానికి *ఎడమ*, *కుడి*, *కింద* సముద్రమే. అంటే అది ద్వీపం! 🏝️",
+     "b": [
+      "sea, sea, sea"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "An *island* (ద్వీపం) has water on *all* sides. Walk north from here: do you need a boat?",
+     "te": "*ద్వీపం* (island) అంటే *అన్ని* వైపులా నీరు. ఇక్కడి నుంచి ఉత్తరానికి నడిస్తే పడవ కావాలా?",
+     "b": [
+      "island: water all round"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No, the land just goes on.",
+     "te": "అక్కర్లేదు, నేల అలా సాగుతూనే ఉంటుంది."
+    },
+    {
+     "w": "b",
+     "en": "So it is a *peninsula* (ద్వీపకల్పం): water on *three* sides, joined to big land on the fourth.",
+     "te": "కాబట్టి అది *ద్వీపకల్పం* (peninsula): *మూడు* వైపులా నీరు, నాలుగో వైపు పెద్ద భూభాగానికి కలిసి ఉంటుంది.",
+     "b": [
+      "peninsula: 3 sides"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "East is the *Bay of Bengal*, west the *Arabian Sea*, south the *Indian Ocean*.",
+     "te": "తూర్పున *బంగాళాఖాతం*, పడమర *అరేబియా సముద్రం*, దక్షిణాన *హిందూ మహాసముద్రం*.",
+     "b": [
+      "E, W, S water"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Island = all sides, peninsula = three sides!* 🌊",
+     "te": "ట్రిక్: *ద్వీపం = అన్ని వైపులా, ద్వీపకల్పం = మూడు వైపులా!* 🌊",
+     "b": [
+      "4 vs 3"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Land with water on three sides is called…",
+     "o": [
+      "a peninsula",
+      "an island",
+      "a plateau"
+     ],
+     "a": 0,
+     "re": "Count the wet sides.",
+     "q_te": "మూడు వైపులా నీరున్న భూమిని ఏమంటారు?",
+     "o_te": [
+      "ద్వీపకల్పం",
+      "ద్వీపం",
+      "పీఠభూమి"
+     ],
+     "re_te": "నీరున్న వైపులు లెక్కపెట్టు."
+    },
+    {
+     "q": "Which needs a boat or a plane or a bridge to reach from the mainland?",
+     "o": [
+      "an island",
+      "a peninsula",
+      "a plain"
+     ],
+     "a": 0,
+     "re": "Which one has no land link of its own?",
+     "q_te": "ప్రధాన భూమి నుంచి వెళ్ళాలంటే పడవ, విమానం లేదా వంతెన కావలసింది దేనికి?",
+     "o_te": [
+      "ద్వీపం",
+      "ద్వీపకల్పం",
+      "మైదానం"
+     ],
+     "re_te": "దేనికి నేలతో కలిపే దారి లేదో ఆలోచించు."
+    },
+    {
+     "q": "Which sea lies to the west of South India?",
+     "o": [
+      "Arabian Sea",
+      "Bay of Bengal",
+      "Red Sea"
+     ],
+     "a": 0,
+     "re": "Picture the map: which side does the sun set?",
+     "q_te": "దక్షిణ భారతానికి పడమర ఉన్న సముద్రం?",
+     "o_te": [
+      "అరేబియా సముద్రం",
+      "బంగాళాఖాతం",
+      "ఎర్ర సముద్రం"
+     ],
+     "re_te": "పటం ఊహించు: సూర్యుడు ఏ వైపు అస్తమిస్తాడు?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The word *peninsula* comes from old Latin words meaning *almost an island*! 🗺️",
+     "te": "*Peninsula* అనే పదం *దాదాపు ద్వీపం* అనే అర్థమున్న పాత లాటిన్ పదాల నుంచి వచ్చింది! 🗺️",
+     "b": [
+      "almost island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-geo2",
+   "t": "Is India in the north half of the Earth, or the east half?",
+   "t_te": "భారతదేశం భూమి ఉత్తర అర్ధంలో ఉందా, తూర్పు అర్ధంలో ఉందా?",
+   "kw": "hemispheres northern eastern equator prime meridian India class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, one book says India is in the *Northern Hemisphere*, another says *Eastern*. Which is right?",
+     "te": "అన్నా, ఒక పుస్తకం భారతదేశం *ఉత్తరార్ధగోళంలో* ఉంది అంటోంది, ఇంకోటి *తూర్పు* అంటోంది. ఏది నిజం?",
+     "b": [
+      "North ? East ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *hemisphere* (అర్ధగోళం) is half a globe. You can cut a globe in half in more than one way.",
+     "te": "*అర్ధగోళం* (hemisphere) అంటే గ్లోబులో సగం. గ్లోబును సగం చేయడానికి ఒకటి కంటే ఎక్కువ దారులు ఉన్నాయి.",
+     "b": [
+      "half a globe"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Cut along the *Equator* (భూమధ్యరేఖ): you get *North* and *South*. India is in the North.",
+     "te": "*భూమధ్యరేఖ* (Equator) వెంట కోస్తే *ఉత్తర*, *దక్షిణ* అర్ధగోళాలు. భారతదేశం ఉత్తరంలో ఉంది.",
+     "b": [
+      "Equator: N | S"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Cut along the *Prime Meridian* (ప్రధాన రేఖాంశం) and *180°*: you get *East* and *West*. India is in the East.",
+     "te": "*ప్రధాన రేఖాంశం* (Prime Meridian), *180°* వెంట కోస్తే *తూర్పు*, *పడమర* అర్ధగోళాలు. భారతదేశం తూర్పులో ఉంది.",
+     "b": [
+      "0° and 180°: E | W"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So both books are right!",
+     "te": "అంటే రెండు పుస్తకాలూ నిజమే!",
+     "b": [
+      "both ✓"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Equator tells North or South; Prime Meridian tells East or West!* 🌐",
+     "te": "ట్రిక్: *భూమధ్యరేఖ ఉత్తర-దక్షిణాలు చెబుతుంది; ప్రధాన రేఖాంశం తూర్పు-పడమరలు!* 🌐",
+     "b": [
+      "two cuts"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which line divides the Earth into north and south halves?",
+     "o": [
+      "the Equator",
+      "the Prime Meridian",
+      "the Tropic of Cancer"
+     ],
+     "a": 0,
+     "re": "Which way must the cutting line run round the globe?",
+     "q_te": "భూమిని ఉత్తర, దక్షిణ అర్ధాలుగా విడదీసే రేఖ ఏది?",
+     "o_te": [
+      "భూమధ్యరేఖ",
+      "ప్రధాన రేఖాంశం",
+      "కర్కట రేఖ"
+     ],
+     "re_te": "విడదీసే రేఖ గ్లోబు చుట్టూ ఏ దిశలో వెళ్ళాలి?"
+    },
+    {
+     "q": "India is in which two halves?",
+     "o": [
+      "Northern and Eastern",
+      "Northern and Western",
+      "Southern and Eastern"
+     ],
+     "a": 0,
+     "re": "Answer for each cut separately.",
+     "q_te": "భారతదేశం ఏ రెండు అర్ధగోళాల్లో ఉంది?",
+     "o_te": [
+      "ఉత్తర, తూర్పు",
+      "ఉత్తర, పడమర",
+      "దక్షిణ, తూర్పు"
+     ],
+     "re_te": "ఒక్కో కోతకు విడిగా జవాబు చెప్పు."
+    },
+    {
+     "q": "The Prime Meridian is marked as…",
+     "o": [
+      "0° longitude",
+      "0° latitude",
+      "90° latitude"
+     ],
+     "a": 0,
+     "re": "It is one of the lines that run from pole to pole.",
+     "q_te": "ప్రధాన రేఖాంశాన్ని ఎలా గుర్తిస్తారు?",
+     "o_te": [
+      "0° రేఖాంశం",
+      "0° అక్షాంశం",
+      "90° అక్షాంశం"
+     ],
+     "re_te": "ఇది ధ్రువం నుంచి ధ్రువానికి వెళ్ళే గీతల్లో ఒకటి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The Prime Meridian passes through *Greenwich* in London. 🕰️",
+     "te": "ప్రధాన రేఖాంశం లండన్‌లోని *గ్రీనిచ్* గుండా వెళ్తుంది. 🕰️",
+     "b": [
+      "Greenwich 0°"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-geo3",
+   "t": "Round the Earth – is the trip shorter near the pole?",
+   "t_te": "భూమి చుట్టూ ఒక రౌండ్ – ధ్రువం దగ్గర దారి చిన్నదా?",
+   "kw": "latitude circles parallels length equator pole globe class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, going once round the Earth is always the same distance, no? 🌍",
+     "te": "అన్నా, భూమి చుట్టూ ఒక రౌండ్ ఎక్కడ వేసినా దూరం ఒకటే కదా? 🌍",
+     "b": [
+      "one round = ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Look at a globe. The *parallels of latitude* (అక్షాంశ రేఖలు) are circles running east to west.",
+     "te": "గ్లోబు చూడు. *అక్షాంశ రేఖలు* (parallels of latitude) తూర్పు నుంచి పడమరకు వెళ్ళే వృత్తాలు.",
+     "b": [
+      "latitude circles"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The biggest is the *Equator* (భూమధ్యరేఖ): about *40,000 km* round.",
+     "te": "అన్నిటికంటే పెద్దది *భూమధ్యరేఖ* (Equator): చుట్టూ సుమారు *40,000 కి.మీ.*",
+     "b": [
+      "Equator ≈ 40,000 km"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "At *60°* latitude the circle is only about *half*: nearly 20,000 km. At the pole it shrinks to a *point*.",
+     "te": "*60°* అక్షాంశం దగ్గర వృత్తం సుమారు *సగమే*: దాదాపు 20,000 కి.మీ. ధ్రువం దగ్గర అది ఒక *బిందువు* అయిపోతుంది.",
+     "b": [
+      "60° ≈ 20,000 km",
+      "pole: a dot"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So near the pole you could walk round the world in a few steps! 🐧",
+     "te": "అయితే ధ్రువం దగ్గర కొన్ని అడుగుల్లోనే ప్రపంచం చుట్టేయొచ్చు! 🐧"
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Fat at the middle, tiny at the ends!* ⭕",
+     "te": "ట్రిక్: *మధ్యలో పెద్దవి, చివర్లలో చిన్నవి!* ⭕",
+     "b": [
+      "middle big"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which latitude circle is the longest?",
+     "o": [
+      "the Equator",
+      "the Arctic Circle",
+      "the Tropic of Cancer"
+     ],
+     "a": 0,
+     "re": "Where is a ball fattest?",
+     "q_te": "ఏ అక్షాంశ వృత్తం అన్నిటికంటే పొడవు?",
+     "o_te": [
+      "భూమధ్యరేఖ",
+      "ఆర్కిటిక్ వలయం",
+      "కర్కట రేఖ"
+     ],
+     "re_te": "బంతి ఎక్కడ లావుగా ఉంటుందో ఆలోచించు."
+    },
+    {
+     "q": "Going from the Equator towards a pole, the circles…",
+     "o": [
+      "get smaller",
+      "get bigger",
+      "stay the same"
+     ],
+     "a": 0,
+     "re": "Run your finger round a ball near its top.",
+     "q_te": "భూమధ్యరేఖ నుంచి ధ్రువం వైపు వెళ్తే వృత్తాలు…",
+     "o_te": [
+      "చిన్నవవుతాయి",
+      "పెద్దవవుతాయి",
+      "అలాగే ఉంటాయి"
+     ],
+     "re_te": "బంతి పైభాగం దగ్గర వేలు తిప్పి చూడు."
+    },
+    {
+     "q": "At the North Pole, the latitude is just a…",
+     "o": [
+      "point",
+      "big circle",
+      "straight road"
+     ],
+     "a": 0,
+     "re": "Think what is left when a circle keeps shrinking.",
+     "q_te": "ఉత్తర ధ్రువం దగ్గర అక్షాంశం కేవలం ఒక…",
+     "o_te": [
+      "బిందువు",
+      "పెద్ద వృత్తం",
+      "తిన్నని రోడ్డు"
+     ],
+     "re_te": "వృత్తం కుంచించుకుంటూ పోతే ఏం మిగులుతుందో ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The lines of *longitude* are different: they are all *equal* half circles, meeting at both poles. 🍊",
+     "te": "*రేఖాంశాలు* (longitudes) వేరు: అవన్నీ *సమానమైన* అర్ధవృత్తాలు, రెండు ధ్రువాల దగ్గర కలుస్తాయి. 🍊",
+     "b": [
+      "longitudes equal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-geo4",
+   "t": "The same coast – why does a small ruler give a longer length?",
+   "t_te": "అదే సముద్ర తీరం – చిన్న స్కేలుతో కొలిస్తే ఎక్కువ పొడవు ఎందుకు?",
+   "kw": "coastline length measuring ruler paradox map scale bays class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, two books give *different lengths* for the same coast. One must be wrong!",
+     "te": "అన్నా, ఒకే తీరానికి రెండు పుస్తకాలు *వేర్వేరు పొడవులు* చెబుతున్నాయి. ఒకటి తప్పే!",
+     "b": [
+      "2 books, 2 lengths"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Maybe not. A coast is full of *bays* and bends, big and small. 🌊",
+     "te": "తప్పు కాకపోవచ్చు. తీరం నిండా చిన్నా పెద్దా *అఖాతాలు*, వంపులు ఉంటాయి. 🌊",
+     "b": [
+      "bays and bends"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With a *long* ruler you jump straight across small bends and miss them.",
+     "te": "*పొడవు* స్కేలుతో కొలిస్తే చిన్న వంపులను సూటిగా దాటేస్తావు; అవి లెక్కలోకి రావు.",
+     "b": [
+      "long ruler: skips"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "With a *short* ruler you go into each little bend. So the total grows.",
+     "te": "*చిన్న* స్కేలుతో ప్రతి చిన్న వంపులోకీ వెళ్తావు. కాబట్టి మొత్తం పెరుగుతుంది.",
+     "b": [
+      "short ruler: longer"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So we should also say how we measured!",
+     "te": "అంటే ఎలా కొలిచామో కూడా చెప్పాలి!"
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Smaller ruler, more bends, longer coast!* 📏",
+     "te": "ట్రిక్: *స్కేలు చిన్నది, వంపులు ఎక్కువ, తీరం పొడవు!* 📏",
+     "b": [
+      "small → long"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which measure of a zigzag coast comes out longest?",
+     "o": [
+      "1 km steps",
+      "10 km steps",
+      "100 km steps"
+     ],
+     "a": 0,
+     "re": "Which step can follow the most bends?",
+     "q_te": "వంకరటింకర తీరాన్ని దేనితో కొలిస్తే పొడవు ఎక్కువ వస్తుంది?",
+     "o_te": [
+      "1 కి.మీ. అడుగులు",
+      "10 కి.మీ. అడుగులు",
+      "100 కి.మీ. అడుగులు"
+     ],
+     "re_te": "ఏ అడుగు ఎక్కువ వంపులను అనుసరించగలదో ఆలోచించు."
+    },
+    {
+     "q": "A long ruler misses the…",
+     "o": [
+      "small bends",
+      "sea water",
+      "whole coast"
+     ],
+     "a": 0,
+     "re": "Lay a straight stick on a wavy line.",
+     "q_te": "పొడవు స్కేలు వదిలేసేవి…",
+     "o_te": [
+      "చిన్న వంపులు",
+      "సముద్రపు నీరు",
+      "మొత్తం తీరం"
+     ],
+     "re_te": "అలల గీత మీద తిన్నని కర్ర పెట్టి చూడు."
+    },
+    {
+     "q": "To compare two coasts fairly, we should use…",
+     "o": [
+      "the same ruler for both",
+      "a longer ruler for one",
+      "no ruler at all"
+     ],
+     "a": 0,
+     "re": "A fair test changes only one thing.",
+     "q_te": "రెండు తీరాలను సరిగా పోల్చాలంటే…",
+     "o_te": [
+      "రెండిటికీ ఒకే కొలబద్ద",
+      "ఒకదానికి పొడవు కొలబద్ద",
+      "అసలు కొలబద్దే వద్దు"
+     ],
+     "re_te": "న్యాయమైన పోలికలో ఒక్కటే మారాలి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Mathematicians study such endlessly crinkly shapes and call them *fractals*. Some ferns look like that too! 🌿",
+     "te": "ఇలా ఎంత దగ్గరగా చూసినా వంకరలే ఉండే ఆకారాలను గణితవేత్తలు *fractals* అంటారు. కొన్ని ఫెర్న్ ఆకులూ అలాగే ఉంటాయి! 🌿",
+     "b": [
+      "fractals 🌿"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-geo5",
+   "t": "Which continent do all three – Equator and both Tropics – cross?",
+   "t_te": "భూమధ్యరేఖ, కర్కట రేఖ, మకర రేఖ – మూడూ ఏ ఖండం గుండా వెళ్తాయి?",
+   "kw": "Africa equator tropic of cancer capricorn continents globe class 6 geography",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the biggest continent is *Asia*. So all the big lines must cross it!",
+     "te": "అన్నా, అతి పెద్ద ఖండం *ఆసియా*. కాబట్టి పెద్ద గీతలన్నీ దాని గుండానే వెళ్తాయి!",
+     "b": [
+      "Asia ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Check the globe. The *Tropic of Cancer* (కర్కట రేఖ) crosses Asia. The *Tropic of Capricorn* (మకర రేఖ) is far south.",
+     "te": "గ్లోబు చూడు. *కర్కట రేఖ* (Tropic of Cancer) ఆసియా గుండా వెళ్తుంది. *మకర రేఖ* (Tropic of Capricorn) చాలా దక్షిణాన ఉంది.",
+     "b": [
+      "23½° N, 23½° S"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Now find *Africa* (ఆఫ్రికా). The Cancer line crosses its north, the Equator its middle, the Capricorn line its south.",
+     "te": "ఇప్పుడు *ఆఫ్రికా* చూడు. కర్కట రేఖ దాని ఉత్తర భాగం, భూమధ్యరేఖ మధ్య భాగం, మకర రేఖ దక్షిణ భాగం గుండా వెళ్తాయి.",
+     "b": [
+      "N, middle, S"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "All three in one continent!",
+     "te": "మూడూ ఒకే ఖండంలో!",
+     "b": [
+      "Africa: 3 lines"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "It is the only continent like that. So its north and south get summer in *different months*.",
+     "te": "ఇలాంటి ఖండం ఇదొక్కటే. అందుకే దాని ఉత్తర, దక్షిణ భాగాల్లో వేసవి *వేర్వేరు నెలల్లో* వస్తుంది.",
+     "b": [
+      "two summers"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Africa sits across the middle of the globe!* 🌍",
+     "te": "ట్రిక్: *ఆఫ్రికా గ్లోబు మధ్యలో అడ్డంగా కూర్చుంది!* 🌍",
+     "b": [
+      "Africa: middle"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which continent is crossed by the Equator and both Tropics?",
+     "o": [
+      "Africa",
+      "Asia",
+      "Europe"
+     ],
+     "a": 0,
+     "re": "Find one that reaches far both north and south of the middle line.",
+     "q_te": "భూమధ్యరేఖ, రెండు ఆయన రేఖలు ఏ ఖండం గుండా వెళ్తాయి?",
+     "o_te": [
+      "ఆఫ్రికా",
+      "ఆసియా",
+      "ఐరోపా"
+     ],
+     "re_te": "మధ్య గీతకు ఉత్తరానా, దక్షిణానా దూరం వరకు ఉన్న ఖండం వెతుకు."
+    },
+    {
+     "q": "The Tropic of Capricorn lies…",
+     "o": [
+      "south of the Equator",
+      "north of the Equator",
+      "on the Equator"
+     ],
+     "a": 0,
+     "re": "Compare it with the line that passes through India.",
+     "q_te": "మకర రేఖ ఎక్కడ ఉంది?",
+     "o_te": [
+      "భూమధ్యరేఖకు దక్షిణాన",
+      "భూమధ్యరేఖకు ఉత్తరాన",
+      "భూమధ్యరేఖ మీదే"
+     ],
+     "re_te": "భారతదేశం గుండా వెళ్ళే రేఖతో పోల్చి చూడు."
+    },
+    {
+     "q": "When it is summer north of the Equator, south of it is mostly having…",
+     "o": [
+      "winter",
+      "the same summer",
+      "no seasons at all"
+     ],
+     "a": 0,
+     "re": "The two halves take turns leaning to the Sun.",
+     "q_te": "భూమధ్యరేఖకు ఉత్తరాన వేసవి అయినప్పుడు, దక్షిణాన ఎక్కువగా…",
+     "o_te": [
+      "శీతాకాలం",
+      "అదే వేసవి",
+      "అసలు ఋతువులే ఉండవు"
+     ],
+     "re_te": "రెండు అర్ధగోళాలు వంతులవారీగా సూర్యుడి వైపు వంగుతాయి."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The Prime Meridian crosses Africa too! 🧭",
+     "te": "ప్రధాన రేఖాంశం కూడా ఆఫ్రికా గుండానే వెళ్తుంది! 🧭",
+     "b": [
+      "0° too"
+     ]
+    }
+   ]
+  }
+ ]
+}

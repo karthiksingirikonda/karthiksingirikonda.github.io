@@ -1,0 +1,610 @@
+{
+ "id": "c6-puz-r14-6a",
+ "ls": [
+  {
+   "id": "c6-r14-6a-puz1",
+   "t": "Two facing pages add up to 85 – which pages are open?",
+   "t_te": "ఎదురెదురు పేజీల సంఖ్యల మొత్తం 85 – ఏ పేజీలు తెరిచి ఉన్నాయి?",
+   "kw": "facing page numbers sum consecutive numbers book puzzle class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, my book is open. The two page numbers add to *85*. Guess the pages! 📖",
+     "te": "అన్నా, నా పుస్తకం తెరిచి ఉంది. రెండు పేజీల సంఖ్యలు కలిపితే *85*. ఏ పేజీలో చెప్పు! 📖",
+     "b": [
+      "sum = 85"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Facing pages are *neighbour numbers*: the right one is 1 more than the left.",
+     "te": "ఎదురెదురు పేజీలు *వరుస సంఖ్యలు*: కుడి పేజీ ఎడమదానికంటే 1 ఎక్కువ.",
+     "b": [
+      "n and n+1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Take away that extra 1: 85 − 1 = *84*. Now both parts are equal.",
+     "te": "ఆ ఎక్కువ ఉన్న 1 తీసేయి: 85 − 1 = *84*. ఇప్పుడు రెండు భాగాలూ సమానం.",
+     "b": [
+      "85 − 1 = 84"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Half of 84 is *42*. So pages *42* and *43*!",
+     "te": "84 లో సగం *42*. అంటే *42*, *43* పేజీలు!",
+     "b": [
+      "42 + 43 = 85"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Can two facing pages add to 80? No: one is even and one is odd, so the total is always *odd*.",
+     "te": "ఎదురెదురు పేజీల మొత్తం 80 కాగలదా? కాదు: ఒకటి సరి, ఒకటి బేసి, కాబట్టి మొత్తం ఎప్పుడూ *బేసి సంఖ్యే*.",
+     "b": [
+      "even + odd = odd"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Take 1 away, halve, then add it back to one side!* 📖",
+     "te": "ట్రిక్: *1 తీసేయి, సగం చేయి, ఒక వైపు మళ్ళీ కలుపు!* 📖",
+     "b": [
+      "−1, ÷2, +1"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Two facing pages add to 37. They are…",
+     "o": [
+      "18 and 19",
+      "17 and 20",
+      "16 and 21"
+     ],
+     "a": 0,
+     "re": "Facing pages must be neighbours.",
+     "q_te": "ఎదురెదురు పేజీల మొత్తం 37. అవి…",
+     "o_te": [
+      "18, 19",
+      "17, 20",
+      "16, 21"
+     ],
+     "re_te": "ఎదురెదురు పేజీలు వరుస సంఖ్యలై ఉండాలి."
+    },
+    {
+     "q": "Two facing pages add to 61. The smaller page is…",
+     "o": [
+      "30",
+      "31",
+      "29"
+     ],
+     "a": 0,
+     "re": "First remove the extra one, then share equally.",
+     "q_te": "ఎదురెదురు పేజీల మొత్తం 61. చిన్న పేజీ సంఖ్య…",
+     "o_te": [
+      "30",
+      "31",
+      "29"
+     ],
+     "re_te": "ముందు ఎక్కువ ఉన్న ఒకటి తీసి, తర్వాత సమానంగా పంచు."
+    },
+    {
+     "q": "Which total is impossible for two facing pages?",
+     "o": [
+      "50",
+      "51",
+      "53"
+     ],
+     "a": 0,
+     "re": "Think about even and odd.",
+     "q_te": "ఎదురెదురు పేజీలకు ఏ మొత్తం అసాధ్యం?",
+     "o_te": [
+      "50",
+      "51",
+      "53"
+     ],
+     "re_te": "సరి, బేసి సంఖ్యల గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The same idea finds any two neighbour numbers from their total. 🔢",
+     "te": "మొత్తం తెలిస్తే ఏ రెండు వరుస సంఖ్యలనైనా ఇలాగే కనుక్కోవచ్చు. 🔢",
+     "b": [
+      "neighbours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-puz2",
+   "t": "Hide one digit – how can your friend still name it?",
+   "t_te": "ఒక అంకె దాచినా స్నేహితుడు దాన్ని ఎలా చెప్పేస్తాడు?",
+   "kw": "digit sum multiple of nine missing digit mind reading trick puzzle class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I took *5273*, subtracted its digit sum, and hid one digit. The others are *5, 2, 5*. 🤫",
+     "te": "అన్నా, *5273* లోంచి దాని అంకెల మొత్తం తీసేసి, జవాబులో ఒక అంకె దాచాను. మిగతావి *5, 2, 5*. 🤫",
+     "b": [
+      "5 2 ? 5"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Your hidden digit is *6*.",
+     "te": "నువ్వు దాచిన అంకె *6*.",
+     "b": [
+      "hidden: 6"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "How! 5 + 2 + 7 + 3 = 17, and 5273 − 17 = *5256*. You are right!",
+     "te": "ఎలా! 5 + 2 + 7 + 3 = 17, 5273 − 17 = *5256*. సరిగ్గా చెప్పావు!",
+     "b": [
+      "5273 − 17 = 5256"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "After this subtraction you always get a *multiple of 9*. So its digits also add to a multiple of 9.",
+     "te": "ఇలా తీసేస్తే జవాబు ఎప్పుడూ *9 యొక్క గుణిజమే*. అందుకే దాని అంకెల మొత్తం కూడా 9 యొక్క గుణిజం.",
+     "b": [
+      "×9 rule"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "5 + 2 + 5 = *12*. The next multiple of 9 is *18*. 18 − 12 = *6*. Tell your friend not to hide a 0 or a 9.",
+     "te": "5 + 2 + 5 = *12*. తర్వాతి 9 గుణిజం *18*. 18 − 12 = *6*. 0 గానీ 9 గానీ దాచొద్దని ముందే చెప్పు.",
+     "b": [
+      "18 − 12 = 6"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Add what you see, climb to the next nine!* 🪄",
+     "te": "ట్రిక్: *కనిపించేవి కూడు, తర్వాతి 9 గుణిజానికి ఎక్కు!* 🪄",
+     "b": [
+      "up to 9, 18, 27"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The shown digits add to 4. The hidden digit (not 0 or 9) is…",
+     "o": [
+      "5",
+      "4",
+      "9"
+     ],
+     "a": 0,
+     "re": "Climb from the total to a number in the nine times table.",
+     "q_te": "కనిపించే అంకెల మొత్తం 4. దాచిన అంకె (0, 9 కాదు)…",
+     "o_te": [
+      "5",
+      "4",
+      "9"
+     ],
+     "re_te": "మొత్తం నుంచి తొమ్మిదో ఎక్కంలోని సంఖ్య వరకు ఎక్కు."
+    },
+    {
+     "q": "The answer had digits 3, 4, 1 and one hidden digit. It is…",
+     "o": [
+      "1",
+      "8",
+      "2"
+     ],
+     "a": 0,
+     "re": "Add the three first, then look at the nine times table.",
+     "q_te": "జవాబులో 3, 4, 1, ఒక దాచిన అంకె. అది…",
+     "o_te": [
+      "1",
+      "8",
+      "2"
+     ],
+     "re_te": "ముందు మూడూ కూడి, తొమ్మిదో ఎక్కం చూడు."
+    },
+    {
+     "q": "Why must a 0 or a 9 not be hidden?",
+     "o": [
+      "both give the same total test",
+      "they are too small",
+      "they cannot be subtracted"
+     ],
+     "a": 0,
+     "re": "Try each one and see where the total lands.",
+     "q_te": "0 గానీ 9 గానీ ఎందుకు దాచకూడదు?",
+     "o_te": [
+      "రెండింటికీ ఒకే లక్షణం వస్తుంది",
+      "అవి చాలా చిన్నవి",
+      "వాటిని తీసేయలేం"
+     ],
+     "re_te": "ఒక్కోటి పెట్టి మొత్తం ఎక్కడ పడుతుందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A number is divisible by 9 exactly when its digit sum is. That is the whole secret. 🔑",
+     "te": "అంకెల మొత్తం 9 తో భాగించబడితేనే సంఖ్య కూడా 9 తో భాగించబడుతుంది. రహస్యమంతా ఇదే. 🔑",
+     "b": [
+      "test of 9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-puz3",
+   "t": "The meter shows 15951 – when will it read the same both ways again?",
+   "t_te": "మీటర్ 15951 చూపిస్తోంది – మళ్ళీ రెండు వైపులా ఒకేలా ఎప్పుడు?",
+   "kw": "palindrome number distance meter next palindrome puzzle class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the scooter's distance meter shows *15951*. It reads the same from both ends! 🛵",
+     "te": "అన్నా, స్కూటర్ దూరం మీటర్ *15951* చూపిస్తోంది. రెండు వైపుల నుంచి చదివినా ఒకటే! 🛵",
+     "b": [
+      "15951"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Such a number is a *palindrome* (పాలిండ్రోమ్). How many km till the next one?",
+     "te": "ఇలాంటి సంఖ్యను *పాలిండ్రోమ్* (palindrome) అంటారు. తర్వాతిది రావాలంటే ఇంకా ఎన్ని కి.మీ.?",
+     "b": [
+      "next one ?"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Change the middle 9 to 10… but 10 does not fit in one place.",
+     "te": "మధ్య 9 ని 10 చేద్దామంటే ఒక స్థానంలో 10 పట్టదు.",
+     "b": [
+      "9 → ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So carry over: the front *15* grows to *16*, the middle becomes *0*. Mirror the front: *16061*.",
+     "te": "అందుకే పైకి మార్చు: ముందున్న *15* *16* అవుతుంది, మధ్యది *0*. ముందు భాగాన్ని తిప్పి రాయి: *16061*.",
+     "b": [
+      "16 | 0 | 61"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "16061 − 15951 = *110 km*.",
+     "te": "16061 − 15951 = *110 కి.మీ.*",
+     "b": [
+      "110 km"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Grow the front half, then mirror it!* 🔁",
+     "te": "ట్రిక్: *ముందు సగం పెంచు, తర్వాత తిప్పి అతికించు!* 🔁",
+     "b": [
+      "front → mirror"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The next palindrome after 121 is…",
+     "o": [
+      "131",
+      "122",
+      "212"
+     ],
+     "a": 0,
+     "re": "Change the middle first and keep both ends matching.",
+     "q_te": "121 తర్వాతి పాలిండ్రోమ్…",
+     "o_te": [
+      "131",
+      "122",
+      "212"
+     ],
+     "re_te": "ముందు మధ్య అంకె మార్చు; రెండు చివర్లూ సరిపోవాలి."
+    },
+    {
+     "q": "The next palindrome after 999 is…",
+     "o": [
+      "1001",
+      "1111",
+      "1010"
+     ],
+     "a": 0,
+     "re": "Look for the smallest four-digit one.",
+     "q_te": "999 తర్వాతి పాలిండ్రోమ్…",
+     "o_te": [
+      "1001",
+      "1111",
+      "1010"
+     ],
+     "re_te": "నాలుగంకెల్లో అన్నిటికంటే చిన్నది వెతుకు."
+    },
+    {
+     "q": "Which of these is a palindrome?",
+     "o": [
+      "4554",
+      "4545",
+      "5440"
+     ],
+     "a": 0,
+     "re": "Read each one backwards.",
+     "q_te": "వీటిలో పాలిండ్రోమ్ ఏది?",
+     "o_te": [
+      "4554",
+      "4545",
+      "5440"
+     ],
+     "re_te": "ఒక్కోదాన్ని వెనక నుంచి చదువు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Words can do it too: *MADAM* and the Telugu word *వికటకవి*. 🔤",
+     "te": "పదాలూ ఇలా ఉంటాయి: *MADAM*, తెలుగులో *వికటకవి*. 🔤",
+     "b": [
+      "MADAM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-puz4",
+   "t": "Only +1 and ×2 – how fast can you reach 20 from 1?",
+   "t_te": "+1, ×2 మాత్రమే – 1 నుంచి 20 కి ఎంత త్వరగా చేరతావు?",
+   "kw": "work backwards double or add one fewest steps number machine puzzle class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, a game has two buttons: *+1* and *×2*. Start at 1 and reach *20*. I pressed +1 nineteen times! 😅",
+     "te": "అన్నా, ఒక ఆటలో రెండే బటన్లు: *+1*, *×2*. 1 నుంచి *20* కి చేరాలి. నేను +1 ని పంతొమ్మిది సార్లు నొక్కాను! 😅",
+     "b": [
+      "1 → 20"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Too long. Start from *20* and walk *backwards*. Undo ×2 by halving, undo +1 by taking 1 away.",
+     "te": "చాలా పొడవు. *20* నుంచి *వెనక్కి* రా. ×2 కి ఉల్టా సగం చేయడం, +1 కి ఉల్టా 1 తీయడం.",
+     "b": [
+      "go backwards"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Even number? Halve it. Odd? Take 1 away. So *20, 10, 5, 4, 2, 1*.",
+     "te": "సరి సంఖ్యా? సగం చేయి. బేసి సంఖ్యా? 1 తీసేయి. అంటే *20, 10, 5, 4, 2, 1*.",
+     "b": [
+      "20 10 5 4 2 1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Turn it round: 1, 2, 4, 5, 10, 20. Just *5* presses!",
+     "te": "తిప్పి చదివితే: 1, 2, 4, 5, 10, 20. *5* నొక్కులే!",
+     "b": [
+      "5 presses"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Going backwards, there is *less to choose*: an odd number cannot be halved.",
+     "te": "వెనక్కి వెళ్తే *ఎంచుకోవాల్సింది తక్కువ*: బేసి సంఖ్యను సగం చేయలేం.",
+     "b": [
+      "less choice"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Start from the goal and undo!* ⏪",
+     "te": "ట్రిక్: *లక్ష్యం నుంచి మొదలుపెట్టి ఉల్టా చేయి!* ⏪",
+     "b": [
+      "goal → start"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Fewest presses from 1 to 10?",
+     "o": [
+      "4",
+      "9",
+      "5"
+     ],
+     "a": 0,
+     "re": "Begin at the target and undo one press at a time.",
+     "q_te": "1 నుంచి 10 కి కనీసం ఎన్ని నొక్కులు?",
+     "o_te": [
+      "4",
+      "9",
+      "5"
+     ],
+     "re_te": "లక్ష్యం నుంచి మొదలుపెట్టి ఒక్కో నొక్కును వెనక్కి తీయి."
+    },
+    {
+     "q": "Going backwards from 14, the first step is to…",
+     "o": [
+      "halve it",
+      "take away 1",
+      "add 1"
+     ],
+     "a": 0,
+     "re": "Look at whether the number is even or odd.",
+     "q_te": "14 నుంచి వెనక్కి వెళ్తే మొదటి అడుగు…",
+     "o_te": [
+      "సగం చేయడం",
+      "1 తీయడం",
+      "1 కలపడం"
+     ],
+     "re_te": "ఆ సంఖ్య సరిదా, బేసిదా అని చూడు."
+    },
+    {
+     "q": "Fewest presses from 1 to 16?",
+     "o": [
+      "4",
+      "8",
+      "15"
+     ],
+     "a": 0,
+     "re": "Keep undoing until you land on the start.",
+     "q_te": "1 నుంచి 16 కి కనీసం ఎన్ని నొక్కులు?",
+     "o_te": [
+      "4",
+      "8",
+      "15"
+     ],
+     "re_te": "మొదటి సంఖ్యకు చేరేదాకా వెనక్కి తీస్తూ ఉండు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Computers store numbers using only 0 and 1, and doubling and adding 1 is exactly how those digits build a number. 💻",
+     "te": "కంప్యూటర్లు 0, 1 లతోనే సంఖ్యలు దాస్తాయి; రెట్టింపు చేయడం, 1 కలపడం ద్వారానే ఆ అంకెలు సంఖ్యను కడతాయి. 💻",
+     "b": [
+      "0 and 1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-puz5",
+   "t": "In 2s, 3s, 4s, 5s or 6s, one laddu is always left – how many?",
+   "t_te": "2, 3, 4, 5, 6 చొప్పున పెడితే ఎప్పుడూ ఒక లడ్డూ మిగులు – ఎన్ని?",
+   "kw": "remainder one LCM laddus smallest number puzzle class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I pack laddus in *2s, 3s, 4s, 5s* or *6s*. Each time *1* is left. I have more than 1. How many? 🟠",
+     "te": "అన్నా, లడ్డూలను *2, 3, 4, 5, 6* చొప్పున సర్దితే ప్రతిసారీ *1* మిగులుతోంది. లడ్డూలు 1 కంటే ఎక్కువే. కనీసం ఎన్ని? 🟠",
+     "b": [
+      "1 left over"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Hide the extra laddu. Now the rest must split exactly by 2, 3, 4, 5 and 6.",
+     "te": "ఆ మిగిలే లడ్డూని పక్కన పెట్టు. మిగతావి 2, 3, 4, 5, 6 తో కచ్చితంగా భాగించబడాలి.",
+     "b": [
+      "hide 1"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So we need a *common multiple*!",
+     "te": "అంటే *ఉమ్మడి గుణిజం* కావాలి!",
+     "b": [
+      "common multiple"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The smallest one is the *LCM* (క.సా.గు): *60*.",
+     "te": "అతి చిన్న ఉమ్మడి గుణిజమే *క.సా.గు* (LCM): *60*.",
+     "b": [
+      "LCM = 60"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Put the hidden laddu back: 60 + 1 = *61*.",
+     "te": "దాచిన లడ్డూని మళ్ళీ కలుపు: 60 + 1 = *61*.",
+     "b": [
+      "60 + 1 = 61"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Remove the leftover, find the LCM, put it back!* 🟠",
+     "te": "ట్రిక్: *మిగిలేది తీయి, క.సా.గు కనుక్కో, మళ్ళీ కలుపు!* 🟠",
+     "b": [
+      "−1, LCM, +1"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "In 2s, 3s and 4s, 1 is left. The smallest number above 1 is…",
+     "o": [
+      "13",
+      "25",
+      "12"
+     ],
+     "a": 0,
+     "re": "Find the smallest number all three share, then think of the extra one.",
+     "q_te": "2, 3, 4 చొప్పున పెడితే 1 మిగులుతుంది. 1 కంటే పెద్ద అతి చిన్న సంఖ్య…",
+     "o_te": [
+      "13",
+      "25",
+      "12"
+     ],
+     "re_te": "మూడింటికీ ఉమ్మడిగా ఉండే అతి చిన్న సంఖ్య చూసి, మిగిలేదాన్ని గుర్తుంచుకో."
+    },
+    {
+     "q": "The LCM of 4 and 6 is…",
+     "o": [
+      "12",
+      "24",
+      "2"
+     ],
+     "a": 0,
+     "re": "List both tables and find the first match.",
+     "q_te": "4, 6 ల క.సా.గు…",
+     "o_te": [
+      "12",
+      "24",
+      "2"
+     ],
+     "re_te": "రెండు ఎక్కాలు రాసి, మొదట కలిసే సంఖ్య చూడు."
+    },
+    {
+     "q": "Why did we hide one laddu first?",
+     "o": [
+      "so the rest divides exactly",
+      "because it was broken",
+      "to make the number even"
+     ],
+     "a": 0,
+     "re": "Think what happens to the leftover.",
+     "q_te": "ముందు ఒక లడ్డూ ఎందుకు పక్కన పెట్టాం?",
+     "o_te": [
+      "మిగతావి కచ్చితంగా భాగించబడాలని",
+      "అది విరిగిపోయిందని",
+      "సంఖ్యను సరి చేయాలని"
+     ],
+     "re_te": "మిగిలే లడ్డూ సంగతి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "The next such number is 121, then 181: keep adding 60. ➕",
+     "te": "తర్వాతి అలాంటి సంఖ్య 121, ఆపై 181: 60 కలుపుతూ వెళ్ళు. ➕",
+     "b": [
+      "+60"
+     ]
+    }
+   ]
+  }
+ ]
+}

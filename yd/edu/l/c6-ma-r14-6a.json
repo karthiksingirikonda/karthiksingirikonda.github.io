@@ -1,0 +1,610 @@
+{
+ "id": "c6-ma-r14-6a",
+ "ls": [
+  {
+   "id": "c6-r14-6a-ma1",
+   "t": "A hexagon has 6 corners – does it have 6 diagonals?",
+   "t_te": "షడ్భుజికి 6 శీర్షాలు – కర్ణాలు కూడా 6 ఏనా?",
+   "kw": "diagonals of a hexagon polygon vertices counting lines class 6 maths geometry",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, a hexagon has *6 corners*. So it has 6 diagonals, right?",
+     "te": "అన్నా, షడ్భుజికి (hexagon) *6 శీర్షాలు*. అంటే కర్ణాలు కూడా 6 కదా?",
+     "b": [
+      "6 corners"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *diagonal* (కర్ణం) joins two corners that are *not* neighbours. Stand at one corner and count.",
+     "te": "*కర్ణం* (diagonal) అంటే పక్కపక్కన *లేని* రెండు శీర్షాలను కలిపే రేఖాఖండం. ఒక శీర్షం దగ్గర నిలబడి లెక్కపెట్టు.",
+     "b": [
+      "not neighbours"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Out of 6 corners, leave out *itself* and its *2 neighbours*. So *3* diagonals start here.",
+     "te": "6 శీర్షాల్లో *తనను*, *2 పక్క శీర్షాలను* వదిలెయ్. అంటే ఇక్కడి నుంచి *3* కర్ణాలు.",
+     "b": [
+      "6 − 3 = 3"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "6 corners, 3 each: *18* diagonals!",
+     "te": "6 శీర్షాలు, ఒక్కోదానికి 3: *18* కర్ణాలు!",
+     "b": [
+      "6 × 3 = 18 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Careful. Each diagonal has *two ends*, so we counted it twice. 18 ÷ 2 = *9*.",
+     "te": "జాగ్రత్త. ప్రతి కర్ణానికి *రెండు చివర్లు*, కాబట్టి రెండుసార్లు లెక్కపెట్టాం. 18 ÷ 2 = *9*.",
+     "b": [
+      "18 ÷ 2 = 9"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One corner first, then all corners, then halve!* ✂️",
+     "te": "ట్రిక్: *ముందు ఒక శీర్షం, తర్వాత అన్నీ, చివర సగం!* ✂️",
+     "b": [
+      "count, × , ÷ 2"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "How many diagonals does a pentagon (5 corners) have?",
+     "o": [
+      "5",
+      "10",
+      "2"
+     ],
+     "a": 0,
+     "re": "Start at one corner and leave out the ones you cannot join.",
+     "q_te": "పంచభుజికి (5 శీర్షాలు) ఎన్ని కర్ణాలు?",
+     "o_te": [
+      "5",
+      "10",
+      "2"
+     ],
+     "re_te": "ఒక శీర్షంతో మొదలుపెట్టి, కలపకూడని వాటిని వదిలెయ్."
+    },
+    {
+     "q": "From one corner of an 8-sided shape, how many diagonals start?",
+     "o": [
+      "5",
+      "8",
+      "7"
+     ],
+     "a": 0,
+     "re": "Which corners can this one not join by a diagonal?",
+     "q_te": "8 భుజాల ఆకారంలో ఒక శీర్షం నుంచి ఎన్ని కర్ణాలు మొదలవుతాయి?",
+     "o_te": [
+      "5",
+      "8",
+      "7"
+     ],
+     "re_te": "ఈ శీర్షం ఏ శీర్షాలతో కర్ణం గీయలేదు?"
+    },
+    {
+     "q": "Why do we halve at the end?",
+     "o": [
+      "each diagonal was counted twice",
+      "half the lines are sides",
+      "a hexagon has two halves"
+     ],
+     "a": 0,
+     "re": "Think about the two ends of one line.",
+     "q_te": "చివర్లో సగం ఎందుకు చేస్తాం?",
+     "o_te": [
+      "ప్రతి కర్ణం రెండుసార్లు లెక్కకొచ్చింది",
+      "సగం రేఖలు భుజాలు",
+      "షడ్భుజికి రెండు సగాలు ఉంటాయి"
+     ],
+     "re_te": "ఒక రేఖకు ఉన్న రెండు చివర్ల గురించి ఆలోచించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A *triangle* has no diagonal at all: every corner is a neighbour of the other two. 🔺",
+     "te": "*త్రిభుజానికి* అసలు కర్ణమే లేదు: ప్రతి శీర్షం మిగతా రెండింటికీ పక్కదే. 🔺",
+     "b": [
+      "triangle: 0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-ma2",
+   "t": "1, 7, 19 dots in hexagons – add them up. What appears?",
+   "t_te": "షడ్భుజి చుక్కలు 1, 7, 19 – కూడితే ఏం కనిపిస్తుంది?",
+   "kw": "hexagonal number pattern dots cubes patterns in mathematics class 6 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I put *1* dot, then a ring of *6* round it, then a ring of *12*. 🔵",
+     "te": "అన్నా, *1* చుక్క పెట్టి, దాని చుట్టూ *6* చుక్కల వలయం, ఆపై *12* చుక్కల వలయం పెట్టాను. 🔵",
+     "b": [
+      "1, +6, +12"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So your hexagons have *1*, *7* and *19* dots. The next ring has 18, giving *37*.",
+     "te": "అంటే నీ షడ్భుజుల్లో *1*, *7*, *19* చుక్కలు. తర్వాతి వలయంలో 18, మొత్తం *37*.",
+     "b": [
+      "1, 7, 19, 37"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Just bigger and bigger numbers.",
+     "te": "సంఖ్యలు పెరుగుతూ పోతున్నాయి, అంతే."
+    },
+    {
+     "w": "b",
+     "en": "Add them as you go: 1, then 1 + 7 = *8*, then 8 + 19 = *27*, then 27 + 37 = *64*.",
+     "te": "కూడుతూ వెళ్ళు: 1, తర్వాత 1 + 7 = *8*, 8 + 19 = *27*, 27 + 37 = *64*.",
+     "b": [
+      "1, 8, 27, 64"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "These are *cubes* (ఘనాలు): 1×1×1, 2×2×2, 3×3×3, 4×4×4!",
+     "te": "ఇవి *ఘన సంఖ్యలు* (cube numbers): 1×1×1, 2×2×2, 3×3×3, 4×4×4!",
+     "b": [
+      "8 = 2×2×2",
+      "27 = 3×3×3"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *A dull list? Add as you go and look again!* 🔎",
+     "te": "ట్రిక్: *జాబితాలో ఏమీ కనిపించలేదా? కూడుతూ మళ్ళీ చూడు!* 🔎",
+     "b": [
+      "add as you go"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "1 + 7 + 19 = ?",
+     "o": [
+      "27",
+      "26",
+      "37"
+     ],
+     "a": 0,
+     "re": "Add two numbers first, then the third.",
+     "q_te": "1 + 7 + 19 = ?",
+     "o_te": [
+      "27",
+      "26",
+      "37"
+     ],
+     "re_te": "ముందు రెండు కూడి, తర్వాత మూడోది కూడు."
+    },
+    {
+     "q": "The rings have 6, 12, 18 dots. The ring after 18 has…",
+     "o": [
+      "24",
+      "20",
+      "36"
+     ],
+     "a": 0,
+     "re": "See how much each ring grows.",
+     "q_te": "వలయాల్లో 6, 12, 18 చుక్కలు. 18 తర్వాతి వలయంలో…",
+     "o_te": [
+      "24",
+      "20",
+      "36"
+     ],
+     "re_te": "ప్రతి వలయం ఎంత పెరుగుతోందో చూడు."
+    },
+    {
+     "q": "The first five of these hexagon numbers add up to…",
+     "o": [
+      "5 × 5 × 5",
+      "5 × 5",
+      "6 × 5"
+     ],
+     "a": 0,
+     "re": "Follow the pattern of the totals one step further.",
+     "q_te": "ఇలాంటి మొదటి ఐదు షడ్భుజి సంఖ్యల మొత్తం…",
+     "o_te": [
+      "5 × 5 × 5",
+      "5 × 5",
+      "6 × 5"
+     ],
+     "re_te": "మొత్తాల వరుసను ఇంకో అడుగు ముందుకు తీసుకెళ్ళు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Stack small blocks into a big cube and peel one layer at a time: seen from a corner, each layer looks like a hexagon. 🧊",
+     "te": "చిన్న దిమ్మెలతో పెద్ద ఘనం కట్టి ఒక్కో పొర తీస్తే, మూల నుంచి చూసినప్పుడు ప్రతి పొర షడ్భుజిలా కనిపిస్తుంది. 🧊",
+     "b": [
+      "cube → layers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-ma3",
+   "t": "Turn a square round – how many times does it look the same?",
+   "t_te": "చతురస్రాన్ని ఒక పూర్తి చుట్టు తిప్పితే ఎన్నిసార్లు అలాగే కనిపిస్తుంది?",
+   "kw": "rotational symmetry square rectangle triangle turn order class 6 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I turned a paper square one full round. It looked the same only at the *end*.",
+     "te": "అన్నా, కాగితం చతురస్రాన్ని ఒక పూర్తి చుట్టు తిప్పాను. *చివర్లోనే* మొదటిలా కనిపించింది.",
+     "b": [
+      "1 time ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Go slowly. Stop at a *quarter turn*, 90°. Can you tell that it moved?",
+     "te": "మెల్లగా తిప్పు. *పావు చుట్టు*, అంటే 90° దగ్గర ఆగు. అది కదిలిందని చెప్పగలవా?",
+     "b": [
+      "90°"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "No! Same again at 180°, 270° and 360°. *4* times!",
+     "te": "లేదు! 180°, 270°, 360° దగ్గర కూడా అలాగే ఉంది. *4* సార్లు!",
+     "b": [
+      "90 180 270 360"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "This is *rotational symmetry* (భ్రమణ సౌష్ఠవం). A square has *order 4*.",
+     "te": "దీన్నే *భ్రమణ సౌష్ఠవం* (rotational symmetry) అంటారు. చతురస్రానికి దాని *క్రమం 4*.",
+     "b": [
+      "order 4"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A long *rectangle* looks the same only at 180° and 360°: *order 2*.",
+     "te": "పొడవాటి *దీర్ఘచతురస్రం* 180°, 360° దగ్గర మాత్రమే అలాగే కనిపిస్తుంది: *క్రమం 2*.",
+     "b": [
+      "rectangle: 2"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Mark one corner with a dot and turn slowly!* 🔄",
+     "te": "ట్రిక్: *ఒక మూలకు చుక్క పెట్టి మెల్లగా తిప్పు!* 🔄",
+     "b": [
+      "dot + turn"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A triangle with all sides equal looks the same how many times in one full turn?",
+     "o": [
+      "3",
+      "1",
+      "6"
+     ],
+     "a": 0,
+     "re": "Think how many corners can take the top place.",
+     "q_te": "మూడు భుజాలూ సమానమైన త్రిభుజం ఒక పూర్తి చుట్టులో ఎన్నిసార్లు అలాగే కనిపిస్తుంది?",
+     "o_te": [
+      "3",
+      "1",
+      "6"
+     ],
+     "re_te": "పైన ఉండే స్థానంలోకి ఎన్ని మూలలు రాగలవో ఆలోచించు."
+    },
+    {
+     "q": "The smallest turn that leaves a square looking the same is…",
+     "o": [
+      "90°",
+      "45°",
+      "180°"
+     ],
+     "a": 0,
+     "re": "Share a full turn among its matching positions.",
+     "q_te": "చతురస్రం మళ్ళీ అలాగే కనిపించే అతి చిన్న తిప్పు…",
+     "o_te": [
+      "90°",
+      "45°",
+      "180°"
+     ],
+     "re_te": "పూర్తి చుట్టును ఒకేలా కనిపించే స్థానాల మధ్య పంచు."
+    },
+    {
+     "q": "A long rectangle turned by 90° looks…",
+     "o": [
+      "different: it now stands tall",
+      "exactly the same",
+      "like a square"
+     ],
+     "a": 0,
+     "re": "Picture a school notebook turned a quarter.",
+     "q_te": "పొడవాటి దీర్ఘచతురస్రాన్ని 90° తిప్పితే…",
+     "o_te": [
+      "వేరుగా: నిలువుగా అవుతుంది",
+      "అచ్చం అలాగే ఉంటుంది",
+      "చతురస్రంలా అవుతుంది"
+     ],
+     "re_te": "నోట్ పుస్తకాన్ని పావు చుట్టు తిప్పినట్టు ఊహించు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Look at a ceiling fan with 3 blades when it is *off*: it has order 3. 🌀",
+     "te": "*ఆగి ఉన్న* 3 రెక్కల సీలింగ్ ఫ్యాన్ చూడు: దాని క్రమం 3. 🌀",
+     "b": [
+      "fan: 3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-ma4",
+   "t": "8 and 15 are not prime – so why do they share nothing?",
+   "t_te": "8, 15 ప్రధాన సంఖ్యలు కావు – అయినా వాటికి ఉమ్మడి కారణాంకం ఎందుకు లేదు?",
+   "kw": "co-prime numbers common factor 8 and 15 prime time class 6 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, only *prime* numbers can have no common factor. 8 and 15 are not prime, so they must share one!",
+     "te": "అన్నా, *ప్రధాన సంఖ్యలకే* ఉమ్మడి కారణాంకం ఉండదు. 8, 15 ప్రధానం కావు, కాబట్టి ఏదో ఒకటి ఉమ్మడిగా ఉంటుంది!",
+     "b": [
+      "8 and 15"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "List the *factors* (కారణాంకాలు). 8: 1, 2, 4, 8. 15: 1, 3, 5, 15.",
+     "te": "*కారణాంకాలు* (factors) రాద్దాం. 8: 1, 2, 4, 8. 15: 1, 3, 5, 15.",
+     "b": [
+      "8: 1 2 4 8",
+      "15: 1 3 5 15"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "Only *1* is in both lists!",
+     "te": "రెండు జాబితాల్లోనూ ఉన్నది *1* మాత్రమే!",
+     "b": [
+      "common: 1"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Such a pair is called *co-prime* (పరస్పర ప్రధాన సంఖ్యలు). Each number alone need not be prime.",
+     "te": "ఇలాంటి జతను *పరస్పర ప్రధాన సంఖ్యలు* (co-primes) అంటారు. విడివిడిగా అవి ప్రధానం కానక్కర్లేదు.",
+     "b": [
+      "co-prime"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Prime is about *one* number. Co-prime is about a *pair*.",
+     "te": "ప్రధానం అనేది *ఒక* సంఖ్య గురించి. పరస్పర ప్రధానం అనేది *జత* గురించి.",
+     "b": [
+      "one vs pair"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Break both into primes; no match means co-prime!* 🧩",
+     "te": "ట్రిక్: *రెండింటినీ ప్రధాన కారణాంకాలుగా విడగొట్టు; కలిసేది లేకపోతే పరస్పర ప్రధానం!* 🧩",
+     "b": [
+      "no match"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Which pair is co-prime?",
+     "o": [
+      "9 and 16",
+      "6 and 9",
+      "14 and 21"
+     ],
+     "a": 0,
+     "re": "Look for a number above 1 that divides both.",
+     "q_te": "ఏ జత పరస్పర ప్రధానం?",
+     "o_te": [
+      "9, 16",
+      "6, 9",
+      "14, 21"
+     ],
+     "re_te": "రెండింటినీ భాగించే 1 కంటే పెద్ద సంఖ్య ఉందో చూడు."
+    },
+    {
+     "q": "Two numbers that come one after the other, like 20 and 21, are…",
+     "o": [
+      "always co-prime",
+      "never co-prime",
+      "always both prime"
+     ],
+     "a": 0,
+     "re": "Can a number bigger than 1 divide two neighbours?",
+     "q_te": "20, 21 లాంటి వరుస సంఖ్యలు…",
+     "o_te": [
+      "ఎప్పుడూ పరస్పర ప్రధానమే",
+      "ఎప్పుడూ పరస్పర ప్రధానం కావు",
+      "ఎప్పుడూ రెండూ ప్రధానమే"
+     ],
+     "re_te": "పక్కపక్క సంఖ్యల రెండింటినీ 1 కంటే పెద్ద సంఖ్య భాగించగలదా?"
+    },
+    {
+     "q": "The HCF of two co-prime numbers is…",
+     "o": [
+      "1",
+      "0",
+      "their product"
+     ],
+     "a": 0,
+     "re": "Recall what the two lists had in common.",
+     "q_te": "రెండు పరస్పర ప్రధాన సంఖ్యల గ.సా.భా (HCF)…",
+     "o_te": [
+      "1",
+      "0",
+      "వాటి లబ్ధం"
+     ],
+     "re_te": "రెండు జాబితాల్లో ఉమ్మడిగా ఏముందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Gear wheels with co-prime numbers of teeth take turns: every tooth meets every tooth of the other wheel. ⚙️",
+     "te": "పళ్ళ సంఖ్యలు పరస్పర ప్రధానంగా ఉన్న గేరు చక్రాల్లో, ప్రతి పన్ను అవతలి చక్రంలోని ప్రతి పన్నునూ కలుస్తుంది. ⚙️",
+     "b": [
+      "gears ⚙️"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-ma5",
+   "t": "3 m from the tree, 4 m from the well – how many places fit?",
+   "t_te": "చెట్టు నుంచి 3 మీ., బావి నుంచి 4 మీ. – అలాంటి చోట్లు ఎన్ని?",
+   "kw": "circle compass construction two distances treasure points class 6 maths",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, a game clue says: the toy is *3 m* from the tree. So I know the spot!",
+     "te": "అన్నా, ఆటలో క్లూ: బొమ్మ చెట్టు నుంచి *3 మీటర్ల* దూరంలో ఉంది. చోటు తెలిసిపోయింది!",
+     "b": [
+      "tree: 3 m"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Only one spot? All points 3 m from the tree make a whole *circle* (వృత్తం).",
+     "te": "ఒక్క చోటేనా? చెట్టు నుంచి 3 మీటర్ల దూరంలో ఉన్న బిందువులన్నీ కలిస్తే ఒక *వృత్తం* (circle).",
+     "b": [
+      "circle, radius 3"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Second clue: *4 m* from the well. The tree and the well are *5 m* apart. Draw another circle.",
+     "te": "రెండో క్లూ: బావి నుంచి *4 మీ.* చెట్టుకు, బావికి మధ్య *5 మీ.* ఇంకో వృత్తం గీయి.",
+     "b": [
+      "well: 4 m",
+      "tree–well 5 m"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "The two circles cross at *2* places!",
+     "te": "రెండు వృత్తాలు *2* చోట్ల ఖండించుకుంటున్నాయి!",
+     "b": [
+      "2 points"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "So there are two spots. On paper, use a *compass* (వృత్తలేఖిని) with *1 cm* for each metre.",
+     "te": "కాబట్టి రెండు చోట్లు. కాగితంపై ఒక్కో మీటరుకు *1 సెం.మీ.* తీసుకుని *వృత్తలేఖిని* (compass) వాడు.",
+     "b": [
+      "1 cm = 1 m"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *One distance gives a circle; two circles give the spots!* 🎯",
+     "te": "ట్రిక్: *ఒక దూరం ఒక వృత్తం; రెండు వృత్తాలు చోట్లు చూపిస్తాయి!* 🎯",
+     "b": [
+      "distance → circle"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "All points 5 cm from a dot make…",
+     "o": [
+      "a circle",
+      "a square",
+      "one straight line"
+     ],
+     "a": 0,
+     "re": "Mark many such points all around and look.",
+     "q_te": "ఒక చుక్క నుంచి 5 సెం.మీ. దూరంలోని బిందువులన్నీ కలిస్తే…",
+     "o_te": [
+      "వృత్తం",
+      "చతురస్రం",
+      "ఒక సరళరేఖ"
+     ],
+     "re_te": "చుట్టూ అలాంటి బిందువులు చాలా పెట్టి చూడు."
+    },
+    {
+     "q": "Dots A and B are 5 cm apart. Points 2 cm from A and also 2 cm from B number…",
+     "o": [
+      "0",
+      "2",
+      "1"
+     ],
+     "a": 0,
+     "re": "Can the two small circles reach each other?",
+     "q_te": "A, B చుక్కల మధ్య 5 సెం.మీ. A నుంచి 2 సెం.మీ., B నుంచి కూడా 2 సెం.మీ. ఉండే బిందువులు…",
+     "o_te": [
+      "0",
+      "2",
+      "1"
+     ],
+     "re_te": "రెండు చిన్న వృత్తాలు ఒకదాన్నొకటి అందుకోగలవా?"
+    },
+    {
+     "q": "Dots A and B are 5 cm apart. Points 2 cm from A and 3 cm from B number…",
+     "o": [
+      "1",
+      "2",
+      "0"
+     ],
+     "a": 0,
+     "re": "Add the two distances and compare with the gap.",
+     "q_te": "A, B మధ్య 5 సెం.మీ. A నుంచి 2 సెం.మీ., B నుంచి 3 సెం.మీ. ఉండే బిందువులు…",
+     "o_te": [
+      "1",
+      "2",
+      "0"
+     ],
+     "re_te": "రెండు దూరాలు కూడి, మధ్య దూరంతో పోల్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Your phone's location finder also works from distances, measured to several satellites. 🛰️",
+     "te": "ఫోన్‌లో లొకేషన్ కనుక్కోవడం కూడా దూరాలతోనే: చాలా ఉపగ్రహాల నుంచి కొలుస్తుంది. 🛰️",
+     "b": [
+      "satellites 🛰️"
+     ]
+    }
+   ]
+  }
+ ]
+}

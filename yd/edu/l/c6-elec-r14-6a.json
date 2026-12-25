@@ -1,0 +1,607 @@
+{
+ "id": "c6-elec-r14-6a",
+ "ls": [
+  {
+   "id": "c6-r14-6a-elec1",
+   "t": "Open the washing machine lid – why does it stop?",
+   "t_te": "వాషింగ్ మెషీన్ మూత తీస్తే ఎందుకు ఆగిపోతుంది?",
+   "kw": "washing machine lid switch safety circuit break how things work class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, Amma opened the lid and the spinning *stopped*. Is the machine shy? 😄",
+     "te": "అన్నా, అమ్మ మూత తీయగానే తిరగడం *ఆగిపోయింది*. మెషీన్‌కి సిగ్గా? 😄",
+     "b": [
+      "lid open → stop"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Many machines have a small *switch* under the lid. A closed lid presses it.",
+     "te": "చాలా మెషీన్లలో మూత కింద చిన్న *స్విచ్* ఉంటుంది. మూత వేస్తే అది నొక్కుకుంటుంది.",
+     "b": [
+      "lid presses switch"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Pressed, the *circuit* (వలయం) is complete and current can flow. Lift the lid and there is a *gap*.",
+     "te": "నొక్కినప్పుడు *వలయం* (circuit) పూర్తవుతుంది, కరెంటు ప్రవహిస్తుంది. మూత ఎత్తితే మధ్యలో *ఖాళీ* వస్తుంది.",
+     "b": [
+      "closed → flows",
+      "open → gap"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And no current means the drum gets no push.",
+     "te": "కరెంటు లేకపోతే డ్రమ్‌ను తిప్పేది లేదు."
+    },
+    {
+     "w": "b",
+     "en": "Right. It keeps hands away from a fast drum. You only *look*: a *grown-up* handles the lid and the machine.",
+     "te": "సరిగ్గా. వేగంగా తిరిగే డ్రమ్‌కి చేతులు దూరంగా ఉంచడానికే ఇది. నువ్వు *చూడటం మాత్రమే*: మూత, మెషీన్ *పెద్దవాళ్ళే* పట్టుకుంటారు.",
+     "b": [
+      "safety switch 🛡️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Lid down, path closed; lid up, path broken!* 🔌",
+     "te": "ట్రిక్: *మూత మూస్తే దారి కలుస్తుంది, తీస్తే తెగుతుంది!* 🔌",
+     "b": [
+      "down = on"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What happens to the circuit when the lid is lifted?",
+     "o": [
+      "it gets a gap",
+      "it becomes shorter",
+      "it gets more current"
+     ],
+     "a": 0,
+     "re": "Think what the lid was pushing on.",
+     "q_te": "మూత ఎత్తితే వలయానికి ఏమవుతుంది?",
+     "o_te": [
+      "మధ్యలో ఖాళీ వస్తుంది",
+      "పొట్టిగా అవుతుంది",
+      "ఎక్కువ కరెంటు వస్తుంది"
+     ],
+     "re_te": "మూత దేన్ని నొక్కుతోందో ఆలోచించు."
+    },
+    {
+     "q": "Why is that switch there?",
+     "o": [
+      "to keep hands safe",
+      "to save soap",
+      "to dry the lid"
+     ],
+     "a": 0,
+     "re": "Think what is moving fast inside.",
+     "q_te": "ఆ స్విచ్ ఎందుకు ఉంది?",
+     "o_te": [
+      "చేతులను కాపాడటానికి",
+      "సబ్బు ఆదా చేయడానికి",
+      "మూత ఆరబెట్టడానికి"
+     ],
+     "re_te": "లోపల వేగంగా కదిలేది ఏమిటో ఆలోచించు."
+    },
+    {
+     "q": "Current flows only when the path is…",
+     "o": [
+      "complete",
+      "broken",
+      "wet"
+     ],
+     "a": 0,
+     "re": "Compare the two cases: lid shut and lid open.",
+     "q_te": "కరెంటు ప్రవహించాలంటే దారి…",
+     "o_te": [
+      "పూర్తిగా ఉండాలి",
+      "తెగి ఉండాలి",
+      "తడిగా ఉండాలి"
+     ],
+     "re_te": "మూత వేసినప్పుడు, తీసినప్పుడు ఏమైందో పోల్చు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A *microwave oven* also has door switches: open the door and it stops cooking. 🚪",
+     "te": "*మైక్రోవేవ్ ఓవెన్* తలుపుకీ స్విచ్‌లు ఉంటాయి: తలుపు తీయగానే వంట ఆగుతుంది. 🚪",
+     "b": [
+      "door switch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-elec2",
+   "t": "How does a door alarm know the door opened?",
+   "t_te": "తలుపు తెరిచారని అలారంకి ఎలా తెలుస్తుంది?",
+   "kw": "door alarm magnet reed switch sensor shop door beep how things work class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the shop door goes *beep* when it opens. Is someone watching? 👀",
+     "te": "అన్నా, షాపు తలుపు తెరవగానే *బీప్* అంటుంది. ఎవరైనా చూస్తున్నారా? 👀",
+     "b": [
+      "door → beep"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Often it is just two small boxes. One on the door holds a *magnet* (అయస్కాంతం).",
+     "te": "చాలాసార్లు అవి రెండు చిన్న పెట్టెలే. తలుపు మీది పెట్టెలో *అయస్కాంతం* (magnet) ఉంటుంది.",
+     "b": [
+      "door: magnet 🧲"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The one on the frame holds two thin metal strips: a *reed switch*.",
+     "te": "చట్రం మీది పెట్టెలో రెండు సన్నని లోహపు రేకులు ఉంటాయి: అదే *రీడ్ స్విచ్* (reed switch).",
+     "b": [
+      "frame: reed switch"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Door shut: the magnet is near and pulls the strips *together*. Door open: it moves away and they spring *apart*.",
+     "te": "తలుపు మూసి ఉంటే అయస్కాంతం దగ్గరగా ఉండి రేకులను *కలిపి* ఉంచుతుంది. తెరిస్తే దూరమై, రేకులు *విడిపోతాయి*.",
+     "b": [
+      "near: touch",
+      "far: apart"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So the alarm notices the broken path and beeps! Only look; a *grown-up* handles the boxes.",
+     "te": "అంటే దారి తెగినట్టు గమనించి అలారం మోగుతుంది! చూడటం మాత్రమే; ఆ పెట్టెలు *పెద్దవాళ్ళే* ముట్టుకోవాలి."
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Magnet goes, strips part, box shouts!* 🔔",
+     "te": "ట్రిక్: *అయస్కాంతం వెళ్తే రేకులు విడిపోతాయి, పెట్టె అరుస్తుంది!* 🔔",
+     "b": [
+      "magnet away"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "What is on the moving door?",
+     "o": [
+      "a magnet",
+      "a camera",
+      "a bulb"
+     ],
+     "a": 0,
+     "re": "It must work on the strips without touching them.",
+     "q_te": "కదిలే తలుపు మీద ఉండేది…",
+     "o_te": [
+      "అయస్కాంతం",
+      "కెమెరా",
+      "బల్బు"
+     ],
+     "re_te": "తాకకుండానే రేకులపై పని చేయగలగాలి."
+    },
+    {
+     "q": "When the door opens, the two strips…",
+     "o": [
+      "move apart",
+      "stick harder",
+      "melt"
+     ],
+     "a": 0,
+     "re": "Think what happens to a pull when its source goes far.",
+     "q_te": "తలుపు తెరిస్తే రెండు రేకులు…",
+     "o_te": [
+      "విడిపోతాయి",
+      "ఇంకా గట్టిగా అతుక్కుంటాయి",
+      "కరిగిపోతాయి"
+     ],
+     "re_te": "లాగేది దూరమైతే లాగుడుకు ఏమవుతుందో ఆలోచించు."
+    },
+    {
+     "q": "A reed switch is worked by…",
+     "o": [
+      "magnetism",
+      "sunlight",
+      "water"
+     ],
+     "a": 0,
+     "re": "Recall what was hidden in the first box.",
+     "q_te": "రీడ్ స్విచ్‌ను పనిచేయించేది…",
+     "o_te": [
+      "అయస్కాంత శక్తి",
+      "సూర్యకాంతి",
+      "నీరు"
+     ],
+     "re_te": "మొదటి పెట్టెలో ఏం దాగి ఉందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Some bicycle speed meters use the same idea: a magnet on the wheel passes the switch once every turn. 🚲",
+     "te": "కొన్ని సైకిల్ స్పీడ్ మీటర్లదీ ఇదే ఐడియా: చక్రం మీది అయస్కాంతం ప్రతి చుట్టుకు ఒకసారి స్విచ్‌ను దాటుతుంది. 🚲",
+     "b": [
+      "1 turn = 1 click"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-elec3",
+   "t": "A circuit drawing anyone in the world can read – how?",
+   "t_te": "ప్రపంచంలో ఎవరైనా చదవగలిగే వలయం బొమ్మ – ఎలా?",
+   "kw": "circuit diagram symbols cell bulb switch wire electricity class 6 electronics",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, I drew a cell, a bulb and wires. It took so long and looks like a potato! 🥔",
+     "te": "అన్నా, సెల్, బల్బు, వైర్లు గీశాను. చాలాసేపు పట్టింది, చూస్తే బంగాళదుంపలా ఉంది! 🥔",
+     "b": [
+      "real drawing: slow"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Engineers use *symbols* (గుర్తులు). A *cell*: one *long thin* line and one *short thick* line. The long one is *+*.",
+     "te": "ఇంజనీర్లు *గుర్తులు* (symbols) వాడతారు. *సెల్*: ఒక *పొడవైన సన్న* గీత, ఒక *పొట్టి లావు* గీత. పొడవుది *+*.",
+     "b": [
+      "cell: long + / short −"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *bulb* is a circle with a cross inside. A *wire* is a straight line.",
+     "te": "*బల్బు*: లోపల క్రాస్ ఉన్న వృత్తం. *వైరు*: తిన్నని గీత.",
+     "b": [
+      "bulb ⊗   wire ——"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A *switch*: two dots and a little arm. Arm up means *open*, arm down means *closed*.",
+     "te": "*స్విచ్*: రెండు చుక్కలు, ఒక చిన్న చేయి. చేయి పైకి ఉంటే *తెరిచి* (open), కిందకి ఉంటే *మూసి* (closed) ఉన్నట్టు.",
+     "b": [
+      "arm up = open"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So a child in another country can read my drawing too!",
+     "te": "అయితే వేరే దేశంలోని పిల్లలు కూడా నా బొమ్మ చదవగలరు!"
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Long line is plus, short line is minus!* ➕",
+     "te": "ట్రిక్: *పొడవు గీత ప్లస్, పొట్టి గీత మైనస్!* ➕",
+     "b": [
+      "long +"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "A circle with a cross inside means…",
+     "o": [
+      "a bulb",
+      "a cell",
+      "a switch"
+     ],
+     "a": 0,
+     "re": "Go back over the three parts and match each with its sign.",
+     "q_te": "లోపల క్రాస్ ఉన్న వృత్తం అంటే…",
+     "o_te": [
+      "బల్బు",
+      "సెల్",
+      "స్విచ్"
+     ],
+     "re_te": "మూడు భాగాలను, వాటి గుర్తులను ఒక్కొక్కటిగా మళ్ళీ చూడు."
+    },
+    {
+     "q": "In the cell symbol, the long thin line is…",
+     "o": [
+      "the + end",
+      "the − end",
+      "the switch"
+     ],
+     "a": 0,
+     "re": "Say the trick about the two lines.",
+     "q_te": "సెల్ గుర్తులో పొడవైన సన్న గీత…",
+     "o_te": [
+      "+ కొన",
+      "− కొన",
+      "స్విచ్"
+     ],
+     "re_te": "రెండు గీతల ట్రిక్ గుర్తు చేసుకో."
+    },
+    {
+     "q": "A switch drawn with its arm lifted means the bulb will…",
+     "o": [
+      "stay off",
+      "glow",
+      "blink"
+     ],
+     "a": 0,
+     "re": "Look for a gap in the path.",
+     "q_te": "చేయి పైకెత్తిన స్విచ్ గీస్తే బల్బు…",
+     "o_te": [
+      "వెలగదు",
+      "వెలుగుతుంది",
+      "మిణుకుమంటుంది"
+     ],
+     "re_te": "దారిలో ఖాళీ ఉందో చూడు."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Several cells joined together make a *battery*. Its symbol repeats the long and short lines. 🔋",
+     "te": "కొన్ని సెల్స్ కలిపితే *బ్యాటరీ*. దాని గుర్తులో పొడవు, పొట్టి గీతలు మళ్ళీ మళ్ళీ వస్తాయి. 🔋",
+     "b": [
+      "battery = many cells"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-elec4",
+   "t": "Flour in a bowl – why does the shop scale not count the bowl?",
+   "t_te": "గిన్నెలో పిండి – షాపు తూకం గిన్నెను ఎందుకు లెక్కపెట్టదు?",
+   "kw": "digital weighing scale tare zero button container weight net weight class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, the shopkeeper put an empty bowl on the scale and the number became *0*. Is the bowl weightless? 🥣",
+     "te": "అన్నా, షాపు అంకుల్ ఖాళీ గిన్నె తూకం మీద పెట్టి అంకెను *0* చేశారు. గిన్నెకి బరువే లేదా? 🥣",
+     "b": [
+      "bowl → 0 ?"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The bowl has weight. He pressed the *tare* button: the scale remembers that weight.",
+     "te": "గిన్నెకి బరువు ఉంది. ఆయన *టేర్* (tare) బటన్ నొక్కారు: తూకం ఆ బరువును గుర్తుపెట్టుకుంటుంది.",
+     "b": [
+      "tare = remember"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Say the bowl is *200 g*. With flour the total is *700 g*.",
+     "te": "గిన్నె *200 గ్రా.* అనుకో. పిండితో కలిపి మొత్తం *700 గ్రా.*",
+     "b": [
+      "bowl 200 g",
+      "total 700 g"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "The scale subtracts: 700 − 200 = *500 g*. It shows only the flour.",
+     "te": "తూకం తీసేస్తుంది: 700 − 200 = *500 గ్రా.* పిండి బరువు మాత్రమే చూపిస్తుంది.",
+     "b": [
+      "700 − 200 = 500 g"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "So we pay for flour, not for the bowl!",
+     "te": "అంటే మనం డబ్బు కట్టేది పిండికే, గిన్నెకి కాదు!"
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Zero with the empty bowl, then fill!* ⚖️",
+     "te": "ట్రిక్: *ఖాళీ గిన్నెతో సున్నా చేయి, తర్వాత నింపు!* ⚖️",
+     "b": [
+      "zero, then fill"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Bowl 150 g, total 450 g. After tare, the screen shows…",
+     "o": [
+      "300 g",
+      "450 g",
+      "600 g"
+     ],
+     "a": 0,
+     "re": "Remove the container's share from the whole.",
+     "q_te": "గిన్నె 150 గ్రా., మొత్తం 450 గ్రా. టేర్ చేస్తే తెరపై…",
+     "o_te": [
+      "300 గ్రా.",
+      "450 గ్రా.",
+      "600 గ్రా."
+     ],
+     "re_te": "మొత్తంలోంచి గిన్నె వాటా తీసేయి."
+    },
+    {
+     "q": "What does the tare button do?",
+     "o": [
+      "sets the reading to zero",
+      "makes the bowl lighter",
+      "adds 100 g"
+     ],
+     "a": 0,
+     "re": "Did anything happen to the bowl, or only to the screen?",
+     "q_te": "టేర్ బటన్ ఏం చేస్తుంది?",
+     "o_te": [
+      "రీడింగ్‌ను సున్నా చేస్తుంది",
+      "గిన్నెను తేలిక చేస్తుంది",
+      "100 గ్రా. కలుపుతుంది"
+     ],
+     "re_te": "మార్పు గిన్నెలో వచ్చిందా, తెర మీది అంకెలో వచ్చిందా?"
+    },
+    {
+     "q": "The weight of the thing alone, without its box, is the…",
+     "o": [
+      "net weight",
+      "gross weight",
+      "box weight"
+     ],
+     "a": 0,
+     "re": "Read packet labels: which word means only what is inside?",
+     "q_te": "డబ్బా లేకుండా వస్తువు బరువు…",
+     "o_te": [
+      "నికర బరువు (net)",
+      "స్థూల బరువు (gross)",
+      "డబ్బా బరువు"
+     ],
+     "re_te": "ప్యాకెట్ లేబుల్ చూడు: లోపలి సరుకుకే వాడే పదం ఏది?"
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "A food packet's *net weight* is the food only; *gross weight* includes the packing. 🏷️",
+     "te": "ఆహార ప్యాకెట్ మీది *net weight* సరుకు మాత్రమే; *gross weight* లో ప్యాకింగ్ కూడా ఉంటుంది. 🏷️",
+     "b": [
+      "net vs gross"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6-r14-6a-elec5",
+   "t": "Sound comes only when you bend the earphone wire – why?",
+   "t_te": "ఇయర్‌ఫోన్ వైరు వంచితేనే శబ్దం వస్తుంది – ఎందుకు?",
+   "kw": "earphone cable broken wire inside loose connection open circuit fault finding how things work class 6",
+   "steps": [
+    {
+     "w": "g",
+     "en": "Anna, my earphone plays only when Nanna holds the wire *bent like this*. Is it moody? 🎧",
+     "te": "అన్నా, నాన్న వైరు *ఇలా వంచి* పట్టుకుంటేనే నా ఇయర్‌ఫోన్ పాడుతోంది. దానికి మూడ్ ఉందా? 🎧",
+     "b": [
+      "bend → sound"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Inside the soft cover are very thin metal wires. Current carries the song through them.",
+     "te": "మెత్తని తొడుగు లోపల చాలా సన్నని లోహపు తీగలు ఉంటాయి. వాటిలో వెళ్ళే కరెంటే పాటను మోసుకొస్తుంది.",
+     "b": [
+      "thin wires inside"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "Bending again and again can *break* a wire inside, while the cover still looks fine.",
+     "te": "మళ్ళీ మళ్ళీ వంచితే లోపలి తీగ *తెగిపోవచ్చు*, పైన తొడుగు మాత్రం బాగానే కనిపిస్తుంది.",
+     "b": [
+      "hidden break ✂️"
+     ]
+    },
+    {
+     "w": "b",
+     "en": "A break is a *gap*. When you bend it, the two ends may *touch* and complete the circuit again.",
+     "te": "తెగిన చోట *ఖాళీ* ఉంటుంది. వంచినప్పుడు రెండు కొనలు *తాకి* వలయం మళ్ళీ పూర్తవ్వచ్చు.",
+     "b": [
+      "gap → no sound",
+      "touch → sound"
+     ]
+    },
+    {
+     "w": "g",
+     "en": "And when he lets go, they part again!",
+     "te": "ఆయన వదిలేయగానే మళ్ళీ విడిపోతాయి!"
+    },
+    {
+     "w": "b",
+     "en": "Yes. You only *look*: give it to a *grown-up*. A damaged *charger* wire can get hot, so never touch one. ⚠️",
+     "te": "అవును. నువ్వు *చూడటం మాత్రమే*: దాన్ని *పెద్దవాళ్ళకు* ఇవ్వు. పాడైన *ఛార్జర్* వైరు వేడెక్కవచ్చు, దాన్ని ముట్టుకోవద్దు. ⚠️",
+     "b": [
+      "charger: stop ⚠️"
+     ]
+    }
+   ],
+   "trick": [
+    {
+     "w": "b",
+     "en": "Trick: *Works only in one pose? Look for a hidden gap!* 🔍",
+     "te": "ట్రిక్: *ఒక్క భంగిమలోనే పని చేస్తోందా? లోపల ఖాళీ ఉందేమో!* 🔍",
+     "b": [
+      "hidden gap"
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "Why does the sound stop when the wire is let go?",
+     "o": [
+      "the broken ends part",
+      "the song gets over",
+      "the ear gets tired"
+     ],
+     "a": 0,
+     "re": "Think what the bend was doing to the wire inside.",
+     "q_te": "వైరు వదిలేయగానే శబ్దం ఎందుకు ఆగుతుంది?",
+     "o_te": [
+      "తెగిన కొనలు విడిపోతాయి",
+      "పాట అయిపోతుంది",
+      "చెవి అలిసిపోతుంది"
+     ],
+     "re_te": "వంపు లోపలి తీగను ఏం చేస్తోందో ఆలోచించు."
+    },
+    {
+     "q": "The cover looks fine. So the wire inside…",
+     "o": [
+      "may still be broken",
+      "must be fine",
+      "has no metal"
+     ],
+     "a": 0,
+     "re": "Can your eyes see through the cover?",
+     "q_te": "తొడుగు బాగానే ఉంది. అంటే లోపలి తీగ…",
+     "o_te": [
+      "తెగి ఉండవచ్చు",
+      "తప్పకుండా బాగుంది",
+      "లోహమే కాదు"
+     ],
+     "re_te": "తొడుగు లోపలికి కళ్ళు చూడగలవా?"
+    },
+    {
+     "q": "A charger wire works only when bent. You should…",
+     "o": [
+      "stop and tell a grown-up",
+      "tie it bent with thread",
+      "keep using it at night"
+     ],
+     "a": 0,
+     "re": "Remember who the lesson said should handle it.",
+     "q_te": "ఛార్జర్ వైరు వంచితేనే పని చేస్తే నువ్వు…",
+     "o_te": [
+      "ఆపి పెద్దవాళ్ళకు చెప్పాలి",
+      "దారంతో వంచి కట్టేయాలి",
+      "రాత్రంతా వాడుతూ ఉండాలి"
+     ],
+     "re_te": "దాన్ని ఎవరు చూసుకోవాలని పాఠం చెప్పిందో గుర్తు చేసుకో."
+    }
+   ],
+   "beyond": [
+    {
+     "w": "b",
+     "en": "Grown-ups save a wire by pulling the *plug*, not the cord. 🔌",
+     "te": "పెద్దవాళ్ళు తీగ లాగకుండా *ప్లగ్* పట్టుకుని తీస్తే వైరు ఎక్కువ కాలం ఉంటుంది. 🔌",
+     "b": [
+      "hold the plug"
+     ]
+    }
+   ]
+  }
+ ]
+}
