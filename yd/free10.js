@@ -1,31 +1,31 @@
-/* W16 (Thu 24/12/26) – 10 free every day in every Learn icon.
-   Each icon (each Explore topic, Story time, How things work, Good stories, Epics, History, Proverbs, Rise & Rivals): 10 NEW items a day open freely.
-   Things opened once always open free. For the 11th: one moral, one Mahabharata story, one shloka and one small activity → 5 more open in that icon.
-   Kept per child on the phone and on the family record (row "gearfree"). Screen time stays in access.js. */
+/* W16 (Thu 24/12/26, changed Fri 25/12/26) – 10 free in every Learn icon, in all (not every day).
+   Each icon (each Explore topic, Story time, How things work, Good stories, Epics, History, Proverbs, Rise & Rivals): 10 NEW items open freely, one time only.
+   Things opened once always open free. From the 11th: listen to one shloka, moral or Mahabharata story (in turn) → that one item opens.
+   Kept per child on the phone and on the family record (row "gearfree", v:2 = the count in all). Screen time stays in access.js. */
 (function(){
 'use strict';
-const FREE=10,MORE=5;
+const FREE=10,MORE=1,TURN=[2,0,1];   // TURN: shloka, moral, Mahabharata
 const $q=s=>document.querySelector(s);
 const kid=()=>(CHILD&&CHILD.id)||'x',lsk=k=>'ydF10_'+(k||kid());
-const blank=()=>({d:stDay(),n:{},k:{},seen:{},c:{},ky:null,t:0});
-function get(k){let o=null;try{o=JSON.parse(localStorage.getItem(lsk(k))||'null')}catch(e){}if(!o)o=blank();['n','k','seen','c'].forEach(f=>{if(!o[f])o[f]={}});if(o.d!==stDay()){o.d=stDay();o.n={};o.k={};o.ky=null}return o}
+const blank=()=>({v:2,n:{},k:{},seen:{},c:{},ky:null,t:0});
+function get(k){let o=null;try{o=JSON.parse(localStorage.getItem(lsk(k))||'null')}catch(e){}if(!o)o=blank();['n','k','seen','c'].forEach(f=>{if(!o[f])o[f]={}});if(o.v!==2){o.v=2;o.n={};o.k={};o.ky=null;delete o.d}return o}
 function putL(o,k){try{localStorage.setItem(lsk(k),JSON.stringify(o))}catch(e){}}
 function put(o){o.t=Date.now();const k=kid();putL(o,k);try{Promise.resolve(api('gameSave',k,'gearfree',JSON.stringify(o))).catch(()=>{})}catch(e){}}
 const mx=(a,b)=>{const r=Object.assign({},a||{});Object.keys(b||{}).forEach(x=>{r[x]=Math.max(+r[x]||0,+b[x]||0)});return r};
 let SY={};
 async function sync(){const k=kid();if(SY[k]&&Date.now()-SY[k]<60000)return;SY[k]=Date.now();
  try{const d=await Promise.race([api('gameLoad',k),new Promise((_,j)=>setTimeout(()=>j('slow'),4000))]);const s=d&&d.gearfree?JSON.parse(d.gearfree):null;if(!s)return;
-  const o=get(k);o.seen=mx(o.seen,s.seen);o.c=mx(o.c,s.c);if(s.d===o.d){o.n=mx(o.n,s.n);o.k=mx(o.k,s.k);if(!o.ky)o.ky=s.ky||null}putL(o,k)}catch(e){}}
+  const o=get(k);o.seen=mx(o.seen,s.seen);o.c=mx(o.c,s.c);if(s.v===2){o.n=mx(o.n,s.n);o.k=mx(o.k,s.k)}putL(o,k)}catch(e){}}
 const left=(tab,o)=>{o=o||get();return Math.max(0,FREE+MORE*(o.k[tab]||0)-(o.n[tab]||0))};
 function take(tab,sid){const o=get();o.n[tab]=(o.n[tab]||0)+1;if(sid)o.seen[sid]=Date.now();put(o)}
 const T=(te,en)=>stT(te,en);
-function bar(tab){const n=left(tab);return `<div class="card f10bar" style="background:${n?'#E8F5E9':'#FFF3E0'};padding:10px 14px"><b>${n?'🎁 '+T(`ఈ రోజు ఇంకా ${n} కొత్తవి ఫ్రీ`,`${n} more new ones free today`):'🔑 '+T('ఈ రోజు 10 కొత్తవి చూసేశావు!','You have opened 10 new ones today!')}</b><div class="muted" style="font-size:13px">${n?T('ఏదైనా నొక్కు. పాతవి ఎప్పుడూ ఫ్రీ.','Tap any one. Old ones are always free.'):T('నాలుగు చిన్న పనులు చేస్తే ఇంకో 5 తెరుచుకుంటాయి. పాతవి ఎప్పుడూ ఫ్రీ.','Do four small things and 5 more open. Old ones are always free.')}</div></div>`}
+function bar(tab){const n=left(tab),f=FREE-(get().n[tab]||0);return `<div class="card f10bar" style="background:${n?'#E8F5E9':'#FFF3E0'};padding:10px 14px"><b>${f>0?'🎁 '+T(`ఇక్కడ ఇంకా ${f} ఫ్రీ`,`${f} more free here`):n?'🌟 '+T('కొత్తది ఒకటి తెరిచి ఉంది','One new one is open for you'):'🔑 '+T('ఒకటి విను – కొత్తది ఒకటి తెరుచుకుంటుంది','Listen to one – one new one opens')}</b><div class="muted" style="font-size:13px">${f>0?T(`మొత్తం ${FREE} ఫ్రీ. తర్వాత ఒక శ్లోకం వింటే ఒకటి తెరుచుకుంటుంది.`,`${FREE} are free in all. After that, one shloka opens one more.`):n?T('ఏదైనా కొత్తది నొక్కు. పాతవి ఎప్పుడూ ఫ్రీ.','Tap any new one. Old ones are always free.'):T('కొత్తది నొక్కు, ఒక శ్లోకం లేదా మంచి కథ విను. పాతవి ఎప్పుడూ ఫ్రీ.','Tap a new one and hear a shloka or a good story first. Old ones are always free.')}</div></div>`}
 const ic=(tab,seen)=>seen?'▶':(left(tab)?'🆕':'🔑');
 
 /* open something new: free, or through the key */
 function need(tab,it,ref){if(left(tab)>0)return moral(tab,it,ref);
  if(/^ex_/.test(tab)&&typeof olyXtra==='function'&&olyXtra(ref.id))return run(ref);
- const o=get();if(!o.ky||o.ky.tab!==tab)o.ky={tab,step:0};o.ky.it=it;o.ky.ref=ref;put(o);keyShow()}
+ const o=get();o.ky={tab,step:TURN[(+o.c.r||0)%TURN.length],it,ref};put(o);keyShow()}
 /* W18: one short good line first, then the new item opens (not counted if the child goes back) */
 let MV=null;
 async function moral(tab,it,ref){const L=window.YDMORAL||[],go=()=>{MV=null;take(tab,ref.sid);return run(ref)};if(!L.length)return go();
@@ -34,7 +34,8 @@ async function moral(tab,it,ref){const L=window.YDMORAL||[],go=()=>{MV=null;take
  if(!await ydRead(T(m[0],m[1]),LLANG,alive))return;const b=$q('#f10M');if(b&&alive())b.innerHTML=ydNextBtn('F10.mgo()',(it.ic||'📖')+' '+T('తెరువు','Open it'));ydIdleArm()}
 function run(r){if(r.t==='ex')return exStart(r.id);if(r.t==='st')return stOpenNew(r.id);if(r.t==='ls')return openLearnItem0(r.sec,r.i)}
 
-/* ---------- the key: moral → Mahabharata → shloka → activity ---------- */
+/* ---------- the key: one shloka, moral or Mahabharata story, in turn ---------- */
+/* the 20 small activities are kept here, not used since Fri 25/12/26 */
 const ACT=[
  [30,'10 సార్లు పైకి గెంతు','Jump up 10 times'],[40,'కిటికీ దగ్గరకు వెళ్ళి దూరంగా ఉన్న 3 వస్తువుల పేర్లు చెప్పు','Go to the window and name 3 things far away'],
  [40,'ఇంట్లో 5 గుండ్రని వస్తువులు వెతుకు','Find 5 round things at home'],[30,'ఒక గ్లాసు మంచినీళ్ళు మెల్లగా తాగు','Drink a glass of water slowly'],
@@ -50,14 +51,11 @@ let MB=null,K=null;
 async function load(){const P=await stPool();if(!MB){const d=await lLoad('epics');MB=((d&&d.items)||[]).filter(x=>/^m\d/.test(x.id)&&!x.hide)}return P}
 const isMoral=x=>/Vemana|Sumat|Kumar|Bhaskara|proverb/i.test(x.src_en),isShl=x=>/Gita|Ramayana|Bhagavatam/i.test(x.src_en)&&x.sa;
 const nxt=(L,c)=>L.length?L[(+c||0)%L.length]:null;
-const STEPS=[['🌱','నీతి','Moral'],['🏹','మహాభారతం','Mahabharata'],['📜','శ్లోకం','Shloka'],['🤸','చిన్న పని','Activity']];
-const dots=s=>`<div style="display:flex;gap:6px;margin:8px 0">${STEPS.map((x,i)=>`<div style="flex:1;text-align:center;border-radius:12px;padding:6px 2px;font-size:12px;font-weight:800;background:${i<s?'#C8E6C9':i===s?'#FFE082':'#EEE'};color:#333"><div style="font-size:20px">${i<s?'✅':x[0]}</div>${T(x[1],x[2])}</div>`).join('')}</div>`;
+const STEPS=[['🌱','నీతి','Moral'],['🏹','మహాభారతం','Mahabharata'],['📜','శ్లోకం','Shloka']];
 async function keyShow(){const o=get(),ky=o.ky;if(!ky||!ky.ref)return openLearn();++NAVSEQ;const SEQ=NAVSEQ;Voice.stop();STV=null;EXV=null;K=null;setNav({v:'f10',id:kid(),tab:ky.tab});
  let P;try{P=await load()}catch(e){return render(`<div class="card">${T('ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించు.','Please check the internet and try again.')}</div>`,true)}if(SEQ!==NAVSEQ)return;
  const s=ky.step||0,alive=()=>SEQ===NAVSEQ;
- const head=`<b style="font-size:22px">🔑 ${T('ఇంకో 5 తెరిచే తాళం','The key to 5 more')}</b><div class="muted">${T('తర్వాత తెరుచుకునేది:','Opens next:')} <b>${esc(ky.it.ic||'📖')} ${esc(T(ky.it.te,ky.it.en))}</b></div>`+lLangSeg('F10.key()')+dots(s);
- if(s===3){const a=nxt(ACT,o.c.a),sec=a[0];render(head+`<div class="card" style="text-align:center;background:#E3F2FD"><div style="font-size:60px">🤸</div><div style="font-size:23px;font-weight:900;line-height:1.4">${esc(T(a[1],a[2]))}</div><div class="muted" style="margin-top:6px">${T('ఫోన్ పక్కన పెట్టి చేయి.','Put the phone down and do it.')}</div><div id="f10T" style="font-size:40px;font-weight:900;margin-top:10px">${sec}</div><div id="f10N"></div></div>`,true);
-  sayFree(T(a[1],a[2]),LLANG);let n=sec;const iv=setInterval(()=>{if(!alive())return clearInterval(iv);n--;const e=$q('#f10T');if(!e)return clearInterval(iv);if(n>0){e.textContent=n;return}clearInterval(iv);e.textContent='👏';const b=$q('#f10N');if(b)b.innerHTML=ydNextBtn('F10.next()','✅ '+T('చేసేశాను','I did it'))},1000);return}
+ const head=`<b style="font-size:22px">🔑 ${T('ముందు ఇది విను','First, listen to this')}</b><div class="muted">${T('తర్వాత తెరుచుకునేది:','Opens next:')} <b>${esc(ky.it.ic||'📖')} ${esc(T(ky.it.te,ky.it.en))}</b></div>`+lLangSeg('F10.key()');
  let t,src,sa='',q=null,say2='';
  if(s===1){const m=nxt(MB,o.c.m);if(!m)return next();const l=LLANG==='te'?'te':'en',y=m.y[l]||m.y.en;src=m.ic+' '+lN(m);t=kid()==='ditya'?lN(m.d):y.story;say2=kid()==='ditya'?'':y.kids}
  else{const it=nxt(P.filter(s===0?isMoral:isShl),s===0?o.c.p:o.c.s);if(!it)return next();src=T(it.src_te,it.src_en);sa=it.sa||'';t=T(it.te,it.en);q=it.q;K={it}}
@@ -65,15 +63,14 @@ async function keyShow(){const o=get(),ky=o.ky;if(!ky||!ky.ref)return openLearn(
  if(sa&&!await ydRead(sa.replace(/\n/g,'. ').replace(/[।॥|]+[\d.]*[।॥|]*/g,'. '),ydTe(sa)?'te':/[ऀ-ॿ]/.test(sa)?'hi':'en',alive))return;
  if(!await ydRead(t+(say2?' '+say2:''),LLANG,alive))return;
  const b=$q('#f10N');if(b)b.innerHTML=`<button onclick="F10.key()">🔁 ${T('మళ్ళీ విను','Listen again')}</button> `+ydNextBtn(q?'F10.ask()':'F10.next()',q?'❓ '+T('ప్రశ్న','Question'):undefined);ydIdleArm()}
-function ask(){if(!K)return next();const it=K.it,q=it.q,SEQ=NAVSEQ,s=(get().ky||{}).step||0;render(`<b style="font-size:22px">🔑 ${T(STEPS[s][1],STEPS[s][2])}</b>${dots(s)}<div id="f10Q"></div>`,true);
+function ask(){if(!K)return next();const it=K.it,q=it.q,SEQ=NAVSEQ,s=(get().ky||{}).step||0;render(`<b style="font-size:22px">🔑 ${T(STEPS[s][1],STEPS[s][2])}</b><div id="f10Q"></div>`,true);
  ydAsk({q:T(q.q_te,q.q_en)||q.q_en,o:(LLANG==='te'?q.o_te:q.o_en)||q.o_en,a:q.ai,keys:(q.k||[]).concat([q.a_en,q.a_te]),re:T(it.te,it.en)},$q('#f10Q'),first=>{if(SEQ!==NAVSEQ)return;
   try{const st=stGet();st.l=st.l||{};const r=st.l[it.id]||(st.l[it.id]={h:0,w:0});r.h=(r.h||0)+1;r.a=Date.now();if(first){r.w=0;st.s=(st.s||0)+2}else r.w=1;stPut(st)}catch(e){}next()})}
-function next(){Voice.stop();const o=get(),ky=o.ky;if(!ky)return openLearn();const s=ky.step||0,c=['p','m','s','a'][s];o.c[c]=(+o.c[c]||0)+1;ky.step=s+1;
- if(ky.step<4){put(o);return keyShow()}
- const tab=ky.tab,ref=ky.ref,it=ky.it;o.ky=null;o.k[tab]=(o.k[tab]||0)+1;put(o);++NAVSEQ;setNav({v:'f10',id:kid(),tab});window.F10._r={tab,ref};
- render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:60px">🌟</div><div style="font-size:26px;font-weight:900">${T('భలే! ఇంకో 5 తెరుచుకున్నాయి','Well done! 5 more are open')}</div><div style="font-size:20px;margin-top:8px">${esc(it.ic||'📖')} ${esc(T(it.te,it.en))}</div><div style="margin-top:16px">${ydNextBtn('F10.go()','📖 '+T('తెరువు','Open it'))}</div></div>`,true);sayFree(T('భలే! ఇంకో అయిదు తెరుచుకున్నాయి.','Well done! Five more are open.'),LLANG)}
+function next(){Voice.stop();const o=get(),ky=o.ky;if(!ky||!ky.ref)return openLearn();const c=['p','m','s'][ky.step];o.c[c]=(+o.c[c]||0)+1;o.c.r=(+o.c.r||0)+1;
+ const tab=ky.tab,ref=ky.ref,it=ky.it;o.ky=null;o.k[tab]=(o.k[tab]||0)+MORE;put(o);++NAVSEQ;setNav({v:'f10',id:kid(),tab,ref,it:{te:it.te,en:it.en,ic:it.ic}});window.F10._r={tab,ref};
+ render(`<div class="card" style="text-align:center;background:#E9F7E2"><div style="font-size:60px">🌟</div><div style="font-size:26px;font-weight:900">${T('భలే! నీ కొత్తది తెరుచుకుంది','Well done! Your new one is open')}</div><div style="font-size:20px;margin-top:8px">${esc(it.ic||'📖')} ${esc(T(it.te,it.en))}</div><div style="margin-top:16px">${ydNextBtn('F10.go()','📖 '+T('తెరువు','Open it'))}</div></div>`,true);sayFree(T('భలే! నీ కొత్తది తెరుచుకుంది.','Well done! Your new one is open.'),LLANG)}
 function go(){const r=window.F10._r;if(!r)return openLearn();window.F10._r=null;take(r.tab,r.ref.sid);run(r.ref)}
-window.F10={again:n=>{const o=get();return o.ky&&o.ky.ref?keyShow():n.ref&&n.it?moral(n.tab,n.it,n.ref):openLearn()},mgo:()=>MV&&MV.go(),bar,ic,left,get,need,key:keyShow,ask,next,go,sync,FREE,MORE};
+window.F10={again:n=>{const o=get();return n.ref&&n.it?moral(n.tab,n.it,n.ref):o.ky&&o.ky.ref?keyShow():openLearn()},mgo:()=>MV&&MV.go(),bar,ic,left,get,need,key:keyShow,ask,next,go,sync,FREE,MORE};
 
 /* ---------- Explore ---------- */
 exOpen=async function(id){const ix=await exIndex(),it=ix.items[id];if(!it)return;await sync();if(exGet().u[id])return exPlay(id);need('ex_'+it.cat,{ic:it.ic,te:it.t_te||it.t_en,en:it.t_en},{t:'ex',id})};
