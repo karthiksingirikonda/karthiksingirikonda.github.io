@@ -1,5 +1,5 @@
 // YD Technologies – keeps the app shell ready; data always comes live from the back office.
-const C = 'yd-v957';
+const C = 'yd-v958';
 const D = 'yd-books';                                                              // book files stay over updates: the address holds the file's fingerprint
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'icon-192.png', 'icon-512.png', 'yd-logo.png', 'ver.js', 'home.js', 'edu.js', 'edu/chars.js', 'oly.js', 'coding.js', 'studio.js', 'level3d.js', 'access.js', 'guess.js', 'cvoice.js', 'free10.js', 'ask2.js', 'moral.js', 'emoji-new.woff2', 'awake.js', 'brush.js', 'ftimer.js', 'goal.js', 'make.js', 'hub.js', 'find.js', 'remember.js', 'report.js', 'print.js', 'voices.bin']))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C && k !== D).map(k => caches.delete(k))))); self.clients.claim(); });
