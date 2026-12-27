@@ -2,7 +2,7 @@
    1. Nothing gets built from inside YD: change requests are only written down for Dad (row "gearreq") – the child is told to ask Dad.
    2. Lock only the first time: a book / story that was opened once plays free – no wisdom key, no questions.
    3. 30 minutes a day per child (row "gearscr" on the family record, so a reload / another browser keeps the count).
-      Homework, Amma's timetable tasks / routines and an Olympiad test Amma releases don't count. Only Amma's PIN opens more time. */
+      Homework, Amma's timetable tasks / routines and an Olympiad test Amma releases don't count. Only Amma's time PIN opens more time, 10 minutes for each PIN (W30, Sun 27/12/26). */
 (function(){
 'use strict';
 const ST_MAX=30,ST_WARN=25;
@@ -124,23 +124,54 @@ function lockShow(){css();if($q('#ydLock'))return;stopAll();const k=kidNow();if(
 function lockHide(){const d=$q('#ydLock');if(d)d.remove()}
 window.ydLockHome=function(){lockHide();try{goHome()}catch(e){}};
 window.ydLockHw=function(){lockHide();try{openHomework()}catch(e){}};
-window.ydAmma=function(){ammaSheet()};
-/* W16: the child asks for 10 or 15 more minutes → it opens only after Gowthami types her password (here, or on her own phone in Parents → Today) */
+window.ydAmma=function(){const k=kidNow();if(k&&!pend(sGet(k.id)))return ydReqMore();ammaSheet()};
+/* W30: the child asks for 10 more minutes → it opens only after Gowthami types her time PIN (here, or on her own phone in Parents → Today); every next 10 minutes needs the PIN again.
+   The PIN is never in the app's files: only a salted, one-way code of it is on the family record (row "gearpin" of yuvaan). No PIN made yet → the Parents password works. */
+const XTRA=10,PTRY=5,PWAIT=5*60000;
+async function pinHash(pin,salt){const e=new TextEncoder(),k=await crypto.subtle.importKey('raw',e.encode(pin),'PBKDF2',false,['deriveBits']);
+ const b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:e.encode('ydtime:'+salt),iterations:200000},k,256);return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function pinGot(d){try{const x=(d||{}).gearpin;if(x)localStorage.setItem('ydTimePin',x);return JSON.parse(x||'null')}catch(e){return null}}
+const pinCache=()=>{try{return JSON.parse(localStorage.getItem('ydTimePin')||'null')}catch(e){return null}};
+async function pinRow(){try{return pinGot(await ld('yuvaan'))||pinCache()}catch(e){const c=pinCache();if(c)return c;throw e}}
+const tryGet=()=>{try{return JSON.parse(localStorage.getItem('ydPinTry')||'null')||{n:0,u:0}}catch(e){return {n:0,u:0}}},tryPut=x=>{try{localStorage.setItem('ydPinTry',JSON.stringify(x))}catch(e){}};
+/* 5 wrong tries on a phone → 5 minutes wait (a changed clock does not make it longer than 5 minutes) */
+function tryLeft(){const t=tryGet(),l=t.u-Date.now();return l>0&&l<=PWAIT?l:0}
+let PBUSY=false;
+function pinSay(inp,m){toast(m);if(!inp||!inp.isConnected)return;let e=inp.nextElementSibling;if(!e||!e.classList.contains('ydPinMsg')){e=document.createElement('div');e.className='ydPinMsg';e.setAttribute('role','alert');e.style.cssText='color:#B3261E;font-weight:800;text-align:center;margin:6px 0';inp.after(e)}e.textContent=m}
+async function timePin(inp){const pin=(inp&&inp.value||'').trim();if(PBUSY)return false;const l=tryLeft();if(l){if(inp)inp.value='';pinSay(inp,'Too many wrong tries. Wait '+Math.ceil(l/60000)+' min');return false}
+ if(!pin){pinSay(inp,'Type the PIN');return false}PBUSY=true;try{let row;try{row=await pinRow()}catch(e){pinSay(inp,'Please check the internet');return false}
+  let ok=false;if(row&&row.h)ok=(await pinHash(pin,row.s))===row.h;
+  else{try{const r=await api('adminLogin','gowthami',pin);ok=!!(r&&r.ok)}catch(e){pinSay(inp,'Please check the internet');return false}}
+  if(ok){tryPut({n:0,u:0});return true}
+  const t=tryGet(),n=(t.u&&t.u<=Date.now()?0:t.n)+1;tryPut(n>=PTRY?{n:0,u:Date.now()+PWAIT}:{n,u:0});if(inp)inp.value='';pinSay(inp,n>=PTRY?'5 wrong tries. Wait 5 minutes':'Wrong PIN');return false}finally{PBUSY=false}}
+/* Parents → Today → 🔑 Create / Change time PIN (needs Gowthami's Parents password) */
+window.ydTimePinSheet=async function(){css();let has=false;try{has=!!(await pinRow())}catch(e){return toast('Please check the internet')}let p=$q('#ydPin');if(p)p.remove();p=document.createElement('div');p.id='ydPin';
+ p.innerHTML=`<div class="lk"><div class="hd"><b style="font-size:19px">🔑 ${has?'Change':'Create'} time PIN</b><button class="ghost x" aria-label="Close" onclick="document.getElementById('ydPin').remove()">✕</button></div>
+ <div class="muted" style="margin:4px 0 8px">This PIN only gives the children 10 more minutes.</div>
+ <div style="font-weight:800;margin:8px 0 4px">New PIN (4 to 8 numbers)</div><input id="ydTp1" type="password" inputmode="numeric" maxlength="8" autocomplete="off">
+ <div style="font-weight:800;margin:8px 0 4px">New PIN once more</div><input id="ydTp2" type="password" inputmode="numeric" maxlength="8" autocomplete="off">
+ <div style="font-weight:800;margin:8px 0 4px">Gowthami's Parents password</div><input id="ydTp3" type="password" inputmode="numeric" autocomplete="off">
+ <button class="green" onclick="ydTimePinSave(this)">Save the PIN</button></div>`;document.body.appendChild(p)};
+window.ydTimePinSave=async function(b){const a=$q('#ydTp1').value.trim(),c=$q('#ydTp2').value.trim();if(!/^\d{4,8}$/.test(a))return toast('The PIN needs 4 to 8 numbers');if(a!==c)return toast('The two PINs are not the same');
+ if(/^(\d)\1+$/.test(a)||'0123456789'.includes(a)||'9876543210'.includes(a))return toast('Too easy to guess. Take another PIN');
+ if(b)b.disabled=true;try{if(!await pinOk($q('#ydTp3')))return;const s=[...crypto.getRandomValues(new Uint8Array(12))].map(x=>x.toString(16).padStart(2,'0')).join(''),v=JSON.stringify({s,h:await pinHash(a,s),at:Date.now()});
+  try{await sv('yuvaan','gearpin',v)}catch(e){return toast('Not saved – please check the internet')}try{localStorage.setItem('ydTimePin',v)}catch(e){}tryPut({n:0,u:0});const p=$q('#ydPin');if(p)p.remove();toast('Time PIN saved ✓');scrFill()}finally{if(b)b.disabled=false}};
 const pend=o=>o&&o.rq&&(+o.rq.at||0)>(+o.ra||0)?o.rq:null;window.ydScrPend=pend;
 function ammaSheet(){const k=kidNow();if(!k)return;css();let p=$q('#ydPin');if(p)p.remove();p=document.createElement('div');p.id='ydPin';
  const o=sGet(k.id),used=Math.floor(o.s/60),lim=limitSec(o),nm=esc(k.name.split(' ')[0]),rq=pend(o);
  p.innerHTML=`<div class="lk"><div class="hd"><b style="font-size:19px">⏱ ${rq?nm+' asks for more time':'More time'}</b><button class="ghost x" aria-label="Close" onclick="document.getElementById('ydPin').remove()">✕</button></div>
  <div class="muted" style="margin:4px 0 8px">${nm}: ${used} min used today${lim===Infinity?' · open for the rest of today':' of '+Math.round(lim/60)}</div>
- <div id="ydPinStep">${rq?`<div style="background:#FFF8E1;border-radius:14px;padding:12px;font-size:20px;font-weight:900;text-align:center">🙏 +${rq.m} minutes</div><div style="margin:10px 0 4px;font-weight:800">Amma, type your password to accept</div><input id="ydPinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="Password"><button class="green" onclick="ydPinGo('time')">✅ Accept +${rq.m} min</button><button class="ghost" style="border:2px solid #DDE3EE" onclick="ydReqNo()">✕ Cancel the request</button>`
- :`<div style="font-weight:800;margin:6px 0">How much more do you want?</div><button class="primary" onclick="ydReqMore(10)">+10 minutes</button><button class="primary" onclick="ydReqMore(15)">+15 minutes</button><div class="muted" style="margin-top:8px;font-size:14px;text-align:center">It opens only after Amma accepts.</div><button class="ghost" style="border:2px solid #DDE3EE" onclick="ydOlyAsk()">${o.oly?'✅ Olympiad test released today':'🏆 Amma: release Olympiad test today'}</button>`}</div></div>`;
- document.body.appendChild(p);const i=$q('#ydPinIn');if(i)i.onkeydown=e=>{if(e.key==='Enter')ydPinGo('time')}}
-window.ydReqMore=function(m){const k=kidNow();if(!k)return;const o=sGet(k.id);o.rq={m:m===10?10:15,at:Date.now()};sPutL(k.id,o);SYNC[k.id]=Date.now();sSync(k.id,true);ammaSheet();try{sayFree('Please ask Amma to accept.','en')}catch(e){}};
+ <div id="ydPinStep">${rq?`<div style="background:#FFF8E1;border-radius:14px;padding:12px;font-size:20px;font-weight:900;text-align:center">🙏 +${XTRA} minutes</div><div style="margin:10px 0 4px;font-weight:800">Amma, type your ${pinCache()?'time PIN':'password'} to accept</div><input id="ydPinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="${pinCache()?'PIN':'Password'}"><button class="green" onclick="ydPinGo('time')">✅ Accept +${XTRA} min</button><button class="ghost" style="border:2px solid #DDE3EE" onclick="ydReqNo()">✕ Cancel the request</button>`
+ :`<button class="primary" onclick="ydReqMore()">🙏 Ask for +${XTRA} minutes</button><div class="muted" style="margin-top:8px;font-size:14px;text-align:center">It opens only after Amma accepts.</div><button class="ghost" style="border:2px solid #DDE3EE" onclick="ydOlyAsk()">${o.oly?'✅ Olympiad test released today':'🏆 Amma: release Olympiad test today'}</button>`}</div></div>`;
+ document.body.appendChild(p);const i=$q('#ydPinIn');if(i)i.onkeydown=e=>{if(e.key==='Enter')ydPinGo('time')};
+ if(rq&&!pinCache())pinRow().then(r=>{const f=$q('#ydPinIn');if(r&&f&&!f.value)ammaSheet()}).catch(()=>{})}
+window.ydReqMore=function(){const k=kidNow();if(!k)return;const o=sGet(k.id);o.rq={m:XTRA,at:Date.now()};sPutL(k.id,o);SYNC[k.id]=Date.now();sSync(k.id,true);ammaSheet();try{sayFree('Please ask Amma to accept.','en')}catch(e){}};
 window.ydReqNo=function(){const k=kidNow();if(!k)return;const o=sGet(k.id);o.ra=Date.now();sPutL(k.id,o);sSync(k.id,true);const p=$q('#ydPin');if(p)p.remove()};
 window.ydOlyAsk=function(){const st=$q('#ydPinStep');if(!st)return;const k=kidNow();if(k&&sGet(k.id).oly)return toast('Already released today');st.innerHTML='<div style="margin:10px 0 4px;font-weight:800">🏆 Amma, type your password to release the Olympiad test</div><input id="ydPinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="Password"><button class="primary" onclick="ydPinGo(\'oly\')">Release</button>'};
 async function pinOk(inp){const pin=(inp&&inp.value||'').trim();if(!pin){toast('Type the password');return false}
  let ok=false;try{const r=await api('adminLogin','gowthami',pin);ok=!!(r&&r.ok)}catch(e){toast('Please check the internet');return false}
  if(!ok){if(inp)inp.value='';toast('Wrong password');return false}return true}
-window.ydPinGo=async function(what){if(!await pinOk($q('#ydPinIn')))return;const k=kidNow();if(!k)return;if(what==='oly')return ydOlyRel();const rq=pend(sGet(k.id));if(rq)return ydGrant(rq.m);const p=$q('#ydPin');if(p)p.remove()};
+window.ydPinGo=async function(what){if(!await (what==='oly'?pinOk:timePin)($q('#ydPinIn')))return;const k=kidNow();if(!k)return;if(what==='oly')return ydOlyRel();const rq=pend(sGet(k.id));if(rq)return ydGrant(XTRA);const p=$q('#ydPin');if(p)p.remove()};
 const give=(o,m)=>{o.g=o.g||{};o.g['G'+Date.now().toString(36)]=m;o.ra=Date.now();return o};
 const ydGrant=async function(m){const k=kidNow();if(!k)return;const o=give(sGet(k.id),m);sPutL(k.id,o);
  const p=$q('#ydPin');if(p)p.remove();lockHide();WARN[k.id]=0;tick(true);toast('+'+m+' minutes ✓');await sSync(k.id,true)};
@@ -148,15 +179,15 @@ const ydOlyRel=async function(){const k=kidNow();if(!k)return;const o=sGet(k.id)
 /* Parents → Today: both children's minutes, and a waiting request with Accept */
 const PK=[['yuvaan','Yuvaan'],['ditya','Ditya']];
 window.ydScrCard=()=>{setTimeout(scrFill,60);return '<div class="card" id="ydScrBox"><b>⏱ Screen time today</b><div class="muted">…</div></div>'};
-async function scrFill(){const out=[];let any=0;for(const [id,n] of PK){let o=null;try{o=JSON.parse((await ld(id)||{}).gearscr||'null')}catch(e){}if(!o||o.d!==today())o=blank();const rq=pend(o),lim=limitSec(o);if(rq)any=1;
-   out.push(`<div style="margin-top:8px;border-top:1px solid #EEF1F7;padding-top:8px"><div class="row" style="justify-content:space-between"><b>${n}</b><span class="muted">${Math.floor((+o.s||0)/60)} of ${lim===Infinity?'∞':Math.round(lim/60)} min</span></div>${rq?`<div style="background:#FFF8E1;border-radius:12px;padding:10px;margin-top:6px"><b>🙏 ${n} asks for +${rq.m} minutes</b><input id="ydPa_${id}" type="password" inputmode="numeric" autocomplete="off" placeholder="Gowthami's password" style="margin-top:6px"><div class="grid2" style="margin-top:6px"><button class="green" onclick="ydParGive('${id}',1)">✅ Accept</button><button class="ghost" onclick="ydParGive('${id}',0)">✕ Not now</button></div></div>`:''}</div>`)}
- const b=$q('#ydScrBox');if(b)b.innerHTML='<b>⏱ Screen time today</b>'+out.join('');
+async function scrFill(){const out=[];let any=0;for(const [id,n] of PK){let o=null;try{const d=await ld(id)||{};if(id==='yuvaan')pinGot(d);o=JSON.parse(d.gearscr||'null')}catch(e){}if(!o||o.d!==today())o=blank();const rq=pend(o),lim=limitSec(o);if(rq)any=1;
+   out.push(`<div style="margin-top:8px;border-top:1px solid #EEF1F7;padding-top:8px"><div class="row" style="justify-content:space-between"><b>${n}</b><span class="muted">${Math.floor((+o.s||0)/60)} of ${lim===Infinity?'∞':Math.round(lim/60)} min</span></div>${rq?`<div style="background:#FFF8E1;border-radius:12px;padding:10px;margin-top:6px"><b>🙏 ${n} asks for +${XTRA} minutes</b><input id="ydPa_${id}" type="password" inputmode="numeric" autocomplete="off" placeholder="${pinCache()?'Time PIN':'Gowthami\'s password'}" style="margin-top:6px"><div class="grid2" style="margin-top:6px"><button class="green" onclick="ydParGive('${id}',1)">✅ Accept</button><button class="ghost" onclick="ydParGive('${id}',0)">✕ Not now</button></div></div>`:''}</div>`)}
+ const b=$q('#ydScrBox');if(b)b.innerHTML='<b>⏱ Screen time today</b>'+out.join('')+(PK.length?`<button class="ghost" style="width:100%;margin-top:10px;border:2px solid #DDE3EE" onclick="ydTimePinSheet()">🔑 ${pinCache()?'Change':'Create'} time PIN</button>`:'');
  if(b&&!any)setTimeout(()=>{if($q('#ydScrBox')===b&&document.visibilityState==='visible')scrFill()},20000)}
-window.ydParGive=async function(id,yes){if(yes&&!await pinOk($q('#ydPa_'+id)))return;let o=null;try{o=JSON.parse((await ld(id)||{}).gearscr||'null')}catch(e){return toast('Please check the internet')}
- const rq=pend(o);if(!rq){toast('No request waiting');return scrFill()}if(yes)give(o,rq.m);else o.ra=Date.now();o.t=Date.now();try{await sv(id,'gearscr',JSON.stringify(o));toast(yes?'+'+rq.m+' minutes ✓':'Not now ✓')}catch(e){toast('Not saved – please check the internet')}scrFill()};
+window.ydParGive=async function(id,yes){if(yes&&!await timePin($q('#ydPa_'+id)))return;let o=null;try{o=JSON.parse((await ld(id)||{}).gearscr||'null')}catch(e){return toast('Please check the internet')}
+ const rq=pend(o);if(!rq){toast('No request waiting');return scrFill()}if(yes)give(o,XTRA);else o.ra=Date.now();o.t=Date.now();try{await sv(id,'gearscr',JSON.stringify(o));toast(yes?'+'+XTRA+' minutes ✓':'Not now ✓')}catch(e){toast('Not saved – please check the internet')}scrFill()};
 /* while a request waits, the child's phone looks every 10 s if Amma accepted on her own phone */
 setInterval(async()=>{const k=kidNow();if(!k||document.visibilityState!=='visible')return;const o=sGet(k.id),rq=pend(o);if(!rq)return;const n0=Object.keys(o.g||{}).length;const m=await sSync(k.id);
- if(!pend(m)){const p=$q('#ydPin');if(p)p.remove();if(Object.keys(m.g||{}).length>n0){lockHide();WARN[k.id]=0;tick(true);toast('Amma said yes: +'+rq.m+' minutes ✓')}else toast('Amma said: not now')}},10000);
+ if(!pend(m)){const p=$q('#ydPin');if(p)p.remove();if(Object.keys(m.g||{}).length>n0){lockHide();WARN[k.id]=0;tick(true);toast('Amma said yes: +'+XTRA+' minutes ✓')}else toast('Amma said: not now')}},10000);
 const WARN={};let LASTKID=null,LASTT=Date.now(),LOADING=false;
 async function onKid(k){LOADING=true;try{await sSync(k)}finally{LOADING=false}tick(true)}
 function tick(noCount){const now=Date.now(),dt=Math.min(5,Math.max(0,(now-LASTT)/1000));LASTT=now;
