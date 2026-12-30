@@ -266,7 +266,7 @@ const GUESS_GAMES=[{id:'g1',en:'Game 1',te:'ఆట 1',ic:'🐱',t_en:'Mixed pict
  {w:'torch',te:'టార్చి',k:'hint',hint:'Click! I make a bright light in the dark. I need batteries.',hint_te:'క్లిక్! చీకటిలో నేను వెలుగు ఇస్తాను. నాకు బ్యాటరీలు కావాలి.',ex:'A torch gives light when the power goes off. A watchman carries one at night.',ex_te:'కరెంటు పోయినప్పుడు టార్చి వెలుగు ఇస్తుంది. వాచ్‌మన్ రాత్రి టార్చి పట్టుకుని తిరుగుతాడు.'},
  {w:'saw',te:'రంపం',k:'shadow',rw:['paw','straw'],ex:'A carpenter cuts wood with a saw. Its teeth are very sharp – only grown-ups use it.',ex_te:'వడ్రంగి రంపంతో చెక్క కోస్తాడు. దాని పళ్ళు చాలా పదునుగా ఉంటాయి – దాన్ని పెద్దవాళ్ళు మాత్రమే వాడతారు.'}
 ]}];
-window.GUESS_GAMES=GUESS_GAMES;
+window.GUESS_GAMES=GUESS_GAMES;window.YDPIC=PIC;
 
 /* ===== drawing ===== */
 function svg(w,mode,vb){const box=mode==='part'&&vb?vb:'0 0 200 200';

@@ -13,7 +13,7 @@ const hr=()=>{const h=new Date().getHours();return h<12?'morning':h>=15?'evening
 const H={
  learn:{ic:'📚',t:()=>T('నేర్చుకుందాం','Learn'),up:'',L:c=>[
   ['#E8EAF6','🧭',T('అన్వేషణ','Explore'),F(c.topics)+' '+T('అంశాలు','topics')+' · '+F(c.explore)+' '+T('పుస్తకాలు','books'),"openLearnSec('explore')"],
-  ['#EDE7FF','📖',T('కథలు','Stories'),F(c.story+c.good+c.epics)+' '+T('కథలు','stories'),"YDH.open('stories')"],
+  ['#EDE7FF','📖',T('కథలు','Stories'),F(c.story+c.good+c.epics+(c.adv||0))+' '+T('కథలు','stories'),"YDH.open('stories')"],
   ['#E4F7EC','🎓',T('చదువు','Education'),F(c.lessons)+' '+T('పాఠాలు','lessons'),'openEdu()'],
   ['#E0F7FA','🔭',T('ఎలా పనిచేస్తుంది?','How things work'),F(c.htw)+' '+T('పుస్తకాలు','books'),"openLearnSec('htw')"],
   ['#FFF1C2','🏆',T('ఒలింపియాడ్','Olympiad'),c.oly?F(c.oly)+' '+T('ప్రశ్నలు','questions'):'','openOly()'],
@@ -24,7 +24,7 @@ const H={
  stories:{ic:'📖',t:()=>T('కథలు','Stories'),up:'learn',L:c=>[
   ['#EDE7FF','🌙',T('కథల సమయం','Story time'),F(c.story)+' '+T('కథలు','stories'),"openLearnSec('storytime')"],
   ['#F6ECFF','🌟',T('నీతి కథలు','Good stories'),F(c.good)+' '+T('కథలు','stories'),"openLearnSec('stories')"],
-  ['#E9F7E2','🏹',T('రామాయణం & మహాభారతం','Ramayana & Mahabharata'),F(c.epics)+' '+T('కథలు','stories'),"openLearnSec('epics')"]]},
+  ['#E9F7E2','🏹',T('రామాయణం & మహాభారతం','Ramayana & Mahabharata'),F(c.epics)+' '+T('కథలు','stories'),"openLearnSec('epics')"]].concat(window.openAdv?[['#E3F2FD','🗺️',T('సాహస ఆట','Adventure game'),F(c.adv)+' '+T('కథలు','stories'),'openAdv()']]:[])},
  words:{ic:'💬',t:()=>T('సామెతలు & మాటలు','Proverbs & word fun'),up:'learn',L:c=>[
   ['#FFF0E0','🗣️',T('కథతో సామెతలు','Proverbs with a story'),F(c.proverbs),"openLearnSec('proverbs')"],
   ['#FFF8E1','📜',T('తెలుగు సామెతలు','Telugu proverbs'),F(c.tp),"openWords('tp')"],
@@ -50,8 +50,8 @@ const home=(t,pink)=>`<div class="row" style="align-items:center;justify-content
  ${CHILD.introDone?'':`<button class="card big" style="background:#FFF1C9" onclick="openTalk('intro')"><span style="font-size:34px">&#128075;</span><div><div style="font-size:19px;font-weight:800">Meet your helper</div></div></button>`}<div class="kgrid ygrid hubg">`+
  [['#E6F0FF','📚',T('నేర్చుకుందాం','Learn'),"YDH.open('learn')"],['#EFEAFB','🎒',T('తరగతి & హోంవర్క్','Class & homework'),"YDH.open('cls')",!pink&&hr()],['#E9F7E2','🎮',T('ఆటలు','Games'),'openGames()'],
   ['#FFF0E0','🛠️',T('నువ్వే తయారు చేయి','Make your own'),"YDH.open('make')"],['#E8F1FF','💬',pink?T('మాట్లాడదాం','Talk'):T('మాట్లాడదాం','Talk to '+CHILD.helperName),`openBuddyHub('${pink?'chat':defaultMode(t)}')`],['#FFF4D6','☀️',T('నా రోజు','My day'),"YDH.open('day')"],
-  ['#F3E8FF','🎵',T('పాటలు & వీడియోలు','Songs & videos'),"YDH.open('media')"],['#E3F7F7','⏲️',T('టైమర్','Timer'),'openFTimer()'],['#FFE9D6','🎯',T('నా లక్ష్యం','My goal'),'openGoal()'],['#FFF8E1','⭐',T('నా నక్షత్రాలు','My stars'),'openStars()']]
- .concat(pink?[['#FFE4E6','🎤',T('నా కథ','My story'),"openTalk('tellstory')"]]:[]).filter(x=>x[3]!=='openGoal()'||window.openGoal).map(x=>tile(x[0],x[1],x[2],'',x[3],x[4])).join('')+`</div>`;
+  ['#F3E8FF','🎵',T('పాటలు & వీడియోలు','Songs & videos'),"YDH.open('media')"],['#E3F7F7','⏲️',T('టైమర్','Timer'),'openFTimer()'],['#FFE9D6','🎯',T('నా లక్ష్యం','My goal'),'openGoal()'],['#FFF8E1','⭐',T('నా నక్షత్రాలు','My stars'),'openStars()'],['#FFF6D6','💡',T('నా కోరికలు','My requests'),'YDReq.open()']]
+ .concat(pink?[['#FFE4E6','🎤',T('నా కథ','My story'),"openTalk('tellstory')"]]:[]).filter(x=>(x[3]!=='openGoal()'||window.openGoal)&&(x[3]!=='YDReq.open()'||window.YDReq)).map(x=>tile(x[0],x[1],x[2],'',x[3],x[4])).join('')+`</div>`;
 yuvaanHome=function(t){setTimeout(clsPrefetch,400);from('');return home(t,false)};
 dityaHome=function(t){from('');return home(t,true)};
 /* Games: only games. The builders, coding and craft moved to Make your own */

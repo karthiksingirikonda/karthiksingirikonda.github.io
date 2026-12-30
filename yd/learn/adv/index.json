@@ -1,0 +1,74 @@
+[
+{
+"id": "c_fort",
+"ic": "🏰",
+"t": "The secret of the old stone fort",
+"t_te": "పాత రాతి కోట రహస్యం",
+"s": "One coin is missing from the museum. Can you hear what the walls whisper?",
+"s_te": "మ్యూజియంలో ఒక నాణెం కనిపించట్లేదు. గోడలు చెప్పే గుసగుసలు వింటావా?",
+"n": 3
+},
+{
+"id": "b_island",
+"ic": "🐚",
+"t": "The island of singing shells",
+"t_te": "పాడే గవ్వల దీవి",
+"s": "A bottle, a lost key and a lighthouse that must shine tonight",
+"s_te": "ఒక సీసా, పోయిన తాళంచెవి, ఈ రాత్రి వెలగాల్సిన లైట్‌హౌస్",
+"n": 4
+},
+{
+"id": "e_train",
+"ic": "🚂",
+"t": "The train that lost its colours",
+"t_te": "రంగులు పోయిన రైలు",
+"s": "The Rainbow Train woke up grey! Can you bring her colours back before the fair at five?",
+"s_te": "రంగుల రైలు బూడిద రంగులో నిద్రలేచింది! సాయంత్రం అయిదింటి సంతలోపు దాని రంగులు తిరిగి తేగలవా?",
+"n": 4
+},
+{
+"id": "d_market",
+"ic": "🥭",
+"t": "The night market mystery",
+"t_te": "రాత్రి సంతలో రహస్యం",
+"s": "Mangoes vanish every night. Follow the clues before anyone is blamed!",
+"s_te": "రోజూ రాత్రి మామిడిపళ్ళు మాయం! ఎవరినీ అనకముందే ఆధారాలు వెతుకు.",
+"n": 3
+},
+{
+"id": "b_snow",
+"ic": "🏔️",
+"t": "The snow mountain post",
+"t_te": "మంచు కొండ మీద పోస్ట్",
+"s": "One letter, one yak, and a school bell that rings at 4",
+"s_te": "ఒక లెటర్, ఒక యాక్, 4 గంటలకి మోగే స్కూల్ బెల్",
+"n": 4
+},
+{
+"id": "e_sub",
+"ic": "🌊",
+"t": "The little submarine",
+"t_te": "బుజ్జి సబ్‌మెరైన్",
+"s": "Something under the sea says ting, ting, ting. Dive down and find out who needs you!",
+"s_te": "సముద్రం కింద ఏదో టింగ్ టింగ్ అంటోంది. కిందికి దిగి, ఎవరికి నీ సాయం కావాలో కనుక్కో!",
+"n": 4
+},
+{
+"id": "d_desert",
+"ic": "🏜️",
+"t": "The desert of the green tent",
+"t_te": "ఎడారిలో ఆకుపచ్చ గుడారం",
+"s": "A camel, a letter and a well that drinks sunlight. Can you lead the way?",
+"s_te": "ఒక ఒంటె, ఒక ఉత్తరం, ఎండను తాగే బావి. దారి చూపిస్తావా?",
+"n": 3
+},
+{
+"id": "c_space",
+"ic": "🛰️",
+"t": "Night on the space station",
+"t_te": "స్పేస్ స్టేషన్ లో ఒక రాత్రి",
+"s": "A lost toolbox, a thirsty garden and 16 sunrises a day!",
+"s_te": "తప్పిపోయిన టూల్‌బాక్స్, దాహంతో ఉన్న తోట, రోజుకి 16 సూర్యోదయాలు!",
+"n": 3
+}
+]

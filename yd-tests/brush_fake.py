@@ -1,0 +1,2 @@
+"""A stand-in for the family voices (used by the brushing tests)."""
+FAKE="""()=>{const c=new OfflineAudioContext(1,48000*60,48000),b=c.createBuffer(1,48000*60,48000),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.sin(i/20)*.2;CV.buf=b;CV.v=['Nanna','Ditya','Amma','Yuvaan'].map(w=>({who:w,lang:'x',m:Object.fromEntries([...Array(61).keys()].map(n=>[n,[Math.max(0,n-1)*.9,.8]]))}));CV.ready=true}"""

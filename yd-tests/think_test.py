@@ -81,7 +81,7 @@ with sync_playwright() as p:
     ck('fruit reasons',g.evaluate("FC_RULES.every(R=>FC_ITEMS.every(i=>R[2](i)||tkFruitWhy(R,i).length>8))"))
     # saved for the right child even when the child is changed at once
     g.evaluate("openGames();tkLog('chess',{h:1});openChild('yuvaan')");g.wait_for_timeout(3200);ck('saved under Ditya','think' in STORE.get('ditya',{}) and 'think' not in STORE.get('yuvaan',{}),list(STORE))
-    g.evaluate("openQuiz('partsKid'==='x'?'':'parts')");g.wait_for_timeout(200);ck('Yuvaan unchanged',g.evaluate("QZ.test")==True and 'tkQz' not in H1());g.evaluate("(()=>{const b=QZ.opts.findIndex(o=>o!==QZ.it[0]);qzPick(b)})()");ck('his test as before','The answer is' in H1())
+    g.evaluate("openQuiz('partsKid'==='x'?'':'parts')");g.wait_for_timeout(200);ck('Yuvaan: his own quiz',g.evaluate("QZ.test")==True and 'tkQz' not in H1());g.evaluate("(()=>{const b=QZ.opts.findIndex(o=>o!==QZ.it[0]);qzPick(b)})()");ck('his reason first','✗ Wrong' in H1() and 'The answer' not in H1())
     # report
     g.evaluate("document.querySelector('#app').innerHTML=YDRep.body()");g.wait_for_timeout(3000);h=H1();ck('report games','Animal babies' in h and '3 / 4' in h and 'Chess star game' in h and 'how she did' in h,h[:900]);y=h[h.index('Yuvaan'):h.index('Ditya')];ck('Yuvaan has none of her games','Animal babies' not in y,y[:500]);g.screenshot(path=O+'rep.png',full_page=True)
     E=[e for e in E if 'hwrFetch' not in e and 'clrFetch' not in e];ck('no page errors',not E,E)

@@ -1,0 +1,25 @@
+/* W46 (Wed 30/12/26, asked by Yuvaan) – 🎵 Telugu action songs on the exercise screen. A song plays only after a tap, in the normal video player.
+   Built-in list: only the first one is checked and on; the others stay off until a parent has watched them and switches them on (Parents → Music).
+   A parent can also add a link: Parents → Music → Exercise / yoga. A link that is already in the list switches that song on; the title "off" switches it off.
+   Switches are kept on the family record (row "gearsong": {id:1 or 0}). */
+(function(){
+'use strict';
+const q=s=>document.querySelector(s),T=(te,en)=>stT(te,en),K='ydSongSw';
+const L=[{id:'leoVpvBZGLU',t:'Clap Clap Clap',te:'చప్పట్లు కొడదాం',on:1},{id:'P4YYYWo2HZg',t:'Telugu action song 2',te:'తెలుగు యాక్షన్ పాట 2'},{id:'RsKnfdRWv3g',t:'Telugu action song 3',te:'తెలుగు యాక్షన్ పాట 3'},{id:'VMXHQRLRywY',t:'Telugu action song 4',te:'తెలుగు యాక్షన్ పాట 4'},{id:'9ALaxfguRI8',t:'Telugu action song 5',te:'తెలుగు యాక్షన్ పాట 5'}];
+const par=s=>{try{return JSON.parse(s)||{}}catch(e){return {}}},sw=()=>{try{return par(localStorage.getItem(K))}catch(e){return {}}},yid=l=>((String(l||'').match(/(?:[?&]v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/)||[])[1]);
+/* the whole list with on/off: built-in, then the links of the parents, then the parents' switches */
+function all(opts){const A=L.map(x=>Object.assign({},x,{on:!!x.on})),S=sw();(opts||[]).forEach(o=>{const id=yid(o&&o.link);if(!id)return;const off=/^off\b/i.test(o.title||''),x=A.find(y=>y.id===id);if(x)x.on=!off;else if(!off)A.push({id,t:o.title||'Song',te:o.title||'పాట',on:true,own:1})});A.forEach(x=>{if(S[x.id]!=null)x.on=!!S[x.id]});return A}
+const frame=(id,auto)=>`<iframe src="https://www.youtube-nocookie.com/embed/${id}?playsinline=1&rel=0${auto?'&autoplay=1':''}" title="Song" style="width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:14px;display:block;margin-top:8px" allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+let O=[],OPEN=0;
+function draw(id){const b=q('#rtMusic');if(!b)return;const A=all(O).filter(x=>x.on);if(!A.length)return b.innerHTML='';
+ b.innerHTML=`<div class="card" style="padding:12px"><button style="width:100%;min-height:54px;font-size:19px;font-weight:800;background:#F3E8FF" onclick="YDSong.tog()">🎵 ${T('తెలుగు పాట','Telugu song')} ${OPEN?'▴':'▾'}</button>${OPEN?`<div style="display:grid;gap:8px;margin-top:8px">${A.map(x=>`<button style="min-height:50px;font-size:17px;font-weight:700;text-align:left;overflow-wrap:anywhere;background:${x.id===id?'#DDF5E3':'#fff'};border:2px solid #DDE3EE" onclick="YDSong.play('${x.id}')">▶ ${esc(T(x.te,x.t))}</button>`).join('')}</div>`:''}${id?frame(id,1)+`<button class="ghost" style="width:100%;min-height:48px;margin-top:6px" onclick="YDSong.stop()">⏹ ${T('పాట ఆపు','Stop the song')}</button>`:''}</div>`}
+const _or=openRoutine;openRoutine=async function(name){const r=await _or.apply(this,arguments);if(name==='exercise'&&(getNav()||{}).v==='routine'&&(getNav()||{}).name==='exercise'&&RT){O=RT.opts||[];OPEN=0;draw();const S=NAVSEQ;load().then(ch=>{if(ch&&S===NAVSEQ&&!OPEN)draw()})}return r};
+async function load(){try{const d=await Promise.resolve(api('gameLoad','yuvaan')),n=JSON.stringify(par((d||{}).gearsong||'{}'));if(!d||d.gearsong==null||n===JSON.stringify(sw()))return 0;localStorage.setItem(K,n);return 1}catch(e){return 0}}
+/* ---------- parents: Music tab ---------- */
+let P='',PO=[];
+function row(x){return `<div style="border-top:1px solid #EEF1F7;padding:10px 0"><div style="display:flex;gap:8px;align-items:center"><span style="flex:1;min-width:0;overflow-wrap:anywhere"><b>${esc(x.t)}</b><span class="muted" style="display:block;font-size:13px">${x.id==='leoVpvBZGLU'?'Checked':x.own?'Your link':'Not checked – watch it first'}</span></span><button class="ghost" style="min-height:44px" onclick="YDSong.see('${x.id}')">${P===x.id?'Close':'▶ Watch'}</button><button class="${x.on?'green':'ghost'}" style="min-height:44px;min-width:64px" onclick="YDSong.sw('${x.id}',${x.on?0:1})">${x.on?'On':'Off'}</button></div>${P===x.id?frame(x.id):''}</div>`}
+const list=()=>{const o=q('#sgA');if(o)o.innerHTML=all(PO).map(row).join('')};
+function admin(){setTimeout(async()=>{P='';list();await load();try{const r=await api('getRoutine','yuvaan','exercise');PO=(r||{}).options||[]}catch(e){}list()},30);return `<div class="card"><b>🎵 Telugu songs for exercise</b><div class="muted">The children see only the songs that are On. To add one: choose Exercise / yoga above and paste its link.</div><div id="sgA" style="margin-top:8px"></div></div>`}
+async function set(id,v){await load();const s=sw();s[id]=v;try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}list();try{await api('gameSave','yuvaan','gearsong',JSON.stringify(s));toast('Saved ✓')}catch(e){toast('Not saved – please check the internet')}}
+window.YDSong={all,admin,tog:()=>{OPEN=OPEN?0:1;draw()},play:id=>{Voice.stop();OPEN=0;draw(id)},stop:()=>draw(),see:id=>{P=P===id?'':id;list()},sw:set};
+})();
